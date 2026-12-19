@@ -88,8 +88,8 @@
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
+    "pere": "P0018",
+    "mere": "P0019",
     "filiation_preuves": [],
     "notes": [
       "acquis — source : arbre MyHeritage de Clément, non prouvé"
@@ -445,5 +445,45 @@
     "mere": null,
     "filiation_preuves": [],
     "notes": []
+  },
+  "P0018": {
+    "id": "P0018",
+    "nom": "Dupin",
+    "prenoms": "Pierre Fernand",
+    "sexe": "M",
+    "sosa": 8,
+    "generation": 3,
+    "branche": "Dupin",
+    "statut": "acquis",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
+    ]
+  },
+  "P0019": {
+    "id": "P0019",
+    "nom": "Lefèvre",
+    "prenoms": "Albertine Yvonne",
+    "sexe": "F",
+    "sosa": 9,
+    "generation": 3,
+    "branche": "Lefèvre",
+    "statut": "acquis",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
+    ]
   }
 }

@@ -581,16 +581,79 @@ def bloquer(racine: Path, tache_id: str, motif: str, debloquer_par: str | None =
         return _avec_avertissements(f"{tache_id} bloquée ({motif})", avert)
 
 
+def acquerir(racine: Path, tache_id: str, pere: tuple | None, mere: tuple | None, note: str) -> str:
+    """Lien accepté par Clément sans preuve (connaissance familiale) : parents créés « acquis », leurs tâches ouvertes."""
+    racine = Path(racine)
+    if not pere and not mere:
+        _err("au moins un parent (prénoms, nom) est requis")
+    with el.verrou(racine):
+        etat = el.charger(racine)
+        if tache_id not in etat.taches:
+            _err(f"tâche inconnue : {tache_id}")
+        tache = etat.taches[tache_id]
+        if tache["statut"] == "prouve":
+            _err(f"{tache_id} est déjà prouvée : rien à acquérir")
+        enfant = etat.personnes[tache["personne"]]
+        crees = []
+        for role, decalage, valeur in (("pere", 0, pere), ("mere", 1, mere)):
+            if not valeur:
+                continue
+            prenoms, nom = (v.strip() for v in valeur)
+            if not prenoms or not nom:
+                _err(f"{role} : prénoms et nom requis")
+            if enfant.get(role):
+                _err(f"{enfant['id']} a déjà un {role} ({enfant[role]})")
+            sosa = 2 * enfant["sosa"] + decalage
+            gen = el.sosa_vers_generation(sosa)
+            pid = el.nouvel_id(etat.personnes, "P")
+            etat.personnes[pid] = {
+                "id": pid, "nom": nom, "prenoms": prenoms, "sexe": SEXE_DU_ROLE[role],
+                "sosa": sosa, "generation": gen, "branche": nom if gen == 3 else enfant["branche"],
+                "statut": "acquis", "naissance": None, "bapteme": None, "deces": None, "metiers": [],
+                "pere": None, "mere": None, "filiation_preuves": [],
+                "notes": [f"ACQUIS : lien avec {enfant['prenoms']} {enfant['nom']} accepté par Clément sans preuve "
+                          f"({note}), {el.aujourdhui()}"],
+            }
+            enfant[role] = pid
+            crees.append(pid)
+            _nouvelle_tache(etat, etat.personnes[pid])
+        tache["statut"], tache["motif"], tache["debloquer_par"] = "prouve", "lien_acquis", None
+        tache["notes"].append(f"Lien acquis sur décision de Clément : {note}")
+        tache["maj_le"] = el.aujourdhui()
+        el.sauver(racine, etat)
+        avert = _effets(racine, [
+            ("archivage", lambda: _archiver(racine / "travail" / tache_id, tache.get("tentatives", 0))),
+            ("bloquees.md", lambda: regenerer_bloquees(racine, etat)),
+            ("GEDCOM", lambda: export_gedcom.ecrire(racine)),
+        ])
+        return _avec_avertissements(f"{tache_id} lien acquis : {len(crees)} parent(s) créé(s) ({', '.join(crees)})", avert)
+
+
+def _parent_cli(v: str | None) -> tuple | None:
+    if not v:
+        return None
+    if "/" not in v:
+        _err(f"parent attendu sous la forme « Prénoms/Nom » : {v!r}")
+    prenoms, nom = v.split("/", 1)
+    return prenoms, nom
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--racine", type=Path, default=Path(__file__).resolve().parents[1])
     ap.add_argument("--bloquer", action="store_true", help="bloquer la tâche avec le MOTIF donné")
     ap.add_argument("--debloquer-par", default=None)
+    ap.add_argument("--acquerir", action="store_true", help="lien accepté par Clément sans preuve (--pere/--mere « Prénoms/Nom », --note)")
+    ap.add_argument("--pere")
+    ap.add_argument("--mere")
+    ap.add_argument("--note", default="décision de Clément")
     ap.add_argument("tache")
     ap.add_argument("motif", nargs="?")
     args = ap.parse_args(argv)
     try:
-        if args.bloquer:
+        if args.acquerir:
+            print(acquerir(args.racine, args.tache, _parent_cli(args.pere), _parent_cli(args.mere), args.note))
+        elif args.bloquer:
             print(bloquer(args.racine, args.tache, args.motif or "bloque_a_la_main", args.debloquer_par))
         else:
             print(integrer(args.racine, args.tache))

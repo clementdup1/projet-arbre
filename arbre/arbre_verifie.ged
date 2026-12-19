@@ -60,6 +60,7 @@
 1 _SOSA 4
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMC @F0004@
 1 FAMS @F0002@
 0 @P0005@ INDI
 1 NAME Marie-Cécile Juliette Emma /De Groote/
@@ -99,7 +100,7 @@
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
 1 NOTE T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)
-1 FAMC @F0004@
+1 FAMC @F0005@
 1 FAMS @F0003@
 0 @P0007@ INDI
 1 NAME Claudine Pierrette /Filz/
@@ -132,8 +133,8 @@
 1 OCCU horloger
 1 REFN P0008
 1 _SOSA 12
-1 FAMC @F0005@
-1 FAMS @F0004@
+1 FAMC @F0006@
+1 FAMS @F0005@
 0 @P0009@ INDI
 1 NAME Paul Léon Aimé /Roch/
 2 GIVN Paul Léon Aimé
@@ -151,8 +152,8 @@
 1 OCCU horloger
 1 REFN P0009
 1 _SOSA 24
-1 FAMC @F0006@
-1 FAMS @F0005@
+1 FAMC @F0007@
+1 FAMS @F0006@
 0 @P0010@ INDI
 1 NAME Marie Valentine Irma /Curtit/
 2 GIVN Marie Valentine Irma
@@ -170,8 +171,8 @@
 1 OCCU horlogère
 1 REFN P0010
 1 _SOSA 25
-1 FAMC @F0007@
-1 FAMS @F0005@
+1 FAMC @F0008@
+1 FAMS @F0006@
 0 @P0011@ INDI
 1 NAME Hippolyte Lucien /Roch/
 2 GIVN Hippolyte Lucien
@@ -180,7 +181,7 @@
 1 OCCU horloger
 1 REFN P0011
 1 _SOSA 48
-1 FAMS @F0006@
+1 FAMS @F0007@
 0 @P0012@ INDI
 1 NAME Herminie Honorine /Poncot/
 2 GIVN Herminie Honorine
@@ -189,7 +190,7 @@
 1 OCCU horlogère
 1 REFN P0012
 1 _SOSA 49
-1 FAMS @F0006@
+1 FAMS @F0007@
 0 @P0013@ INDI
 1 NAME Marie Alice /Mercier/
 2 GIVN Marie Alice
@@ -219,8 +220,8 @@
 1 OCCU horlogère
 1 REFN P0013
 1 _SOSA 13
-1 FAMC @F0008@
-1 FAMS @F0004@
+1 FAMC @F0009@
+1 FAMS @F0005@
 0 @P0014@ INDI
 1 NAME Lucien Pierre Laurent /Curtit/
 2 GIVN Lucien Pierre Laurent
@@ -229,7 +230,7 @@
 1 OCCU horloger
 1 REFN P0014
 1 _SOSA 50
-1 FAMS @F0007@
+1 FAMS @F0008@
 0 @P0015@ INDI
 1 NAME Reine Elisa /Pêche/
 2 GIVN Reine Elisa
@@ -243,7 +244,7 @@
 3 QUAY 3
 1 REFN P0015
 1 _SOSA 51
-1 FAMS @F0007@
+1 FAMS @F0008@
 0 @P0016@ INDI
 1 NAME Léon Marcellin /Mercier/
 2 GIVN Léon Marcellin
@@ -258,7 +259,7 @@
 1 OCCU horloger
 1 REFN P0016
 1 _SOSA 26
-1 FAMS @F0008@
+1 FAMS @F0009@
 0 @P0017@ INDI
 1 NAME Marie Alice /Jeanneret/
 2 GIVN Marie Alice
@@ -273,7 +274,27 @@
 1 OCCU horlogère
 1 REFN P0017
 1 _SOSA 27
-1 FAMS @F0008@
+1 FAMS @F0009@
+0 @P0018@ INDI
+1 NAME Pierre Fernand /Dupin/
+2 GIVN Pierre Fernand
+2 SURN Dupin
+1 SEX M
+1 REFN P0018
+1 _SOSA 8
+1 NOTE ACQUIS
+1 NOTE ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19
+1 FAMS @F0004@
+0 @P0019@ INDI
+1 NAME Albertine Yvonne /Lefèvre/
+2 GIVN Albertine Yvonne
+2 SURN Lefèvre
+1 SEX F
+1 REFN P0019
+1 _SOSA 9
+1 NOTE ACQUIS
+1 NOTE ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19
+1 FAMS @F0004@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -287,6 +308,10 @@
 1 WIFE @P0007@
 1 CHIL @P0003@
 0 @F0004@ FAM
+1 HUSB @P0018@
+1 WIFE @P0019@
+1 CHIL @P0004@
+0 @F0005@ FAM
 1 HUSB @P0008@
 1 WIFE @P0013@
 1 CHIL @P0006@
@@ -299,21 +324,21 @@
 1 SOUR @PR0007@
 2 PAGE Charquemont, M 1913-1922, acte n° 14, vue 63/84
 2 QUAY 3
-0 @F0005@ FAM
+0 @F0006@ FAM
 1 HUSB @P0009@
 1 WIFE @P0010@
 1 CHIL @P0008@
 1 SOUR @PR0003@
 2 PAGE Charquemont, M 1913-1922, vue média 63/84, acte n° 14
 2 QUAY 3
-0 @F0006@ FAM
+0 @F0007@ FAM
 1 HUSB @P0011@
 1 WIFE @P0012@
 1 CHIL @P0009@
 1 SOUR @PR0005@
 2 PAGE Charquemont, N 1833-1864, vue média 318/320, acte n° 54
 2 QUAY 3
-0 @F0007@ FAM
+0 @F0008@ FAM
 1 HUSB @P0014@
 1 WIFE @P0015@
 1 CHIL @P0010@
@@ -323,7 +348,7 @@
 1 SOUR @PR0010@
 2 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
 2 QUAY 3
-0 @F0008@ FAM
+0 @F0009@ FAM
 1 HUSB @P0016@
 1 WIFE @P0017@
 1 CHIL @P0013@

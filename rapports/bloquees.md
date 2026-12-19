@@ -2,18 +2,6 @@
 
 Régénéré par integrer.py. Elles seront retentées quand le déblocage arrivera.
 
-## T0001 — Michel Dupin (P0004, sosa 4)
-- débloquer par : Un document nommant Michel avec Pierre Fernand et Albertine Yvonne : acte de naissance 1949 / livret de famille / acte de mariage de Michel ou de Laurent (en possession de la famille), ou avis de décès de Pierre Fernand (sept. 1999) ou d'Albertine Yvonne (févr. 2004) dans L'Union (Retronews/BnF, hors accès libre) ; en ligne, Gallica n'a pas été interrogé.
-- motif : recherche_epuisee
-- Essai : Pistes MyHeritage et Excel concordent (père Pierre Fernand Dupin 29/01/1910 Châlons, mère Albertine Yvonne Lefevre 19/02/1912 Fresnes-en-Tardenois) mais restent de niveau C
-- Essai : Le mariage des parents (années 1930-40, AD51 2 E 119, mariages 1935-1941 en ligne) ne nommerait pas Michel et ne prouverait pas sa filiation
-- Essai : CHEMIN INVERSE étape 1, père : AD51 Châlons-sur-Marne Naissances 1910, cote 2 E 119/478, média 12/168 (ark https://archives.marne.fr/ark:/86869/2gd0bhsptcr4/0a5a1159-ee1f-4ee2-b9c1-85134c22bf22), acte n° 39 : Dupin Pierre Fernand, né à Châlons le 29 janvier 1910 à 2 h du matin (garçon), déclaré par Louis Fernand Dupin, 33 ans, employé au chemin de fer, domicilié à Châlons, et de Laure Philomène Macquart, son épouse, 26 ans [?], sans profession. Marge : marié à Fère/Fresnes-en-Tardenois [lecture douteuse] le 16 avril 19[?]2 avec Lefèvre Albertine Yvonne ; mention portée le 26 mai 19[?]2. Niveau A, vu le 2026-12-19.
-- Essai : CHEMIN INVERSE étape 1, mère : AD02 Fresnes-en-Tardenois 1912, cote 1 E 355/10_7, vue 1 (https://archives.aisne.fr/ark:/63271/2283638/daogrp/0/1), acte n° 1 : Lefèvre Albertine Yvonne, légitime, née le 19 février 1912 à 20 h 30, fille d'Ernest Alphonse Lefèvre, 33 ans, cultivateur, et de Jeanne Albertine Bouchez, 26 ans. Marge : tampon « marié(e) à [mairie de Châlons ?] le 16-4-193[2 ?] avec Dupin Pierre Fernand … pour mention » ; rectification de l'orthographe Lefèvre. Niveau A. Les deux marges concordent : mariage Pierre Fernand Dupin x Albertine Yvonne Lefèvre le 16 avril 193x (probablement 1932).
-- Essai : Le mariage (16/04/193x) est dans une commune de l'Aisne (Fresnes ou Fère-en-Tardenois) : acte de mariage non cherché faute de budget, probablement hors ligne (< 100 ans, AD02).
-- Essai : AD51 Châlons-sur-Marne : registres de naissances en ligne jusque vers 1910-1930 seulement ; mariages et décès jusqu'à 1942 ; rien en 1943-1951 (vérifié année par année par requête). La naissance de Michel (1949) n'est pas en ligne.
-- Essai : Redescente vers Michel : non réalisée. Recensements AD51 Châlons 1931/1936/1946 ne peuvent pas le nommer (né en 1949) ; il faudrait des documents après 1949 (presse locale L'Union / L'Est-Éclair, avis de décès de Pierre Fernand † 14/09/1999 ou d'Albertine Yvonne † 20/02/2004, mentions marginales de la naissance 1949 ou du mariage de Michel). Une recherche web générale n'a rien donné.
-- Essai : MatchID (essai précédent) et recherche web : rien nommant Michel avec ses parents.
-
 ## T0002 — Marie-Cécile Juliette Emma De Groote (P0005, sosa 5)
 - débloquer par : connexion_agatha_ou_familysearch_et_mairie_bourguignon_sous_montbavin
 - motif : recherche_epuisee

@@ -4,7 +4,7 @@
     "personne": "P0004",
     "generation": 2,
     "branche": "Dupin",
-    "statut": "bloque",
+    "statut": "prouve",
     "tentatives": 2,
     "pistes": [
       {
@@ -196,10 +196,11 @@
       "Essai : Le mariage (16/04/193x) est dans une commune de l'Aisne (Fresnes ou Fère-en-Tardenois) : acte de mariage non cherché faute de budget, probablement hors ligne (< 100 ans, AD02).",
       "Essai : AD51 Châlons-sur-Marne : registres de naissances en ligne jusque vers 1910-1930 seulement ; mariages et décès jusqu'à 1942 ; rien en 1943-1951 (vérifié année par année par requête). La naissance de Michel (1949) n'est pas en ligne.",
       "Essai : Redescente vers Michel : non réalisée. Recensements AD51 Châlons 1931/1936/1946 ne peuvent pas le nommer (né en 1949) ; il faudrait des documents après 1949 (presse locale L'Union / L'Est-Éclair, avis de décès de Pierre Fernand † 14/09/1999 ou d'Albertine Yvonne † 20/02/2004, mentions marginales de la naissance 1949 ou du mariage de Michel). Une recherche web générale n'a rien donné.",
-      "Essai : MatchID (essai précédent) et recherche web : rien nommant Michel avec ses parents."
+      "Essai : MatchID (essai précédent) et recherche web : rien nommant Michel avec ses parents.",
+      "Lien acquis sur décision de Clément : connu de la famille, confirmé par Clément le 2026-12-19"
     ],
-    "debloquer_par": "Un document nommant Michel avec Pierre Fernand et Albertine Yvonne : acte de naissance 1949 / livret de famille / acte de mariage de Michel ou de Laurent (en possession de la famille), ou avis de décès de Pierre Fernand (sept. 1999) ou d'Albertine Yvonne (févr. 2004) dans L'Union (Retronews/BnF, hors accès libre) ; en ligne, Gallica n'a pas été interrogé.",
-    "motif": "recherche_epuisee",
+    "debloquer_par": null,
+    "motif": "lien_acquis",
     "cree_le": "2026-12-19",
     "maj_le": "2026-12-19"
   },
@@ -1029,6 +1030,38 @@
     "personne": "P0017",
     "generation": 4,
     "branche": "Mercier",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0015": {
+    "id": "T0015",
+    "personne": "P0018",
+    "generation": 3,
+    "branche": "Dupin",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0016": {
+    "id": "T0016",
+    "personne": "P0019",
+    "generation": 3,
+    "branche": "Lefèvre",
     "statut": "a_faire",
     "tentatives": 0,
     "conflits": 0,
