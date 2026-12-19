@@ -204,15 +204,22 @@
 2 SOUR @PR0008@
 3 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
 3 QUAY 3
+2 SOUR @PR0012@
+3 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
+3 QUAY 3
 1 DEAT
 2 DATE 23 JUN 1973
 2 PLAC Montbéliard, Doubs, France
 2 SOUR @PR0008@
 3 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
 3 QUAY 3
+2 SOUR @PR0012@
+3 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
+3 QUAY 3
 1 OCCU horlogère
 1 REFN P0013
 1 _SOSA 13
+1 FAMC @F0008@
 1 FAMS @F0004@
 0 @P0014@ INDI
 1 NAME Lucien Pierre Laurent /Curtit/
@@ -237,6 +244,36 @@
 1 REFN P0015
 1 _SOSA 51
 1 FAMS @F0007@
+0 @P0016@ INDI
+1 NAME Léon Marcellin /Mercier/
+2 GIVN Léon Marcellin
+2 SURN Mercier
+1 SEX M
+1 BIRT
+2 DATE 29 FEB 1864
+2 PLAC Urtière, Doubs, France
+2 SOUR @PR0011@
+3 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
+3 QUAY 3
+1 OCCU horloger
+1 REFN P0016
+1 _SOSA 26
+1 FAMS @F0008@
+0 @P0017@ INDI
+1 NAME Marie Alice /Jeanneret/
+2 GIVN Marie Alice
+2 SURN Jeanneret
+1 SEX F
+1 BIRT
+2 DATE 17 SEP 1875
+2 PLAC Villeret, canton de Berne, Suisse
+2 SOUR @PR0011@
+3 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
+3 QUAY 3
+1 OCCU horlogère
+1 REFN P0017
+1 _SOSA 27
+1 FAMS @F0008@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -285,6 +322,16 @@
 2 QUAY 3
 1 SOUR @PR0010@
 2 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
+2 QUAY 3
+0 @F0008@ FAM
+1 HUSB @P0016@
+1 WIFE @P0017@
+1 CHIL @P0013@
+1 SOUR @PR0011@
+2 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
+2 QUAY 3
+1 SOUR @PR0012@
+2 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
 2 QUAY 3
 0 @PR0001@ SOUR
 1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
@@ -428,4 +475,37 @@
 2 CONC neure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize a
 2 CONC oût mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]
 1 REFN PR0010
+0 @PR0011@ SOUR
+1 TITL Acte de mariage — Charquemont, Doubs, France 7 AUG 1897
+1 AUTH AD Doubs
+1 PUBL Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c
+2 CONT Vue : 216/249
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 7, marge : « Mariage entre Mercier Léon Marcellin et Jeanneret Marie Alice, le 7 août 1897 ». Texte : l'an 1897, le sept du mois d'août, à huit heures du soir, devant le maire de Cha
+2 CONC rquemont, comparaissent Léon Marcellin Mercier, âgé de trente-trois ans, horloger domicilié à Charquemont, né à Urtière (même canton) le vingt-neuf février 1864 selon son acte de naissance délivré à l
+2 CONC a mairie d'Urtière, fils majeur de Mercier Joseph Eugène, âgé de soixante-douze ans, horloger domicilié à Charquemont, présent et consentant, et de son épouse feue [Choulet ?] Marie Justine, en son vi
+2 CONC vant cultivatrice domiciliée à Urtière, décédée le six novembre 1866 ; et demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Cou
+2 CONC rtelary, canton de Berne (Suisse), le dix-sept septembre 1875 selon son acte de naissance, fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont
+2 CONC , présente et consentante. Pas de contrat de mariage. Fin de l'acte (vue 217, haut de la page gauche) : « Et aussitôt les dits époux ont déclaré qu'il est né d'eux à Charquemont le trente-un janvier d
+2 CONC ernier un enfant du sexe féminin, inscrit sur les registres de l'état civil de notre commune sous les noms de Marie-Alice, fille de Jeanneret Marie Alice, et qu'ils reconnaissent pour leur fille. » Té
+2 CONC moins : Mercier Henri, 23 ans, horloger, neveu de l'époux ; […]. Signatures lisibles : Léon Mercier, Marie Jeanneret, Henri Mercier […].
+1 REFN PR0011
+0 @PR0012@ SOUR
+1 TITL Acte de naissance — Charquemont, Doubs, France 31 JAN 1897
+1 AUTH AD Doubs
+1 PUBL Charquemont, N 1893-1912, acte n° 5 de 1897
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e
+2 CONT Vue : 55/305
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 5 (page gauche, milieu), marge : « Naissance de Jeanneret, Marie Alice », 31 janvier 1897. Texte : l'an 1897, le trente-un janvier, comparaît la sage-femme (âgée de vingt-sept ans [?
+2 CONC ]), qui déclare que ce jour à une heure du matin la demoiselle Marie Alice Jeanneret, âgée de vingt et un ans, horlogère domiciliée à Charquemont, est accouchée dans la maison Laurent Louis d'un enfan
+2 CONC t du sexe féminin, auquel elle donne les prénoms de Marie Alice. Témoins : Devaux Géphirin, 22 ans, instituteur, et Malfregeot Paul, 36 ans, buraliste, domiciliés à Charquemont. Mention marginale manu
+2 CONC scrite : « Légitimée par le mariage contracté à Charquemont le 7 [?] août 1897 entre Mercier Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant. » puis « DCD à Montbéliard le 23/6/1973 ». Le p
+2 CONC ère n'est pas nommé dans le corps de l'acte. Tampons violets voisins illisibles ou relatifs aux actes voisins.
+1 REFN PR0012
 0 TRLR

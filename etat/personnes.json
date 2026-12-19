@@ -326,7 +326,8 @@
       "lieu": "Charquemont, Doubs, France",
       "preuves": [
         "PR0007",
-        "PR0008"
+        "PR0008",
+        "PR0012"
       ]
     },
     "bapteme": null,
@@ -334,15 +335,19 @@
       "date": "23 JUN 1973",
       "lieu": "Montbéliard, Doubs, France",
       "preuves": [
-        "PR0008"
+        "PR0008",
+        "PR0012"
       ]
     },
     "metiers": [
       "horlogère"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0016",
+    "mere": "P0017",
+    "filiation_preuves": [
+      "PR0011",
+      "PR0012"
+    ],
     "notes": []
   },
   "P0014": {
@@ -384,6 +389,58 @@
       ]
     },
     "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0016": {
+    "id": "P0016",
+    "nom": "Mercier",
+    "prenoms": "Léon Marcellin",
+    "sexe": "M",
+    "sosa": 26,
+    "generation": 4,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": {
+      "date": "29 FEB 1864",
+      "lieu": "Urtière, Doubs, France",
+      "preuves": [
+        "PR0011"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horloger"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0017": {
+    "id": "P0017",
+    "nom": "Jeanneret",
+    "prenoms": "Marie Alice",
+    "sexe": "F",
+    "sosa": 27,
+    "generation": 4,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": {
+      "date": "17 SEP 1875",
+      "lieu": "Villeret, canton de Berne, Suisse",
+      "preuves": [
+        "PR0011"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horlogère"
+    ],
     "pere": null,
     "mere": null,
     "filiation_preuves": [],
