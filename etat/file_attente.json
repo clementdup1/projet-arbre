@@ -646,7 +646,7 @@
     "personne": "P0007",
     "generation": 2,
     "branche": "Filz",
-    "statut": "bloque",
+    "statut": "prouve",
     "tentatives": 3,
     "pistes": [
       {
@@ -860,10 +860,11 @@
       "Essai : AD25 recensements de Vieux-Charmont : en ligne 1906, 1911, 1921, 1926, 1931, 1936 seulement (pas de 1946 : le formulaire dit « 1831 à 1946 » mais la commune n'a pas ce millésime). Liste 1936 : https://archives.doubs.fr/ark:/25993/2fh1tmdrqzj6/8025e58d-d574-4684-9681-da94c1854bb3 (21 vues, ordre par rues, manuscrit, sans index nominatif) ; 1931 : https://archives.doubs.fr/ark:/25993/6zdj1l359bwn/6ecc7761-afd6-4995-8d24-3f53d435ddaf (19 vues). Non dépouillées (pas d'OCR, lecture à l'écran trop coûteuse). Elles montreraient le ménage Filz (Olderico, Amelia, Natale) mais pas Claudine, née après mars 1936 : utile seulement pour confirmer les parents et leur domicile.",
       "Essai : Gallica (SRU, texte intégral) : requêtes Olderico + Filz : seul résultat au niveau périodique « Journal officiel. Lois et décrets 1881-2015 » (sans fascicule précis) ; non exploitable par l'API. Piste non vérifiée : décret de naturalisation de Filz Olderico (liste « enfants mineurs » avec Claudine née 28/06/1936 à Vieux-Charmont) dans le JO 1937-1946, via Gallica/Legifrance, si Olderico a été naturalisé. Archives nationales SIV FRAN_IR_057684 (naturalisés 1930) : Filz Giovanni et Filz née Targher Elisabetta seulement, pas Olderico.",
       "Essai : Chemin inverse, étape 2 : Gallica (Chrome, onglet propre fermé ; la navigation directe vers une URL SRU est bloquée par Cloudflare, il faut saisir la requête dans la boîte de recherche de la page d'accueil Gallica). Requête exacte « Filz » « Olderico » naturalisation Rovereto → 1 résultat : Journal officiel de la République française. Lois et décrets, 10 septembre 1933 (A65, N212), https://gallica.bnf.fr/ark:/12148/bpt6k20298986 (texte OCR lu via .texteBrut, image non vue). Rubrique « Naturalisations et réintégrations » : « FILZ (Olderico), maçon, né le 1 [sic, OCR ; 14 attendu] juin 1892 à Rovereto (Italie), demeurant à Vieux-Charmont (Doubs), ayant six enfants mineurs : Guiseppina [née 15 mars 1920 ? OCR '1930'], Lino 03/01/1922 Rovereto, César 01/03/1923 Rovereto, Assunta 10/03/1925 Vanza-de-Trambilleno, Anna-Maria 31/07/1929 Vieux-Charmont, Natale 22/12/1931 Vieux-Charmont. — Remise totale » ; et, parmi les femmes : « (Amelia) femme FILZ, née le 6 [mois illisible] 96 à Vanza de Trambilleno (Italie), demeurant à Vieux-Charmont (Doubs) ». Ce décret confirme le couple Olderico Filz / Amelia (née Bisoffi, 06/08/1896, Vanza de Trambileno), domicilié à Vieux-Charmont en 1933, avec Natale né 22/12/1931 à Vieux-Charmont (frère probable de Claudine, désormais rattaché à ces parents par un document). Mais Claudine (née 28/06/1936) n'y figure pas : elle est née trois ans après le décret, et française de naissance, d'où aucun décret ultérieur. Le décret ne prouve donc PAS sa filiation. Il remonte aussi à six enfants nés 1920-1931 (Giuseppina, Lino, César, Assunta, Anna-Maria, Natale) ; Claudine serait la 7e.",
-      "Essai : Gallica, « Filz » « Vieux-Charmont » Claudine : 10 résultats, tous hors sujet (histoire du comté de Montbéliard XVIe s.). Pas de presse locale de 1936 ou 1950-1960 en Gallica pour Vieux-Charmont trouvée."
+      "Essai : Gallica, « Filz » « Vieux-Charmont » Claudine : 10 résultats, tous hors sujet (histoire du comté de Montbéliard XVIe s.). Pas de presse locale de 1936 ou 1950-1960 en Gallica pour Vieux-Charmont trouvée.",
+      "Lien acquis sur décision de Clément : Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage."
     ],
-    "debloquer_par": "acte_papier : copie intégrale de l'acte de naissance de Claudine Pierrette Filz (28/06/1936, Vieux-Charmont, mairie) ou acte de mariage Roch-Filz (vers 1955-1960) ou livret de famille. Pistes en ligne restantes : recensement 1936 AD25 de Vieux-Charmont (https://archives.doubs.fr/ark:/25993/2fh1tmdrqzj6/8025e58d-d574-4684-9681-da94c1854bb3) pour poser le ménage Olderico, Amelia et enfants (mais Claudine née après mars 1936) ; mention marginale de l'acte de mariage Filz-Bisoffi si retrouvé ; avis de décès Olderico (1964) ou Amelia (1989).",
-    "motif": "recherche_epuisee",
+    "debloquer_par": null,
+    "motif": "lien_acquis",
     "cree_le": "2026-12-19",
     "maj_le": "2026-12-19"
   },
@@ -1352,6 +1353,38 @@
     "personne": "P0036",
     "generation": 5,
     "branche": "Lefèvre",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0034": {
+    "id": "T0034",
+    "personne": "P0037",
+    "generation": 3,
+    "branche": "Filz",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0035": {
+    "id": "T0035",
+    "personne": "P0038",
+    "generation": 3,
+    "branche": "Bisoffi",
     "statut": "a_faire",
     "tentatives": 0,
     "conflits": 0,

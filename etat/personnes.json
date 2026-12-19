@@ -176,8 +176,8 @@
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
+    "pere": "P0037",
+    "mere": "P0038",
     "filiation_preuves": [],
     "notes": [
       "acquis — source : arbre MyHeritage de Clément, non prouvé"
@@ -899,5 +899,45 @@
     "mere": null,
     "filiation_preuves": [],
     "notes": []
+  },
+  "P0037": {
+    "id": "P0037",
+    "nom": "Filz",
+    "prenoms": "Olderico Guerrino",
+    "sexe": "M",
+    "sosa": 14,
+    "generation": 3,
+    "branche": "Filz",
+    "statut": "acquis",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
+    ]
+  },
+  "P0038": {
+    "id": "P0038",
+    "nom": "Bisoffi",
+    "prenoms": "Amelia",
+    "sexe": "F",
+    "sosa": 15,
+    "generation": 3,
+    "branche": "Bisoffi",
+    "statut": "acquis",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
+    ]
   }
 }
