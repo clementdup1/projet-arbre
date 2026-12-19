@@ -10,12 +10,9 @@ mere: "inconnu"
 
 - Sosa : 39  ·  statut : prouve
 
-
-
-
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)

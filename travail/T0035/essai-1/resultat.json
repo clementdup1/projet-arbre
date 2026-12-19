@@ -1,0 +1,8 @@
+{"tache":"T0035","statut":"bloque","personne":"P0038","parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+"faits_enfant":{},
+"identification":"Etabli (B, nati-trentino) : Amelia Bisoffi est mere de 3 enfants de Olderico Filz, nes a Sacco (Rovereto) : Giuseppina Francesca Maria 15 MAR 1920 (nascita_2021130, acc.897399), Lino Cesare Maria 3 JAN 1922 (nascita_2021300, acc.897569), Cesare Mario 1 MAR 1923 (nascita_2021405, acc.897674). Donc mariage vers 1919 (Sacco/Rovereto), naissance d'Amelia probablement 1890-1900. Aucun acte accessible ne donne ses parents ni son age/lieu de naissance : plusieurs Amalia Bisoffi nees 1888-1900 a Trambileno (1888 Francesco/Regina Zencher; 1893 Costante/Adelaide Bisoffi; 1895 Giuseppe/Maria Bisoffi; 1896 Francesco/Albina Marcolini; 1896 Francesco/Maria Bisoffi; 1897 Giovanni/Maria Zencher; 1899 Francesco/Anna Comper; 1900 Giovanni/Domenica Patoner), aucune ecartable.",
+"confiance":"faible",
+"essais":["nati_trentino Bisoffi --nome Amelia : 0 ; --nome Amalia : 14 fiches (liste ci-dessus), non departageables","nati_trentino Filz --madre Bisoffi : 3 enfants 1920-1923 Sacco (B)","Recherche web mariage Filz/Bisoffi : rien","Mariage ~1919 Sacco/Rovereto et naissance 1936 Claudine (Vieux-Charmont) : non en ligne gratuit par script"],
+"debloquer_par":"connexion_familysearch","besoin_outil":"acte de mariage Filz-Bisoffi ~1919 (Sacco/Rovereto, registres paroissiaux via FamilySearch Chrome connecte) ou acte de naissance/bapteme d'Amelia donnant age; ou deces d'Amelia",
+"apprentissages":[{"source":"nati-trentino","texte":"Filz --madre Bisoffi donne les 3 enfants d'Olderico et Amelia (Sacco 1920, 1922, 1923); pas d'age de la mere; 'Amelia' seul donne 0, utiliser Amalia."}],
+"divergences":[]}

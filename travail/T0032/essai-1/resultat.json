@@ -1,0 +1,11 @@
+{"tache":"T0032","statut":"bloque","personne":"P0035",
+ "parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},"identification":"","confiance":"faible",
+ "essais":[
+ "Pistes C (GEDCOM MyHeritage) : Henry Jean Baptiste Bouchez né 30 OCT 1846 Fresnes-en-Tardenois (mais l'acte PR0024 de 1885 lui donne 33 ans, soit né vers 1852 : écart à trancher), marié 28 NOV 1871 Fresnes avec Joséphine Clarisse Bappeneau ; parents supposés : Henri Jean Baptiste Bouchez (1801-1884, Fresnes) et Marie Josephine Alexandrine David ; grands-parents Pierre Antoine Bouchez et Marie Jeanne Midocq.",
+ "Pas de source texte : AD02 (archives.aisne.fr) derrière anti-robot Anubis, Chrome requis, non autorisé pour cette tâche ; aucun script dans outils/sources/. Recherche web : seulement l'index Geneanet des registres (5Mi1435 Fresnes 1860-1885), sans relevé nominatif.",
+ "Aucun appel Chrome ; 5 appels d'outils."],
+ "debloquer_par":"chrome_ad02",
+ "besoin_outil":null,
+ "apprentissages":[],
+ "divergences":["MyHeritage donne Henry Bouchez né 30 OCT 1846 ; l'acte de 1885 (PR0024) indique 33 ans, soit vers 1852."]}

@@ -10,15 +10,14 @@ mere: "[[P0060 Fernande Delsaux]]"
 
 - Sosa : 5  ·  statut : acquis
 - Naissance : 30 MAR 1950 Bourgignon-sous-Montbavin, Aisne, France
-
 - Décès : 23 SEP 2013 Seloncourt, Doubs, France
 
 ## Parents
 - Père : [[P0059 Julien Oscar De Groote]]
 - Mère : [[P0060 Fernande Delsaux]]
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)
 
 ## Notes
 - acquis — source : arbre MyHeritage de Clément, non prouvé

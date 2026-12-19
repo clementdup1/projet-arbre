@@ -9,14 +9,11 @@ mere: "inconnu"
 # Jeanne Scholastique Dusauley
 
 - Sosa : 101  ·  statut : prouve
-
-
-
 - Métiers : cultivatrice
 
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)

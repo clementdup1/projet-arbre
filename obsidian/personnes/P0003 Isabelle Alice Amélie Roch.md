@@ -11,14 +11,12 @@ mere: "[[P0007 Claudine Pierrette Filz]]"
 - Sosa : 3  ·  statut : acquis
 - Naissance : 7 APR 1972 Montbéliard, Doubs, Bourgogne-Franche-Comté, France
 
-
-
 ## Parents
 - Père : [[P0006 Michel Armand Roch]]
 - Mère : [[P0007 Claudine Pierrette Filz]]
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)
 
 ## Notes
 - acquis — source : arbre MyHeritage de Clément, non prouvé

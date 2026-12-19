@@ -1,0 +1,1 @@
+appels : 6/40. Plan Chrome : AD02 Beuvardes, naissance de Pierre Antoine Lefèvre vers 1847 (5Mi Beuvardes 1840-1849, ou table décennale 1843-1852), puis mariage avec Elodie Victorine Cellier (née vers 1856) vers 1870-1877 (Beuvardes ou commune de la mariée), qui nomme ses parents (père probable Pierre Marie Antoine Lefèvre, né vers 1817).

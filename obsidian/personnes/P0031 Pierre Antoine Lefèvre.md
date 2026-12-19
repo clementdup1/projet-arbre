@@ -9,14 +9,11 @@ mere: "inconnu"
 # Pierre Antoine Lefèvre
 
 - Sosa : 36  ·  statut : prouve
-
-
-
 - Métiers : manouvrier, cultivateur
 
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)

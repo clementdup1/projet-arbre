@@ -1,0 +1,9 @@
+{"tache":"T0030","statut":"bloque","personne":"P0033",
+"parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],"faits_enfant":{},
+"identification":"Piste C (MyHeritage) : Jean Baptiste Macquart né 12 sept 1843 à Saulces-Monclin, fils de Réol Macquart et Marie Jeanne Harbonville. Cohérent avec l'acte de naissance de sa fille Laure Philomène (Sainte-Menehould, 23/04/1883, PR0023) : père âgé de 39 ans, employé au chemin de fer de l'Est. Acte non vu.",
+"confiance":"faible",
+"essais":["Piste C lue (outils/pistes.py) : naissance 12/09/1843 Saulces-Monclin, parents Réol Macquart x Marie Jeanne Harbonville ; autre arbre : homonymes Jean Baptiste Macquart nés 1815 (Alland'Huy) et 1846 (Warmeriville), à écarter.","AD08 archives.cd08.fr via Chrome : page anti-robot franchie (bouton Continue), cookies refusés, filtre commune Saulces-Monclin : registre cible 2E402 3 (1843-1847, 139 images, naissances/mariages/décès) repéré ; la visionneuse ne s'est pas ouverte après clic sur « Visualiser les images » (plafond d'appels atteint avant lecture de l'acte, acte de septembre 1843 non vu)."],
+"debloquer_par":"relancer en Chrome : ouvrir 2E402 3 (Saulces-Monclin 1843-1847), lire la naissance de Jean Baptiste Macquart ~12 sept 1843 (table annuelle en fin de registre si besoin)",
+"besoin_outil":null,
+"apprentissages":[{"source":"ad51","texte":"AD08 (archives.cd08.fr) : page anti-robot franchie en cliquant Continue ; page https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil ; fenêtre étroite : ouvrir le panneau des filtres (icône orange à droite), cliquer le champ Commune, taper le nom, Entrée ; la liste donne les registres par lots de 5 ans (Saulces-Monclin 1843-1847 = 2E402 3, 139 images). Bouton « Visualiser les images » de la ligne à cliquer après avoir fermé le panneau (croix en haut à droite) ; ouverture de la visionneuse non confirmée."}],
+"divergences":[]}

@@ -1,0 +1,7 @@
+{"tache":"T0027","statut":"bloque","personne":"P0030","parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],"faits_enfant":{},
+"identification":"Aucune preuve obtenue. Piste C (MyHeritage) : née 16 mai 1839 à Signy-l'Abbaye (Ardennes), fille de Quentin Lassaux et Jeanne Marie Marandelle ; mariage Reims 30 sept 1867 (ou Virginy 15 sept 1867 selon une autre entrée) avec Paul Emile Dupin. Acte de mariage de leur fils Louis Fernand (PR0019, Sainte-Menehould 1900) la dit domiciliée à Signy-l'Abbaye, 59 ans.",
+"confiance":"faible",
+"essais":["Fiche/pistes lues : pistes C seulement (naissance 16/05/1839 Signy-l'Abbaye, parents Quentin Lassaux x Jeanne Marie Marandelle).","AD08 (archives.cd08.fr) : curl renvoie une page JS/cookies obligatoires, pas d'outil, Chrome non autorisé pour cette tâche.","AD51 (archives.marne.fr) : curl 403, Chrome requis.","Recherche web : aucun relevé Geneanet/autre trouvé pour Lassaux/Marandelle."],
+"debloquer_par":"chrome_ad08_ou_ad51","besoin_outil":null,
+"apprentissages":[{"source":"ad51","texte":"Pas de fiche AD08 : archives.cd08.fr répond 200 en curl mais exige JS et cookies (redirection), donc Chrome nécessaire."}],
+"divergences":["Mariage Dupin x Lassaux : Reims 30 sept 1867 selon certaines entrées MyHeritage, Virginy 15 sept 1867 selon une autre (piste C)."]}

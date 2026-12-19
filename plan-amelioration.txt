@@ -1,0 +1,72 @@
+Plan d’amélioration priorisé
+P0 — Configuration immédiate (gains les plus sûrs)
+1. Lancer les sessions généalogie avec un profil projet minimal
+À tester :
+claude --setting-sources project,local --model sonnet --effort medium \
+       --tools "Bash,Read,Write,Agent"
+Objectif : ne pas charger les 84 skills/plugins globaux, ne garder que le skill genealogie et les commandes du projet. Vérifier ensuite dans les transcripts (api-request-shape) que le skill_listing est passé de ~30 k caractères à ~1 k.
+2. Restreindre les outils dans chaque .claude/agents/*.md
+Ajouter un frontmatter tools: :
+- chercheur : Bash, Read, Write, ToolSearch, WebFetch, WebSearch (+ outils Chrome seulement pour une variante « Chrome autorisé »)
+- vérificateur : idem, sans Agent/Edit
+- vérificateur-relevé : Bash, Read, Write
+- technicien : Bash, Read, Write, WebFetch, WebSearch, ToolSearch
+Ça retire claude-artifacts, savvy-progress, advisor, Edit, Agent… du préfixe de chaque requête.
+3. Router les modèles
+- Orchestrateur : Sonnet medium.
+- Chercheur : Sonnet medium par défaut, variante Opus high pour actes anciens/manuscrits.
+- Vérificateur A : Sonnet medium, escalade Opus sur incertain/désaccord.
+- Vérificateur B / technicien : Sonnet medium, voire Haiku pour les relevés mécaniques.
+4. Une vague = une session fraîche
+Modifier genealogie-vague.md pour imposer /clear en fin de vague, pas « après 2-3 vagues ». L’orchestrateur ne doit jamais dépasser ~40–50 k de contexte.
+5. Alléger les règles
+Scinder SKILL.md (18,5 ko) en :
+- regles.md court (~3 ko) : niveaux de preuve, identification, confiance, budget ;
+- formats.md : schémas JSON ;
+- chrome.md : règles Chrome ;
+- sources/*.md : lues seulement quand utile.
+Supprimer les répétitions avec CLAUDE.md.
+P1 — Outils et workflow
+1. Créer outils/cout.py
+Parser les transcripts ~/.claude/projects/... et afficher par tâche/session :
+- requêtes, cache read/write, sortie, coût ;
+- part de requêtes thinking ;
+- nombre d’images et taille du préfixe ;
+- top 10 des agents/outils les plus coûteux.
+Sans mesure, impossible de savoir si les changements P0 marchent. À faire en premier.
+2. Propager les références déjà connues
+Quand un chercheur découvre l’acte d’un parent (ex. naissance de Pierre Fernand dans T0001), la tâche du parent doit recevoir reference_connue (URL, cote, vue) dans son brief. Le chercheur suivant doit pouvoir dire « acte déjà localisé, je relis juste l’image » au lieu de refaire 15 appels de recherche.
+3. Pré-filtrer les tâches récentes
+Les actes de naissance < ~1920-1925 sont souvent hors ligne. prochaine-vague priorise actuellement les générations les plus basses, donc les actes les plus récents et les plus coûteux à bloquer.
+- Si naissance > ~1920 et pas d’acte en ligne : ne pas lancer un chercheur standard ; passer en bloque avec acte_recent ou demander l’acquisition/chemin inverse.
+- Prioriser les tâches avec une référence connue ou un acte en ligne.
+4. Borné les sorties de scripts
+nati_trentino.py peut afficher 443 lignes ; matchid affiche tout ; les JSON bruts peuvent faire 200 ko. Ajouter :
+- --limite 20 par défaut ;
+- --json vers un fichier /tmp + résumé ;
+- interdiction dans le skill de lire un fichier > 100 lignes sans grep/filtre.
+5. Pipeline d’images
+- Télécharger l’image directement par script quand c’est possible (modèle ad25.py), puis recadrer sur l’acte et réduire à ~800–1000 px.
+- Maximum 3 captures par agent, une seule lecture par vue.
+- Étendre les scripts à AD51, AD59, AD02, AD62, arch-be : ce sont les sources les plus utilisées. Un technicien bien ciblé coûte 3–4 M de tokens une fois, mais évite des dizaines de sessions Chrome.
+6. Vérification en pipeline
+Lancer le vérificateur dès qu’un chercheur termine, sans attendre les 3 autres. Pour les agents sans Chrome, autoriser 6–8 chercheurs en parallèle. Ça ne réduit pas les tokens, mais réduit fortement le temps mort.
+7. Sortie bornée et validation
+四年 Ajouter un outils/resultat.py --check Txxxx ou un dry-run d’integrer.py pour éviter les refus JSON. Ce n’est pas le poste principal (peu de REFUS), mais ça évite des relances complètes.
+P2 — Changements structurants
+1. Séparer « éclaireur » et « lecteur »
+Un agent pas cher (Haiku/Sonnet low) cherche seulement l’acte dans les indexes et renvoie cote/vue/URL. Un agent « lecteur » court lit une seule image recadrée et transcrit. Le chercheur actuel fait les deux et paie le contexte Chrome + vision + réflexion pendant toute la recherche.
+2. Orchestrateur déterministe
+Remplacer l’orchestrateur LLM par un script Python qui appelle claude -p par tâche avec :
+- contexte neuf à chaque fois,
+- --max-budget-usd / budget de tokens,
+- modèle et effort selon la tâche,
+- intégration et écriture de l’état en Python.
+C’est la façon la plus propre d’éliminer les 38 M de l’orchestrateur et d’avoir des plafonds durs. À vérifier selon ton mode de facturation (login/abonnement vs crédits API).
+3. Vérification en deux étages
+Sonnet transcrit et compare ; si incertain ou désaccord, Opus relit. Ça garde la qualité sur les cas difficiles sans payer Opus pour chaque acte tapé.
+4. Accepter plus de niveau B / liens acquis
+Pour aller au-delà de G7–G8, il faudra choisir :
+- prouver exhaustivement chaque lien (coût exponentiel),
+- ou accepter davantage de relevés B, voire des liens acquis sur décision, pour les branches récentes/bloquées.
+Le projet accepte déjà B, mais le standard A reste coûteux.

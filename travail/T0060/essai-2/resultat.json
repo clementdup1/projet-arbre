@@ -1,0 +1,29 @@
+{
+ "tache": "T0060",
+ "statut": "bloque",
+ "personne": "P0063",
+ "parents": {
+  "pere": null,
+  "mere": null
+ },
+ "preuves": [],
+ "filiation_preuves": [],
+ "identification": "Aucun acte vu. Pistes C seulement : né 25 août 1880 à Épinoy (Pas-de-Calais), père Pierre Joseph Delsaux, mère Catherine Cuvellier (MyHeritage) ; Geneanet donne mère inconnue.",
+ "confiance": "faible",
+ "essais": [
+  "AD62 (archivesenligne.pasdecalais.fr) : HTTP 503 Maintenance en cours, page d'accueil et URL de visionneuse id=381147619 (2026-12-19, curl)",
+  "Jules mort en 1927 (piste) : absent de MatchID (décès depuis 1970)",
+  "Recherche web : aucun relevé libre de la naissance 1880 d'Épinoy (Geneanet relevés Épinoy mariages 1793-1912 existent, accès par recherche nominative non testé)",
+  "Chrome non autorisé : AD02 (naissance de Fernande 1920, Bourguignon-sous-Montbavin, 1 E 126/4_10 vue 3 acte n° 5, qui nomme Jules) non consultable",
+  "Nouvel essai 2026-12-19 : curl AD62 accueil et /v2/ad62/ toujours 503 Maintenance ; recherche web nominative sans résultat Delsaux"
+ ],
+ "debloquer_par": "ad62_retour_en_service",
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad62",
+   "texte": "Toujours en maintenance (503) le 2026-12-19, y compris l'URL de visionneuse issue des pistes."
+  }
+ ],
+ "divergences": []
+}

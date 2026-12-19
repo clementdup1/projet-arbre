@@ -9,14 +9,11 @@ mere: "inconnu"
 # Henri Jean Baptiste Bouchez
 
 - Sosa : 38  ·  statut : prouve
-
-
-
 - Métiers : cultivateur
 
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)

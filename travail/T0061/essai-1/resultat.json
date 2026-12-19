@@ -1,0 +1,6 @@
+{"tache":"T0061","statut":"bloque","personne":"P0064",
+"parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+"faits_enfant":{},"identification":"","confiance":"faible",
+"essais":["Pistes C : Juliette Adélaïde Copin née 6 NOV 1880 Haynecourt (Nord), père François Copin, mère Hortense Lefebvre (MyHeritage + Excel, concordants).","AD59 : registre localisé par outils/sources/ad59.py HAYNECOURT 1880 : NMD 1838-1890, 1 Mi EC 294 R 001, 598 vues, https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/1707d11c-d1f4-4c85-892b-379438b7d920 ; TD 1792-1884, 5 Mi 013 R 013, 66 vues. Images visibles seulement par la visionneuse JS (Chrome), non autorisé : acte non vu.","Recherche web (nom, lieu, parents) : aucun relevé gratuit en texte ; Geneanet registres sans rapport. Pas de Chrome, donc pas de niveau A."],
+"debloquer_par":"autorisation_chrome_ad59","besoin_outil":"Chrome : accepter les conditions de réutilisation AD59, ouvrir le NMD Haynecourt 1 Mi EC 294 R 001, consulter la TD (5 Mi 013 R 013) pour l'acte de naissance de 1880 (6 NOV), puis dichotomie sur les vues",
+"apprentissages":[],"divergences":[]}

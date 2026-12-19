@@ -1,0 +1,122 @@
+{
+ "tache": "T0062",
+ "statut": "trouve",
+ "personne": "P0065",
+ "parents": {
+  "pere": {
+   "nom": "Copin",
+   "prenoms": "François",
+   "sexe": "M",
+   "naissance": null,
+   "deces": null,
+   "metiers": [],
+   "existant": null,
+   "homonyme_ecarte": true
+  },
+  "mere": {
+   "nom": "Sevez [?]",
+   "prenoms": "Suzanne",
+   "sexe": "F",
+   "naissance": null,
+   "deces": null,
+   "metiers": [],
+   "existant": null,
+   "homonyme_ecarte": false
+  }
+ },
+ "preuves": [
+  {
+   "ref": "r1",
+   "type_acte": "mariage",
+   "date": "12 NOV 1879",
+   "lieu": "Haynecourt, Nord, France",
+   "depot": "Archives départementales du Nord",
+   "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+   "vue": "478/598",
+   "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/060cff24-113b-462c-98d3-7039a769327c",
+   "extrait": "Acte n° 22, marge : Mariage Copin François / Lefebvre Hortense. « L'an mil huit cent soixante dix neuf, le douze Novembre à dix heures du matin [...] ont comparu François Copin âgé de vingt cinq ans, charron, né à Haynecourt le [illisible] mil huit cent cinquante quatre, domicilié à Haynecourt, fils majeur et légitime de François Copin âgé de soixante cinq [?] ans, charron [?], et de Suzanne Sevez [?] âgée de cinquante cinq ans, ménagère, tous deux domiciliés en cette commune, ici présents et consentants d'une part, et Demoiselle Hortense Lefebvre âgée de vingt cinq ans, lingère, née à Haynecourt le premier mai [?] mil huit cent cinquante quatre, domiciliée à Haynecourt, fille majeure et légitime de Jean Philippe Lefebvre âgé de cinquante cinq ans, cultivateur, domicilié à Haynecourt ici présent et consentant, et de [prénom illisible] Lacroix [?] décédée à Haynecourt le vingt un mars mil huit cent soixante douze [...] ». Contrat de mariage devant notaire à Cambrai [...].",
+   "personnes_citees": [
+    {
+     "nom": "Copin François",
+     "role": "époux",
+     "age": "25"
+    },
+    {
+     "nom": "Copin François",
+     "role": "père de l'époux",
+     "age": "65 [?]"
+    },
+    {
+     "nom": "Sevez Suzanne [?]",
+     "role": "mère de l'époux",
+     "age": "55"
+    },
+    {
+     "nom": "Lefebvre Hortense",
+     "role": "épouse",
+     "age": "25"
+    },
+    {
+     "nom": "Lefebvre Jean Philippe",
+     "role": "père de l'épouse",
+     "age": "55"
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  },
+  {
+   "ref": "r2",
+   "type_acte": "index",
+   "date": "12 NOV 1879",
+   "lieu": "Haynecourt, Nord, France",
+   "depot": "Archives départementales du Nord",
+   "cote": "5 Mi 013 R 013 (TD 1873-1882)",
+   "vue": "63/66",
+   "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/105bef4c-f522-418b-a055-b1069e67c45e",
+   "extrait": "Table décennale des mariages 1873-1882 : Copin François x Lefebvre Hortense, 12 9bre 1879 [date lue sur vignette, un chiffre d'année incertain].",
+   "personnes_citees": [
+    {
+     "nom": "Copin François",
+     "role": "époux",
+     "age": ""
+    },
+    {
+     "nom": "Lefebvre Hortense",
+     "role": "épouse",
+     "age": ""
+    }
+   ],
+   "niveau": "B",
+   "consulte_le": "2026-12-19"
+  }
+ ],
+ "filiation_preuves": [
+  "r1"
+ ],
+ "faits_enfant": {
+  "naissance": {
+   "date": "1854",
+   "lieu": "Haynecourt, Nord, France",
+   "preuves": [
+    "r1"
+   ]
+  }
+ },
+ "identification": "Acte de mariage n°22 (12 nov 1879, Haynecourt) : l'époux François Copin, charron, 25 ans (né 1854), épouse Hortense Lefebvre. Même couple que l'acte de naissance n°18 du 6 nov 1880 (T0061 : François Copin 26 ans, Hortense Lefebvre 26 ans, Haynecourt, même commune). Âges cohérents, même métier (charron), TD mariages concordante. Homonymie avec le père (François aussi) : le père de l'époux est bien un autre François, âgé de ~65 ans. Nom de la mère de l'époux (Suzanne Sevez [?]) incertain à la lecture : confiance moyenne.",
+ "confiance": "moyenne",
+ "essais": [
+  "Recherche web générale : rien d'exploitable.",
+  "AD59 TD 5 Mi 013 R 013 vue 63 : mariage Copin François x Lefebvre Hortense, 12 9bre 1879.",
+  "AD59 NMD vue 478 : acte n°22, mariage lu (niveau A)."
+ ],
+ "debloquer_par": null,
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad59",
+   "texte": "Haynecourt NMD : vue 478 = mariages/naissances nov 1879 (acte n°22 mariage), vue 479 = déc 1879, vue 480 = table annuelle 1879. TD 5 Mi 013 R 013 : mariages 1873-1882 en vue 63 (naissances vues 60-61). Le champ numéro de vue n'affiche que 2 chiffres (tronqué) mais la navigation est correcte ; scroll vers le haut sur l'image = zoom lisible. Une 4e capture n'aide pas : zoom du tool ne dépasse pas la résolution écran."
+  }
+ ],
+ "divergences": []
+}

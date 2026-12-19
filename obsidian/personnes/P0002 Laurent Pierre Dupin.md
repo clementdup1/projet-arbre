@@ -11,14 +11,12 @@ mere: "[[P0005 Marie-Cécile Juliette Emma De Groote]]"
 - Sosa : 2  ·  statut : acquis
 - Naissance : 12 SEP 1971 Chalon sur marne
 
-
-
 ## Parents
 - Père : [[P0004 Michel Dupin]]
 - Mère : [[P0005 Marie-Cécile Juliette Emma De Groote]]
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)
 
 ## Notes
 - acquis — source : arbre MyHeritage de Clément, non prouvé

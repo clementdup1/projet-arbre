@@ -1,0 +1,9 @@
+{"tache":"T0028","statut":"bloque","personne":"P0031",
+ "parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},"identification":"",
+ "confiance":"faible",
+ "essais":["Contexte lu : P0031 Pierre Antoine Lefèvre, né vers 1847 (31 ans en 1878, 57 ans en 1904), manouvrier puis cultivateur à Beuvardes ; PR0021 (naissance 1878) cite comme aïeul et témoin Pierre Marie Antoine Lefèvre, 61 ans, cultivateur à Beuvardes (père probable, né vers 1817, piste issue d'un acte, non preuve de filiation).","pistes.py : aucune personne correspondante dans data/ ; GEDCOM MyHeritage sans parents pour lui.","curl sur archives.aisne.fr : page anti-robot Anubis, Chrome requis (non autorisé pour cette tâche). Aucune autre source libre par script (matchid = décès après 1970 seulement)."],
+ "debloquer_par":"chrome_ad02",
+ "besoin_outil":null,
+ "apprentissages":[],
+ "divergences":[]}

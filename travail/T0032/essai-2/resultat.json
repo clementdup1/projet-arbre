@@ -1,0 +1,10 @@
+{"tache":"T0032","statut":"bloque","personne":"P0035",
+ "parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},"identification":"","confiance":"faible",
+ "essais":[
+ "AD02 5Mi1435 (Chrome OK, Anubis passe seul, URL ark directe marche) : vue 144 = mars 1872, vue 150 = avril 1872, vues 137-138 = fin nov-déc 1871 (décès n°23 du 22 nov 1871 en vue 137 ; mariage de déc. 1871 en vue 138 gauche, autre couple), vue 139 = table alphabétique naissances, vue 140 = table alphabétique mariages/décès : ligne mariage n°1 lue 'Bouch[ez] Henry Jean-Baptiste ... 28 novembre 1871 ... p.20' avec 'Bappeneau Joséphine Clarisse' (lecture partielle, image peu lisible) : confirme le mariage du 28 nov 1871 mais acte lui-même non localisé.",
+ "Acte du 28 nov 1871 non trouvé : 137 (droite) et 138 sont des actes de fin nov/déc ; il est probablement vue 135-137 ou la page 20 de la section ; non lu faute de budget (36 appels)."],
+ "debloquer_par":"relancer en Chrome : lire vues 134-137 de 5Mi1435 (acte de mariage 28 nov 1871 de Bouchez x Bappeneau), zoom molette 15 crans sur la marge",
+ "besoin_outil":null,
+ "apprentissages":[{"source":"ad02","texte":"5Mi1435 Fresnes : URL ark /daogrp/0/<vue> s'ouvre directement (Anubis passe seul, 6 s). Vue 144 = mars 1872, 150 = avril 1872, 137 = 22 nov 1871 (décès n°23), 138 = déc 1871, 139 = table naissances 1871, 140 = table mariages/décès 1871 (mariage n°1 Bouchez x Bappeneau 28 nov 1871 p.20). Naissances/mariages/décès interclassés par date. Zoom molette 10 crans + action zoom sur [0,220,680,780] lit les marges ; l'écriture exige plus de zoom pour les actes."}],
+ "divergences":["MyHeritage donne Henry Bouchez né 30 OCT 1846 ; l'acte de 1885 (PR0024) indique 33 ans, soit vers 1852."]}

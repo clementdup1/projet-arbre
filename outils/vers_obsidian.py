@@ -103,7 +103,7 @@ def _preuves_de(p: dict) -> list[str]:
     return list(dict.fromkeys(ids))
 
 
-def note_personne(pid: str, p: dict, personnes: dict) -> str:
+def note_personne(pid: str, p: dict, personnes: dict, preuves: dict | None = None) -> str:
     def evt(cle: str, libelle: str) -> str:
         ev = p.get(cle)
         if not ev:
@@ -111,7 +111,6 @@ def note_personne(pid: str, p: dict, personnes: dict) -> str:
         morceaux = " ".join(x for x in (ev.get("date"), ev.get("lieu")) if x)
         return f"- {libelle} : {morceaux or '?'}\n"
 
-    preuves = _preuves_de(p)
     frontmatter = "\n".join([
         "---",
         f"id: {pid}",
@@ -126,22 +125,49 @@ def note_personne(pid: str, p: dict, personnes: dict) -> str:
         f"# {p.get('prenoms', '')} {p.get('nom', '')}",
         "",
         f"- Sosa : {p.get('sosa', '?')}  ·  statut : {p.get('statut', '?')}",
-        evt("naissance", "Naissance").rstrip("\n"),
-        evt("bapteme", "Baptême").rstrip("\n"),
-        evt("deces", "Décès").rstrip("\n"),
     ]
+    corps += [e.rstrip("\n") for e in (evt("naissance", "Naissance"), evt("bapteme", "Baptême"),
+                                        evt("deces", "Décès")) if e]
     if p.get("metiers"):
         corps.append("- Métiers : " + ", ".join(p["metiers"]))
     corps += ["", "## Parents", f"- Père : {_lien(p.get('pere'), personnes)}",
-              f"- Mère : {_lien(p.get('mere'), personnes)}", "", "## Preuves"]
-    corps += [f"- [[{pr}]]" for pr in preuves] or ["- aucune preuve enregistrée"]
+              f"- Mère : {_lien(p.get('mere'), personnes)}", "", "## Justification"]
+    preuves = preuves or {}
+    filiation = p.get("filiation_preuves", [])
+    preuves_de = _preuves_de(p)
+    if not preuves_de:
+        corps.append("- aucune preuve enregistrée (lien acquis ou à prouver)")
+    for pr in sorted(preuves_de, key=lambda i: i not in filiation):
+        role = "filiation (parents)" if pr in filiation else "événement"
+        corps += bloc_preuve(pr, preuves.get(pr), role)
     notes = p.get("notes") or []
     if notes:
         corps += ["", "## Notes"] + [f"- {n}" for n in notes]
     return frontmatter + "\n" + "\n".join(x for x in corps if x is not None) + "\n"
 
 
-def note_preuve(pr_id: str, pr: dict) -> str:
+def bloc_preuve(pr_id: str, pr: dict | None, role: str) -> list[str]:
+    """Justification lisible d'une preuve, directement dans la fiche de la personne."""
+    if not pr:
+        return [f"### [[{pr_id}]] ({role})", ""]
+    verif = (pr.get("verification") or {}).get("verdict", "non vérifié")
+    url = pr.get("url", "")
+    titre = f"{pr.get('type_acte', '')} {pr.get('lieu', '')} {pr.get('date', '')}".strip()
+    lignes = [
+        f"### {titre} — {role}",
+        f"- Image : [{pr.get('depot', '')}, {pr.get('cote', '')}, {pr.get('vue', '')}]({url})" if url
+        else f"- Source : {pr.get('depot', '')}, {pr.get('cote', '')}, {pr.get('vue', '')}",
+        f"- Niveau {pr.get('niveau', '')} · confiance {pr.get('confiance', '')} · vérification : {verif} · fiche [[{pr_id}]]",
+        "",
+    ]
+    lignes += ["> " + l for l in (pr.get("extrait") or "(extrait vide)").splitlines()]
+    notes = (pr.get("verification") or {}).get("notes")
+    if notes:
+        lignes += ["", "> [!note]- Notes du vérificateur", "> " + notes.replace("\n", "\n> ")]
+    return lignes + [""]
+
+
+def note_preuve(pr_id: str, pr: dict, concernes: list[str] | None = None) -> str:
     lignes = [
         "---", f"id: {pr_id}", f"type: {pr.get('type_acte', '')}", f"niveau: {pr.get('niveau', '')}",
         f"confiance: {pr.get('confiance', '')}", "---", "",
@@ -158,6 +184,8 @@ def note_preuve(pr_id: str, pr: dict) -> str:
     if verif:
         lignes.append(f"- Vérification : {verif.get('verdict', '')} {verif.get('date', '')}".rstrip())
     lignes += ["", "## Extrait", pr.get("extrait", "") or "(vide)", ""]
+    if concernes:
+        lignes += ["## Prouve pour", *[f"- {c}" for c in concernes], ""]
     return "\n".join(lignes)
 
 
@@ -195,9 +223,14 @@ def generer(personnes: dict, preuves: dict, dossier: Path) -> Path:
 
     for pid, p in personnes.items():
         (dossier / "personnes" / f"{nom_note(pid, p)}.md").write_text(
-            note_personne(pid, p, personnes), encoding="utf-8")
+            note_personne(pid, p, personnes, preuves), encoding="utf-8")
+    concernes: dict[str, list[str]] = {}
+    for pid, p in personnes.items():
+        for pr in _preuves_de(p):
+            concernes.setdefault(pr, []).append(_lien(pid, personnes))
     for pr_id, pr in preuves.items():
-        (dossier / "preuves" / f"{pr_id}.md").write_text(note_preuve(pr_id, pr), encoding="utf-8")
+        (dossier / "preuves" / f"{pr_id}.md").write_text(
+            note_preuve(pr_id, pr, concernes.get(pr_id)), encoding="utf-8")
 
     (dossier / "Arbre.canvas").write_text(
         json.dumps(canevas(personnes), ensure_ascii=False, indent=1), encoding="utf-8")

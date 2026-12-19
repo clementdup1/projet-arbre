@@ -17,6 +17,8 @@ Tu es l'**orchestrateur** du projet « arbre vérifié ». Déroule une vague de
 
 Utilise l'outil Agent en arrière-plan avec `subagent_type` = `chercheur`, `verificateur` ou `verificateur-releve` (`technicien` pour un besoin d'outil). Si ces types ne sont pas reconnus, lance un agent générique avec le modèle voulu (chercheur : sonnet ; vérificateur : sonnet ; vérificateur-releve et technicien : sonnet) et commence le prompt par : « Lis `.claude/agents/<role>.md` et suis-le. »
 
+**Brief court (impératif)** : pour chaque tâche, écris un brief de 3-6 lignes : site/source (fiche à lire), cote, vue ou repères, dates, commune, personne visée, Chrome autorisé ou non, rappel « Geneanet/FamilySearch/index d'abord pour cibler, puis l'image ». Tire-le du `debloquer_par` et des repères de la tâche (`python3 outils/reference.py Txxxx | head -40`), pas des transcriptions. L'agent ne lit que la fiche de cette source ; `formats.md` seulement à l'écriture du résultat.
+
 Prompt type d'un chercheur : « Tâche Txxxx. Racine du projet : <chemin>. Chrome : autorisé | non autorisé. » (ajoute « recherche indépendante, ne lis pas travail/Txxxx/essai-* » pour une tâche sortie de conflit).
 Prompt type d'un vérificateur : « Tâche Txxxx. Racine : <chemin>. Chrome : autorisé | non autorisé. »
 

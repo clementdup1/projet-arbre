@@ -10,15 +10,13 @@ mere: "inconnu"
 
 - Sosa : 10  ·  statut : acquis
 
-
-
-
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)
 
 ## Notes
-- ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19
+- ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve, 2026-12-19
+- Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre).

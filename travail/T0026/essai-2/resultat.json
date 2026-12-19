@@ -1,0 +1,27 @@
+{
+ "tache": "T0026",
+ "statut": "bloque",
+ "personne": "P0029",
+ "parents": {
+  "pere": null,
+  "mere": null
+ },
+ "preuves": [],
+ "filiation_preuves": [],
+ "faits_enfant": {},
+ "identification": "",
+ "confiance": "faible",
+ "essais": [
+  "AD51 via Chrome : registre Reims Naissances 1876, cote 2 E 534/284, 785 medias, ark https://archives.marne.fr/ark:/86869/9zc03mfr6txp ; ~4 actes/media. Repères lus : media 166 = actes 655-657 (24-25 mars), media 176 = actes 692-694 (28 mars), media 177 = actes 695-698 (28 mars), media 178 = actes 699-703 (28-29 mars, 29 mars commence à l'acte 703). L'acte de Louis Fernand Dupin (29/03/1876) est donc aux medias 178-181 (non atteint, plafond d'appels). Même cet acte ne nommerait que Paul Emile et Marie Adeline (père : âge et lieu de naissance possibles) : il ne prouve pas les parents de Paul Emile.",
+  "Autres pistes non essayées : mariage Dupin x Lassaux (Reims 2 E 534/430 est 1876 seulement ; table décennale mariages Reims 1873-1882 125 M 118 ; ou avant 1873), décès Villejuif 7/02/1893 (AD94)."
+ ],
+ "debloquer_par": "reprise_chrome_ad51_media_178_a_181_puis_mariage",
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad51",
+   "texte": "AD51 Reims Naissances 1876 : un media = double page = ~4 actes, ~8 actes/jour ; saisie du numéro de média + Entrée fonctionne, le bouton > aussi (clic à x=835,y=59). Lien notice via JS : a[href] contenant le titre."
+  }
+ ],
+ "divergences": []
+}

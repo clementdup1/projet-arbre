@@ -975,24 +975,16 @@
     "generation": 3,
     "branche": "Filz",
     "statut": "acquis",
-    "naissance": {
-      "date": "14 JUN 1892",
-      "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
-      "preuves": [
-        "PR0025"
-      ]
-    },
+    "naissance": null,
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": "P0039",
-    "mere": "P0040",
-    "filiation_preuves": [
-      "PR0025",
-      "PR0026"
-    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
     "notes": [
-      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
+      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19",
+      "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre)."
     ]
   },
   "P0038": {
@@ -1004,87 +996,6 @@
     "generation": 3,
     "branche": "Bisoffi",
     "statut": "acquis",
-    "naissance": {
-      "date": "6 AUG 1896",
-      "lieu": "Trambileno, Trentin, Italie",
-      "preuves": [
-        "PR0028"
-      ]
-    },
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": "P0041",
-    "mere": "P0042",
-    "filiation_preuves": [
-      "PR0028"
-    ],
-    "notes": [
-      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
-    ]
-  },
-  "P0039": {
-    "id": "P0039",
-    "nom": "Filz",
-    "prenoms": "Cesare Basilio",
-    "sexe": "M",
-    "sosa": 28,
-    "generation": 4,
-    "branche": "Filz",
-    "statut": "prouve",
-    "naissance": {
-      "date": "4 NOV 1865",
-      "lieu": "Serrada (Folgaria), Trentin, Italie",
-      "preuves": [
-        "PR0031"
-      ]
-    },
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": "P0045",
-    "mere": "P0046",
-    "filiation_preuves": [
-      "PR0031"
-    ],
-    "notes": []
-  },
-  "P0040": {
-    "id": "P0040",
-    "nom": "Trojer",
-    "prenoms": "Giuseppina",
-    "sexe": "F",
-    "sosa": 29,
-    "generation": 4,
-    "branche": "Filz",
-    "statut": "prouve",
-    "naissance": {
-      "date": "22 SEP 1868",
-      "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
-      "preuves": [
-        "PR0033"
-      ]
-    },
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": "P0047",
-    "mere": "P0048",
-    "filiation_preuves": [
-      "PR0033",
-      "PR0034"
-    ],
-    "notes": []
-  },
-  "P0041": {
-    "id": "P0041",
-    "nom": "Bisoffi",
-    "prenoms": "Francesco",
-    "sexe": "M",
-    "sosa": 30,
-    "generation": 4,
-    "branche": "Bisoffi",
-    "statut": "prouve",
     "naissance": null,
     "bapteme": null,
     "deces": null,
@@ -1092,33 +1003,10 @@
     "pere": null,
     "mere": null,
     "filiation_preuves": [],
-    "notes": []
-  },
-  "P0042": {
-    "id": "P0042",
-    "nom": "Bisoffi",
-    "prenoms": "Maria",
-    "sexe": "F",
-    "sosa": 31,
-    "generation": 4,
-    "branche": "Bisoffi",
-    "statut": "prouve",
-    "naissance": {
-      "date": "17 DEC 1865",
-      "lieu": "Trambileno, Trentin, Italie",
-      "preuves": [
-        "PR0040"
-      ]
-    },
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": "P0055",
-    "mere": "P0056",
-    "filiation_preuves": [
-      "PR0040"
-    ],
-    "notes": []
+    "notes": [
+      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19",
+      "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre)."
+    ]
   },
   "P0043": {
     "id": "P0043",
@@ -1170,78 +1058,6 @@
         "PR0030"
       ]
     },
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
-    "notes": []
-  },
-  "P0045": {
-    "id": "P0045",
-    "nom": "Filz",
-    "prenoms": "Angelo",
-    "sexe": "M",
-    "sosa": 56,
-    "generation": 5,
-    "branche": "Filz",
-    "statut": "prouve",
-    "naissance": null,
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
-    "notes": []
-  },
-  "P0046": {
-    "id": "P0046",
-    "nom": "Filz",
-    "prenoms": "Rachele",
-    "sexe": "F",
-    "sosa": 57,
-    "generation": 5,
-    "branche": "Filz",
-    "statut": "prouve",
-    "naissance": null,
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
-    "notes": []
-  },
-  "P0047": {
-    "id": "P0047",
-    "nom": "Trojer",
-    "prenoms": "Giuseppe",
-    "sexe": "M",
-    "sosa": 58,
-    "generation": 5,
-    "branche": "Filz",
-    "statut": "prouve",
-    "naissance": null,
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
-    "notes": []
-  },
-  "P0048": {
-    "id": "P0048",
-    "nom": "Giacomozzi",
-    "prenoms": "Rosa",
-    "sexe": "F",
-    "sosa": 59,
-    "generation": 5,
-    "branche": "Filz",
-    "statut": "prouve",
-    "naissance": null,
     "bapteme": null,
     "deces": null,
     "metiers": [],
@@ -1380,42 +1196,6 @@
     "filiation_preuves": [],
     "notes": []
   },
-  "P0055": {
-    "id": "P0055",
-    "nom": "Bisoffi",
-    "prenoms": "Domenico",
-    "sexe": "M",
-    "sosa": 62,
-    "generation": 5,
-    "branche": "Bisoffi",
-    "statut": "prouve",
-    "naissance": null,
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
-    "notes": []
-  },
-  "P0056": {
-    "id": "P0056",
-    "nom": "Zencher",
-    "prenoms": "Maria",
-    "sexe": "F",
-    "sosa": 63,
-    "generation": 5,
-    "branche": "Bisoffi",
-    "statut": "prouve",
-    "naissance": null,
-    "bapteme": null,
-    "deces": null,
-    "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
-    "notes": []
-  },
   "P0057": {
     "id": "P0057",
     "nom": "Choulet",
@@ -1471,7 +1251,8 @@
     "mere": null,
     "filiation_preuves": [],
     "notes": [
-      "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19"
+      "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve, 2026-12-19",
+      "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre)."
     ]
   },
   "P0060": {
@@ -1585,12 +1366,100 @@
     "generation": 4,
     "branche": "Delsaux",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "6 NOV 1880",
+      "lieu": "Haynecourt, Nord, France",
+      "preuves": [
+        "PR0045"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
       "cultivatrice"
     ],
+    "pere": "P0065",
+    "mere": "P0066",
+    "filiation_preuves": [
+      "PR0045"
+    ],
+    "notes": []
+  },
+  "P0065": {
+    "id": "P0065",
+    "nom": "Copin",
+    "prenoms": "François",
+    "sexe": "M",
+    "sosa": 46,
+    "generation": 5,
+    "branche": "Delsaux",
+    "statut": "prouve",
+    "naissance": {
+      "date": "1854",
+      "lieu": "Haynecourt, Nord, France",
+      "preuves": [
+        "PR0047"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0067",
+    "mere": "P0068",
+    "filiation_preuves": [
+      "PR0047"
+    ],
+    "notes": []
+  },
+  "P0066": {
+    "id": "P0066",
+    "nom": "Lefebvre",
+    "prenoms": "Hortense",
+    "sexe": "F",
+    "sosa": 47,
+    "generation": 5,
+    "branche": "Delsaux",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0067": {
+    "id": "P0067",
+    "nom": "Copin",
+    "prenoms": "François",
+    "sexe": "M",
+    "sosa": 92,
+    "generation": 6,
+    "branche": "Delsaux",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0068": {
+    "id": "P0068",
+    "nom": "Sevez [?]",
+    "prenoms": "Suzanne",
+    "sexe": "F",
+    "sosa": 93,
+    "generation": 6,
+    "branche": "Delsaux",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
     "pere": null,
     "mere": null,
     "filiation_preuves": [],

@@ -28,6 +28,12 @@ Commandes : `python3 outils/etat.py resume | prochaine-vague --n 4 | marquer Txx
 
 ## Règles absolues
 
+- **Branches non françaises (belge De Groote, italiennes Filz et Bisoffi) : ne jamais se fonder sur MyHeritage ni l'Excel** (consigne de Clément, 2026-12-19 : son travail y est peu sûr ; sa piste belge actuelle diffère de Stéphanie De Pryck). Ces tâches n'ont plus de pistes ; le chercheur part des seuls actes. Ce qui avait été construit sur l'arbre a été défait (`outils/defaire_branches.py`, sauvegarde dans `travail/_defait/sauvegarde_etat/`). Seuls restent acquis les grands-parents (sosa 5, 7) et, nus, Julien Oscar De Groote (10), Olderico Filz (14), Amelia Bisoffi (15).
+- **Méthode « vraie personne » (Clément, 2026-12-19)** : ne jamais fouiller un registre à l'aveugle (vue par vue). D'abord **cibler par des sources indexées** : Geneanet (relevés, arbres publics, fiche `geneanet-releves.md`), FamilySearch (session de Clément, fiche `familysearch.md`), MatchID, Nati in Trentino, Antenati, Agatha (index), tables décennales/annuelles. Ces index donnent date, lieu, cote et numéro d'acte ; **ensuite seulement** ouvrir l'image du registre à la vue visée pour la preuve A. Les arbres Geneanet/FamilySearch restent des pistes C (jamais une preuve). Chaque prompt de chercheur le rappelle.
+- **Ne pas s'acharner** : site en maintenance (503…) → bloquer tout de suite, ne pas le réessayer dans la même vague ; ne relancer que les pistes prometteuses (une cible précise : acte, vue ou cote connus), pas les balayages laborieux. Plafond d'appels réduit si la recherche index n'a rien donné.
+- **Brief court par tâche (Clément, 2026-12-19)** : l'orchestrateur écrit pour chaque agent un brief de quelques lignes (site, cote, vue, dates, commune, personne visée, Chrome oui/non), tiré de `etat.py`/`reference.py` et des rapports précédents (`debloquer_par`, repères de vues). L'agent ne lit que la fiche de cette source et les lignes 1-54 de SKILL.md ; `formats.md` seulement à l'écriture du résultat.
+- **Autonomie** : l'orchestrateur enchaîne les vagues sans que Clément les relance, jusqu'à épuisement des tâches faisables ou des décisions à lui demander.
+
 - **Gratuit uniquement.** Aucune API facturée, aucun abonnement.
 - `data/` est en lecture seule.
 - Seul `outils/integrer.py` écrit dans `etat/` (plus `init_etat.py` à l'amorçage et `etat.py marquer`). Les sous-agents n'écrivent que dans `travail/Txxxx/` (le technicien : `outils/sources/` et les fiches).

@@ -1,0 +1,98 @@
+{
+ "tache": "T0057",
+ "statut": "trouve",
+ "personne": "P0060",
+ "parents": {
+  "pere": {
+   "nom": "Delsaux",
+   "prenoms": "Jules Edouard Henri Joseph",
+   "sexe": "M",
+   "naissance": null,
+   "deces": null,
+   "metiers": [
+    "cultivateur"
+   ],
+   "existant": null,
+   "homonyme_ecarte": false
+  },
+  "mere": {
+   "nom": "Copin",
+   "prenoms": "Juliette Adélaïde",
+   "sexe": "F",
+   "naissance": null,
+   "deces": null,
+   "metiers": [
+    "cultivatrice"
+   ],
+   "existant": null,
+   "homonyme_ecarte": false
+  }
+ },
+ "preuves": [
+  {
+   "ref": "r1",
+   "type_acte": "naissance",
+   "date": "4 MAY 1920",
+   "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+   "depot": "Archives départementales de l'Aisne",
+   "cote": "1 E 126/4_10 (acte n° 5)",
+   "vue": "3/5",
+   "url": "https://archives.aisne.fr/ark:/63271/2282760/daogrp/0/3",
+   "extrait": "Le quatre mai mil neuf cent vingt, à quatre heures, est née Fernande Juliette Jeanne Azélie Delsaux, du sexe féminin, de Jules Edouard Henri Joseph Delsaux, âgé de quarante ans, profession de cultivateur, et de Juliette Adelaïde Copin, cultivatrice, âgée de quarante ans, son épouse, domiciliés à Bourguignon-sous-Montbavin. Dressé à douze heures sur déclaration du père, en présence de Humbert Emile Jules Désiré [?] (48 ans, épicier, Bourguignon) et de Hourt Nicolas [?] (59 ans, éclusier, Chavignon). Marge : « De Delsaux ... Décédée à Bourguignon s/Montbavin le 28 sept 1951 ». Acte n° 5.",
+   "personnes_citees": [
+    {
+     "nom": "Fernande Juliette Jeanne Azélie Delsaux",
+     "role": "enfant",
+     "age": "0"
+    },
+    {
+     "nom": "Jules Edouard Henri Joseph Delsaux",
+     "role": "père",
+     "age": "40"
+    },
+    {
+     "nom": "Juliette Adélaïde Copin",
+     "role": "mère",
+     "age": "40"
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  }
+ ],
+ "filiation_preuves": [
+  "r1"
+ ],
+ "faits_enfant": {
+  "naissance": {
+   "date": "4 MAY 1920",
+   "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+   "preuves": [
+    "r1"
+   ]
+  },
+  "deces": {
+   "date": "28 SEP 1951",
+   "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+   "preuves": [
+    "r1"
+   ]
+  }
+ },
+ "identification": "Fernande Delsaux, épouse de Julien Oscar De Groote et mère de Marie-Cécile (° 30 MAR 1950 Bourguignon-sous-Montbavin), est donnée par la piste MyHeritage comme née le 4 mai 1920 à Bourguignon et décédée le 28 sept 1951 ; l'acte vu confirme naissance et décès en marge (mention du décès cohérente avec une mère décédée un an après la naissance de Marie-Cécile dans la même commune). Aucun acte en ligne ne nomme Fernande comme épouse De Groote (acte de mariage non marginé, registres 1923-1949 hors ligne) : l'identification repose sur la cohérence lieu/date et l'unicité du prénom Fernande Delsaux dans la commune (l'index AGATHA belge ne donne qu'une Fernande Gabrielle Delsaux, Saint-Josse 1908, écartée : autre prénom, hors Aisne). Parents (Jules ° 1880 Épinoy, Juliette Copin, mariés 22 avr 1907 Haynecourt selon la piste C) non vérifiés par leurs propres actes.",
+ "confiance": "moyenne",
+ "essais": [
+  "AD02 Bourguignon-sous-Montbavin 1920, 1 E 126/4_10, vue 3, acte n° 5 : image vue et transcrite",
+  "arch_be.py Delsaux Fernande : seulement Fernande Gabrielle, Saint-Josse 1908 (homonyme écarté)",
+  "Non fait : acte de mariage 1907 Haynecourt (AD59), naissance Jules 1880 Épinoy (AD62), recensement"
+ ],
+ "debloquer_par": null,
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad02",
+   "texte": "Acte n° 5 de 1920 Bourguignon-sous-Montbavin : vue 3 du registre 1 E 126/4_10 ; ouvrir via le lien '5 vues' de la page de résultats puis cliquer la 3e vignette ; zoom region 0,60-1060,784 lit l'acte."
+  }
+ ],
+ "divergences": []
+}

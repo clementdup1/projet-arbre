@@ -1,0 +1,12 @@
+{"tache":"T0026","statut":"bloque","personne":"P0029",
+"parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+"faits_enfant":{},"identification":"","confiance":"faible",
+"essais":[
+"Geneanet (liste publique, pistes C) : Dupin Paul Emile, ne 1844 a Virginy (Marne) selon arbres en ligne, marie a Reims en 1867 avec Lassaux Marie Adeline (releve 'Mariages (Marne)' Reims 1867, contenu non lisible), decede Villejuif 1893. Piste C seulement.",
+"AD51 Reims, Table decennale Mariages 1863-1872 (125 M 100, 108 medias, ark https://archives.marne.fr/ark:/86869/dqgnsjp9732b, alphabetique) : media 36, page gauche, ligne 'Dupin, Paul Emile (prenom du pere ou autre : Louis Auguste ? [?]) x Lassaut, Marie Adeline' ; date d'acte dans la marge de reliure illisible (jour '30' ou '3', mois/annee non lus). Confirme un mariage a Reims 1863-1872 (niveau B partiel, pas de n d'acte lu).",
+"Reste a faire : ouvrir Reims Mariages 1867 (2 E 534/421, 377 medias, ark https://archives.marne.fr/ark:/86869/bfxsw7dnjkm1, ~1 acte/demi-media, chronologique) a la bonne date (a determiner, probablement automne 1867 : medias ~250-370) ; l'acte de mariage nomme les parents de Paul Emile et son lieu de naissance (Virginy ?). Puis naissance Virginy 1844 (AD51). Decès Villejuif non tente (AD94).",
+"Note : l'onglet Chrome initial etait partage avec un autre agent (AD59) ; en creer un propre."],
+"debloquer_par":"reprise_ad51_reims_mariages_1867_2E534_421_acte_Dupin_Lassaux",
+"besoin_outil":null,
+"apprentissages":[{"source":"ad51","texte":"Reims Table decennale Mariages 1863-1872 (125 M 100, 108 medias) : classee alphabetiquement, double page par media ; Cr au media 26, De au 32, Dupin/Dupont au media 36 (page gauche bas). La colonne Date est dans la gouttiere, peu lisible ; zoom molette x18 ne suffit pas. Registre Reims Mariages 1867 = 2 E 534/421, 377 medias."}],
+"divergences":[]}

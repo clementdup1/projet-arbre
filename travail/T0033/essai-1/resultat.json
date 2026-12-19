@@ -1,0 +1,7 @@
+{"tache":"T0033","statut":"bloque","personne":"P0036",
+"parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+"faits_enfant":{},"identification":"","confiance":"faible",
+"essais":["Pistes C seulement (GEDCOM MyHeritage) : Joséphine Clarisse Bappeneau (écrit aussi Rappeneau), née vers 1853 (32 ans en 1885 selon PR0024) à Fresnes-en-Tardenois ; mariage piste 28 NOV 1871 Fresnes-en-Tardenois avec Henri Jean Baptiste Bouchez ; parents piste : Jean Bappeneau/Rappeneau (né vers 1799, Saint-André, Nièvre) x Marie Florine Mercier (née vers 1810, Cierges), mariés 28 DEC 1831 à Cierges. Non vérifié.","Sources utiles toutes sur archives.aisne.fr (AD02, protection Anubis, Chrome requis, non autorisé pour cette tâche) : acte de mariage Bouchez x Bappeneau (1871 ou autre année, Fresnes-en-Tardenois, registre 5Mi1435 couvre 1860-1885 ; il nomme les parents et l'âge/lieu de naissance de l'épouse) ; à défaut naissance vers 1853.","Aucun outil script pour AD02 ; autres sources gratuites non pertinentes (Nièvre/Aisne hors couverture des scripts)."],
+"debloquer_par":"autorisation_chrome_ad02","besoin_outil":null,
+"apprentissages":[],
+"divergences":[]}

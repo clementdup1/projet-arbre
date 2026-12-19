@@ -9,14 +9,11 @@ mere: "inconnu"
 # Marie Victorine Gauthier
 
 - Sosa : 103  ·  statut : prouve
-
-
-
 - Métiers : horlogère
 
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)

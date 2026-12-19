@@ -1,0 +1,9 @@
+{"tache":"T0031","statut":"bloque","personne":"P0034",
+"parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+"faits_enfant":{},
+"identification":"Piste C (GEDCOM MyHeritage data/1bb463...ged, I500265) : Louise Adèle Favre née 26 MAR 1846 à Saulces-Monclin (Ardennes), mariée 28 MAI 1865 à Saulces-Monclin avec Jean Baptiste Macquart (né 12 SEP 1843 Saulces-Monclin) ; parents probables Pierre Joseph Favre (né ABT 1809 Saint-Jorioz, 74 ; décédé 19 JAN 1881 Saulces-Monclin) et Marie Victoire Barbason (née ABT 1814 Gros-Fays, Namur ; décédée 18 NOV 1884 Viel-Saint-Remy). Âge 37 ans en 1883 (acte PR0023) cohérent avec 1846. Rien de prouvé.",
+"confiance":"faible",
+"essais":["Pistes C lues (GEDCOM MyHeritage) : naissance 1846 et mariage 1865 à Saulces-Monclin, parents Pierre Joseph Favre x Marie Victoire Barbason.","AD08 (archives.cd08.fr, Chrome) : page registres paroissiaux et état civil ; filtre Commune 'Saulces-Monclin' (URL directe mode strict et 'Saulces' mode simple) renvoie 'Aucun résultat' : le nom de commune dans la base est sans doute différent (ex. Saulces-Monclin rattachée à une autre graphie, ou valeur à choisir dans la liste des valeurs via le bouton menu du champ Commune) ; non élucidé.","WebSearch : rien d'utile."],
+"debloquer_par":"chrome_ad08_choisir_commune_dans_liste_valeurs (acte à chercher : naissance 26/03/1846 ou mariage 28/05/1865 Favre x Macquart, Saulces-Monclin)","besoin_outil":null,
+"apprentissages":[{"source":"ad51","texte":"AD08 (archives.cd08.fr, T0031) : filtre Commune par URL (arko_default_6776acf636161 q[]=Saulces-Monclin) donne 'Aucun résultat' ; passer par le bouton liste des valeurs du champ Commune (panneau filtres à droite, icône en mode étroit). Javascript_tool bloque les URLs avec query string."}],
+"divergences":[]}

@@ -9,14 +9,11 @@ mere: "inconnu"
 # Fortuné Pêche
 
 - Sosa : 102  ·  statut : prouve
-
-
-
 - Métiers : cordonnier
 
 ## Parents
 - Père : inconnu
 - Mère : inconnu
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)

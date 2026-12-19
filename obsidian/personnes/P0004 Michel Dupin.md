@@ -11,14 +11,12 @@ mere: "[[P0019 Albertine Yvonne Lefèvre]]"
 - Sosa : 4  ·  statut : acquis
 - Naissance : 4 APR 1949 Châlons-sur-Marne, Champagne, France
 
-
-
 ## Parents
 - Père : [[P0018 Pierre Fernand Dupin]]
 - Mère : [[P0019 Albertine Yvonne Lefèvre]]
 
-## Preuves
-- aucune preuve enregistrée
+## Justification
+- aucune preuve enregistrée (lien acquis ou à prouver)
 
 ## Notes
 - acquis — source : arbre MyHeritage de Clément, non prouvé

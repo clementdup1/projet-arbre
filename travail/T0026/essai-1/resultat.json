@@ -1,0 +1,6 @@
+{"tache":"T0026","statut":"bloque","personne":"P0029",
+"parents":{"pere":null,"mere":null},"preuves":[],"filiation_preuves":[],
+"faits_enfant":{},"identification":"","confiance":"faible",
+"essais":["etat/pistes : aucune piste C pour Paul Émile Dupin dans data/ ; tâche sans pistes.","Connu (PR0019, vérifié) : Paul Émile Dupin, décédé à Villejuif (Seine) le 7 FEB 1893, époux de Marie Adeline Lassaux (ou Lassaut/Cassaux, ~59 ans en 1900, domiciliée à Librecy, Signy-l'Abbaye, Ardennes) ; fils Louis Fernand né à Reims le 29 MAR 1876. Son acte de naissance ne nomme que des parents déjà connus : l'acte de naissance de Paul Émile est à chercher (naissance vers 1830-1855, lieu inconnu).","archives.marne.fr : curl direct HTTP 403 (anti-robot), Chrome non autorisé pour cette tâche : acte de mariage Paul Émile / Marie Adeline (avant 1876, probablement Reims ou Ardennes), naissance de Louis Fernand (Reims 1876, AD51) et décès Villejuif 1893 non consultables.","Recherche web générique (Dupin Paul Émile Lassaux Reims) : rien d'utile."],
+"debloquer_par":"chrome_ad51_ad94","besoin_outil":null,
+"apprentissages":[],"divergences":[]}

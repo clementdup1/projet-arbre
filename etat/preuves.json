@@ -1051,82 +1051,6 @@
       "date": "2026-12-19"
     }
   },
-  "PR0025": {
-    "type_acte": "naissance",
-    "date": "14 JUN 1892",
-    "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
-    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres de naissance 1815-1923",
-    "cote": "fiche Sacco - S. Giovanni Battista, Rovereto (pas de n° de scheda ni de cote dans le tableau de résultats)",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/ (formulaire Cerca tra i registri delle Nascite, Cognome=Filz, Nome=Olderico ; résultats sans URL stable)",
-    "extrait": "Tableau de résultats, ligne : Cognome Filz | Nome Olderico Guerrino | Data di nascita 14/06/1892 | Sesso M | Nome del padre Basilio | Cognome della madre Trojer | Nome della madre Giuseppina | Parrocchia Sacco - S. Giovanni Battista | Comune Rovereto. Deuxième ligne (même enfant, autre paroisse) : Filz | Olderico | 14/06/1892 | M | père Cesare | mère Troier Giuseppina | Serrada - S. Cristina | Folgaria. Recherche Cognome=Filz, Nome=Olderico : ces 2 lignes seulement.",
-    "personnes_citees": [
-      {
-        "nom": "Filz Olderico Guerrino",
-        "role": "enfant",
-        "age": null
-      },
-      {
-        "nom": "Basilio [Cesare Basilio] Filz",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Giuseppina Trojer",
-        "role": "mère",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0025",
-    "tache": "T0034",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
-  "PR0026": {
-    "type_acte": "naissance",
-    "date": "14 JUN 1892",
-    "lieu": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
-    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres de naissance 1815-1923",
-    "cote": "fiche Serrada - S. Cristina, Folgaria (pas de n° de scheda)",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/ (même recherche)",
-    "extrait": "Filz | Olderico | 14/06/1892 | M | père Cesare | mère Troier Giuseppina | Serrada - S. Cristina | Folgaria.",
-    "personnes_citees": [
-      {
-        "nom": "Filz Olderico",
-        "role": "enfant",
-        "age": null
-      },
-      {
-        "nom": "Cesare Filz",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Giuseppina Troier",
-        "role": "mère",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0026",
-    "tache": "T0034",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
   "PR0027": {
     "type_acte": "index",
     "date": "1889-1899",
@@ -1156,44 +1080,6 @@
     "verification": {
       "verdict": "confirme",
       "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
-  "PR0028": {
-    "type_acte": "index",
-    "date": "6 AUG 1896",
-    "lieu": "Trambileno, Trentin, Italie",
-    "depot": "Nati in Trentino (Provincia autonoma di Trento / Archivio Diocesano Tridentino), base des naissances 1815-1923",
-    "cote": "Scheda objet eZ 754837, remoteId nascita_2034139, id_access 910410 (volume, page et numéro d'acte non renseignés dans la base)",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/I-registri-parrocchiali/I-registri-anagrafici (formulaire « Cerca tra i registri delle Nascite » ; interrogeable en POST sur https://www.natitrentino.mondotrentino.net/openpa/data/nascite avec q = raw[extra_lowercase_cognome_s] = ['\"bisoffi\"'] and data_nascita range ['1896-01-01 00:00','1896-12-31 00:00'])",
-    "extrait": "Cognome Bisoffi ; Nome Amalia Ermenegilda ; sesso F ; data_nascita 1896-08-06 ; nome_padre Francesco ; cognome_madre Bisoffi ; nome_madre Maria ; parrocchia Trambileno - S. Mauro ; comune Trambileno (Comunità della Vallagarina) ; note vide ; numero_volume/pagina/atto null ; stato C. Relevé, image du registre non vue.",
-    "personnes_citees": [
-      {
-        "nom": "Bisoffi Amalia Ermenegilda",
-        "role": "enfant né(e)",
-        "age": null
-      },
-      {
-        "nom": "Francesco Bisoffi",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Maria Bisoffi",
-        "role": "mère (cognome_madre Bisoffi dans l'index)",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0028",
-    "tache": "T0035",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Même lecture que le chercheur : père Francesco Bisoffi, mère Maria. Index d'un seul transcripteur, relevé non réinterrogeable de façon indépendante : contrôle de cohérence. Concordances : GEDCOM MyHeritage Amelia ° 6 AUG 1896 Vanza (hameau de Trambileno), recensement français 1931 Amélia Bisoffi née 1896, fratrie MyHeritage/FamilySearch de Maria (Attilio Rodolfo, Amelia, Elvira, Emelia, Eugenio, Santa) identique aux prénoms de la fratrie du relevé. Amalia = Amelia (variante italienne). Réserves : (1) le relevé donne la mère comme « Bisoffi Maria » alors que MyHeritage/Excel la disent née Zencher/Zenker : le nom de jeune fille de la mère n'est pas établi par ce relevé, ne pas l'inscrire ; (2) la date MyHeritage a pu être tirée du même index (circularité possible) ; (3) le décret de naturalisation de 1933 cité par le chercheur n'a pas pu être relu (Gallica 403 par script). Le lien Amelia = épouse d'Olderico Filz repose sur date, lieu et prénom, pas sur un acte de mariage. La cohérence n'apporte pas de preuve supplémentaire de niveau A : confiance moyenne.",
       "modele": "sonnet",
       "date": "2026-12-19"
     }
@@ -1289,44 +1175,6 @@
       "date": "2026-12-19"
     }
   },
-  "PR0031": {
-    "type_acte": "naissance",
-    "date": "4 NOV 1865",
-    "lieu": "Serrada (Folgaria), Trentin, Italie",
-    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres paroissiaux",
-    "cote": "Fiche nascita_1345586 (id_access 150365, read/67491), paroisse Serrada - S. Cristina, comune Folgaria",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/openpa/data/nascite (POST JSON, q = cognome filz, data_nascita 1850-1866) ; fiche remoteId nascita_1345586",
-    "extrait": "Relevé (image non vue). Cognome : Filz ; Nome : Cesare Basilio ; sesso M ; data_nascita 1865-11-04 ; nome_padre : Angelo ; cognome_madre : Filz ; nome_madre : Rachele ; parrocchia : Serrada - S. Cristina ; comune : Folgaria ; stato : C.",
-    "personnes_citees": [
-      {
-        "nom": "Filz Cesare Basilio",
-        "role": "enfant",
-        "age": "né 4 nov 1865"
-      },
-      {
-        "nom": "Filz Angelo",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Filz Rachele",
-        "role": "mère",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0031",
-    "tache": "T0036",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Même lecture que le chercheur. Contrôle de cohérence : fratrie Angelo/Rachele Filz à Serrada 1853-1865 (6 enfants, Cesare Basilio dernier) ; homonymes écartés (Cesare 1848 fils de Battista ; Cesare père de Cesare Giovanni 1856 et d'une Neonata 23 août 1865, mère Volani Teresa) ; seul Cesare Basilio avant 1892 = celui de 1865 (autres : 1894 fils de Cirillo, 1913 fils de Guido). Les enfants de Giuseppina Trojer à Sacco (père Cesare Basilio, 1889-1899) et à Serrada (père Cesare) : Olderico 1892 père Basilio/Cesare, cohérent ; une fille Chiara Rachele (1898) porte le prénom de la grand-mère Rachele, indice supplémentaire. Réserves : un seul transcripteur (index), image non vue, aucune cote ; cognome_madre Filz = nom de jeune fille ou nom du mari, identique sur les six fiches de la fratrie. Écart MyHeritage (naissance 1856) à écarter comme le chercheur. Confiance moyenne (niveau B).",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
   "PR0032": {
     "type_acte": "naissance",
     "date": "14 JUN 1892",
@@ -1361,77 +1209,6 @@
     "verification": {
       "verdict": "confirme",
       "notes": "Même lecture que le chercheur. Contrôle de cohérence : fratrie Angelo/Rachele Filz à Serrada 1853-1865 (6 enfants, Cesare Basilio dernier) ; homonymes écartés (Cesare 1848 fils de Battista ; Cesare père de Cesare Giovanni 1856 et d'une Neonata 23 août 1865, mère Volani Teresa) ; seul Cesare Basilio avant 1892 = celui de 1865 (autres : 1894 fils de Cirillo, 1913 fils de Guido). Les enfants de Giuseppina Trojer à Sacco (père Cesare Basilio, 1889-1899) et à Serrada (père Cesare) : Olderico 1892 père Basilio/Cesare, cohérent ; une fille Chiara Rachele (1898) porte le prénom de la grand-mère Rachele, indice supplémentaire. Réserves : un seul transcripteur (index), image non vue, aucune cote ; cognome_madre Filz = nom de jeune fille ou nom du mari, identique sur les six fiches de la fratrie. Écart MyHeritage (naissance 1856) à écarter comme le chercheur. Confiance moyenne (niveau B).",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
-  "PR0033": {
-    "type_acte": "naissance",
-    "date": "22 SEP 1868",
-    "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
-    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres de naissance 1815-1923",
-    "cote": "id_access 843990 (champ interne de l'API ; pas de n° de volume/page/acte renseigné) ; paroisse Rovereto - S. Marco",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/ (POST JSON /openpa/data/nascite ; recherche Cognome=Trojer, naissances 1850-1875)",
-    "extrait": "Relevé, ligne : cognome Trojer | nome Giuseppina Liduina Anna | sesso F | data di nascita 1868-09-22 | nome del padre Giuseppe | cognome della madre Giacomozzi | nome della madre Rosa | parrocchia Rovereto - S. Marco | comune Rovereto | numero_volume, numero_pagina, numero_atto : vides.",
-    "personnes_citees": [
-      {
-        "nom": "Giuseppina Liduina Anna Trojer",
-        "role": "enfant",
-        "age": null
-      },
-      {
-        "nom": "Giuseppe Trojer",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Rosa Giacomozzi",
-        "role": "mère",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0033",
-    "tache": "T0037",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Mêmes parents que le chercheur (Giuseppe Trojer, Rosa Giacomozzi), même date. Identification par unicité du nom + cohérence : la mère des enfants Filz (Olderico Guerrino 14 JUN 1892 et Giuseppina Amelia Maria 21 DEC 1890 à Sacco ; Olderico et Luigi 1894 à Serrada) est Giuseppina Trojer (graphie Troier à Serrada, simple variante du nom de la mère) ; âge 22 ans à la 1re naissance, plausible ; Sacco fait partie de Rovereto. Seule autre piste, Gioseffa Trojer 1853 Cognola (mère Rosa Dorighelli), peu compatible. Le GEDCOM MyHeritage (C) donne le même baptême, non indépendant. Limites : une seule transcription (index), pas d'image, pas de mariage Filz x Trojer ni d'acte de décès ; confiance reste moyenne. Rien à ajouter sur la divergence de date MyHeritage (14 OCT) : l'index donne le 22 SEP, l'acte gagne.",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
-  "PR0034": {
-    "type_acte": "index",
-    "date": "1863-1874",
-    "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
-    "depot": "Nati in Trentino (Archivio Diocesano Tridentino)",
-    "cote": "id_access 843896, 843990, 841689, 844509, 845135 (Rovereto - S. Marco) ; 1449766 (Villazzano)",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/ (même recherche, Cognome=Trojer)",
-    "extrait": "Fratrie du même couple Giuseppe Trojer / Rosa Giacomozzi : Maria Giustina Margarita 01/12/1863 (Villazzano - S. Stefano) ; Maria Angelica Teresa 24/02/1866, Giuseppina Liduina Anna 22/09/1868, Giuseppe Giovanni Maria 16/08/1870, Celeste Gioseffa Pasqua 29/03/1872, Angelica Annunziata Maria 08/02/1874 (tous Rovereto - S. Marco).",
-    "personnes_citees": [
-      {
-        "nom": "Giuseppe Trojer",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Rosa Giacomozzi",
-        "role": "mère",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0034",
-    "tache": "T0037",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Mêmes parents que le chercheur (Giuseppe Trojer, Rosa Giacomozzi), même date. Identification par unicité du nom + cohérence : la mère des enfants Filz (Olderico Guerrino 14 JUN 1892 et Giuseppina Amelia Maria 21 DEC 1890 à Sacco ; Olderico et Luigi 1894 à Serrada) est Giuseppina Trojer (graphie Troier à Serrada, simple variante du nom de la mère) ; âge 22 ans à la 1re naissance, plausible ; Sacco fait partie de Rovereto. Seule autre piste, Gioseffa Trojer 1853 Cognola (mère Rosa Dorighelli), peu compatible. Le GEDCOM MyHeritage (C) donne le même baptême, non indépendant. Limites : une seule transcription (index), pas d'image, pas de mariage Filz x Trojer ni d'acte de décès ; confiance reste moyenne. Rien à ajouter sur la divergence de date MyHeritage (14 OCT) : l'index donne le 22 SEP, l'acte gagne.",
       "modele": "sonnet",
       "date": "2026-12-19"
     }
@@ -1666,44 +1443,6 @@
       "date": "2026-12-19"
     }
   },
-  "PR0040": {
-    "type_acte": "index",
-    "date": "17 DEC 1865",
-    "lieu": "Trambileno, Trentin, Italie",
-    "depot": "Nati in Trentino (Provincia autonoma di Trento / Archivio Diocesano Tridentino), base des naissances 1815-1923",
-    "cote": "Scheda objet eZ 753304, remoteId nascita_2032606, id_access 908877 (volume, page et numéro d'acte non renseignés dans la base)",
-    "vue": "",
-    "url": "https://www.natitrentino.mondotrentino.net/openpa/data/nascite (POST, q = data_nascita range ['1865-12-10 00:00','1865-12-24 00:00'] ; fiche metadata.id 753304, link read/753304)",
-    "extrait": "cognome Bisoffi ; nome Maria Teresa ; sesso F ; data_nascita 1865-12-17 ; nome_padre Domenico ; cognome_madre Zencher ; nome_madre Maria ; parrocchia Trambileno - S. Mauro ; comune Trambileno ; note vide ; numero_volume/pagina/atto null ; stato C ; operatore Hayman Errol. Relevé, image du registre non vue.",
-    "personnes_citees": [
-      {
-        "nom": "Bisoffi Maria Teresa",
-        "role": "enfant né(e)",
-        "age": null
-      },
-      {
-        "nom": "Domenico Bisoffi",
-        "role": "père",
-        "age": null
-      },
-      {
-        "nom": "Maria Zencher",
-        "role": "mère",
-        "age": null
-      }
-    ],
-    "niveau": "B",
-    "consulte_le": "2026-12-19",
-    "id": "PR0040",
-    "tache": "T0039",
-    "confiance": "moyenne",
-    "verification": {
-      "verdict": "confirme",
-      "notes": "Contrôle de cohérence (relevé non réinterrogeable de façon indépendante : une seule transcription, la mienne relit la même base) : mère d'Amelia = Bisoffi Maria, ménage de Francesco (7 enfants 1889-1903, Amelia 6 AUG 1896 = fiche 754837) ; Maria ° 1865 aurait 23 ans au premier enfant, 37 au dernier : plausible. Fratrie Domenico + Maria Zencher (8 enfants 1850-1868) distincte du ménage Domenico + Potrich (en parallèle) : pas de confusion de fratries ni lien fraternel avec le mari. Faiblesse maintenue : l'identification de la mère d'Amelia à cette naissance repose sur la date 17 DEC 1865 portée par MyHeritage/FamilySearch (piste C, possible circularité) ; aucun mariage ni décès dans la base ; plusieurs homonymes Maria Bisoffi nées 1855-1870 non éliminés par un acte. Corrections au chercheur : il y a trois Maria Bisoffi nées en 1865 (Paulina 12/09, Angela 07/11, Teresa 17/12), pas une seule ; 23 ans et non 24 ans au premier enfant ; la base note la mère tantôt Zencher tantôt Bisoffi dans le même ménage (Domenico), donc cognome_madre n'est pas toujours le nom de jeune fille. Reste cohérent : le « Zenker » de MyHeritage/Excel reprend le nom de la mère de la fiche, et l'épouse de Francesco est écrite « Bisoffi » (non « Zencher » comme les épouses Zencher d'autres Francesco). Confirmation du lien Maria (° 1865) -> Domenico + Maria Zencher, confiance moyenne ; l'identification Maria épouse de Francesco = Maria Teresa 1865 est à signaler comme moyenne (acte de mariage ou décès souhaitable).",
-      "modele": "sonnet",
-      "date": "2026-12-19"
-    }
-  },
   "PR0041": {
     "type_acte": "naissance",
     "date": "7 NOV 1825",
@@ -1867,6 +1606,153 @@
     "verification": {
       "verdict": "confirme",
       "notes": "Parents identiques à ceux du chercheur. Seule réserve : nom de la mère lu Cop[in] (dernière lettres un peu serrées). Identification de cette Fernande avec l'épouse De Groote non prouvée par l'acte lui-même, mais cohérente (même commune, décès 1951 un an après la naissance de Marie-Cécile en 1950 ; la parenté Fernande-Marie-Cécile est par ailleurs acquise sur décision de Clément). Parents de Fernande non vérifiés par leurs propres actes (non requis ici).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0045": {
+    "type_acte": "naissance",
+    "date": "6 NOV 1880",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+    "vue": "487/598",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/c148de0e-a371-4c0d-bcec-35039bf89f8b",
+    "extrait": "Acte n° 18 (page gauche, bas), Naissance, marge : Copin Juliette Adélaïde. « L'an mil huit cent quatre vingt, le six Novembre, à dix heures du matin, par devant nous Henri Herbet, Maire, officier de l'état civil de la commune de Haynecourt, canton de Cambrai Ouest... a comparu François Copin âgé de vingt-six [?] ans, chaumier [?], domicilié en cette commune, lequel nous a présenté un enfant du sexe féminin né aujourd'hui à sept heures du matin, de lui déclarant et de Hortense Lefebvre âgée de vingt-six [?] ans, [profession illisible], son épouse, domiciliée en cette commune, et auquel il a déclaré vouloir donner les prénoms de Juliette Adélaïde. Témoins : François Bouchez [?] âgé de quarante-deux [?] ans... et Charles [illisible] âgé de vingt-huit [?] ans ». Marge : mention de mariage (illisible, mairie de Rumilly, Haute-Savoie ; copie de l'acte). Table annuelle 1880 (vue 488) : Copin Juliette Adélaïde, 6 novembre 1880, n° 18.",
+    "personnes_citees": [
+      {
+        "nom": "Copin Juliette Adélaïde",
+        "role": "enfant",
+        "age": "0"
+      },
+      {
+        "nom": "Copin François",
+        "role": "père",
+        "age": "26 [?]"
+      },
+      {
+        "nom": "Lefebvre Hortense",
+        "role": "mère",
+        "age": "26 [?]"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0045",
+    "tache": "T0061",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents lus indépendamment identiques (François Copin, Hortense Lefebvre). Détails mineurs divergents/illisibles (heure de naissance, profession) sans incidence. Mention marginale non lue. Résolution de l'image moyenne mais noms clairs.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0046": {
+    "type_acte": "index",
+    "date": "6 NOV 1880",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "5 Mi 013 R 013 (TD 1873-1882)",
+    "vue": "60/66",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/2a881fb3-7da2-4f91-aa05-480a1fa4bd43",
+    "extrait": "Table décennale des naissances 1873-1882 : Copin Juliette Adélaïde, 6 9bre 1880.",
+    "personnes_citees": [
+      {
+        "nom": "Copin Juliette Adélaïde",
+        "role": "enfant",
+        "age": ""
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0046",
+    "tache": "T0061",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents lus indépendamment identiques (François Copin, Hortense Lefebvre). Détails mineurs divergents/illisibles (heure de naissance, profession) sans incidence. Mention marginale non lue. Résolution de l'image moyenne mais noms clairs.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0047": {
+    "type_acte": "mariage",
+    "date": "12 NOV 1879",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+    "vue": "478/598",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/060cff24-113b-462c-98d3-7039a769327c",
+    "extrait": "Acte n° 22, marge : Mariage Copin François / Lefebvre Hortense. « L'an mil huit cent soixante dix neuf, le douze Novembre à dix heures du matin [...] ont comparu François Copin âgé de vingt cinq ans, charron, né à Haynecourt le [illisible] mil huit cent cinquante quatre, domicilié à Haynecourt, fils majeur et légitime de François Copin âgé de soixante cinq [?] ans, charron [?], et de Suzanne Sevez [?] âgée de cinquante cinq ans, ménagère, tous deux domiciliés en cette commune, ici présents et consentants d'une part, et Demoiselle Hortense Lefebvre âgée de vingt cinq ans, lingère, née à Haynecourt le premier mai [?] mil huit cent cinquante quatre, domiciliée à Haynecourt, fille majeure et légitime de Jean Philippe Lefebvre âgé de cinquante cinq ans, cultivateur, domicilié à Haynecourt ici présent et consentant, et de [prénom illisible] Lacroix [?] décédée à Haynecourt le vingt un mars mil huit cent soixante douze [...] ». Contrat de mariage devant notaire à Cambrai [...].",
+    "personnes_citees": [
+      {
+        "nom": "Copin François",
+        "role": "époux",
+        "age": "25"
+      },
+      {
+        "nom": "Copin François",
+        "role": "père de l'époux",
+        "age": "65 [?]"
+      },
+      {
+        "nom": "Sevez Suzanne [?]",
+        "role": "mère de l'époux",
+        "age": "55"
+      },
+      {
+        "nom": "Lefebvre Hortense",
+        "role": "épouse",
+        "age": "25"
+      },
+      {
+        "nom": "Lefebvre Jean Philippe",
+        "role": "père de l'épouse",
+        "age": "55"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0047",
+    "tache": "T0062",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0048": {
+    "type_acte": "index",
+    "date": "12 NOV 1879",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "5 Mi 013 R 013 (TD 1873-1882)",
+    "vue": "63/66",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/105bef4c-f522-418b-a055-b1069e67c45e",
+    "extrait": "Table décennale des mariages 1873-1882 : Copin François x Lefebvre Hortense, 12 9bre 1879 [date lue sur vignette, un chiffre d'année incertain].",
+    "personnes_citees": [
+      {
+        "nom": "Copin François",
+        "role": "époux",
+        "age": ""
+      },
+      {
+        "nom": "Lefebvre Hortense",
+        "role": "épouse",
+        "age": ""
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0048",
+    "tache": "T0062",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "",
       "modele": "sonnet",
       "date": "2026-12-19"
     }
