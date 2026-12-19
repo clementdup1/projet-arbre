@@ -1,0 +1,43 @@
+{"tache":"T0009","statut":"trouve","personne":"P0012",
+ "parents":{
+  "pere":{"nom":"Poncot","prenoms":"Adolphe","sexe":"M",
+          "naissance":null,
+          "deces":{"date":"BEF 5 JUN 1840","lieu":null,"preuves":["r1"]},
+          "metiers":["douanier de poste"],"existant":null,"homonyme_ecarte":false},
+  "mere":{"nom":"Boichot","prenoms":"Marie","sexe":"F",
+          "naissance":{"date":"ABT 1807","lieu":null,"preuves":["r1"]},
+          "deces":null,"metiers":[],"existant":null,"homonyme_ecarte":false}},
+ "preuves":[
+  {"ref":"r1","type_acte":"naissance","date":"5 JUN 1840","lieu":"Dampjoux, Doubs, France",
+   "depot":"AD Doubs","cote":"Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4",
+   "vue":"75/216","url":"https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1",
+   "extrait":"Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateur à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier de poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (Honorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.",
+   "personnes_citees":[{"nom":"Boichot Antoine François","role":"déclarant (aïeul maternel probable, non précisé dans la lecture)","age":"65"},{"nom":"Boichot Marie","role":"mère","age":"33"},{"nom":"Poncot Adolphe","role":"père, décédé (veuve de)","age":null},{"nom":"Morel Louis Auguste","role":"témoin","age":"25"},{"nom":"Bouvalot Joseph","role":"témoin","age":"35"}],
+   "niveau":"A","consulte_le":"2026-12-19"},
+  {"ref":"r2","type_acte":"naissance","date":"4 OCT 1864","lieu":"Charquemont, Doubs, France",
+   "depot":"AD Doubs","cote":"Charquemont, N 1833-1864, acte n° 54",
+   "vue":"318/320","url":"https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+   "extrait":"Marge : Roch Paul Léon Aimé, 4 [oct.] 1864. Acte n° 54 : devant Mougin Joseph Alexandre, maire de Charquemont, comparait Roch Hippolyte Lucien, âgé de vingt-sept ans, horloger, domicilié au village de cette commune, qui présente un enfant de sexe masculin né le jour même [?] à neuf heures du matin, de lui déclarant et de Poncot [initiale P douteuse] Herminie Honorine, son épouse, âgée de vingt-quatre ans, ayant mêmes profession et domicile ; l'enfant reçoit les prénoms de Paul Léon Aimé. Témoins : Marion Séverin, 50 ans, et Faivre Lucien, 22 ans, instituteurs [?], domiciliés au village de cette commune. Écriture serrée, lecture du nom de l'épouse limitée par la résolution de la visionneuse.",
+   "personnes_citees":[{"nom":"Roch Hippolyte Lucien","role":"père","age":"27"},{"nom":"Poncot Herminie Honorine","role":"mère","age":"24"}],
+   "niveau":"A","consulte_le":"2026-12-19"}],
+ "filiation_preuves":["r1"],
+ "faits_enfant":{"naissance":{"date":"5 JUN 1840","lieu":"Dampjoux, Doubs, France","preuves":["r1"]},
+                 "bapteme":null,"deces":null,"metiers":["horlogère"]},
+ "identification":"Le mariage Roch x Poncot n'a pas été trouvé (voir essais) ; l'identification repose donc sur deux actes lus en image : (1) naissance de Paul Léon Aimé Roch, Charquemont, 4 oct. 1864 (r2) : la mère est Herminie Honorine Poncot, épouse d'Hippolyte Lucien Roch, âgée de 24 ans (donc née entre oct. 1839 et oct. 1840) ; (2) naissance à Dampjoux le 5 juin 1840 d'une fille Honorine Her[…] [?], fille de Marie Boichot et de feu Adolphe Poncot (r1) : à 24 ans révolus le 4 oct. 1864, concordance exacte de l'âge. Les noms de famille (Poncot) concordent, les prénoms (combinaison rare Herminie / Honorine) concordent, le prénom Herminie est à confirmer (fin du second prénom coupée par la reliure). Le lien Dampjoux n'est confirmé par aucun acte du ménage Roch (l'indication Dampjoux vient de la piste C) : le mariage ou l'acte de décès de Hippolyte (1887) ou de Paul (mariage 1887) devrait le donner. Cohérence avec la piste C : père Adolphe Poncot mort avant la naissance (piste : 6 fév. 1840 à Belleherbe), mère Marie Boichot (piste : née vers 1808), aïeul Antoine François Boichot (piste : né 1774, 65-66 ans en 1840) ; tout concorde. Homonyme non exclu formellement (pas de recherche d'autre Poncot née en 1840 à proximité).",
+ "confiance":"moyenne",
+ "essais":[
+  "AD25 Charquemont, N 1833-1864 vue 318 : acte n° 54 (4 oct. 1864) lu en image, mère nommée Poncot Herminie Honorine, 24 ans (r2).",
+  "AD25 Charquemont, M 1843-1872 : tables alphabétiques des mariages 1858 (vues 108-109), 1859 (vue 118), 1860 (vue 131), 1861 (vue 141), 1862 (vue 149), 1863 (vue 159) : aucun Roch ni Poncot.",
+  "AD25 Dampjoux, M 1793-1912 : 1858 et 1859 aucune inscription (vues 99-100) ; 1860 aucune (vue 101) ; 1861 un seul mariage (Cagnon x Sauley, vue 102) ; 1862 trois mariages (Boue/Curie, Michaud/Bonnemain, Delane/Cupillard, vue 105) ; 1863 trois mariages (vue 108, table lue partiellement) : aucun Roch ni Poncot.",
+  "AD25 Dampjoux, N an XIII-1912, vue 75 : acte n° 4 (5 juin 1840), fille de Marie Boichot, veuve de Adolphe Poncot (r1).",
+  "Non encore vérifié : mariage antérieur à 1858 (Hippolyte né en 1837, donc marié à 21 ans au plus tôt en 1858 ; mais lieux possibles : Belleherbe, Maîche, Les Écorces, Charquemont 1856-1857, Dampjoux 1864), mariage 1864 antérieur à l'acte n° 54 (si Paul est le premier enfant, mariage possible début 1864 ou fin 1863 : 1864 non consulté, table 1863 sans Roch), acte de décès de Hippolyte Lucien Roch (Charquemont, 26 avr. 1887, D 1873-1912) qui nomme son épouse, acte de mariage de Paul Léon Aimé Roch (Charquemont M 1873-1900, vue 131, n° 15, 16 déc. 1887) qui nomme la mère."],
+ "debloquer_par":null,
+ "besoin_outil":null,
+ "apprentissages":[
+  {"source":"ad25","texte":"Dampjoux : état civil de 1793 à 1912 en trois registres seulement (N an XIII-1912 : 216 vues ; M 1793-1912 : 189 vues ; D 1793-1912 : 212 vues). Naissances 1840 : vue 74 = début 1840 (n° 1-2), vue 75 = actes n° 3-7 (5 juin 1840 = n° 4). Mariages Dampjoux : vues 99-100 = 1858-1859 (aucune inscription), 101 = 1860 (aucune), 102 = 1861, 105 = 1862 + sa table annuelle, 108 = 1863 + sa table. Les actes de la commune sont peu nombreux (0 à 3 mariages par an) : lire la table annuelle en fin de chaque année suffit."},
+  {"source":"ad25","texte":"Charquemont M 1843-1872 : 1858 à la vue 108-109 (table sur 108-109), 1859 table en vue 118, 1860 table vue 131 (début 1860 = vue 119), 1861 table vue 141, 1862 table vue 149, 1863 table vue 159 : environ 10-11 vues par an, table alphabétique en fin d'année (colonnes nom, date, n° du registre)."},
+  {"source":"ad25","texte":"Visionneuse : la molette (scroll up 8-10 crans) puis l'action zoom sur une région de ~500x300 px donne une lecture exploitable ; la zone proche de la reliure (fin des lignes à gauche) est coupée."}],
+ "divergences":[
+  "MyHeritage / Excel : Herminie Honorine Poncot (arbre : 'Ponçot'), née le 5 JUN 1840 à Dampjoux. L'acte de naissance de son fils (1864) lit Poncot, et l'acte de naissance 1840 de Dampjoux (fille de Marie Boichot, veuve de Adolphe Poncot) lit aussi Poncot ; la lecture 'Jouget/Jonget' du mariage 1887 du fils n'est confirmée par aucun des actes que j'ai lus (non vérifiée de mon côté) : le nom Poncot semble correct, la lecture 'Jouget' est probablement une confusion d'écriture.",
+  "L'acte de Dampjoux (1840) donne les prénoms dans l'ordre Honorine puis Her[…] ; l'arbre dit Herminie Honorine."]
+}

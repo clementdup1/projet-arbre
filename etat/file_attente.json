@@ -947,7 +947,7 @@
     "personne": "P0012",
     "generation": 5,
     "branche": "Roch",
-    "statut": "en_cours",
+    "statut": "a_verifier",
     "tentatives": 0,
     "conflits": 0,
     "corrections_reference": 0,
