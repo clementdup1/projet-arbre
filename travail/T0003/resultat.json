@@ -1,0 +1,176 @@
+{
+ "tache": "T0003",
+ "statut": "trouve",
+ "personne": "P0006",
+ "parents": {
+  "pere": {
+   "nom": "Roch",
+   "prenoms": "Georges Gaston Arsène",
+   "sexe": "M",
+   "naissance": null,
+   "deces": null,
+   "metiers": [],
+   "existant": "P0008",
+   "homonyme_ecarte": false
+  },
+  "mere": {
+   "nom": "Mercier",
+   "prenoms": "Marie Alice",
+   "sexe": "F",
+   "naissance": {
+    "date": "31 JAN 1897",
+    "lieu": "Charquemont, Doubs, France",
+    "preuves": [
+     "r2",
+     "r3"
+    ]
+   },
+   "deces": {
+    "date": "23 JUN 1973",
+    "lieu": "Montbéliard, Doubs, France",
+    "preuves": [
+     "r3"
+    ]
+   },
+   "metiers": [
+    "horlogère"
+   ],
+   "existant": null,
+   "homonyme_ecarte": false
+  }
+ },
+ "preuves": [
+  {
+   "ref": "r1",
+   "type_acte": "recensement",
+   "date": "1936",
+   "lieu": "Grand-Charmont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+   "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+   "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+   "extrait": "Relu à fort zoom (image grise, basse résolution) : ménage Roch, 5 lignes consécutives en bas de page : « Roch Gaston [année lue 1892 ou 1895, douteuse], Charquemont, chef » ; « Alice 1897, épouse » ; « George 1921 ou 1924, Valentigney, fils » ; « Louise 1924, fille » ; « Michel 1930, fils ». Lieu de naissance de Michel non renseigné ou illisible. Même page : autres ménages de Grand-Charmont (ouvriers d'usine Peugeot).",
+   "personnes_citees": [
+    {
+     "nom": "Roch Gaston (Georges Gaston Arsène)",
+     "role": "chef de ménage",
+     "age": "né 1892/1895 à Charquemont"
+    },
+    {
+     "nom": "Alice",
+     "role": "épouse",
+     "age": "née 1897"
+    },
+    {
+     "nom": "Michel Roch",
+     "role": "fils",
+     "age": "né 1930"
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  },
+  {
+   "ref": "r2",
+   "type_acte": "mariage",
+   "date": "5 JUN 1920",
+   "lieu": "Charquemont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Charquemont, M 1913-1922, acte n° 14",
+   "vue": "63/84",
+   "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+   "extrait": "Acte n° 14 (page gauche), le cinq juin mil neuf cent vingt, à six heures : Roch Georges Gaston Arsène, horloger, né à Charquemont le 26 juin 1895 (25 ans), domicilié aux Écorces (Doubs), fils de Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de Marie Valentine Irma Curtit, sans profession, horlogère, domiciliée à Charquemont ; et Marie Alice Mercier, horlogère, née à Charquemont le trente un janvier mil huit cent quatre-vingt-dix-sept (23 ans), domiciliée à Charquemont, fille de Léon Marcellin Mercier, horloger, et de Marie Alice Jeanneret, horlogère, sans profession, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile [Gyenot ?], horloger à Morteau. Maire : Auguste Chatelain. Signatures : Alice Mercier, Gaston Roch, Léon Mercier, Marie Roch, Roch Paul…",
+   "personnes_citees": [
+    {
+     "nom": "Roch Georges Gaston Arsène",
+     "role": "époux",
+     "age": "25 ans"
+    },
+    {
+     "nom": "Mercier Marie Alice",
+     "role": "épouse",
+     "age": "23 ans"
+    },
+    {
+     "nom": "Mercier Léon Marcellin",
+     "role": "père de l'épouse",
+     "age": null
+    },
+    {
+     "nom": "Jeanneret Marie Alice",
+     "role": "mère de l'épouse",
+     "age": null
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  },
+  {
+   "ref": "r3",
+   "type_acte": "naissance",
+   "date": "31 JAN 1897",
+   "lieu": "Charquemont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+   "vue": "55/305",
+   "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+   "extrait": "Acte n° 5 de 1897 (page gauche, en bas) : « Naissance de Jeanneret, Marie Alice », le 31 janvier 1897 à une heure du matin à Charquemont, fille née de la demoiselle Marie Alice Jeanneret, 21 ans, horlogère, domiciliée à Charquemont (enfant déclaré par la sage-femme, prénoms Marie Alice ; témoins Devaux Géphirin 22 ans instituteur et Paul Malfregeot 36 ans buraliste). Mention marginale manuscrite : légitimée par le mariage contracté à Charquemont [date 1897 lue « 1er/7 août », douteuse] entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant ; « DCD à Montbéliard le 23/6/1973 ». Pas de mention du mariage Roch dans les tampons violets lisibles (illisibles pour la plupart, plusieurs concernent les actes voisins).",
+   "personnes_citees": [
+    {
+     "nom": "Jeanneret Marie Alice",
+     "role": "mère",
+     "age": "21 ans"
+    },
+    {
+     "nom": "Mercier Marie Alice (légitimée)",
+     "role": "enfant née",
+     "age": null
+    },
+    {
+     "nom": "Mercier Léon Marcellin",
+     "role": "père légitimant (mention marginale)",
+     "age": null
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  }
+ ],
+ "filiation_preuves": [
+  "r1",
+  "r2"
+ ],
+ "faits_enfant": {
+  "naissance": {
+   "date": "1930",
+   "lieu": "",
+   "preuves": [
+    "r1"
+   ]
+  }
+ },
+ "identification": "Le recensement 1936 de Grand-Charmont (r1) range « Michel 1930, fils » dans le ménage de Roch Gaston (chef, né à Charquemont, année lue 1892 ou 1895) et d'« Alice 1897, épouse ». Le chef est Georges Gaston Arsène Roch (P0008) : né à Charquemont le 26/06/1895 (fiche matricule déjà prouvée, PR0001) et domicilié à Grand-Charmont de fin 1931 à 1937 ; « Gaston » est son prénom d'usage (il signe « Gaston Roch » au mariage, r2). Le mariage du 5 juin 1920 (r2) unit ce même Georges Gaston Arsène Roch (né Charquemont 26/06/1895) à Marie Alice Mercier, née à Charquemont le 31/01/1897. L'épouse « Alice, 1897 » du ménage de 1936 correspond donc à Marie Alice Mercier (même prénom, même année de naissance, même mari, qui est un homme unique identifié par sa date et son lieu de naissance) ; les enfants cités (George 1921 Valentigney, Louise 1924, Michel 1930) sont postérieurs au mariage de 1920, cohérents avec une famille installée à Valentigney vers 1921-1930 (pistes : Michel né le 12/02/1930 à Valentigney). L'acte de naissance de Marie Alice (r3, n° 5 de 1897) confirme sa naissance le 31/01/1897 à Charquemont (enfant née de Marie Alice Jeanneret, légitimée par le mariage de Léon Marcellin Mercier et de Marie Alice Jeanneret, ses parents nommés au mariage r2) et porte la mention de décès à Montbéliard le 23/06/1973, conforme aux pistes. Limites : le recensement est une preuve de moindre force (le ménage dit « fils » et « épouse » sans nommer la mère de Michel par son patronyme) ; l'acte de naissance de Michel (1930) n'est pas en ligne ; la lecture de l'année de naissance du chef dans r1 est douteuse (1892/1895) mais le lieu, le prénom, le nom, la domiciliation et la composition du ménage concordent ; le risque d'un homonyme (autre couple Gaston Roch / Alice, né à Charquemont) est très faible, le mariage de 1920 étant le seul trouvé pour ce couple.",
+ "confiance": "moyenne",
+ "essais": [
+  "Relu moi-même r1 (AD25, Grand-Charmont 1936, média 11/17) à fort zoom : ménage Roch confirmé (Gaston, Alice 1897 épouse, George, Louise, Michel 1930 fils).",
+  "Relu moi-même r2 (AD25, Charquemont M 1913-1922, vue 63/84, acte n° 14) : mariage Roch x Mercier du 5/6/1920, parents des deux époux nommés.",
+  "r3 trouvée : naissance de Marie Alice (Jeanneret, légitimée Mercier) le 31/01/1897 à Charquemont, AD25 N 1893-1912 vue 55/305, acte n° 5 ; mention marginale de décès 23/06/1973 à Montbéliard.",
+  "Recensement 1931 Grand-Charmont non consulté : la famille y est arrivée le 16/12/1931 (fiche matricule), après le recensement de mars 1931 ; 1931 est donc sans doute à Valentigney (102 médias, liste non indexée), non parcouru faute d'index.",
+  "Tampons violets de la marge de l'acte de naissance de 1897 : illisibles pour l'essentiel ; aucune mention du mariage de 1920 identifiée avec certitude."
+ ],
+ "debloquer_par": null,
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad25",
+   "texte": "Registre N 1893-1912 de Charquemont : vue 55 = janvier-mai 1897 (actes n° 1 à 10 de 1897), vue 66 = janvier 1898. Les actes de naissance portent des mentions marginales (légitimation, décès à date récente) lisibles en zoom. Visionneuse : molette (scroll up) sur la zone désirée agrandit l'image après avoir cliqué l'icône loupe ; le zoom du navigateur n'est pas utile."
+  },
+  {
+   "source": "ad25",
+   "texte": "Un enfant « Marie Alice » née 31/01/1897 à Charquemont a été déclarée sous le nom de sa mère (Jeanneret) puis légitimée par le mariage de ses parents (Mercier x Jeanneret) : son nom de naissance sur l'acte est Jeanneret, pas Mercier ; le chercher sous le nom de la mère."
+  }
+ ],
+ "divergences": [
+  "MyHeritage/Excel : père de Marie Alice = Léon Marcellin Mercier ; l'acte de naissance 1897 la déclare née de Marie Alice Jeanneret seule, puis légitimée par mariage (mention marginale) : cohérent avec le mariage 1920 qui la dit fille de Léon Marcellin Mercier et de Marie Alice Jeanneret. Pas d'autre divergence."
+ ]
+}

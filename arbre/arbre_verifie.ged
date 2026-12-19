@@ -122,10 +122,61 @@
 2 SOUR @PR0002@
 3 PAGE 1 R 438, matricule 2344, vue média 493/765
 3 QUAY 3
+2 SOUR @PR0003@
+3 PAGE Charquemont, M 1913-1922, vue média 63/84, acte n° 14
+3 QUAY 3
 1 OCCU polisseur sur métaux
+1 OCCU horloger
 1 REFN P0008
 1 _SOSA 12
+1 FAMC @F0005@
 1 FAMS @F0004@
+0 @P0009@ INDI
+1 NAME Paul Léon Aimé /Roch/
+2 GIVN Paul Léon Aimé
+2 SURN Roch
+1 SEX M
+1 BIRT
+2 DATE 4 OCT 1864
+2 PLAC Charquemont, Doubs, France
+2 SOUR @PR0004@
+3 PAGE Charquemont, N 1833-1864, vue média 318/320, acte n° 54
+3 QUAY 3
+2 SOUR @PR0005@
+3 PAGE Charquemont, N 1833-1864, vue média 318/320, acte n° 54
+3 QUAY 3
+1 OCCU horloger
+1 REFN P0009
+1 _SOSA 24
+1 FAMC @F0006@
+1 FAMS @F0005@
+0 @P0010@ INDI
+1 NAME Marie Valentine Irma /Curtit/
+2 GIVN Marie Valentine Irma
+2 SURN Curtit
+1 SEX F
+1 OCCU horlogère
+1 REFN P0010
+1 _SOSA 25
+1 FAMS @F0005@
+0 @P0011@ INDI
+1 NAME Hippolyte Lucien /Roch/
+2 GIVN Hippolyte Lucien
+2 SURN Roch
+1 SEX M
+1 OCCU horloger
+1 REFN P0011
+1 _SOSA 48
+1 FAMS @F0006@
+0 @P0012@ INDI
+1 NAME Herminie Honorine /Poncot/
+2 GIVN Herminie Honorine
+2 SURN Poncot
+1 SEX F
+1 OCCU horlogère
+1 REFN P0012
+1 _SOSA 49
+1 FAMS @F0006@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -143,6 +194,20 @@
 1 CHIL @P0006@
 1 SOUR @PR0001@
 2 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+2 QUAY 3
+0 @F0005@ FAM
+1 HUSB @P0009@
+1 WIFE @P0010@
+1 CHIL @P0008@
+1 SOUR @PR0003@
+2 PAGE Charquemont, M 1913-1922, vue média 63/84, acte n° 14
+2 QUAY 3
+0 @F0006@ FAM
+1 HUSB @P0011@
+1 WIFE @P0012@
+1 CHIL @P0009@
+1 SOUR @PR0005@
+2 PAGE Charquemont, N 1833-1864, vue média 318/320, acte n° 54
 2 QUAY 3
 0 @PR0001@ SOUR
 1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
@@ -169,4 +234,48 @@
 2 CONC ont. Domiciles successifs en marge : 1920 Valentigney ? (lecture douteuse), 1930 Audincourt/Valentigney ? (douteux), 16-12-1931 Grand-Charmont, 14-1-1937 Grand-Charmont, puis Montbéliard (lectures par
 2 CONC tielles). Relevé Grand Mémorial retrouvé (Roch Georges Gaston Arsène, 1895, Charquemont, classe 1915, 1_r_438, matricule 2344).
 1 REFN PR0002
+0 @PR0003@ SOUR
+1 TITL Acte de mariage — Charquemont, Doubs, France 5 JUN 1920
+1 AUTH AD Doubs
+1 PUBL Charquemont, M 1913-1922
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91
+2 CONT Vue : média 63/84, acte n° 14
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : N° 14. Mariage. Le cinq juin mil neuf cent vingt, à six heures [du soir ?], devant Nous [Auguste Chatelain, maire] ... ont comparu publiquement en la maison commune : (1) Roch, Georges Gasto
+2 CONC n Arsène, horloger, né à Charquemont le vingt-[six ?] juin mil huit cent quatre-vingt-quinze, vingt-cinq ans, domicilié aux Écorces (Doubs), fils de (1) Paul Léon Aimé [Roch], horloger, domicilié au
+2 CONC x Écorces, et de (2) Marie Valentine Irma Curtit, son épouse, horlogère, domiciliée à Charquemont, « nous disons : aux Écorces », d'une part ; et (1) Marie Alice Mercier, horlogère, née à Charquemon
+2 CONC t le trente-un janvier mil huit cent quatre-vingt-dix-sept, vingt-trois ans, domiciliée à Charquemont, fille de (1) Léon Marcellin Mercier, horloger, et de (2) Marie Alice Jeannerret [lecture à confir
+2 CONC mer], horlogère, son épouse, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile Spiney/Grivet [?], horloger à Maîche/Mortiers [?]. Signatures : Al
+2 CONC ice Mercier, Gaston Roch, Marie Roch, Léon Mercier, Roch Paul, Roch Louis [?], Marie Mercier.
+1 REFN PR0003
+0 @PR0004@ SOUR
+1 TITL Acte de naissance — Charquemont, Doubs, France 4 OCT 1864
+1 AUTH AD Doubs
+1 PUBL Charquemont, N 1833-1864
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966
+2 CONT Vue : média 318/320, acte n° 54
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : N° 54. Naissance de Roch, Paul Léon Aimé, 4 octobre 1864 (marge : « 4 8bre 1864 »). Déclaration devant le maire Joseph Alexandre Mongin : Roch, Hippolyte Lucien, âgé de vingt-sept ans, horlo
+2 CONC ger, domicilié au village de Charquemont, présente un enfant de sexe masculin, né le jour même à neuf heures du matin, de lui déclarant et de Poncot [Herminie Honorine], son épouse, âgée de vingt-quat
+2 CONC re ans, ... auquel il donne les prénoms de Paul Léon Aimé. Témoins : Marien Vuillemin(?) 50 ans et Pierre Dubois (?) 22 ans [lectures partielles].
+1 REFN PR0004
+0 @PR0005@ SOUR
+1 TITL Acte de naissance — Charquemont, Doubs, France 4 OCT 1864
+1 AUTH AD Doubs
+1 PUBL Charquemont, N 1833-1864
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966
+2 CONT Vue : média 318/320, acte n° 54
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : N° 54 (marge : Naissance de Roch, Paul Léon Aimé, 4 8bre 1864). « L'an mil huit cent soixante quatre, le quatre du mois d'octobre à midi, devant nous Mongin Joseph Alexandre, Maire, Officie
+2 CONC r de l'Etat civil de la commune de Charquemont, canton de Maiche, département du Doubs, a comparu Roch Hippolyte Lucien, âgé de vingt sept ans, horloger domicilié au village de notre commune, lequel n
+2 CONC ous a présenté un enfant du sexe masculin, né ce jour à neuf heures du matin, de lui déclarant et de Poncot Herminie Honorine son épouse, âgée de vingt-quatre ans, ayant mêmes profession et domicile q
+2 CONC ue son mari, auquel enfant il a donné les prénoms de Paul Léon Aimé. Les dites déclaration et présentation faites en présence de Marion Séverin âgé de cinquante ans, et de Faivre Lucien âgé de vingt d
+2 CONC eux ans, les deux instituteurs domiciliés au village de notre commune [...] » (lecture de l'image zoomée ; fin de l'acte et signatures non transcrites)
+1 REFN PR0005
 0 TRLR

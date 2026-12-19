@@ -193,13 +193,106 @@
       "date": "26 JUN 1895",
       "lieu": "Charquemont, Doubs, France",
       "preuves": [
-        "PR0002"
+        "PR0002",
+        "PR0003"
       ]
     },
     "bapteme": null,
     "deces": null,
     "metiers": [
-      "polisseur sur métaux"
+      "polisseur sur métaux",
+      "horloger"
+    ],
+    "pere": "P0009",
+    "mere": "P0010",
+    "filiation_preuves": [
+      "PR0003"
+    ],
+    "notes": []
+  },
+  "P0009": {
+    "id": "P0009",
+    "nom": "Roch",
+    "prenoms": "Paul Léon Aimé",
+    "sexe": "M",
+    "sosa": 24,
+    "generation": 4,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": {
+      "date": "4 OCT 1864",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0004",
+        "PR0005"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horloger"
+    ],
+    "pere": "P0011",
+    "mere": "P0012",
+    "filiation_preuves": [
+      "PR0005"
+    ],
+    "notes": []
+  },
+  "P0010": {
+    "id": "P0010",
+    "nom": "Curtit",
+    "prenoms": "Marie Valentine Irma",
+    "sexe": "F",
+    "sosa": 25,
+    "generation": 4,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horlogère"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0011": {
+    "id": "P0011",
+    "nom": "Roch",
+    "prenoms": "Hippolyte Lucien",
+    "sexe": "M",
+    "sosa": 48,
+    "generation": 5,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horloger"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0012": {
+    "id": "P0012",
+    "nom": "Poncot",
+    "prenoms": "Herminie Honorine",
+    "sexe": "F",
+    "sosa": 49,
+    "generation": 5,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horlogère"
     ],
     "pere": null,
     "mere": null,

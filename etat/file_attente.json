@@ -428,7 +428,7 @@
     "personne": "P0006",
     "generation": 2,
     "branche": "Roch",
-    "statut": "en_cours",
+    "statut": "a_verifier",
     "tentatives": 1,
     "pistes": [
       {
@@ -870,7 +870,7 @@
     "personne": "P0008",
     "generation": 3,
     "branche": "Roch",
-    "statut": "a_verifier",
+    "statut": "prouve",
     "tentatives": 1,
     "conflits": 0,
     "corrections_reference": 0,
@@ -881,10 +881,77 @@
       "Essai : Piste matricule AD90 (PR0002) : ne le 26 juin 1895 a Charquemont, parents Paul Leon Aime Roch et Marie Valentine Irma Curtit domicilies a Charquemont. Contradiction avec le registre : hypotheses a tester = naissance dans une commune voisine (Les Ecorces ou famille Curtit, Les Breseux, Fournet-Blancheroche, Maiche, Montbeliard) transcrite ou non a Charquemont, date de naissance erronee a la matricule, ou transcription tardive par jugement.",
       "Essai : Script ad25.py avec les communes 'Les Ecorces' et 'Les Breseux' : aucun resultat (casse ou libelle du menu a trouver).",
       "Essai : Recherche web 'Roch Georges Gaston Arsene 1895' : rien d'utile.",
-      "Essai : Mariage des parents (Paul Leon Aime Roch x Marie Valentine Irma Curtit, vers 1890-1894) non cherche : registre M 1873-1900 (249 vues) a parcourir ; mariage d'Alice Mercier non cherche (hors budget)."
+      "Essai : Mariage des parents (Paul Leon Aime Roch x Marie Valentine Irma Curtit, vers 1890-1894) non cherche : registre M 1873-1900 (249 vues) a parcourir ; mariage d'Alice Mercier non cherche (hors budget).",
+      "Prouvé (forte) : L'acte de mariage n° 14 (Charquemont, 5 juin 1920) nomme l'époux Georges Gaston Arsène Roch, né à Charquemont le 26 juin 1895 (25 ans), fils de Paul Léon Aimé Roch et de Marie Valentine Irma Curtit : mêmes prénoms, même date et lieu de naissance, mêmes parents que la fiche matricule (PR0002, classe 1915, domiciliés Charquemont) ; la date de mariage 5 juin 1920 et l'épouse Marie Alice Mercier (° 31 janv. 1897 Charquemont) concordent avec la mention marginale du relevé CEGFC de sa naissance (piste C) et avec le recensement 1936 (Alice née 1897, enfants nés à Valentigney 1921-1930 ; matricule : domicile Valentigney 23-9-1920, soit juste après le mariage). Aucun homonyme sur la commune : les trois prénoms sont rares. Père : naissance 4 oct. 1864 à Charquemont (acte n° 54, r2) donnant Paul Léon Aimé, fils d'Hippolyte Lucien Roch et d'Herminie Honorine Poncot, ce qui correspond à la piste MyHeritage."
     ],
     "debloquer_par": null,
-    "motif": "chemin_inverse",
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0006": {
+    "id": "T0006",
+    "personne": "P0009",
+    "generation": 4,
+    "branche": "Roch",
+    "statut": "prouve",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [
+      "Prouvé (forte) : Acte de naissance de l'enfant lui-même : prénoms triples rares (Paul Léon Aimé), date 4 octobre 1864 et commune Charquemont identiques à la naissance déjà prouvée de P0009 (PR0004, même acte, vue 318 : les parents y sont nommés). Parents âgés de 27 et 24 ans en 1864, soit nés vers 1837 et 1840, ce qui concorde avec les pistes C (Hippolyte Lucien Roch né 23 FEB 1837 Charquemont ; Herminie Honorine Poncot née 5 JUN 1840 Dampjoux). Père horloger, comme son fils P0009 (horloger). Les deux parents n'existent pas encore dans l'arbre (etat.py chercher : aucun résultat). Pas de homonyme à Charquemont constaté dans la page (autre acte n° 54 unique à cette date)."
+    ],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0007": {
+    "id": "T0007",
+    "personne": "P0010",
+    "generation": 4,
+    "branche": "Roch",
+    "statut": "en_cours",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0008": {
+    "id": "T0008",
+    "personne": "P0011",
+    "generation": 5,
+    "branche": "Roch",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0009": {
+    "id": "T0009",
+    "personne": "P0012",
+    "generation": 5,
+    "branche": "Roch",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
     "cree_le": "2026-12-19",
     "maj_le": "2026-12-19"
   }
