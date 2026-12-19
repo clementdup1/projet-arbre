@@ -1,0 +1,1507 @@
+RESSOURCES NUMÉRIQUES UTILISÉES DANS L'ARBRE GÉNÉALOGIQUE LAURENT DUPIN (version 1 - 03-2021)
+Source : fichier Excel, 10 onglets. Extraction des liens (hyperliens de cellules et URL dans les textes).
+Total : 706 liens uniques, 18 sites.
+
+SYNTHÈSE PAR SITE
+  - gw.geneanet.org (575) : Geneanet - arbres en ligne et fiches individuelles
+  - prosapia.be (97) : Prosapia - généalogie belge
+  - geneanet.org (9) : Geneanet
+  - deces.matchid.io (9) : MatchID - fichier des décès (INSEE)
+  - memoiredeshommes.sga.defense.gouv.fr (2) : Mémoire des hommes (Ministère des Armées)
+  - geneafrance.com (2) : GeneaFrance
+  - archives.cd08.fr (1) : Archives départementales des Ardennes (08)
+  - archives-departementales.com (1) : Portail archives départementales
+  - archivesenligne.archives.cg54.fr (1) : Archives départementales de Meurthe-et-Moselle (54)
+  - archives.marne.fr (1) : Archives départementales de la Marne (51)
+  - metiers.free.fr (1) : Anciens métiers
+  - ancestry.fr (1) : Ancestry
+  - data.gouv.fr (1) : data.gouv.fr - fichier des personnes décédées
+  - archivesenligne.pasdecalais.fr (1) : Archives départementales du Pas-de-Calais (62)
+  - archivesdepartementales.lenord.fr (1) : Archives départementales du Nord (59)
+  - mailliez (1) : 
+  - fr.wikipedia.org (1) : Wikipédia
+  - gorsenfonteyne.be (1) : Gors en Fonteyne (Belgique)
+
+======================================================================
+gw.geneanet.org - Geneanet - arbres en ligne et fiches individuelles (575 liens)
+======================================================================
+https://gw.geneanet.org/
+    onglets : (texte), Infos & Contributeurs
+https://gw.geneanet.org/bplateau?lang=fr&pz=chloe&nz=lecomte&p=henri&n=cuvelier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/bplateau?n=cuvelier&oc=&p=catherine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/bplateau?n=vigneron&oc=&p=seraphine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/catheline?lang=fr&i=1551
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/catheline?lang=fr&p=franciscus&n=de+groote&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/catheline?lang=fr&p=franciscus&n=de+groote&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/catheline?lang=fr&p=maria+francisca&n=de+groote
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/catheline?lang=fr&p=silvester&n=de+groote
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/catheline?n=ysebaert&oc=&p=joanna+francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/cdewolf3?n=ysebaert&oc=1&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=adam&n=verdot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=adolphe&n=poncot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=albert+leon&n=mougin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=alexandre&n=racine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=alexandre&n=verdot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne&n=cartier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne&n=darceot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne&n=faivre&oc=9
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne&n=monnot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne&n=rebillot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne&n=tissot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+elisabeth&n=regnier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+francoise&n=bouhelier&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+francoise&n=nicolin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+francoise&n=rebillot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+francoise&n=robbe
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+genereuse&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+marie&n=jeannot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=anne+marie&n=tyrole
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=antoine+dele&n=pourron
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=antoine+francois&n=boichot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=antoine+francois&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=antoinette&n=boillon+dit+au+gendre
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=armand+edmond+louis&n=bonnet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=auguste+leonard+philibert&n=maire
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=barbe&n=bobelievre
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=barbe&n=flajoulot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=bernardine+constance&n=gigandet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=blaise&n=colard&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=camille+francois&n=mollier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=catherine&n=bernard&oc=4
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=catherine&n=bouhelier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=catherine&n=bouhelier&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=charles+philippe&n=epenoy&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=charles+xavier&n=curtit
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=clauda&n=henry
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=clauda&n=vienot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=bailly
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=boichot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=chevroulet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=jacquot&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=perret
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=richard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+agnes&n=huot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+alexis&n=gauthier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+francois&n=bouhelier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+francois&n=gauthier&oc=10
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+francois&n=richard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+francois&n=vuillin+amey&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+francoise&n=darceot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+francoise&n=huot&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+humbert&n=tissot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+ignace&n=roy&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+joseph&n=boichot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+joseph&n=parent
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+joseph&n=roch&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+ligier+louis&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claude+marie&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claudia&n=colard+dit+moutot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claudia&n=gogand
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=claudine&n=noirot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=constant+xavier+joseph&n=monnot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=denis&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=denise&n=bailly
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=denise+marie+juliette&n=monnot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=desire&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=elisabeth&n=faivre
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=emer&n=farine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=emile+alfred+marie&n=epenoy
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=emile+joseph+aristide&n=monnot*
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=etienne&n=curie
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=etienne&n=parent
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=etienne+baptiste&n=farine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=fortune&n=peche
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francois+joseph+cesaire+alix&n=bourgeois
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francois+xavier&n=peche&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francois+xavier&n=roy&oc=4
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francoise&n=bouhelier&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francoise&n=burnod
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francoise&n=chatelain&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francoise&n=faivre+grandjean
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francoise&n=mougin+saunier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=francoise&n=regnaud&oc=3
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=gabrielle+marie&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=gaspard&n=donzelot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=genereuse&n=simonin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=georges&n=boichot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=georges&n=huot+carlot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=georges+gaston+jules&n=mougin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=guillaume&n=bouhelier+dit+de+la+combe
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=guillaume+joseph&n=roy&oc=4
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=guillaume+louis&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=gustave+adolphe&n=gigandet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=gustave+albert&n=gigandet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=herminie+honorine&n=poncot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hilaire&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hippolyte+lucien&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=honoree+francoise+charlotte&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hugues&n=noirot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hugues&n=richardot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hugues&n=rochet&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hugues&n=vessaux
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=hugues+francois&n=verdot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=isidore&n=roycomte
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques&n=bailly
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques&n=cartier&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques&n=jeanclerc&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques&n=richard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques+francois&n=bourgeois
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques+ignace&n=farine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacques+ignace&n=peche
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jacquotte&n=flajoulot+dit+faivre
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean&n=boillon+dit+au+gendre
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean&n=noirot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean&n=parent
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+baptiste&n=boichot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+baptiste&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+baptiste&n=vuillin+amey&oc=3
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+baptiste+desire&n=choulet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+claude&n=pepiot&oc=13
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+ferdinand&n=pourron
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+guillaume&n=perret
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+jacques&n=racine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+joseph+auguste&n=mercier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+nicolas&n=curie&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jean+pierre&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne&n=henriot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne&n=roch&oc=3
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne&n=vessaux
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+agathe&n=crelerot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+antide&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+antoine&n=choulet&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+antoine+justine&n=huguenot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+baptiste&n=jacquot&oc=5
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+baptiste&n=perrot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+baptiste&n=verdot&oc=6
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+barbe&n=vuillier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+catherine&n=tissot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+claire&n=vannier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+claude&n=donzelot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+claude&n=faivre&oc=14
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+claude&n=regnaud+daubonne
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+francoise&n=bailly
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+francoise&n=berceot&oc=3
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+francoise&n=richard&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+francoise&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+marie&n=dard&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jeanne+marie&n=perret
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jehan&n=tissot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jehanne&n=boucon
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=jehanne&n=delagrange
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=josephine+justine&n=receveur
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=julie+marie+melitine&n=bourgeois
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=laurent&n=cartier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=leon+marcelin&n=mercier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=ligier&n=chognard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=ligier&n=vessaux
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=ligiere&n=michelot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=ligiere&n=verdot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=louis+edmond&n=bonnet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=louis+joseph&n=racine&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=louis+joseph+theodore&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=lucien+pierre+laurent&n=curtit
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=magdeleine&n=charmot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marcel+louis+emile&n=bonnet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marguerite&n=buessard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marguerite&n=chatelain+maisonette
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marguerite&n=crolot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marguerite&n=gauthier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marguerite&n=mourel
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marguerite+francoise&n=richardot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie&n=boichot&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+agnes&n=baume&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+agnes&n=godot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+agnes+francoise&n=parent
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+anais+irma&n=chappatte
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+angelique&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+catherine&n=bastolet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+elisabeth&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+genereuse&n=roch&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+genevieve&n=baume&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+joseph&n=bonnot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+josephe&n=bidal
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+julie&n=joliot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+justine&n=choulet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+marcelle+laure&n=mougin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+philippine+judith&n=epenoy
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+philomene&n=pourron
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+rose&n=frossard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+stephanie&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+therese&n=pourron
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+therese&n=roch&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+therese+eleonore&n=farine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+therese+seraphine&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+valentine+irma&n=curtit
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+victorine&n=gauthier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=marie+zenobie+laurencie&n=janin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=mathille&n=perriot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=maurice&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=mauris&n=cartier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=melanie&n=willemin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=n&n=jeanclerc
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=nicolas&n=curie&oc=2
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=nicolas&n=huguenot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=nicolas&n=regnier+pillot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=nicolas+joseph&n=huguenot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=paul+cyrille+gustave&n=gigandet
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=paul+jules&n=mougin
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=paul+leon+aime&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre&n=boichot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre&n=bouhelier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre&n=rebillot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre&n=richard
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+alexandre&n=pepiot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+baptiste&n=bourgeois
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+claude&n=regnier&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+claude&n=tissot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+francois&n=racine
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+joseph&n=maire&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+joseph&n=pourron&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+joseph+xavier&n=curtit
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierre+simon&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=pierrette&n=vessaux
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=reine+elisa&n=peche
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=reine+joseph+marceline&n=perriot+comte
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=renee+marie+therese+camille&n=mougin&oc=1
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=richard&n=perret
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=richard&n=rebillot
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=simon&n=roch
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=therese+genereuse&n=roy
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=therese+ursule&n=ligier
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=victor+marcel+severin&n=bourgeois
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/chmonneret?lang=fr&pz=christian&nz=monneret&p=x&n=tissot&oc=3
+    onglets : ROCH - FILZ
+https://gw.geneanet.org/claudeantoinette?lang=fr&pz=marie+germaine&nz=martin&p=henri+joseph&n=cuvelier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/claudeantoinette?n=lecomte&oc=&p=albertine+joseph
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/daynohan?lang=fr&pz=jean+marc&nz=gognet&p=florentin+alfred&n=blatie
+    onglets : DUPIN
+https://gw.geneanet.org/daynohan?lang=fr&pz=jean+marc&nz=gognet&p=marie+antoinette&n=marandelle
+    onglets : DUPIN, Rech. MARANDELLE
+https://gw.geneanet.org/daynohan?lang=fr&pz=jean+marc&nz=gognet&p=victoire+desiree&n=dupin
+    onglets : DUPIN
+https://gw.geneanet.org/dlhermitte1?n=david&oc=&p=marie+joseph+alexandrine+ou+josephine+alexandrine
+    onglets : LEFEVRE Albertine
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=alexandre&n=cuvellier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=alexandre&n=labalette
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=amelie+josephe&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=amelie+josephe&n=monchecourt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=amelie+julie+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=anne+joseph&n=dupuis
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=antoine&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=antoine&n=delsaux&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=antoine+joseph&n=lamandin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=auguste+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=baudouin&n=salau
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=bernardine+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=catherine&n=monchecourt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=catherine+louise+joseph&n=lamandin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=charles+francois+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=charles+zenon+joseph&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=clementine&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=edouard&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=edouard+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=esther+josephe&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=florin+chrisostome&n=lamandin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=francois&n=lamandin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=francois&n=lamandin&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=francois+joseph&n=cuvellier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=francois+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=francois+joseph&n=monchecourt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=francois+louis&n=bernard
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=henriette+josephe&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=hubert&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+baptiste&n=cuvellier&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+baptiste&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+baptiste&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+baptiste&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+chrisostome&n=labalette
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+etienne&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+hubert&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jean+noel&n=dupuis
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=joachim+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=jules&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=julie+josephe&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=lievin+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=louise+francoise&n=blond
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marguerite+joseph&n=thery
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie&n=legros
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+amelie&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+anne+joseph&n=cuvellier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+bernardine&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+catherine&n=goubet
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+catherine+joseph&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+desiree&n=allard
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+elisabeth+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+jeanne&n=carre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+joseph&n=gilleron
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+joseph&n=laurent&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+julie&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+louise&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+marguerite+joseph&n=lamandin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+reine&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+therese&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=marie+therese+josephe&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=nicolas&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=nicolas&n=mailliez
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre&n=dhollande
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+andre&n=cuvellier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+andre&n=cuvellier&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+andre&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+francois&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+joseph&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+joseph&n=delsaux&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+joseph&n=delsaux&oc=3
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+joseph&n=delsaux&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+joseph&n=delsaux&oc=5
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=pierre+joseph&n=delsaux&oc=6
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=romain+joseph&n=villette
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=seraphine+joseph&n=lamandin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=toussaint+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?lang=fr&pz=jeremie+michel+maurice+julien&nz=doyen&p=zenon+joseph&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/dmdoyen?n=delsaux&oc=&p=pierre+louis
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/eas?lang=fr&pz=isabelle&nz=ascoop&p=joannes&n=geenens&oc=23
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/eas?n=ysebaert&oc=1&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/ebracq?lang=fr&pz=emilie+chantal+jeannine&nz=bracq&p=azelie&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/ebracq?lang=fr&pz=emilie+chantal+jeannine&nz=bracq&p=emile+jean+baptiste&n=plateau
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/ebracq?lang=fr&pz=emilie+chantal+jeannine&nz=bracq&p=emilienne&n=plateau
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/ebracq?n=cuvelier&oc=&p=catherine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=augustin+joseph&n=lamendin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=barbe&n=dambrin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=daniel&n=leglay
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=francois&n=wiart
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=herman&n=lamendin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=jean&n=leglay
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=jean+sylvain&n=lamendin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=marie+anne+josephe&n=leglay
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=marie+catherine&n=theron
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=marie+julienne&n=richard
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=michelle&n=wiart
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?lang=fr&iz=147&p=pierre+francois&n=lamendin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/erphi2?n=cattiau&oc=&p=marie+louise
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/evelynes2?lang=fr&iz=1&p=jean&n=marandelle
+    onglets : DUPIN, Rech. MARANDELLE
+https://gw.geneanet.org/evelynes2?lang=fr&iz=1&p=nicole&n=compas
+    onglets : DUPIN, Rech. MARANDELLE
+https://gw.geneanet.org/fp57100?lang=fr&pz=francis+roland+gilbert&nz=prieur&p=albert+lucien&n=petit
+    onglets : MACQUART Laure
+https://gw.geneanet.org/fp57100?lang=fr&pz=francis+roland+gilbert&nz=prieur&p=anthime+andre&n=prieur
+    onglets : MACQUART Laure
+https://gw.geneanet.org/fp57100?lang=fr&pz=francis+roland+gilbert&nz=prieur&p=jeanne+lucie+eugenie&n=toublan
+    onglets : MACQUART Laure
+https://gw.geneanet.org/fp57100?lang=fr&pz=francis+roland+gilbert&nz=prieur&p=olga+genevieve+elvire&n=oudet
+    onglets : MACQUART Laure
+https://gw.geneanet.org/jcalmard?lang=fr&pz=amelie&nz=quay&p=jean+baptiste&n=marandelle
+    onglets : DUPIN, Rech. MARANDELLE
+https://gw.geneanet.org/jcalmard?lang=fr&pz=amelie&nz=quay&p=marie+nicole&n=troyon
+    onglets : DUPIN, Rech. MARANDELLE
+https://gw.geneanet.org/jcalmard?lang=fr&pz=amelie&nz=quay&p=pierre+joseph&n=lefevre
+    onglets : Rech. MARANDELLE
+https://gw.geneanet.org/jeanlasseaux?lang=fr&pz=jean+desire+albin+pol+ghislain&nz=lasseaux&p=jean+baptiste&n=lassaux
+    onglets : DUPIN
+https://gw.geneanet.org/jospin?n=ysebaert&oc=&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/jsylvain?lang=fr&pz=sylvain+jacques+roger&nz=joseph&p=francisca&n=de+looze
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/jsylvain?n=ysebaert&oc=2&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/legoeland?lang=fr&p=petrus+jacobus&n=ysebaert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/legoeland?n=ysebaert&oc=&p=joanna+francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/lesmascareignes?lang=fr&m=N&v=de+guigne
+    onglets : MACQUART Laure
+https://gw.geneanet.org/marcelthil?lang=es&pz=adam&nz=thil&p=emile+leon&n=noel
+    onglets : DUPIN
+https://gw.geneanet.org/marcelthil?lang=es&pz=adam&nz=thil&p=josephine+louise&n=bapst
+    onglets : DUPIN
+https://gw.geneanet.org/marcelthil?n=solench&oc=&p=francois+gerard
+    onglets : DUPIN
+https://gw.geneanet.org/mdebrabant?lang=fr&iz=385&p=francois+leopold+joseph&n=lacroix
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mdebrabant?lang=fr&iz=385&p=henri+joseph&n=cuvelier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mdebrabant?n=lecomte&oc=&p=albertine+joseph
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mdebrabant?n=vigneron&oc=2&p=seraphine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/michsance1?n=lourdez&oc=&p=marie+marguerite+euphrasie
+    onglets : LEFEVRE Albertine
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=adelaide+joseph&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=adelaide+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=adelaide+joseph&n=lacroix
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=adelaide+pelagie+joseph&n=lefebvre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=adrien&n=de+lacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=aimee+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=albert+joseph&n=lefebvre&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=ambroise&n=delsaux+delseaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=amelie+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=amelie+joseph&n=delsaux+delseaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=angeline&n=delsaux+delesault
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=angelique&n=delacoquerie+coquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=anne&n=dhordain
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=anne+elisabeth&n=richart
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=anne+marie&n=boutrouille
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=antoine&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=antoine&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=antoine+francois&n=duchatelle
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=antoinette&n=herbert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=beatrice+joseph&n=hocquet
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=benoit&n=herbert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=boniface+joseph&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=catherine&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=catherine+amelie+joseph&n=noel
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=celestin&n=copin&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=cesarine&n=senez
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charles&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charles+albert+leopold&n=lefebvre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charles+francois+joseph&n=bulot
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charles+ignace&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charles+louis&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charles+louis&n=mazy
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=charlotte+ernestine&n=corette
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=clementine&n=noel
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=cornil&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=elisabeth&n=delsaux+delseau
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=elisabeth&n=lefebvre&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=ernest+remy&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=ernestine&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=florence&n=herbert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+joseph&n=defontaine&oc=3
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+joseph&n=delsaux&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+joseph&n=delsaux&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+joseph&n=lacroix
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+joseph&n=lefebvre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=francois+xavier+joseph&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=guillaume&n=herbert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=henri+joseph&n=lefebvre&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=henriette&n=noel
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=henriette+justine+joseph&n=boutrouille
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=hortense&n=lefebvre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=hubert&n=boutrouille
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=irene&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean&n=delacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+antoine&n=delesaulx+delsaulx&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+baptiste&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+baptiste&n=lefebvre&oc=26
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+baptiste&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+charles&n=delsaux+delesaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+charles+ignace&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+chrisostome&n=labalette
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+francois&n=de+lacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+joseph&n=senez
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+laurent&n=lefebvre+lefevre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+leonard&n=noel
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+martin&n=theron
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+martin&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+noel&n=copin&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+paul&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+philippe&n=lefebvre&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+pierre&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jean+theodore&n=delaporte+delporte
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jeanne&n=caron
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jeanne+barbe&n=herbert+albert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jeanne+marguerite&n=brisville&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jeanne+reine&n=ladriere
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jeanne+robertine&n=denimal
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=jeanne+ursule&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=joseph+aimable&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=josephine+agathe&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=julie+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=justine&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=juvenal&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=louis&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marguerite&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+agnes&n=de+lacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+agnes&n=delsaux+delesaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+agnes+joseph&n=delsaux+delesaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+angelique&n=delsaux+delesault
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+angelique+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+anne&n=laurent
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+anne+catherine&n=wargnier+warnier
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+antoinette&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+antoinette&n=lefebvre&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+bernardine&n=delsaux+delsault
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+caroline&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+catherine&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+catherine&n=ronneau
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+catherine+joseph&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+desiree&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+elisabeth&n=defontaine&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+francoise&n=de+lacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+francoise&n=labalette&oc=3
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+guislaine+joseph&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+joseph&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+joseph&n=brisville&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+joseph&n=defontaine&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+joseph&n=delsaux+delesaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+joseph&n=leroy+dubois
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+joseph&n=wiart&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+louise&n=delsaux&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+louise&n=delsaux&oc=5
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+louise&n=theron
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+madeleine&n=boubay
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+madeleine&n=deleseaux+delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+magdeleine&n=lefebvre&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+marguerite&n=defontaine&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+marguerite+joseph&n=delseaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+michelle&n=lefebvre+lefevre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+rose&n=dhordain
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+sainte&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+sainte&n=duporge
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+scholastique&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=marie+therese&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=martin&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=martin&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=martin&n=theron
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=martine&n=truy
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=natalie+claudine+joseph+odine&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=nicolas+joseph&n=defontaine
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=nicolas+joseph&n=lacroix
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pelagie&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=philibert+joseph&n=copin
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=philibert+stanislas+joseph&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+aubert&n=brisville
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+dit+bellot&n=noel+noe
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+joseph&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+louis&n=delsaux&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+louis&n=delsaux&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=pierre+louis&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=reine&n=delsaux+delesaulx
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=remy+joseph&n=wagon
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=robert&n=herbert&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=rose+desiree&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=saincte+barbe&n=lefebvre+lefevre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=saturnine+joseph&n=paul+pol
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=seraphin+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=theodore&n=de+lacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=theodore&n=delsaux+delesaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=ursule+joseph&n=de+lacoquerie
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=vaast&n=lefebvre+lefevre
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mimie83?lang=fr&pz=magali+josette&nz=janssens&p=veronique&n=herbert+albert
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mjovdl?lang=fr&p=joannes&n=geenens&oc=7
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mjovdl?n=ysebaert&oc=&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mmangin7?lang=fr&p=martinus+joannes+baptista&n=de+groote
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=anna+maria&n=vannieuwenhuyze&oc=6
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=francisca&n=speleers&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=franciscus&n=de+groote&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=maria&n=de+vos&oc=5
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=maria+francisca&n=de+groote
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=melchior&n=ysebaert&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=petrus&n=speleers&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?lang=fr&p=silvester&n=de+groote
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?n=ysebaert&oc=1&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/mverbeurgt?n=ysebaert&oc=3&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/peseg70?lang=fr&p=gobert&n=machaux
+    onglets : DUPIN
+https://gw.geneanet.org/peseg70?lang=fr&p=jean&n=machaux
+    onglets : DUPIN
+https://gw.geneanet.org/peseg70?lang=fr&p=marie&n=machaux
+    onglets : DUPIN
+https://gw.geneanet.org/peseg70?lang=fr&p=michelle&n=machaux
+    onglets : DUPIN
+https://gw.geneanet.org/peseg70?lang=fr&p=michelle&n=machaux&oc=2
+    onglets : DUPIN
+https://gw.geneanet.org/peseg70?lang=fr&p=pierre&n=machaux
+    onglets : DUPIN
+https://gw.geneanet.org/prosapia?lang=fr&p=leo&n=dekens
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/terris?n=solench&oc=&p=franciset+gerard
+    onglets : DUPIN
+https://gw.geneanet.org/transalpist?n=maillard&oc=&p=helene+blanche
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/tsa51fr?lang=fr&p=elisa&n=lassaux
+    onglets : DUPIN
+https://gw.geneanet.org/tsa51fr?lang=fr&p=nicolas+marcellin&n=soize
+    onglets : DUPIN
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=anne+marie&n=debo+e&oc=3
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=augustinus&n=degroote+tt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=francisca&n=degroote+tt&oc=2
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=franciscus&n=degroote+tt&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=joannes&n=debo+e&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=joannes&n=vancauwenberghe+h&oc=7
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=joannes+baptist&n=degroote+tt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=joannes+baptist&n=degroote+tt&oc=5
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=judoca&n=spileers+speliers&oc=4
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=maria&n=devos&oc=10
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=marie+francisca&n=degroote+tt&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=marie+therese&n=degroote+tt&oc=3
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=petrus+franciscus&n=degroote+tt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?lang=fr&pz=evelyne+blanche+georgette+roberte&nz=vanbutsele&p=silvester&n=degroote+tt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/vanbutseleguy?n=ysebaert+ij&oc=&p=joanna+francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/wlohmann?lang=fr&pz=jurgen&nz=lohmann&p=joannes&n=vanhoolandt
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/wlohmann?n=ysebaert&oc=&p=francisca
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/yjuban?lang=fr&p=marie+angelique+joseph&n=delsaux
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://gw.geneanet.org/yjuban?lang=fr&p=pierre+joseph&n=regnier&oc=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+
+======================================================================
+prosapia.be - Prosapia - généalogie belge (97 liens)
+======================================================================
+https://www.prosapia.be/codigav2.php?p=103784
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=116706
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=116707
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=120855
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=121104
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=127335
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141206
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141233
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141251
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141293
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141336
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141444
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141461
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141491
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141538
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=141648
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142061
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142062
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142063
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142313
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142341
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142403
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142427
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=142456
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=143413
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=154191
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=158976
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=158977
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=158978
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=159096
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=160118
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=160724
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=163556
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=163557
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=164128
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=164189
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=164251
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=165121
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=165122
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=165666
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=165667
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=173089
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=182891
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=186076
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=187141
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=187393
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=188274
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=190909
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=190910
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=190911
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=191854
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=191880
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=191881
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=193483
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=193498
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=193513
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=194517
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=199246
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=199247
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=201709
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=207471
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=213324
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=213652
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=213715
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=213748
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=213807
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=214168
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=214845
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=215069
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=215150
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=217120
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=22522
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=25539
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=25542
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=264177
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=27016
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=27996
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=284915
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=324965
+    onglets : (texte), DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=324966
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=33291
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=53620
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=55340
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=55341
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=55433
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=59486
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=68654
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=68655
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=71549
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=73500
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=73873
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=75126
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=76759
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=91717
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=9234
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=96279
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.prosapia.be/codigav2.php?p=96280
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+
+======================================================================
+geneanet.org - Geneanet (9 liens)
+======================================================================
+https://www.geneanet.org/fonds/individus/?country__0__=BEL&exact_day=&exact_month=&exact_year=&from=&go=1&id_filter_block=search-filter-niveaux&ignore_each_patronyme=&ignore_each_prenom=&niveaux_1___3869569569__=arbres&niveaux_2___3645179592__=arbres%23utilisateur&nom=MARYNS&prenom=Sophia&prenom_operateur=and&sexe=&size=50&to=&type_periode=between&zonegeo__0__=Belgique
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.geneanet.org/fonds/individus/?country__0__=FRA&exact_day=&exact_month=&exact_year=&from=&go=1&id_filter_block=search-filter-niveaux&ignore_each_patronyme=&ignore_each_prenom=&niveaux_1___3869569569__=arbres&niveaux_2___3645179592__=arbres%23utilisateur&nom=VIGNERON&place__0__=Epinoy&prenom=S%C3%A9raphine&prenom_operateur=or&region__0__=NPC&sexe=&size=50&subregion__0__=F62&to=&type_periode=between&zonegeo__0__=Pas-de-Calais,+France
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.geneanet.org/fonds/individus/?exact_day=&exact_month=&exact_year=&id_filter_block=search-filter-niveaux&ignore_each_patronyme=&ignore_each_prenom=&niveaux_1___3869569569__=arbres&niveaux_2___3645179592__=arbres%23utilisateur&size=50&type_periode=between&sexe=&nom=DELSAUX&ignore_each_patronyme=&prenom=Pierre+Louis&prenom_operateur=and&ignore_each_prenom=&place__0__=Epinoy&zonegeo__0__=Pas-de-Calais%2C+France&country__0__=FRA&region__0__=NPC&subregion__0__=F62&place__1__=&zonegeo__1__=&country__1__=&region__1__=&subregion__1__=&place__2__=&zonegeo__2__=&country__2__=&region__2__=&subregion__2__=&place__3__=&zonegeo__3__=&country__3__=&region__3__=&subregion__3__=&place__4__=&zonegeo__4__=&country__4__=&region__4__=&subregion__4__=&type_periode=between&from=&to=&exact_day=&exact_month=&exact_year=&go=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.geneanet.org/fonds/individus/?size=10&sexe=&nom=MARANDEL&ignore_each_patronyme=&prenom=Jeanne+Marie&prenom_operateur=or&ignore_each_prenom=&place__0__=Signy+l%27Abbaye&zonegeo__0__=Ardennes%2C+France&country__0__=FRA&region__0__=CHA&subregion__0__=F08&place__1__=&zonegeo__1__=&country__1__=&region__1__=&subregion__1__=&place__2__=&zonegeo__2__=&country__2__=&region__2__=&subregion__2__=&place__3__=&zonegeo__3__=&country__3__=&region__3__=&subregion__3__=&place__4__=&zonegeo__4__=&country__4__=&region__4__=&subregion__4__=&type_periode=between&from=&to=&exact_day=&exact_month=&exact_year=&go=1
+    onglets : Rech. MARANDELLE
+https://www.geneanet.org/fonds/individus/?size=50&ignore_each_patronyme=&ignore_each_prenom=&type_periode=between&exact_day=&exact_month=&exact_year=&sexe=&nom=DE+GROOTE&ignore_each_patronyme=&prenom=Augustinus&prenom_operateur=and&ignore_each_prenom=&place__0__=Meilegem&zonegeo__0__=Belgique&country__0__=BEL&region__0__=&subregion__0__=&place__1__=&zonegeo__1__=&country__1__=&region__1__=&subregion__1__=&place__2__=&zonegeo__2__=&country__2__=&region__2__=&subregion__2__=&place__3__=&zonegeo__3__=&country__3__=&region__3__=&subregion__3__=&place__4__=&zonegeo__4__=&country__4__=&region__4__=&subregion__4__=&type_periode=between&from=&to=&exact_day=&exact_month=&exact_year=&go=1
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://www.geneanet.org/profil/eric1701
+    onglets : Infos & Contributeurs
+https://www.geneanet.org/profil/mmangin7
+    onglets : Infos & Contributeurs
+https://www.geneanet.org/profil/prosapia
+    onglets : Infos & Contributeurs
+https://www.geneanet.org/profil/vet0693
+    onglets : Infos & Contributeurs
+
+======================================================================
+deces.matchid.io - MatchID - fichier des décès (INSEE) (9 liens)
+======================================================================
+https://deces.matchid.io/search?fuzzy=false&q=DELSAUX+Hortense
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=DESORMAIS+Maurice
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=FR%C3%89SON+Michel&size=n_60_n
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=LASSUYT+Philippe&size=n_60_n
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=LEVEQUE+Oscar
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=MAILLARD+H%C3%A9l%C3%A8ne+Blanche&size=n_60_n
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=MALCORPS+Albert&size=n_60_n
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=MALCORPS+Armand&size=n_60_n
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+https://deces.matchid.io/search?fuzzy=false&q=MALCORPS+Michel&size=n_60_n
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+
+======================================================================
+memoiredeshommes.sga.defense.gouv.fr - Mémoire des hommes (Ministère des Armées) (2 liens)
+======================================================================
+https://www.memoiredeshommes.sga.defense.gouv.fr/fr/arkotheque/client/mdh/base_resistants/detail_fiche.php?ref=2927610
+    onglets : DUPIN
+https://www.memoiredeshommes.sga.defense.gouv.fr/fr/arkotheque/client/mdh/medailles_resistance/index.php?action=1&todo=modif_recherche
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+geneafrance.com - GeneaFrance (2 liens)
+======================================================================
+https://geneafrance.com
+    onglets : (texte)
+https://geneafrance.com/
+    onglets : Infos & Contributeurs
+
+======================================================================
+archives.cd08.fr - Archives départementales des Ardennes (08) (1 liens)
+======================================================================
+https://archives.cd08.fr/arkotheque/consult_fonds/index.php?ref_fonds=4
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+archives-departementales.com - Portail archives départementales (1 liens)
+======================================================================
+https://archives-departementales.com/
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+archivesenligne.archives.cg54.fr - Archives départementales de Meurthe-et-Moselle (54) (1 liens)
+======================================================================
+http://archivesenligne.archives.cg54.fr/s/1/etat-civil/?
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+archives.marne.fr - Archives départementales de la Marne (51) (1 liens)
+======================================================================
+https://archives.marne.fr/search/form/6977c5eb-072c-470c-8dfa-6d6488a2d71e
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+metiers.free.fr - Anciens métiers (1 liens)
+======================================================================
+http://metiers.free.fr/index.html
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+ancestry.fr - Ancestry (1 liens)
+======================================================================
+https://www.ancestry.fr/search/collections/61414/
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+data.gouv.fr - data.gouv.fr - fichier des personnes décédées (1 liens)
+======================================================================
+https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/
+    onglets : (texte), Infos & Contributeurs
+
+======================================================================
+archivesenligne.pasdecalais.fr - Archives départementales du Pas-de-Calais (62) (1 liens)
+======================================================================
+https://archivesenligne.pasdecalais.fr/v2/ad62/visualiseur/etat_civil.html?id=271563848
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+
+======================================================================
+archivesdepartementales.lenord.fr - Archives départementales du Nord (59) (1 liens)
+======================================================================
+https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+
+======================================================================
+mailliez -  (1 liens)
+======================================================================
+http://mailliez
+    onglets : DE GROOTE-DELSAUX Marie Cécile
+
+======================================================================
+fr.wikipedia.org - Wikipédia (1 liens)
+======================================================================
+https://fr.wikipedia.org/wiki/Arthur_de_Lort_de_S%C3%A9rignan
+    onglets : MACQUART Laure
+
+======================================================================
+gorsenfonteyne.be - Gors en Fonteyne (Belgique) (1 liens)
+======================================================================
+https://gorsenfonteyne.be/fr/deceased/michel-de-ryck
+    onglets : MACQUART Laure
