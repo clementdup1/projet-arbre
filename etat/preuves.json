@@ -1789,5 +1789,86 @@
       "modele": "opus",
       "date": "2026-12-19"
     }
+  },
+  "PR0043": {
+    "type_acte": "deces",
+    "date": "13 JUN 1909",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, D 1873-1912, acte n° 15 de 1909",
+    "vue": "269/303",
+    "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/e905b223-92ac-44ef-8394-626144f555e5",
+    "extrait": "Marge : « Décès de Jeanneret, Cécile Elisa. Le 13 juin 1909 ». Texte : l'an 1909, le quatorze juin, à cinq heures du soir, comparaissent Laurent Henri, 44 ans, facteur rural, et Beaufils Lucien, 52 ans, horloger, domiciliés à Charquemont, ni parent ni voisin de la défunte ; déclarent que Jeanneret Cécile Elisa, âgée de cinquante-cinq ans, horlogère domiciliée à Charquemont, épouse de Roy Victor Emile, âgé de cinquante-sept ans, horloger, est décédée en son domicile, maison Binétruy, le jour d'hier à onze heures et demie du soir ; « fille de feu Jeanneret Jules Albert et de feue Marianne Ilste [?], était née à la Chaux-de-Fonds (Suisse), le dix-neuf juin mil huit cent cinquante-quatre ».",
+    "personnes_citees": [
+      {
+        "nom": "Jeanneret Cécile Elisa",
+        "role": "défunte",
+        "age": "55 ans"
+      },
+      {
+        "nom": "Jeanneret Jules Albert",
+        "role": "père (feu)",
+        "age": null
+      },
+      {
+        "nom": "Ilste [?] Marianne",
+        "role": "mère (feue)",
+        "age": null
+      },
+      {
+        "nom": "Roy Victor Emile",
+        "role": "époux",
+        "age": "57 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0043",
+    "tache": "T0025",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json. Nom de la mère (Ilste) douteux à la lecture, à garder avec [?]. Âge déclaré 55 ans alors que 19/06/1854 -> 54 ans (incohérence mineure de l'acte). Ici l'identité repose sur l'acte même (défunte nommée), pas d'homonymie en jeu.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0044": {
+    "type_acte": "naissance",
+    "date": "4 MAY 1920",
+    "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "1 E 126/4_10 (acte n° 5)",
+    "vue": "3/5",
+    "url": "https://archives.aisne.fr/ark:/63271/2282760/daogrp/0/3",
+    "extrait": "Le quatre mai mil neuf cent vingt, à quatre heures, est née Fernande Juliette Jeanne Azélie Delsaux, du sexe féminin, de Jules Edouard Henri Joseph Delsaux, âgé de quarante ans, profession de cultivateur, et de Juliette Adelaïde Copin, cultivatrice, âgée de quarante ans, son épouse, domiciliés à Bourguignon-sous-Montbavin. Dressé à douze heures sur déclaration du père, en présence de Humbert Emile Jules Désiré [?] (48 ans, épicier, Bourguignon) et de Hourt Nicolas [?] (59 ans, éclusier, Chavignon). Marge : « De Delsaux ... Décédée à Bourguignon s/Montbavin le 28 sept 1951 ». Acte n° 5.",
+    "personnes_citees": [
+      {
+        "nom": "Fernande Juliette Jeanne Azélie Delsaux",
+        "role": "enfant",
+        "age": "0"
+      },
+      {
+        "nom": "Jules Edouard Henri Joseph Delsaux",
+        "role": "père",
+        "age": "40"
+      },
+      {
+        "nom": "Juliette Adélaïde Copin",
+        "role": "mère",
+        "age": "40"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0044",
+    "tache": "T0057",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur. Seule réserve : nom de la mère lu Cop[in] (dernière lettres un peu serrées). Identification de cette Fernande avec l'épouse De Groote non prouvée par l'acte lui-même, mais cohérente (même commune, décès 1951 un an après la naissance de Marie-Cécile en 1950 ; la parenté Fernande-Marie-Cécile est par ailleurs acquise sur décision de Clément). Parents de Fernande non vérifiés par leurs propres actes (non requis ici).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
   }
 }

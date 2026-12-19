@@ -784,15 +784,29 @@
     "generation": 5,
     "branche": "Mercier",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "19 JUN 1854",
+      "lieu": "La Chaux-de-Fonds, Neuchâtel, Suisse",
+      "preuves": [
+        "PR0043"
+      ]
+    },
     "bapteme": null,
-    "deces": null,
+    "deces": {
+      "date": "13 JUN 1909",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0043"
+      ]
+    },
     "metiers": [
       "horlogère"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0061",
+    "mere": "P0062",
+    "filiation_preuves": [
+      "PR0043"
+    ],
     "notes": []
   },
   "P0029": {
@@ -1469,15 +1483,117 @@
     "generation": 3,
     "branche": "Delsaux",
     "statut": "acquis",
+    "naissance": {
+      "date": "4 MAY 1920",
+      "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+      "preuves": [
+        "PR0044"
+      ]
+    },
+    "bapteme": null,
+    "deces": {
+      "date": "28 SEP 1951",
+      "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+      "preuves": [
+        "PR0044"
+      ]
+    },
+    "metiers": [],
+    "pere": "P0063",
+    "mere": "P0064",
+    "filiation_preuves": [
+      "PR0044"
+    ],
+    "notes": [
+      "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19"
+    ]
+  },
+  "P0061": {
+    "id": "P0061",
+    "nom": "Jeanneret",
+    "prenoms": "Jules Albert",
+    "sexe": "M",
+    "sosa": 110,
+    "generation": 6,
+    "branche": "Mercier",
+    "statut": "prouve",
     "naissance": null,
     "bapteme": null,
-    "deces": null,
+    "deces": {
+      "date": "BEF 13 JUN 1909",
+      "lieu": "",
+      "preuves": [
+        "PR0043"
+      ]
+    },
     "metiers": [],
     "pere": null,
     "mere": null,
     "filiation_preuves": [],
-    "notes": [
-      "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19"
-    ]
+    "notes": []
+  },
+  "P0062": {
+    "id": "P0062",
+    "nom": "Ilste [?]",
+    "prenoms": "Marianne",
+    "sexe": "F",
+    "sosa": 111,
+    "generation": 6,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": {
+      "date": "BEF 13 JUN 1909",
+      "lieu": "",
+      "preuves": [
+        "PR0043"
+      ]
+    },
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0063": {
+    "id": "P0063",
+    "nom": "Delsaux",
+    "prenoms": "Jules Edouard Henri Joseph",
+    "sexe": "M",
+    "sosa": 22,
+    "generation": 4,
+    "branche": "Delsaux",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0064": {
+    "id": "P0064",
+    "nom": "Copin",
+    "prenoms": "Juliette Adélaïde",
+    "sexe": "F",
+    "sosa": 23,
+    "generation": 4,
+    "branche": "Delsaux",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivatrice"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
   }
 }
