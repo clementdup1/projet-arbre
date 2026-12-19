@@ -1,0 +1,29 @@
+{"tache":"T0003","statut":"trouve","personne":"P0006",
+ "parents":{
+  "pere":{"nom":"Roch","prenoms":"Georges Gaston Arsène","sexe":"M",
+   "naissance":{"date":"26 JUN 1895","lieu":"Charquemont, Doubs, France","preuves":["r2"]},
+   "deces":null,"metiers":["polisseur sur métaux"],"existant":null,"homonyme_ecarte":false},
+  "mere":null},
+ "preuves":[
+  {"ref":"r1","type_acte":"recensement","date":"1936","lieu":"Grand-Charmont, Doubs, France","depot":"AD Doubs","cote":"Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l","vue":"média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)","url":"https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+   "extrait":"Ménage lu à la loupe d'écran (manuscrit, image de faible résolution) : Roch, Gaston, né 1895 à Charquemont, chef ; Alice, 1897, épouse ; George, 1924 (Valentigney ?), fils ; Louise ? 1927/1928, fille ; Michel, 1930, fils. Lieu de naissance de Michel non lisible avec certitude. Prénom du chef lu « Gaston » (Georges Gaston Arsène).",
+   "personnes_citees":[{"nom":"Roch Gaston (Georges Gaston Arsène)","role":"chef de ménage","age":"né 1895"},{"nom":"Alice","role":"épouse","age":"née 1897"},{"nom":"Michel Roch","role":"fils","age":"né 1930"}],"niveau":"A","consulte_le":"2026-12-19"},
+  {"ref":"r2","type_acte":"matricule","date":"1915","lieu":"Belfort (bureau de recrutement), classe 1915","depot":"AD Territoire de Belfort","cote":"1 R 438, matricule 2344","vue":"média 493/765","url":"https://archives.territoiredebelfort.fr/ark:/12997/vrn2zh50pxcw/9cf21501-b09e-4960-8510-643076bed577",
+   "extrait":"Roch, Georges Gaston Arsène, né le 26 juin 1895 à Charquemont (canton de Maîche, Doubs), polisseur sur métaux, fils de Paul Léon Aimé et de Curtit Marie Valentine Irma, domiciliés à Charquemont. Domiciles successifs en marge : 1920 Valentigney ? (lecture douteuse), 1930 Audincourt/Valentigney ? (douteux), 16-12-1931 Grand-Charmont, 14-1-1937 Grand-Charmont, puis Montbéliard (lectures partielles). Relevé Grand Mémorial retrouvé (Roch Georges Gaston Arsène, 1895, Charquemont, classe 1915, 1_r_438, matricule 2344).",
+   "personnes_citees":[{"nom":"Roch Georges Gaston Arsène","role":"conscrit","age":"né 26 juin 1895"},{"nom":"Roch Paul Léon Aimé","role":"père","age":null},{"nom":"Curtit Marie Valentine Irma","role":"mère","age":null}],"niveau":"A","consulte_le":"2026-12-19"}],
+ "filiation_preuves":["r1"],
+ "faits_enfant":{"naissance":{"date":"1930","lieu":"","preuves":["r1"]}},
+ "identification":"Recensement 1936 de Grand-Charmont : ménage Roch, chef Gaston né 1895 à Charquemont, épouse Alice née 1897, fils Michel né 1930. Concordance avec Georges Gaston Arsène Roch (né 26/06/1895 à Charquemont, prouvé par sa fiche matricule vue en image, qui indique un domicile à Grand-Charmont le 16/12/1931, ensuite le 14/01/1937) et avec Marie Alice Mercier (née 1897 selon les pistes) ; Michel né en 1930 correspond à la naissance du 12/02/1930 à Valentigney (pistes + relevé MatchID du décès). Seule la filiation père est établie ; la mère n'est connue que par le prénom « Alice » (patronyme Mercier = piste C non prouvée). Limite : image basse résolution, lieu de naissance de Michel et année exacte du fils illisibles de façon certaine.",
+ "confiance":"moyenne",
+ "essais":[
+  "Chemin inverse : fiche matricule du père (Georges Gaston Arsène Roch, cl. 1915) vue en image AD90 1 R 438 n° 2344 : confirme naissance 26/06/1895 Charquemont et ses parents Paul Léon Aimé Roch et Marie Valentine Irma Curtit ; domiciles : Grand-Charmont dès 16/12/1931 (lecture partielle des marges).",
+  "Recensements AD25 Valentigney 1931 (102 médias), 1936 (95 médias), 1946 (108 médias) : en ligne (1831-1946), liste nominative non indexée ; parcourus ~7 spreads de 1936 sans trouver Roch (rue du Pont ?). Abandonné faute d'index, famille ayant déménagé à Grand-Charmont fin 1931.",
+  "Recensement AD25 Grand-Charmont 1936 (17 médias) : ménage Roch trouvé au média 11 (page 19) avec fils Michel né 1930 ; médias 2 à 12 lus. Non lus : 1931 (11 médias) et 1946 (20 médias) de Grand-Charmont ; Valentigney 1931 ; naissance 1930 Valentigney (non en ligne).",
+  "Parents : mariage Georges Roch x Marie Alice Mercier (vers 1920-1925, probablement Charquemont) non cherché ; permettrait de prouver la mère (nom de jeune fille).",
+  "Grand Mémorial : https://grandmemorial.culture.gouv.fr/?nom=Roch&prenoms=Georges+Gaston&annee_naissance_gte=1895&annee_naissance_lte=1895 -> 1 résultat, base AD90."],
+ "debloquer_par":null,
+ "besoin_outil":null,
+ "apprentissages":[
+  {"source":"ad25","texte":"Recensements de population AD25 (form. 1b439ba9-86e3-4caa-844b-8053f527dca4), en ligne 1831-1946 par commune (URL results?formUuid=...&0-controlledAccessGeographicName[]=<Commune>). Listes nominatives non indexées, classées par rues. Valentigney 1931 : 102 médias ; 1936 : 95 ; 1946 : 108. Petites communes (Grand-Charmont 1936 : 17 médias) parcourables en une session. Pas d'OCR, pas de téléchargement curl (403) : lecture à l'écran avec zoom, browser_batch (clic 'média suivant' + zoom) permet 4 vues par appel. Les domiciles de la fiche matricule du père (marge « localités successives habitées ») donnent la commune du recensement à parcourir."},
+  {"source":"grandmemorial","texte":"Grand Mémorial : Roch Georges Gaston Arsène (Charquemont 1895, classe 1915, bureau de Belfort, 1_r_438 matricule 2344) ; le lien externe ouvre directement la visionneuse AD90 (Territoire de Belfort) sur la bonne vue, après acceptation des conditions de réutilisation. Les conscrits de l'arrondissement de Montbéliard relèvent de Belfort."}],
+ "divergences":["Les pistes donnent la mère Marie Alice Mercier ; non prouvée ici (recensement : Alice, née 1897)."]}

@@ -3,42 +3,25 @@
 Régénéré par integrer.py. Elles seront retentées quand le déblocage arrivera.
 
 ## T0001 — Michel Dupin (P0004, sosa 4)
-- débloquer par : acte_naissance_michel_1949_demande_mairie_ou_copie_integrale_par_Clement (Michel Dupin est son grand-père/ascendant : demande d'extrait avec filiation à la mairie de Châlons-en-Champagne, ou livret de famille / acte de mariage de Michel ou de Laurent en possession de la famille)
+- débloquer par : Un document nommant Michel avec Pierre Fernand et Albertine Yvonne : acte de naissance 1949 / livret de famille / acte de mariage de Michel ou de Laurent (en possession de la famille), ou avis de décès de Pierre Fernand (sept. 1999) ou d'Albertine Yvonne (févr. 2004) dans L'Union (Retronews/BnF, hors accès libre) ; en ligne, Gallica n'a pas été interrogé.
 - motif : recherche_epuisee
-- Essai : AD51 etat civil Châlons, recherche année 1949 : aucun résultat
-- Essai : AD51 Châlons 1935-1960 : seuls mariages (jusqu'à ~1941-1950) et décès sont en ligne ; aucune série de naissances après les années 1930 ; la naissance 1949 n'est pas consultable
-- Essai : MatchID : ne nomme pas les parents ; Michel vivant selon les pistes, donc absent du fichier des décès
 - Essai : Pistes MyHeritage et Excel concordent (père Pierre Fernand Dupin 29/01/1910 Châlons, mère Albertine Yvonne Lefevre 19/02/1912 Fresnes-en-Tardenois) mais restent de niveau C
 - Essai : Le mariage des parents (années 1930-40, AD51 2 E 119, mariages 1935-1941 en ligne) ne nommerait pas Michel et ne prouverait pas sa filiation
+- Essai : CHEMIN INVERSE étape 1, père : AD51 Châlons-sur-Marne Naissances 1910, cote 2 E 119/478, média 12/168 (ark https://archives.marne.fr/ark:/86869/2gd0bhsptcr4/0a5a1159-ee1f-4ee2-b9c1-85134c22bf22), acte n° 39 : Dupin Pierre Fernand, né à Châlons le 29 janvier 1910 à 2 h du matin (garçon), déclaré par Louis Fernand Dupin, 33 ans, employé au chemin de fer, domicilié à Châlons, et de Laure Philomène Macquart, son épouse, 26 ans [?], sans profession. Marge : marié à Fère/Fresnes-en-Tardenois [lecture douteuse] le 16 avril 19[?]2 avec Lefèvre Albertine Yvonne ; mention portée le 26 mai 19[?]2. Niveau A, vu le 2026-12-19.
+- Essai : CHEMIN INVERSE étape 1, mère : AD02 Fresnes-en-Tardenois 1912, cote 1 E 355/10_7, vue 1 (https://archives.aisne.fr/ark:/63271/2283638/daogrp/0/1), acte n° 1 : Lefèvre Albertine Yvonne, légitime, née le 19 février 1912 à 20 h 30, fille d'Ernest Alphonse Lefèvre, 33 ans, cultivateur, et de Jeanne Albertine Bouchez, 26 ans. Marge : tampon « marié(e) à [mairie de Châlons ?] le 16-4-193[2 ?] avec Dupin Pierre Fernand … pour mention » ; rectification de l'orthographe Lefèvre. Niveau A. Les deux marges concordent : mariage Pierre Fernand Dupin x Albertine Yvonne Lefèvre le 16 avril 193x (probablement 1932).
+- Essai : Le mariage (16/04/193x) est dans une commune de l'Aisne (Fresnes ou Fère-en-Tardenois) : acte de mariage non cherché faute de budget, probablement hors ligne (< 100 ans, AD02).
+- Essai : AD51 Châlons-sur-Marne : registres de naissances en ligne jusque vers 1910-1930 seulement ; mariages et décès jusqu'à 1942 ; rien en 1943-1951 (vérifié année par année par requête). La naissance de Michel (1949) n'est pas en ligne.
+- Essai : Redescente vers Michel : non réalisée. Recensements AD51 Châlons 1931/1936/1946 ne peuvent pas le nommer (né en 1949) ; il faudrait des documents après 1949 (presse locale L'Union / L'Est-Éclair, avis de décès de Pierre Fernand † 14/09/1999 ou d'Albertine Yvonne † 20/02/2004, mentions marginales de la naissance 1949 ou du mariage de Michel). Une recherche web générale n'a rien donné.
+- Essai : MatchID (essai précédent) et recherche web : rien nommant Michel avec ses parents.
 
 ## T0002 — Marie-Cécile Juliette Emma De Groote (P0005, sosa 5)
-- débloquer par : chrome_ad02
+- débloquer par : connexion_agatha_ou_familysearch_et_mairie_bourguignon_sous_montbavin
 - motif : recherche_epuisee
-- Essai : pistes.py : MyHeritage (Julien Oscar De Groote x Fernande Juliette Jeanne Azélie Delsaux) et Excel de Laurent concordent sur les parents mais divergent sur la naissance du père (2 AUG 1910 Gentbrugge vs 26 MAY 1910 Nederzwalm-Hermelgem) : niveau C seulement.
-- Essai : MatchID : décès de Marie Cécile Juliette Emma De Groote, née 30/03/1950 Bourguignon-sous-Montbavin (02), décédée 23/09/2013 Seloncourt (25), acte n° 35 (https://deces.matchid.io/id/g8EsocJGKXFI), niveau B pour l'état civil de la personne, mais aucun parent nommé. Julien De Groote (1910) et Fernande Delsaux (1920) : pas de décès 1970+ trouvé par matchid.py (le père serait mort en 1989 à Charmes ; la recherche par prénom/année seul n'a rien rendu de fiable).
-- Essai : arch_be.py De Groote Julien* 1910 : 0 résultat (naissance de plus de 100 ans non indexée ; image sur compte requis).
-- Essai : etat.py chercher : aucun des parents supposés déjà dans l'arbre.
 - Essai : AD02 (archives.aisne.fr) : curl bloqué par la protection anti-robot (Anubis), Chrome requis et non autorisé pour cette tâche. L'acte de naissance 1950 de Bourguignon-sous-Montbavin (acte récent, communicable depuis 2026, versement en ligne incertain) et l'acte de mariage des parents (vers 1946-49) ne se consultent que là.
 - Essai : Recherche web (WebSearch) : aucun relevé libre du mariage De Groote x Delsaux ni de la naissance de 1950.
-
-## T0003 — Michel Armand Roch (P0006, sosa 6)
-- débloquer par : copie_acte_naissance_1930_mairie_Valentigney (Clement, petit-fils, peut demander la copie integrale a la mairie de Valentigney ; acte communicable aux descendants directs) ou livret de famille / acte de mariage de Michel fournis par la famille
-- motif : recherche_epuisee
-- Essai : Pistes (C) : MyHeritage et Excel donnent Georges Gaston Arsene Roch (Charquemont 26 JUN 1895) et Marie Alice Mercier (Charquemont 31 JAN 1897) ; non prouve.
-- Essai : Naissance 12 FEB 1930 a Valentigney : acte de moins de 100 ans, hors numerisation AD25 (registres en ligne 1737-1912, jusqu'a 1922 pour certaines communes) ; non accessible en ligne.
-- Essai : MatchID (matchid.py Roch Michel 12/02/1930) : releve INSEE du deces trouve (05/11/2007 Montbeliard, acte n. 806, id 1YEReT1UC-g_), mais la base ne nomme pas les parents : ne prouve pas la filiation.
-- Essai : Mariage de Michel (probablement apres 1950) et deces des parents (Georges 1959, Marie Alice 1973 a Montbeliard) : actes recents, non en ligne ; Montbeliard hors AD25 (site de la ville).
-- Essai : Fiche matricule du pere (classe 1915) : concerne Georges, ne nomme pas Michel ; ne prouve pas la filiation de Michel.
-- Essai : data/ressources_numeriques.txt : uniquement des arbres Geneanet (niveau C).
-- Essai : Chrome non utilise : aucune source en ligne libre ne couvre un acte de 1930 pour cette personne.
-
-## T0004 — Claudine Pierrette Filz (P0007, sosa 7)
-- débloquer par : acte_papier : extrait d'acte de naissance avec filiation de Claudine Pierrette Filz (née le 28/06/1936 à Vieux-Charmont), à demander à la mairie de Vieux-Charmont (acte de plus de 75 ans, communicable) ; ou acte de mariage Roch-Filz / livret de famille détenu par la famille de Clément, ou copie intégrale de l'acte de naissance de Michel Roch/Claudine Filz fournie par Clément.
-- motif : recherche_epuisee
-- Essai : MatchID (matchid.py) : Filz Claudine 28/06/1936, Roch Claudine 28/06/1936, Filz Olderico 1892, Bisoffi/Filz Amelia 1896 : aucun résultat (Claudine probablement vivante ; le père est mort en 1964, avant le fichier INSEE 1970 ; la mère morte en 1989 n'apparaît pas sous ces graphies). MatchID ne nomme de toute façon pas les parents.
-- Essai : AD25 (ad25.py Vieux-Charmont) : registres N/M/D numérisés seulement jusqu'en 1912 (N 1871-1912, M 1875-1912, D 1873-1912) ; la naissance de 1936 n'est pas en ligne (règle CNIL des 100 ans ; AD25 ne met en ligne que 1737-1912, parfois jusqu'en 1922/1932).
-- Essai : Recensement : Claudine est née le 28 juin 1936, après le recensement de mars 1936 et après celui de 1931 ; elle n'y figure donc pas. Listes AD25 en ligne seulement jusqu'à 1936.
-- Essai : Fiche matricule : sans objet (femme).
-- Essai : Recherche web (nom des deux parents + Vieux-Charmont) : aucun relevé en accès libre. Relevés Geneanet/CEGFC du Doubs = Premium (masqués), interdits au projet.
-- Essai : Mariage de Claudine Filz avec Michel Armand Roch (vers 1950-1960) : postérieur à 1912, non numérisé en ligne.
-- Essai : Chrome non autorisé pour cette tâche ; il n'aurait rien changé (aucun acte de cette époque en ligne gratuitement).
+- Essai : AD02 (Chrome, Anubis franchi seul) : registre 1 E 126/4_10, Bourguignon-sous-Montbavin 1920 (5 vues), vue 3 : acte de naissance n° 5, Fernande Juliette Jeanne Azélie Delsaux, née le 4 mai 1920 à 4 h, fille de Jules Edouard Henri Joseph Delsaux (40 ans, cultivateur) et de Juliette Adélaïde Copin (40 ans, cultivatrice), domiciliés à Bourguignon-sous-Montbavin. Mention marginale : décédée à Bourguignon-sous-Montbavin le 28 sept 1951 (la mention de mariage, si elle existe, n'est pas lisible/présente). URL https://archives.aisne.fr/ark:/63271/2282760/daogrp/0/1 (vue 3). Niveau A pour la naissance de la mère probable et ses parents ; ne nomme pas Marie-Cécile ni Julien De Groote ; ne prouve pas la filiation de P0005.
+- Essai : AD02 état civil Bourguignon-sous-Montbavin 1940-1955 : seul registre 1 E 126/6 (1923-1949), sans vues en ligne ; pas de registre 1950-1951. Le mariage De Groote x Delsaux (vers 1946-49), la naissance de Marie-Cécile (1950) et le décès de Fernande (1951) ne sont donc pas consultables.
+- Essai : AD02 recensements : Bourguignon-sous-Montbavin, aucun recensement en ligne ; Monceau-le-Neuf-et-Faucouzy : 1911, 1921, 1926, 1931 en ligne (14 vues chacun, 11 indexées) mais base nominative AD02 : 0 réponse pour De Groote / Degroote. Charmes et autres communes non explorés.
+- Essai : arch_be.py (AGATHA, index) : Julien De Groote, Marie Emma Leyman, Isidore De Groote : aucun acte de naissance 1910 de Julien Oscar, ni mariage Isidore x Leyman, ni naissance de Julien en Gentbrugge ou Nederzwalm-Hermelgem ; images derrière compte, non vues.
+- Essai : MatchID (API, plusieurs formes du nom, date de décès 12/09/1989, naissances 02/08/1910 et 26/05/1910) : Julien Oscar De Groote introuvable ; Fernande Delsaux (décédée 1951) hors fichier INSEE (avant 1970).
+- Essai : Non fait faute de budget : FamilySearch/AGATHA avec compte, presse (avis de décès 2013 de Marie-Cécile, L'Union / L'Est Républicain), recensements 1936 dans d'autres communes de l'Aisne, fiche matricule de Julien (étranger, probablement sans).

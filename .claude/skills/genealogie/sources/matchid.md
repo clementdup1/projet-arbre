@@ -37,3 +37,4 @@ Piste C (rien à conclure sur l'arbre) : Pierre Fernand Dupin, né 29/01/1910 à
 - 2026-12-19 (T0003) : Michel Armand Roch : deces 05/11/2007 Montbeliard, acte 806 (id 1YEReT1UC-g_), naissance 12/02/1930 Valentigney confirmee comme releve B de l'etat civil de la personne ; aucun parent.
 - 2026-12-19 (T0002) : Marie Cécile Juliette Emma De Groote trouvée (matchid.py De\ Groote Marie 30/03/1950) : la recherche retourne aussi des homonymes d'autres personnes, filtrer par date et lieu. Aucun parent dans le fichier INSEE.
 - 2026-12-19 (T0004) : Pas de résultat pour les décès avant 1970 ni pour les personnes vivantes ; ne nomme jamais les parents.
+- 2026-12-19 (T0002) : Julien Oscar De Groote (prétendu né 1910 en Belgique, mort 12/09/1989 Charmes 02) absent du fichier INSEE sous De Groote/Degroote avec date de décès ou de naissance ; l'API accepte lastName, firstName, birthDate, deathDate, q (format JJ/MM/AAAA).
