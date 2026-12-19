@@ -1,0 +1,21 @@
+# T0023 — transcription indépendante du vérificateur
+
+Source : AD Doubs, Urtière, registre M 1793-1912 (ark l38c91jzvds7, 166 vues), année 1849, premier acte.
+Vue 77 (page de droite) : https://archives.doubs.fr/ark:/25993/l38c91jzvds7/4429dd47-18fd-41c4-a904-9a2cf57fd43f
+Vue 78 (page de gauche, fin de l'acte) : https://archives.doubs.fr/ark:/25993/l38c91jzvds7/0051fda5-e886-4c5a-b254-4bfc550849f8
+Images téléchargées par `outils/sources/ad25.py image` (script, sans Chrome), lues en recadrage pleine résolution.
+
+En-tête imprimé (vue 77) : registre des actes de mariages, commune d'Urtière, an 1849, coté et paraphé à Montbéliard le 13 décembre 1848.
+
+## Texte (orthographe de l'acte, `[?]` = lecture douteuse)
+
+> L'an mil huit cent quarante neuf, le trente du mois de Mai à six heures du matin, par devant nous Louis Chardon maire, officier de l'état civil de la Commune d'Urtière, Canton de Maiche, Département du Doubs, sont comparus en la maison commune Jean Joseph auguste †† (dit Eugène vulgairement) agé de vingt quatre ans, né à Montbaron commune de Goumois, horloger domicilié audit Montbaron, majeur fils de défunt Louis Joseph Merier [sic] en son vivant cultivateur audit Montbaron y étant décédé le vingt cinq novembre mil huit cent trente trois comme il est constaté par l'acte de décès délivré à Goumois le dix avril mil huit cent quarante huit, et de Mélanie Villemin agée de cinquante sept ans sans profession domiciliée audit Montbaron ici présente consentante ; et demoiselle Marie Justine Choulet agée de vingt trois ans cultivatrice domiciliée à Urtière, née à Maiche, fille majeure de défunt Jeanbaptiste Désiré Choulet décédé à Urtière le premier avril mil huit [cent] quarante sept, à vue du Régistre, et de Reine Josephte Marceline Perriat [?] Comte agée de soixante six ans cultivatrice domiciliée à Urtière ici présente consentante, lesquels nous ont requis de procéder à la célébration du mariage projeté entre eux et dont les publications ont été faites devant la principale porte de notre maison commune, savoir la première le troisième dimanche vingt du mois de mai de l'an mil huit cent quarante neuf à l'heure de midi et la seconde le quatrième dimanche dudit mois de mai à l'heure de neuf du matin ; même publications ont été faites à Goumois aux mêmes jour et aux mêmes heures suivant le certificat délivré par le maire de la commune de Goumois ; aucune opposition audit mariage ne nous ayant été signifiée, faisant droit à leur réquisition, après avoir donné lecture de toutes les pièces ci-dessus mentionnées et du chapitre six du titre du code civil intitulé du mariage, avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme ; chacun d'eux ayant répondu séparément et affirmativement, déclarons au nom de la loi
+>
+> (vue 78) que Jean Joseph Auguste Eugène Mercier et Marie Justine Choulet sont unis par le mariage ; de quoi avons dressé acte en présence de Aristide Ligier agé de trente huit ans cultivateur demeurant à Urtière, beau-frère par alliance de l'époux [?, peut-être « de l'épouse »] premier témoin, et de Charles Choulet agé de vingt deux ans domicilié cultivateur à Urtière # second témoin, et de Auguste Clémence agé de trente quatre ans horloger domicilié à Urtière troisième témoin, et de Alexis Clémence agé de cinquante et un ans cultivateur domicilié à Urtière, lesquels après qu'il leur en a été aussi donné lecture ont signé avec nous et les parties contractantes ; Mélanie Villemin mère de l'époux a déclaré ne pouvoir signer.
+
+Marges (vue 77) : « †† Mercier, renvoi approuvé » (le nom Mercier est ajouté par renvoi après « Jean Joseph auguste »). (Vue 78) : « # frère de la femme, renvoi approuvé » (Charles Choulet).
+Signatures : J J A Eu Mercier ; Justine Choulet ; Aristide Ligier ; C. Choulet ; A[ugus]te Clémence ; f. Al. Clemence ; R Perriat Comte ; L Chardon.
+
+## Réponse à la question
+
+Selon cet acte, Jean Joseph Auguste Eugène Mercier (dit Eugène), 24 ans (donc né vers 1824-1825) à Montbaron, commune de Goumois, horloger, est fils de **feu Louis Joseph Mercier** (écrit « Merier » dans le corps de l'acte ; cultivateur à Montbaron, décédé à Montbaron le 25 novembre 1833) et de **Mélanie Villemin** (57 ans, sans profession, à Montbaron, présente et consentante, ne sait signer).

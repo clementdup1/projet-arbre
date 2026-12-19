@@ -1,0 +1,7 @@
+{
+ "tache": "T0011",
+ "verdict": "confirme",
+ "transcription_independante": "AD Doubs, Chamesol N 1823-1872, vue 124 (uuid 4fad36ec… identique à la référence), page gauche, acte n° 10 : le 10 août 1844, 9 h, comparaît Pierre joseph Xavier Curtit, 39 ans, cultivateur à Chamesol, qui présente un enfant masculin né le dix dudit mois à une heure après minuit, de lui déclarant et de Jeann[e] Scholastique Dusaulcy, 35 ans, cultivatrice, son épouse ; prénoms Lucien Pierre Laurent. Témoins Jacques joseph et Pierre Augustin Pouppeney [?]. Signature du père « X Curtit ». Détail dans transcription_verif.md.",
+ "notes": "Parents identiques à resultat.json : Pierre Joseph Xavier Curtit et Jeanne Scholastique, son épouse ; date (10 août 1844, Chamesol), âges et prénoms de l'enfant concordent. Seul écart de lecture : nom de la mère, je lis « Dusaulcy » (le c est net en zoom, même forme que dans « Scholastique ») là où le chercheur lit « Dusauley » ; variante graphique (Dussaulay en 1869, Dussaulcy dans les pistes), à noter « Dusaulcy » plutôt que « Dusauley ». Maire et témoins : Pouppeney / Doupeney, sans incidence. Identification : trois prénoms rares identiques, même commune, âge 26 ans en sept. 1870 et 43 ans en déc. 1887 compatibles ; l'appui du mariage de 1869 (Curtit Lucien, frère de l'époux, 25 ans, fils des mêmes parents) n'a pas été relu par moi mais n'est pas nécessaire au lien ; homonyme très improbable. Aucune mention marginale.",
+ "modele": "opus"
+}

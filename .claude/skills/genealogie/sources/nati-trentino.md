@@ -3,37 +3,41 @@
 > Fiche tenue par le technicien. Les chercheurs n'y écrivent pas : leurs `apprentissages` arrivent dans « Retours terrain » via `integrer.py`.
 
 ## Accès
-- URL d'entrée : https://www.natitrentino.mondotrentino.net/ (ancien portail `secure.natitrentino.mondotrentino.net` : redirige vers le nouveau). Connexion : `/user/login`.
-- Sans compte : probablement oui pour la recherche (formulaire public après acceptation d'une « Informativa ricerca » sur la vie privée) ; le communiqué de 2020 ne parle pas d'inscription, mais l'ancien portail envoyait un identifiant par courriel, à renouveler tous les 6 mois. **À confirmer dans Chrome.**
-- Mode : **Chrome requis**. Constaté le 2026-12-19 : le site répond à `curl` par un défi Cloudflare (« Just a moment… Enable JavaScript and cookies »), donc aucun script possible. Pas de fichier téléchargeable.
+- URL d'entrée : https://www.natitrentino.mondotrentino.net/ (ancien portail `secure.natitrentino…` : redirige vers le nouveau).
+- Sans compte : **oui**. Le formulaire public demande seulement d'accepter l'« Informativa » (bouton « Accetto », sans donnée personnelle ; ne pas toucher à la bannière cookies).
+- Mode : **script** (Chrome non requis). Constaté le 2026-12-19 : `curl` sur les pages HTML tombe parfois sur un défi Cloudflare, mais l'endpoint de données ci-dessous répond à un POST avec un User-Agent de navigateur. Chrome ne sert plus qu'en secours (formulaire, tableau lisible avec `javascript_tool` sur `table tr`).
 
 ## Couverture
 - Naissances/baptêmes dans les paroisses du diocèse de Trente, 1815-1923, environ 1,3 million de personnes (20 951 noms de famille). Relevé fait par l'Archivio Diocesano Tridentino à partir des registres paroissiaux microfilmés. **Niveau B** (relevé, image non vue).
-- Lacunes : registres détruits ou perdus pendant la Grande Guerre, répertoriés dans la section « I registri parrocchiali » (rubrique registres manquants) : un échec de recherche peut venir de là. Pas de mariages ni de décès.
+- Lacunes : registres détruits ou perdus pendant la Grande Guerre (section « I registri parrocchiali ») : un échec de recherche peut venir de là. Pas de mariages ni de décès.
 - Usage réservé à la recherche historique, personnel et non commercial.
 
 ## Trouver un registre
-1. Ouvrir l'URL d'entrée dans Chrome, accepter l'« Informativa ricerca ».
-2. Formulaire « Cerca tra i registri delle Nascite » : Cognome (obligatoire), Nome, Sesso, **Nome del padre**, **Cognome et nome della madre**, Anno di nascita, Parrocchia, Comune. Renseigner père et mère affine les résultats.
-3. Chaque résultat est une « Scheda » numérotée (« Stampa scheda », « Segnala un problema »). Champ Parrocchia ; « Neonato/a » = enfant mort-né/sans prénom ; « -- » = donnée absente. Un même enfant enregistré dans deux paroisses donne deux fiches.
-4. **À confirmer** : si la fiche affiche les noms des parents et la référence du registre (volume/page/numéro d'acte) ; les pages publiques n'en disent rien. Noter le n° de scheda, les champs lus et capturer le texte.
-5. Pour l'image, passer ensuite par `adt-trento` ou `familysearch`.
+1. Script : `python3 outils/sources/nati_trentino.py Filz --anno-da 1892 --anno-a 1892 --nome Olderico`. Sans filtre d'année : tout le cognome 1815-1923 (ex. 637 fiches « Filz », 13 appels de 50). `--padre`, `--madre`, `--parrocchia` filtrent localement (sous-chaîne, sans accents). `--json` donne toutes les colonnes.
+2. Sous le capot : POST `https://www.natitrentino.mondotrentino.net/openpa/data/nascite`, champs `q` (requête opendata), `draw=1`, `start`, `length` (50 par appel en pratique ; paginer). Requête type : `raw[extra_lowercase_cognome_s] = ['"filz"'] and data_nascita range ['1892-01-01 00:00','1892-12-31 00:00']` ; d'autres champs existent (`raw[attr_cognome_madre_t]`, `parrocchia.name`), `--q` permet une requête brute. En-têtes : User-Agent de navigateur, `X-Requested-With: XMLHttpRequest`.
+3. Réponse JSON : `data[].data['ita-IT']` = cognome, nome, sesso, data_nascita, nome_padre, cognome_madre, nome_madre, parrocchia, comune, `numero_volume` / `numero_pagina` / `numero_atto` (le plus souvent vides), `id_access` ; `data[].metadata.remoteId` (ex. `nascita_1346123`) identifie la fiche.
+4. Chrome (secours) : formulaire « Cerca tra i registri delle Nascite » (Cognome obligatoire, Nome, Sesso, Nome del padre, Cognome et nome della madre, Anno, Parrocchia, Comune) ; champs Da/a pour une fourchette ; `form_input` puis bouton Cerca.
+5. Pour l'image du registre, passer par `adt-trento` ou `familysearch`.
 
 ## Forme des cotes et URL stables
-- Cote : numéro de scheda (forme exacte à relever). Référence d'acte : à confirmer.
-- URL stable : non constatée ; citer l'URL d'entrée + critères de recherche + n° de scheda + date de consultation.
+- **Pas d'URL stable par fiche** (`/read/<id>` donne 404, le tableau HTML ne donne pas de numéro de scheda). Citer : `remoteId` + `id_access` + critères de recherche (cognome, années, paroisse) + date de consultation. Référence de registre (volume, page, acte) : presque toujours absente.
 
 ## Outils
-- Aucun : Cloudflare bloque les scripts ; marche manuelle ci-dessus.
+- `outils/sources/nati_trentino.py` (Python 3 + `requests`, 1 s de pause entre appels). Test : `python3 -m pytest outils/tests/sources/test_nati_trentino.py -q -m reseau`.
 
 ## Pièges
-- Orthographes variables (Trojer / Troier / Troyer, Filz / Filzi) ; essayer par père + mère.
+- Orthographes variables (Trojer / Troier / Troyer, Filz / Filzi) ; essayer par père + mère. La recherche par mère (`--madre`) donne la fratrie entière, utile pour l'identification.
+- `cognome_madre` n'est pas toujours le nom de jeune fille : plusieurs ménages Francesco Bisoffi à Trambileno ont une mère « Bisoffi » (Maria, Amalia, Corina, Teresa) alors que l'Excel donne Maria Zenker pour la mère d'Amelia. Ne pas le prendre pour acquis.
+- Doublons : une même naissance peut figurer sous deux paroisses, avec des orthographes différentes (Serrada et Sacco : Troier/Trojer, père « Cesare » / « Basilio » / « Cesare Basilio ») ; les naissances postérieures à 1907 sont doublées entre Vanza S. Valentino et Trambileno S. Mauro.
+- Prénoms variants : Amelia = Amalia ; chercher par nom + fourchette d'années.
 - Index d'un seul transcripteur : le vérificateur doit contrôler la cohérence (SKILL.md, « Liens uniquement en B »).
 - Les paroisses sont celles de l'Église, pas toujours la commune actuelle (Sacco fait partie de Rovereto).
 
 ## Exemple vérifié
-**Non vérifié en interrogation** (Chrome non autorisé pour l'instant ; Cloudflare). Ce qui est établi : l'existence du formulaire et de ses champs, par lecture des pages publiques. Piste (niveau C, rien à conclure) : Olderico Guerrino Filz, ° 14 JUN 1892 Rovereto (baptisé le 16 juin 1892 à Sacco, S. Giovanni Battista), père Cesare Basilio Filz, mère Giuseppina Trojer. À tester : Cognome « Filz », Nome « Olderico », Anno 1892, Parrocchia Sacco → relever le n° de scheda et les parents affichés.
+`python3 outils/sources/nati_trentino.py Filz --anno-da 1892 --anno-a 1892 --nome Olderico` (2026-12-19) renvoie deux fiches pour la même naissance (niveau B, rien à conclure sur l'arbre) :
+- `nascita_1346123` (id_access 150904) : Olderico Filz, né le 14 JUN 1892, père Cesare, mère Giuseppina Troier, paroisse Serrada - S. Cristina (Folgaria) ;
+- `nascita_2019508` (id_access 895777) : Olderico Guerrino Filz, né le 14 JUN 1892, père Basilio, mère Giuseppina Trojer, paroisse Sacco - S. Giovanni Battista (Rovereto).
+Critères à citer : cognome Filz, années 1892-1892, consulté le 2026-12-19. Test : `test_olderico_filz_1892`.
 
 ## Retours terrain
-- 2026-12-19 (T0004) : Accessible sans compte avec Chrome le 2026-12-19 (pas de blocage Cloudflare constaté) : cliquer « Accetto » (Informativa) puis remplir Cognome/Nome ; les résultats sont un tableau (Cognome, Nome, date de naissance, sexe, père, cognome et nome de la mère, parrocchia, comune), lisible avec javascript_tool sur 'table tr'. Le tableau ne donne pas de numéro de scheda ni de cote de registre. Chercher par nom + fourchette d'années (champs Da/a) quand le prénom est orthographié autrement (Amelia = Amalia). Un même enfant peut apparaître dans deux paroisses (Sacco et Serrada pour Olderico Filz).
-- 2026-12-19 (T0004) : Accessible sans compte avec Chrome le 2026-12-19 (pas de blocage Cloudflare constaté) : cliquer « Accetto » (Informativa) puis remplir Cognome/Nome ; les résultats sont un tableau (Cognome, Nome, date de naissance, sexe, père, cognome et nome de la mère, parrocchia, comune), lisible avec javascript_tool sur 'table tr'. Le tableau ne donne pas de numéro de scheda ni de cote de registre. Chercher par nom + fourchette d'années (champs Da/a) quand le prénom est orthographié autrement (Amelia = Amalia). Un même enfant peut apparaître dans deux paroisses (Sacco et Serrada pour Olderico Filz).
+- 2026-12-19 (T0039) : Un balayage par plage de dates (q = data_nascita range ['AAAA-MM-JJ 00:00','AAAA-MM-JJ 00:00'], length 100, start paginé) renvoie toutes les naissances de la période : utile quand le nom de jeune fille est incertain (ici 443 fiches pour 2 semaines de déc 1865, filtrage local par prénom/père/mère). Les femmes mariées qui figurent comme mères sont enregistrées sous leur nom de jeune fille (cognome_madre) : Bisoffi Maria, mère de la fratrie d'Amelia, est donc née Bisoffi, pas Zencher ; Zencher est le nom de SA mère. Les filtres raw[attr_cognome_madre_t] sans guillemets internes renvoient None ; utiliser ['"mot"'].

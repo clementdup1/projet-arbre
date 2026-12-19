@@ -1050,5 +1050,744 @@
       "modele": "opus",
       "date": "2026-12-19"
     }
+  },
+  "PR0025": {
+    "type_acte": "naissance",
+    "date": "14 JUN 1892",
+    "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
+    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres de naissance 1815-1923",
+    "cote": "fiche Sacco - S. Giovanni Battista, Rovereto (pas de n° de scheda ni de cote dans le tableau de résultats)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/ (formulaire Cerca tra i registri delle Nascite, Cognome=Filz, Nome=Olderico ; résultats sans URL stable)",
+    "extrait": "Tableau de résultats, ligne : Cognome Filz | Nome Olderico Guerrino | Data di nascita 14/06/1892 | Sesso M | Nome del padre Basilio | Cognome della madre Trojer | Nome della madre Giuseppina | Parrocchia Sacco - S. Giovanni Battista | Comune Rovereto. Deuxième ligne (même enfant, autre paroisse) : Filz | Olderico | 14/06/1892 | M | père Cesare | mère Troier Giuseppina | Serrada - S. Cristina | Folgaria. Recherche Cognome=Filz, Nome=Olderico : ces 2 lignes seulement.",
+    "personnes_citees": [
+      {
+        "nom": "Filz Olderico Guerrino",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Basilio [Cesare Basilio] Filz",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Giuseppina Trojer",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0025",
+    "tache": "T0034",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0026": {
+    "type_acte": "naissance",
+    "date": "14 JUN 1892",
+    "lieu": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres de naissance 1815-1923",
+    "cote": "fiche Serrada - S. Cristina, Folgaria (pas de n° de scheda)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/ (même recherche)",
+    "extrait": "Filz | Olderico | 14/06/1892 | M | père Cesare | mère Troier Giuseppina | Serrada - S. Cristina | Folgaria.",
+    "personnes_citees": [
+      {
+        "nom": "Filz Olderico",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Cesare Filz",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Giuseppina Troier",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0026",
+    "tache": "T0034",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0027": {
+    "type_acte": "index",
+    "date": "1889-1899",
+    "lieu": "Rovereto (Sacco) et Folgaria (Serrada), Trentin",
+    "depot": "Nati in Trentino",
+    "cote": "",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/ (Cognome=Filz, Cognome madre=Trojer, Nome madre=Giuseppina)",
+    "extrait": "Fratrie, père Cesare (Basilio), mère Trojer/Troier Giuseppina : Guido (Lino Maria) 26/09/1889 ; Giuseppina Amelia Maria 21/12/1890 ; Olderico (Guerrino) 14/06/1892 ; Luigi 29/09/1894 (Serrada) ; Annibale Emilio Giuseppe et Chiara Rachele Maria 12/04/1898 ; Anna Massimina Maria 10/09/1899. Paroisses Sacco S. Giovanni Battista (Rovereto) et Serrada S. Cristina (Folgaria).",
+    "personnes_citees": [
+      {
+        "nom": "Cesare Basilio Filz",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Giuseppina Trojer",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0027",
+    "tache": "T0034",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0028": {
+    "type_acte": "index",
+    "date": "6 AUG 1896",
+    "lieu": "Trambileno, Trentin, Italie",
+    "depot": "Nati in Trentino (Provincia autonoma di Trento / Archivio Diocesano Tridentino), base des naissances 1815-1923",
+    "cote": "Scheda objet eZ 754837, remoteId nascita_2034139, id_access 910410 (volume, page et numéro d'acte non renseignés dans la base)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/I-registri-parrocchiali/I-registri-anagrafici (formulaire « Cerca tra i registri delle Nascite » ; interrogeable en POST sur https://www.natitrentino.mondotrentino.net/openpa/data/nascite avec q = raw[extra_lowercase_cognome_s] = ['\"bisoffi\"'] and data_nascita range ['1896-01-01 00:00','1896-12-31 00:00'])",
+    "extrait": "Cognome Bisoffi ; Nome Amalia Ermenegilda ; sesso F ; data_nascita 1896-08-06 ; nome_padre Francesco ; cognome_madre Bisoffi ; nome_madre Maria ; parrocchia Trambileno - S. Mauro ; comune Trambileno (Comunità della Vallagarina) ; note vide ; numero_volume/pagina/atto null ; stato C. Relevé, image du registre non vue.",
+    "personnes_citees": [
+      {
+        "nom": "Bisoffi Amalia Ermenegilda",
+        "role": "enfant né(e)",
+        "age": null
+      },
+      {
+        "nom": "Francesco Bisoffi",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Maria Bisoffi",
+        "role": "mère (cognome_madre Bisoffi dans l'index)",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0028",
+    "tache": "T0035",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Même lecture que le chercheur : père Francesco Bisoffi, mère Maria. Index d'un seul transcripteur, relevé non réinterrogeable de façon indépendante : contrôle de cohérence. Concordances : GEDCOM MyHeritage Amelia ° 6 AUG 1896 Vanza (hameau de Trambileno), recensement français 1931 Amélia Bisoffi née 1896, fratrie MyHeritage/FamilySearch de Maria (Attilio Rodolfo, Amelia, Elvira, Emelia, Eugenio, Santa) identique aux prénoms de la fratrie du relevé. Amalia = Amelia (variante italienne). Réserves : (1) le relevé donne la mère comme « Bisoffi Maria » alors que MyHeritage/Excel la disent née Zencher/Zenker : le nom de jeune fille de la mère n'est pas établi par ce relevé, ne pas l'inscrire ; (2) la date MyHeritage a pu être tirée du même index (circularité possible) ; (3) le décret de naturalisation de 1933 cité par le chercheur n'a pas pu être relu (Gallica 403 par script). Le lien Amelia = épouse d'Olderico Filz repose sur date, lieu et prénom, pas sur un acte de mariage. La cohérence n'apporte pas de preuve supplémentaire de niveau A : confiance moyenne.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0029": {
+    "type_acte": "naissance",
+    "date": "23 FEB 1837",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, N 1833-1864 (registre des naissances de 1837)",
+    "vue": "média 32/320, page de droite, premier acte (marge : « Roch, Hypolite Lucien, le 23 février »)",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/b7c3b5bc-3500-4052-90df-ad726d36daf0",
+    "extrait": "« L'an mil huit cent trente sept le vingt trois février à huit heures du matin par devant nous maire officier de l'état civil de la commune de Charquemont canton de Maiche département du Doubs est comparu Claude Léger [Leger] Louis Roch âgé de trente six ans préposé des douanes royales résident à Fournet de cette commune lequel nous a présenté un enfant du sexe masculin né ce présent jour à une heure du matin de lui déclarant en son domicile maison Chatelain et de Marie Julie Bourgeois âgée de trente quatre ans son épouse et auquel il a déclaré vouloir donner les prénoms de Hypolite [sic] Lucien. Les dites déclarations et présentations faites en présence de François Joseph Chatelain âgé de cinquante six ans et François Joseph Lombard âgé de trente cinq ans les deux cultivateurs résident en cette commune, et ont les père et témoins signé avec nous [signatures : Chatelain, Roch, Lombard, Mougin] ». Prénom de l'enfant écrit « Hypolite » dans l'acte (marge : « Hypolite Lucien »).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Roch Claude Léger Louis",
+        "role": "père, déclarant",
+        "age": "36 ans"
+      },
+      {
+        "nom": "Bourgeois Marie Julie",
+        "role": "mère",
+        "age": "34 ans"
+      },
+      {
+        "nom": "Chatelain François Joseph",
+        "role": "témoin",
+        "age": "56 ans"
+      },
+      {
+        "nom": "Lombard François Joseph",
+        "role": "témoin",
+        "age": "35 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0029",
+    "tache": "T0008",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images obtenues par script (API visionneuse /visualizer/api?naan&arkName&uuid, puis /images/<uuid>.jpg avec cookie + Referer), sans Chrome. Les deux actes nomment les mêmes parents : Claude Léger (Légier) Louis Roch, douanier, et Marie Julie (Mélitine) Bourgeois (34 ans en 1837, 56 ans en 1859 : cohérent). Identification solide : le mariage cite la date de naissance du 23 févr. 1837 à Charquemont ; l'époux, horloger, épouse Honorine Erménie Poncot née à Dampjoux, ce qui rejoint l'acte déjà prouvé de Paul Léon Aimé Roch (PR0005 : père Hippolyte Lucien Roch, 27 ans, horloger ; mère Herminie Honorine Poncot). Le mariage écrit nettement « Poncot » avec un P, ce qui lève le doute de lecture noté dans PR0005. Extraits du chercheur fidèles ; écarts mineurs sans effet : 3e prénom de la mère lu « Méli[?]tine » (chercheur : « Métiline [Mélitine] ») ; dans la marge du mariage je lis « Erménie » (chercheur : « Erminie »), le corps de l'acte dit « Erménie » ; le chercheur écrit « Dampricard », l'acte dit « Damprichard ». Signature du maire en 1837 illisible pour moi (chercheur : Mougin). Divergence MyHeritage sur le décès du père (20 mai 1852) non tranchée par ces actes, comme le dit le chercheur.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0030": {
+    "type_acte": "mariage",
+    "date": "25 MAY 1859",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, M 1843-1872, acte n° 6 de 1859",
+    "vue": "média 112/233, page de gauche, bas (acte n° 6, suite sur la page de droite)",
+    "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/2b6f617e-8e77-4515-ad49-fc9f8b002575",
+    "extrait": "Marge : « N° 6. Mariage entre Roch, Hippolyte Lucien et Ponçot, Honorine Erminie, 25 Mai ». « L'an mil huit cent cinquante neuf le vingt cinquième jour du mois de mai, à six heures du matin, par devant nous Petit, Michel Napoléon Joseph, Maire, Officier de l'état civil de la commune de Charquemont […] ont comparu publiquement en la maison commune Roch, Hippolyte Lucien, âgé de vingt deux ans, horloger, né en cette commune, domicilié à la Combe de Dampricard [Damprichard], né en cette commune le vingt trois février mil huit cent trente sept, comme il est constaté par son acte de naissance existant dans le registre des actes de naissances de cette commune, fils majeur de feu Roch, Claude Légier Louis, en son vivant retraité des douanes, domicilié et décédé au Cartot, commune de Luisans, comme il est constaté par son acte de décès délivré par le Greffier du tribunal civil séant à Baume [-les-Dames], homologué par le président du même tribunal le seize avril dernier, et de Bourgeois Marie Julie Métiline [Mélitine], sa veuve, âgée de cinquante six ans sans profession, domiciliée à ladite Combe de Dampricard, ici présente et consentante ; et Dlle Ponçot Honorine Erménie, âgée de dix huit ans, née à Dampjoux, horlogère, domiciliée au village de Charquemont, née à Dampjoux le cinq du mois de juin mil huit cent quarante […] fille mineure de feu Ponçot Adolphe, sous-brigadier des douanes […] et de feue Boichot Marie Joseph Delphine […]. » Témoins et signatures non relus. Signatures visibles dont « veuve Roch née Bourgeois ».",
+    "personnes_citees": [
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "époux",
+        "age": "22 ans"
+      },
+      {
+        "nom": "Roch Claude Légier Louis",
+        "role": "père de l'époux, décédé",
+        "age": null
+      },
+      {
+        "nom": "Bourgeois Marie Julie Mélitine",
+        "role": "mère de l'époux, veuve",
+        "age": "56 ans"
+      },
+      {
+        "nom": "Ponçot Honorine Erminie",
+        "role": "épouse",
+        "age": "18 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0030",
+    "tache": "T0008",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images obtenues par script (API visionneuse /visualizer/api?naan&arkName&uuid, puis /images/<uuid>.jpg avec cookie + Referer), sans Chrome. Les deux actes nomment les mêmes parents : Claude Léger (Légier) Louis Roch, douanier, et Marie Julie (Mélitine) Bourgeois (34 ans en 1837, 56 ans en 1859 : cohérent). Identification solide : le mariage cite la date de naissance du 23 févr. 1837 à Charquemont ; l'époux, horloger, épouse Honorine Erménie Poncot née à Dampjoux, ce qui rejoint l'acte déjà prouvé de Paul Léon Aimé Roch (PR0005 : père Hippolyte Lucien Roch, 27 ans, horloger ; mère Herminie Honorine Poncot). Le mariage écrit nettement « Poncot » avec un P, ce qui lève le doute de lecture noté dans PR0005. Extraits du chercheur fidèles ; écarts mineurs sans effet : 3e prénom de la mère lu « Méli[?]tine » (chercheur : « Métiline [Mélitine] ») ; dans la marge du mariage je lis « Erménie » (chercheur : « Erminie »), le corps de l'acte dit « Erménie » ; le chercheur écrit « Dampricard », l'acte dit « Damprichard ». Signature du maire en 1837 illisible pour moi (chercheur : Mougin). Divergence MyHeritage sur le décès du père (20 mai 1852) non tranchée par ces actes, comme le dit le chercheur.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0031": {
+    "type_acte": "naissance",
+    "date": "4 NOV 1865",
+    "lieu": "Serrada (Folgaria), Trentin, Italie",
+    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres paroissiaux",
+    "cote": "Fiche nascita_1345586 (id_access 150365, read/67491), paroisse Serrada - S. Cristina, comune Folgaria",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/openpa/data/nascite (POST JSON, q = cognome filz, data_nascita 1850-1866) ; fiche remoteId nascita_1345586",
+    "extrait": "Relevé (image non vue). Cognome : Filz ; Nome : Cesare Basilio ; sesso M ; data_nascita 1865-11-04 ; nome_padre : Angelo ; cognome_madre : Filz ; nome_madre : Rachele ; parrocchia : Serrada - S. Cristina ; comune : Folgaria ; stato : C.",
+    "personnes_citees": [
+      {
+        "nom": "Filz Cesare Basilio",
+        "role": "enfant",
+        "age": "né 4 nov 1865"
+      },
+      {
+        "nom": "Filz Angelo",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Filz Rachele",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0031",
+    "tache": "T0036",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Même lecture que le chercheur. Contrôle de cohérence : fratrie Angelo/Rachele Filz à Serrada 1853-1865 (6 enfants, Cesare Basilio dernier) ; homonymes écartés (Cesare 1848 fils de Battista ; Cesare père de Cesare Giovanni 1856 et d'une Neonata 23 août 1865, mère Volani Teresa) ; seul Cesare Basilio avant 1892 = celui de 1865 (autres : 1894 fils de Cirillo, 1913 fils de Guido). Les enfants de Giuseppina Trojer à Sacco (père Cesare Basilio, 1889-1899) et à Serrada (père Cesare) : Olderico 1892 père Basilio/Cesare, cohérent ; une fille Chiara Rachele (1898) porte le prénom de la grand-mère Rachele, indice supplémentaire. Réserves : un seul transcripteur (index), image non vue, aucune cote ; cognome_madre Filz = nom de jeune fille ou nom du mari, identique sur les six fiches de la fratrie. Écart MyHeritage (naissance 1856) à écarter comme le chercheur. Confiance moyenne (niveau B).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0032": {
+    "type_acte": "naissance",
+    "date": "14 JUN 1892",
+    "lieu": "Serrada (Folgaria), Trentin, Italie",
+    "depot": "Nati in Trentino, relevé",
+    "cote": "Fiche nascita_1346123 (Serrada - S. Cristina) ; fiche jumelle nascita_2019508 (Sacco - S. Giovanni Battista)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/openpa/data/nascite (POST JSON, q = cognome filz, 1815-1923)",
+    "extrait": "Relevé (image non vue). Serrada : Filz Olderico, 1892-06-14, père Cesare, mère Troier Giuseppina. Sacco : Filz Olderico Guerrino, 1892-06-14, père Basilio, mère Trojer Giuseppina. Autres enfants de Cesare et Giuseppina à Serrada : Guido 1889-09-26 (nascita_1346122), Luigi 1894-09-29 (nascita_1346124) ; à Sacco, père « Cesare Basilio » : Guido Lino Maria 1889, Giuseppina Amelia Maria 1890, Chiara Rachele Maria et Annibale Emilio Giuseppe 1898, Anna Massimina Maria 1899.",
+    "personnes_citees": [
+      {
+        "nom": "Filz Olderico Guerrino",
+        "role": "enfant",
+        "age": "né 14 juin 1892"
+      },
+      {
+        "nom": "Filz Cesare Basilio",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Trojer Giuseppina",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0032",
+    "tache": "T0036",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Même lecture que le chercheur. Contrôle de cohérence : fratrie Angelo/Rachele Filz à Serrada 1853-1865 (6 enfants, Cesare Basilio dernier) ; homonymes écartés (Cesare 1848 fils de Battista ; Cesare père de Cesare Giovanni 1856 et d'une Neonata 23 août 1865, mère Volani Teresa) ; seul Cesare Basilio avant 1892 = celui de 1865 (autres : 1894 fils de Cirillo, 1913 fils de Guido). Les enfants de Giuseppina Trojer à Sacco (père Cesare Basilio, 1889-1899) et à Serrada (père Cesare) : Olderico 1892 père Basilio/Cesare, cohérent ; une fille Chiara Rachele (1898) porte le prénom de la grand-mère Rachele, indice supplémentaire. Réserves : un seul transcripteur (index), image non vue, aucune cote ; cognome_madre Filz = nom de jeune fille ou nom du mari, identique sur les six fiches de la fratrie. Écart MyHeritage (naissance 1856) à écarter comme le chercheur. Confiance moyenne (niveau B).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0033": {
+    "type_acte": "naissance",
+    "date": "22 SEP 1868",
+    "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
+    "depot": "Nati in Trentino (Archivio Diocesano Tridentino), relevé des registres de naissance 1815-1923",
+    "cote": "id_access 843990 (champ interne de l'API ; pas de n° de volume/page/acte renseigné) ; paroisse Rovereto - S. Marco",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/ (POST JSON /openpa/data/nascite ; recherche Cognome=Trojer, naissances 1850-1875)",
+    "extrait": "Relevé, ligne : cognome Trojer | nome Giuseppina Liduina Anna | sesso F | data di nascita 1868-09-22 | nome del padre Giuseppe | cognome della madre Giacomozzi | nome della madre Rosa | parrocchia Rovereto - S. Marco | comune Rovereto | numero_volume, numero_pagina, numero_atto : vides.",
+    "personnes_citees": [
+      {
+        "nom": "Giuseppina Liduina Anna Trojer",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Giuseppe Trojer",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Rosa Giacomozzi",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0033",
+    "tache": "T0037",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mêmes parents que le chercheur (Giuseppe Trojer, Rosa Giacomozzi), même date. Identification par unicité du nom + cohérence : la mère des enfants Filz (Olderico Guerrino 14 JUN 1892 et Giuseppina Amelia Maria 21 DEC 1890 à Sacco ; Olderico et Luigi 1894 à Serrada) est Giuseppina Trojer (graphie Troier à Serrada, simple variante du nom de la mère) ; âge 22 ans à la 1re naissance, plausible ; Sacco fait partie de Rovereto. Seule autre piste, Gioseffa Trojer 1853 Cognola (mère Rosa Dorighelli), peu compatible. Le GEDCOM MyHeritage (C) donne le même baptême, non indépendant. Limites : une seule transcription (index), pas d'image, pas de mariage Filz x Trojer ni d'acte de décès ; confiance reste moyenne. Rien à ajouter sur la divergence de date MyHeritage (14 OCT) : l'index donne le 22 SEP, l'acte gagne.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0034": {
+    "type_acte": "index",
+    "date": "1863-1874",
+    "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
+    "depot": "Nati in Trentino (Archivio Diocesano Tridentino)",
+    "cote": "id_access 843896, 843990, 841689, 844509, 845135 (Rovereto - S. Marco) ; 1449766 (Villazzano)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/ (même recherche, Cognome=Trojer)",
+    "extrait": "Fratrie du même couple Giuseppe Trojer / Rosa Giacomozzi : Maria Giustina Margarita 01/12/1863 (Villazzano - S. Stefano) ; Maria Angelica Teresa 24/02/1866, Giuseppina Liduina Anna 22/09/1868, Giuseppe Giovanni Maria 16/08/1870, Celeste Gioseffa Pasqua 29/03/1872, Angelica Annunziata Maria 08/02/1874 (tous Rovereto - S. Marco).",
+    "personnes_citees": [
+      {
+        "nom": "Giuseppe Trojer",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Rosa Giacomozzi",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0034",
+    "tache": "T0037",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mêmes parents que le chercheur (Giuseppe Trojer, Rosa Giacomozzi), même date. Identification par unicité du nom + cohérence : la mère des enfants Filz (Olderico Guerrino 14 JUN 1892 et Giuseppina Amelia Maria 21 DEC 1890 à Sacco ; Olderico et Luigi 1894 à Serrada) est Giuseppina Trojer (graphie Troier à Serrada, simple variante du nom de la mère) ; âge 22 ans à la 1re naissance, plausible ; Sacco fait partie de Rovereto. Seule autre piste, Gioseffa Trojer 1853 Cognola (mère Rosa Dorighelli), peu compatible. Le GEDCOM MyHeritage (C) donne le même baptême, non indépendant. Limites : une seule transcription (index), pas d'image, pas de mariage Filz x Trojer ni d'acte de décès ; confiance reste moyenne. Rien à ajouter sur la divergence de date MyHeritage (14 OCT) : l'index donne le 22 SEP, l'acte gagne.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0035": {
+    "type_acte": "naissance",
+    "date": "10 AUG 1844",
+    "lieu": "Chamesol, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Chamesol, Naissances N 1823-1872, acte n° 10 de 1844",
+    "vue": "124/288",
+    "url": "https://archives.doubs.fr/ark:/25993/tp26xskbgl1m/4fad36ec-83b4-4175-9aa2-43310e6dc4f2",
+    "extrait": "N° 10. « L'an mil huit cent quarante quatre, le dix du mois d'août à neuf heures du matin, pardevant nous Charles Doupeney [?] maire officier de l'état civil de la commune de Chamesol, canton de St Hypolite, département du Doubs, est comparu Pierre Joseph Xavier Curtit âgé de trente neuf ans cultivateur domicilié à Chamesol, lequel nous a présenté un enfant du sexe masculin né le dix dudit mois d'août à une heure après minuit, de lui déclarant en sa maison à Chamesol, et de Jeanne Scholastique Dusauley [?] âgée de trente cinq ans cultivatrice domiciliée à Chamesol son épouse, et auquel il a déclaré vouloir donner les prénoms de Lucien Pierre Laurent. Les dites déclaration et présentation faites en présence de Jacques Joseph Doupeney [?] âgé de quarante quatre ans, et de Pierre Augustin Doupeney âgé de quarante ans les deux cultivateurs domiciliés à Chamesol, et ont les père et témoins signé avec nous le présent acte de naissance après qu'il leur en a été fait lecture. » Signatures : X Curtit [?], Doupeney (maire), etc. Le n° 10 est en haut de la page de gauche de la vue 124 (double page).",
+    "personnes_citees": [
+      {
+        "nom": "Curtit Lucien Pierre Laurent",
+        "role": "enfant",
+        "age": "né le 10 août 1844 à 1 h après minuit"
+      },
+      {
+        "nom": "Curtit Pierre Joseph Xavier",
+        "role": "père",
+        "age": "39"
+      },
+      {
+        "nom": "Dusauley Jeanne Scholastique",
+        "role": "mère",
+        "age": "35"
+      },
+      {
+        "nom": "Doupeney Jacques Joseph",
+        "role": "témoin",
+        "age": "44"
+      },
+      {
+        "nom": "Doupeney Pierre Augustin",
+        "role": "témoin",
+        "age": "40"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0035",
+    "tache": "T0011",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json : Pierre Joseph Xavier Curtit et Jeanne Scholastique, son épouse ; date (10 août 1844, Chamesol), âges et prénoms de l'enfant concordent. Seul écart de lecture : nom de la mère, je lis « Dusaulcy » (le c est net en zoom, même forme que dans « Scholastique ») là où le chercheur lit « Dusauley » ; variante graphique (Dussaulay en 1869, Dussaulcy dans les pistes), à noter « Dusaulcy » plutôt que « Dusauley ». Maire et témoins : Pouppeney / Doupeney, sans incidence. Identification : trois prénoms rares identiques, même commune, âge 26 ans en sept. 1870 et 43 ans en déc. 1887 compatibles ; l'appui du mariage de 1869 (Curtit Lucien, frère de l'époux, 25 ans, fils des mêmes parents) n'a pas été relu par moi mais n'est pas nécessaire au lien ; homonyme très improbable. Aucune mention marginale.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0036": {
+    "type_acte": "mariage",
+    "date": "8 SEP 1869",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Mariages M 1843-1872, acte n° 7 de 1869",
+    "vue": "205/233",
+    "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/057602b4-7d8d-4699-914e-2e081d8bab3a",
+    "extrait": "Marge : « N° 7. Mariage entre Curtis Charles Xavier et Pêche Marie Alvina, le 8 7bre 1869 ». Corps : « L'an mil huit cent soixante neuf, le huit du mois de septembre, à neuf heures du matin, devant nous Petit Michel Napoléon Joseph, maire, officier de l'état civil de la commune de Charquemont, canton de Maîche, Doubs, ont comparu […] Curtis Charles Xavier âgé de vingt deux ans, horloger, domicilié au village de cette commune, né à Chamesol, canton de St Hippolyte, le quatre mars mil huit cent quarante sept […], majeur, fils légitime de feu Curtit Pierre Joseph Xavier, en son vivant cultivateur domicilié et décédé audit Chamesol le vingt et un décembre mil huit cent cinquante sept, comme il est constaté par son acte de décès, [et de] Dussaulay Jeanne Scholastique âgée de cinquante neuf ans sans profession domiciliée en cette commune, ici présente et consentante, d'une part ; et Delle Pêche Marie Alvina […] » Témoins : « 1° Curtit Lucien, frère de l'époux, âgé de vingt cinq ans, 2° de Prenel [?] Charles Auguste, beau-frère de l'époux, âgé de trente sept ans, 3° Jeannoutot Charles 22 ans, 4° Malfregeot Eugène Camille 21 ans, tous horlogers et domiciliés en cette commune. » Le début de la phrase de la mère (« et de ») est à la jonction des deux pages et n'a pas été relu mot à mot.",
+    "personnes_citees": [
+      {
+        "nom": "Curtis Charles Xavier",
+        "role": "époux",
+        "age": "22"
+      },
+      {
+        "nom": "Curtit Pierre Joseph Xavier",
+        "role": "père de l'époux, décédé",
+        "age": null
+      },
+      {
+        "nom": "Dussaulay Jeanne Scholastique",
+        "role": "mère de l'époux",
+        "age": "59"
+      },
+      {
+        "nom": "Pêche Marie Alvina",
+        "role": "épouse",
+        "age": "20"
+      },
+      {
+        "nom": "Curtit Lucien",
+        "role": "témoin, frère de l'époux",
+        "age": "25"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0036",
+    "tache": "T0011",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json : Pierre Joseph Xavier Curtit et Jeanne Scholastique, son épouse ; date (10 août 1844, Chamesol), âges et prénoms de l'enfant concordent. Seul écart de lecture : nom de la mère, je lis « Dusaulcy » (le c est net en zoom, même forme que dans « Scholastique ») là où le chercheur lit « Dusauley » ; variante graphique (Dussaulay en 1869, Dussaulcy dans les pistes), à noter « Dusaulcy » plutôt que « Dusauley ». Maire et témoins : Pouppeney / Doupeney, sans incidence. Identification : trois prénoms rares identiques, même commune, âge 26 ans en sept. 1870 et 43 ans en déc. 1887 compatibles ; l'appui du mariage de 1869 (Curtit Lucien, frère de l'époux, 25 ans, fils des mêmes parents) n'a pas été relu par moi mais n'est pas nécessaire au lien ; homonyme très improbable. Aucune mention marginale.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0037": {
+    "type_acte": "naissance",
+    "date": "3 FEB 1846",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Naissances N 1833-1864, acte n° 4 de 1846",
+    "vue": "116/320",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/308c45ac-3d9b-4796-9d6d-a41dcb356829",
+    "extrait": "Marge : « Pêche Reine Elisa le 3 février », n° 4. Texte : « L'an mil huit cent quarante six le trois février à dix heures du matin pardevant nous Ignace Joseph Mougin maire officier de l'état civil de la commune de Charquemont, canton de Maîche, département du Doubs, est comparu Fortuné Pêche âgé de trente huit ans, cordonnier résidant [au Mess…? lieu-dit, mot douteux] de cette commune, lequel nous a déclaré que ce présent jour à huit heures du matin il est né un enfant de sexe féminin, qu'il nous a présenté, et auquel il a déclaré vouloir donner les prénoms de Reine Elisa, le reconnaissant pour être le père de cet enfant et l'avoir eu de Marie Victorine Gauthier âgée de trente sept ans, horlogère résidante au même lieu, lequel enfant est né dans la maison Jacquin [?] au [lieu-dit] de cette commune » ; témoins François Xavier Mougin, 22 ans, et Alexandre Lombard, 42 ans, cultivateurs à Charquemont. Signatures : Pêche, Lombard, Mougin.",
+    "personnes_citees": [
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "enfant née",
+        "age": null
+      },
+      {
+        "nom": "Pêche Fortuné",
+        "role": "père (déclarant, reconnaît l'enfant)",
+        "age": "38"
+      },
+      {
+        "nom": "Gauthier Marie Victorine",
+        "role": "mère",
+        "age": "37"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0037",
+    "tache": "T0012",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Fortuné (Fortunat dans le décès) Pêche et Marie Victorine Gauthier. Enfant naturel reconnu par le père dans l'acte de naissance ; la mère est nommée dans l'acte (filiation maternelle par l'acte de naissance) et le décès de 1884 redit les deux parents. Identification solide : le décès relie la naissance du 3 fév. 1846 à l'épouse de Lucien Curtit (P0014, né 1844, 40 ans en 1884 : cohérent), décès déjà prouvé pour P0015 (PR0010). Petits écarts : forme « Fortunat » dans l'acte de 1884 (le chercheur écrit Fortuné partout) ; âge de la mère incohérent (37 ans en 1846, 68 en 1884) ; une surcharge d'une autre encre répète « Fortuné Pêche âgé de trente huit ans » en ligne 4 de l'acte de naissance, sans changer le sens. Lieu-dit de résidence illisible pour moi aussi.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0038": {
+    "type_acte": "deces",
+    "date": "16 AUG 1884",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Décès D 1873-1912, acte n° 20 de 1884",
+    "vue": "82/303",
+    "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/ca88b428-f845-41db-85a6-1e0920881c39",
+    "extrait": "Marge : « Décès de Pêche Reine Elisa, le 16 août 1884 », n° 20. Texte : « L'an mil huit cent quatre vingt quatre, le seize du mois d'août, à dix heures du matin […] sont comparus Curtit Lucien, âgé de quarante ans, et Guillerey Aloïde [?], âgé de trente deux ans, les deux horlogers domiciliés à Charquemont, le premier époux et le second voisin de la défunte […] que la nommée Pêche Reine Elisa, âgée de trente huit ans, épouse du premier déclarant, mêmes profession et domicile que son mari, était décédée en son domicile ce présent jour à sept heures du matin ; ajoutant que la défunte était née à Charquemont le trois février mil huit cent quarante six, fille de Pêche Fortuné, âgé de soixante quinze ans, cordonnier domicilié à Trévillers, et de Gauthier Victorine, âgée de soixante huit ans, sans profession domiciliée à Charquemont. »",
+    "personnes_citees": [
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "défunte",
+        "age": "38"
+      },
+      {
+        "nom": "Curtit Lucien",
+        "role": "déclarant, époux",
+        "age": "40"
+      },
+      {
+        "nom": "Pêche Fortuné",
+        "role": "père de la défunte",
+        "age": "75"
+      },
+      {
+        "nom": "Gauthier Victorine",
+        "role": "mère de la défunte",
+        "age": "68"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0038",
+    "tache": "T0012",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Fortuné (Fortunat dans le décès) Pêche et Marie Victorine Gauthier. Enfant naturel reconnu par le père dans l'acte de naissance ; la mère est nommée dans l'acte (filiation maternelle par l'acte de naissance) et le décès de 1884 redit les deux parents. Identification solide : le décès relie la naissance du 3 fév. 1846 à l'épouse de Lucien Curtit (P0014, né 1844, 40 ans en 1884 : cohérent), décès déjà prouvé pour P0015 (PR0010). Petits écarts : forme « Fortunat » dans l'acte de 1884 (le chercheur écrit Fortuné partout) ; âge de la mère incohérent (37 ans en 1846, 68 en 1884) ; une surcharge d'une autre encre répète « Fortuné Pêche âgé de trente huit ans » en ligne 4 de l'acte de naissance, sans changer le sens. Lieu-dit de résidence illisible pour moi aussi.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0039": {
+    "type_acte": "mariage",
+    "date": "30 MAY 1849",
+    "lieu": "Urtière, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Urtière, M 1793-1912 (166 vues), registre de 1849, acte n° 1 (début vue 77, fin vue 78)",
+    "vue": "77/166",
+    "url": "https://archives.doubs.fr/ark:/25993/l38c91jzvds7/4429dd47-18fd-41c4-a904-9a2cf57fd43f",
+    "extrait": "L'an mil huit cent quarante neuf le trente du mois de Mai à six heures du matin, par devant nous Louis Chardon maire, officier de l'état civil de la commune d'Urtière, canton de Maîche, département du Doubs, sont comparus en la maison commune Jean Joseph Auguste (dit Eugène vulgairement), âgé de vingt quatre ans, né à Montbaron commune de Gournois, horloger domicilié audit Montbaron, majeur, fils de défunt Louis Joseph Mercier en son vivant cultivateur audit Montbaron y étant décédé le vingt cinq novembre mil huit cent trente trois comme il est constaté par l'acte de décès délivré à Gournois le dix avril mil huit cent quarante huit, et de Mélanie Villemin [Willemin ?], âgée de cinquante sept ans, sans profession, domiciliée audit Montbaron, ici présente et consentante ; et demoiselle Marie Justine Choulet, âgée de vingt trois ans, cultivatrice domiciliée à Urtière, née à Maîche, fille majeure de défunt Jean Baptiste Désiré Choulet décédé à Urtière le premier avril mil huit cent quarante sept, et de Reine Joseph[?] Marceline Perriat [...] âgée de soixante six ans, cultivatrice domiciliée à Urtière, ici présente et consentante [...] Que Jean Joseph Auguste Eugène Mercier et Marie Justine Choulet sont unis par le mariage [...] en présence d'Aristide Léger[?], âgé de vingt huit ans, cultivateur domicilié à Urtière, beau-frère par alliance de l'époux, premier témoin, et de Charles Choulet âgé de vingt deux ans, cultivateur, second témoin, d'Auguste Clémence âgé de trente quatre ans horloger, troisième témoin, et d'Alexis Clémence âgé de cinquante et un ans cultivateur, [quatrième témoin] ; [...] Mélanie Villemin mère de l'époux a déclaré ne pouvoir signer. Table annuelle 1849 : « Mercier Jh Jh auguste Eugène à Choulet Marie Justine, 30 mai 1849 » (acte n° 1). Acte de 1851 (vue 81, mariage d'un frère Charles Zéphirin Mercier, né à Montbaron, 24 ans) : fils de défunt Louis Joseph Mercier, décédé à Gournois le 25 nov. 1833, et de défunte Mélanie Willemin, décédée à Montbaron le 11 nov. 1850.",
+    "personnes_citees": [
+      {
+        "nom": "Mercier Jean Joseph Auguste dit Eugène",
+        "role": "époux",
+        "age": "24 ans"
+      },
+      {
+        "nom": "Mercier Louis Joseph",
+        "role": "père de l'époux, décédé le 25 novembre 1833",
+        "age": null
+      },
+      {
+        "nom": "Villemin (Willemin) Mélanie",
+        "role": "mère de l'époux, présente et consentante",
+        "age": "57 ans"
+      },
+      {
+        "nom": "Choulet Marie Justine",
+        "role": "épouse",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Choulet Jean Baptiste Désiré",
+        "role": "père de l'épouse, décédé le 1er avril 1847",
+        "age": null
+      },
+      {
+        "nom": "Perriat Reine Joseph Marceline",
+        "role": "mère de l'épouse",
+        "age": "66 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0039",
+    "tache": "T0023",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Louis Joseph Mercier (décédé à Montbaron le 25 nov. 1833, cultivateur) et Mélanie Villemin. Identification : P0026 « Joseph Eugène Mercier », époux de Justine Choulet à Urtière ; l'acte donne bien le prénom d'usage Eugène et l'épouse Marie Justine Choulet ; âge 24 ans en 1849 cohérent avec 38 ans en 1864 (naissance de P0016) ; argument du chercheur recevable (un seul mariage Mercier x Choulet à Urtière 1849-1859, l'autre étant le frère Charles Zéphirin, mêmes parents). Corrections de détail : (1) le lieu s'écrit Goumois (deux fois dans l'acte, commune du canton de Maîche), non « Gournois » : corriger les lieux de naissance de l'enfant et de décès du père en « Montbaron, Goumois, Doubs, France » ; (2) cet acte écrit la mère « Villemin » (deux fois, sans ambiguïté) ; « Willemin » vient de l'acte de 1851, à garder comme variante ; (3) témoin Aristide Ligier (signature « Aristide Ligier »), âge lu « trente huit ans » (le chercheur : 28 ; sans incidence). Naissance de l'époux non vue (âge seulement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0040": {
+    "type_acte": "index",
+    "date": "17 DEC 1865",
+    "lieu": "Trambileno, Trentin, Italie",
+    "depot": "Nati in Trentino (Provincia autonoma di Trento / Archivio Diocesano Tridentino), base des naissances 1815-1923",
+    "cote": "Scheda objet eZ 753304, remoteId nascita_2032606, id_access 908877 (volume, page et numéro d'acte non renseignés dans la base)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/openpa/data/nascite (POST, q = data_nascita range ['1865-12-10 00:00','1865-12-24 00:00'] ; fiche metadata.id 753304, link read/753304)",
+    "extrait": "cognome Bisoffi ; nome Maria Teresa ; sesso F ; data_nascita 1865-12-17 ; nome_padre Domenico ; cognome_madre Zencher ; nome_madre Maria ; parrocchia Trambileno - S. Mauro ; comune Trambileno ; note vide ; numero_volume/pagina/atto null ; stato C ; operatore Hayman Errol. Relevé, image du registre non vue.",
+    "personnes_citees": [
+      {
+        "nom": "Bisoffi Maria Teresa",
+        "role": "enfant né(e)",
+        "age": null
+      },
+      {
+        "nom": "Domenico Bisoffi",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Maria Zencher",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0040",
+    "tache": "T0039",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Contrôle de cohérence (relevé non réinterrogeable de façon indépendante : une seule transcription, la mienne relit la même base) : mère d'Amelia = Bisoffi Maria, ménage de Francesco (7 enfants 1889-1903, Amelia 6 AUG 1896 = fiche 754837) ; Maria ° 1865 aurait 23 ans au premier enfant, 37 au dernier : plausible. Fratrie Domenico + Maria Zencher (8 enfants 1850-1868) distincte du ménage Domenico + Potrich (en parallèle) : pas de confusion de fratries ni lien fraternel avec le mari. Faiblesse maintenue : l'identification de la mère d'Amelia à cette naissance repose sur la date 17 DEC 1865 portée par MyHeritage/FamilySearch (piste C, possible circularité) ; aucun mariage ni décès dans la base ; plusieurs homonymes Maria Bisoffi nées 1855-1870 non éliminés par un acte. Corrections au chercheur : il y a trois Maria Bisoffi nées en 1865 (Paulina 12/09, Angela 07/11, Teresa 17/12), pas une seule ; 23 ans et non 24 ans au premier enfant ; la base note la mère tantôt Zencher tantôt Bisoffi dans le même ménage (Domenico), donc cognome_madre n'est pas toujours le nom de jeune fille. Reste cohérent : le « Zenker » de MyHeritage/Excel reprend le nom de la mère de la fiche, et l'épouse de Francesco est écrite « Bisoffi » (non « Zencher » comme les épouses Zencher d'autres Francesco). Confirmation du lien Maria (° 1865) -> Domenico + Maria Zencher, confiance moyenne ; l'identification Maria épouse de Francesco = Maria Teresa 1865 est à signaler comme moyenne (acte de mariage ou décès souhaitable).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0041": {
+    "type_acte": "naissance",
+    "date": "7 NOV 1825",
+    "lieu": "Maîche, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Maîche, N 1793-1842 (391 vues), registre 1825, acte n° 20 ; table annuelle 1825 en vue 279",
+    "vue": "278/391",
+    "url": "https://archives.doubs.fr/ark:/25993/p9fl3bhqn6zs/3cd55a2c-3b1b-4517-9aa8-57146acaddc5",
+    "extrait": "Page de droite, acte n° 20 : « L'an mil huit cent vingt cinq le sept novembre à midi devant nous Alexandre Mauvais maire faisant les fonctions d'officier public de l'état civil de la commune de Maîche canton du dit lieu département du Doubs : est comparu Jean Baptiste Désiré Choulet âgé de quarante cinq [?] ans cultivateur en cette commune, lequel nous a représenté un enfant du sexe féminin née ce présent jour à une heure du matin de lui déclarant et de Marie Reine Marcelline Perriot conte [Périot-Comte ?] âgée de quarante [?] ans sa légitime épouse ; à laquelle il a voulu donner les prénoms de Marie Justine ; les dites déclaration et présentation faites en présence des sieurs Charles Victor Méloy âgé de cinquante sept ans et d'Augusta Méloy âgé de vingt quatre ans les deux de Maîche ; et ont les père et témoins signé avec nous le présent acte de naissance après lecture. » Signatures : Méloy, A. Méloy, D. Choulet, Mauvais (maire). Table annuelle 1825 (vue 279) : « Choulet marie justine — 7 novembre ».",
+    "personnes_citees": [
+      {
+        "nom": "Choulet Jean Baptiste Désiré",
+        "role": "père, déclarant",
+        "age": "45 ans [?]"
+      },
+      {
+        "nom": "Perriot-Conte Marie Reine Marcelline",
+        "role": "mère",
+        "age": "40 ans [?]"
+      },
+      {
+        "nom": "Choulet Marie Justine",
+        "role": "enfant née le 7 novembre 1825 à 1 h du matin",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0041",
+    "tache": "T0024",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images téléchargées par script (ad25.py), URL identiques à la référence. Parents identiques à resultat.json : Jean Baptiste Désiré Choulet et Marie Reine Marceline Périot-Comte (graphie de la naissance lue Perriot/Serriot conte, initiale douteuse ; la lecture Périot-comte de l'acte de décès est nette). Identification : le décès nomme la même personne (Marie Justine Choulet, née à Maîche en 1825, 40 ans) avec les mêmes parents et l'époux Eugène Mercier d'Urtière, ce qui rattache à la mère de Léon Marcellin Mercier (preuves antérieures du dossier, non relues ici). Seul écart : date de naissance 6 déc (décès) vs 7 nov 1825 (acte de naissance, qui gagne), déjà signalé par le chercheur. Prénom de la mère complété de 'Josephte' dans l'acte de décès seulement.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0042": {
+    "type_acte": "deces",
+    "date": "6 NOV 1866",
+    "lieu": "Urtière, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Urtière, D an II-1912 (168 vues), registre 1866, acte n° 2 (début vue 101, fin en tête de vue 102 avec la table annuelle)",
+    "vue": "101-102/168",
+    "url": "https://archives.doubs.fr/ark:/25993/0qch62bxdptj/ce455e8b-33e0-45ea-8b8b-c8fc5c6f4564",
+    "extrait": "Acte n° 2, « Décès de Choulet Marie Justine » : « L'an mil huit cent soixante six le six du mois de novembre à cinq heure du soir par devant nous Marcelin Chardon maire officier de l'état civil de la commune d'Urtière canton de Maîche département du Doubs sont comparus Eugène Mercier âgé de quarante un ans cultivateur époux de la défunte et Aristide Ligier âgé de cinquante un ans cultivateur beaufrère par alliance de la défunte les deux domiciliés à Urtière lesquels nous ont déclaré que Marie Justine Choulet âgée de quarante ans cultivatrice domiciliée à Urtière était décédée le six de ce mois à cinq heure du matin était née à Maîche le six décembre [sic] mil huit cent vingt[…] » (vue 102, haut) « cinq, fille de Désiré Choulet et de Reine Josephte Marceline Périot-comte, épouse de Eugène Mercier. Après nous être assuré du décès […] ». Signatures : Aristide Ligier, Eug. Mercier, M. Chardon. Table annuelle des décès 1866 : n° 1 Jeannoutot Marie Célina, n° 2 « Choulet Marie Justine, 6 novembre 1866 ».",
+    "personnes_citees": [
+      {
+        "nom": "Choulet Marie Justine",
+        "role": "défunte, épouse de Eugène Mercier",
+        "age": "40 ans"
+      },
+      {
+        "nom": "Choulet Désiré",
+        "role": "père de la défunte",
+        "age": null
+      },
+      {
+        "nom": "Périot-comte Reine Josephte Marceline",
+        "role": "mère de la défunte",
+        "age": null
+      },
+      {
+        "nom": "Mercier Eugène",
+        "role": "époux, déclarant",
+        "age": "41 ans"
+      },
+      {
+        "nom": "Ligier Aristide",
+        "role": "beau-frère par alliance, déclarant",
+        "age": "51 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0042",
+    "tache": "T0024",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images téléchargées par script (ad25.py), URL identiques à la référence. Parents identiques à resultat.json : Jean Baptiste Désiré Choulet et Marie Reine Marceline Périot-Comte (graphie de la naissance lue Perriot/Serriot conte, initiale douteuse ; la lecture Périot-comte de l'acte de décès est nette). Identification : le décès nomme la même personne (Marie Justine Choulet, née à Maîche en 1825, 40 ans) avec les mêmes parents et l'époux Eugène Mercier d'Urtière, ce qui rattache à la mère de Léon Marcellin Mercier (preuves antérieures du dossier, non relues ici). Seul écart : date de naissance 6 déc (décès) vs 7 nov 1825 (acte de naissance, qui gagne), déjà signalé par le chercheur. Prénom de la mère complété de 'Josephte' dans l'acte de décès seulement.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
   }
 }

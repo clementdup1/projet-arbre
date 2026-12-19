@@ -281,15 +281,24 @@
     "generation": 5,
     "branche": "Roch",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "23 FEB 1837",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0029"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
       "horloger"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0043",
+    "mere": "P0044",
+    "filiation_preuves": [
+      "PR0029",
+      "PR0030"
+    ],
     "notes": []
   },
   "P0012": {
@@ -367,15 +376,23 @@
     "generation": 5,
     "branche": "Roch",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "10 AUG 1844",
+      "lieu": "Chamesol, Doubs, France",
+      "preuves": [
+        "PR0035"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
       "horloger"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0049",
+    "mere": "P0050",
+    "filiation_preuves": [
+      "PR0035"
+    ],
     "notes": []
   },
   "P0015": {
@@ -387,19 +404,30 @@
     "generation": 5,
     "branche": "Roch",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "3 FEB 1846",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0037",
+        "PR0038"
+      ]
+    },
     "bapteme": null,
     "deces": {
       "date": "16 AUG 1884",
       "lieu": "Charquemont, Doubs, France",
       "preuves": [
-        "PR0010"
+        "PR0010",
+        "PR0038"
       ]
     },
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0051",
+    "mere": "P0052",
+    "filiation_preuves": [
+      "PR0037",
+      "PR0038"
+    ],
     "notes": []
   },
   "P0016": {
@@ -692,15 +720,24 @@
     "generation": 5,
     "branche": "Mercier",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "BET 1824 AND 1825",
+      "lieu": "Montbaron, Gournois, Doubs, France",
+      "preuves": [
+        "PR0039"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
-      "cultivateur"
+      "cultivateur",
+      "horloger"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0053",
+    "mere": "P0054",
+    "filiation_preuves": [
+      "PR0039"
+    ],
     "notes": []
   },
   "P0027": {
@@ -712,15 +749,30 @@
     "generation": 5,
     "branche": "Mercier",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "7 NOV 1825",
+      "lieu": "Maîche, Doubs, France",
+      "preuves": [
+        "PR0041"
+      ]
+    },
     "bapteme": null,
-    "deces": null,
+    "deces": {
+      "date": "6 NOV 1866",
+      "lieu": "Urtière, Doubs, France",
+      "preuves": [
+        "PR0042"
+      ]
+    },
     "metiers": [
       "cultivatrice"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0057",
+    "mere": "P0058",
+    "filiation_preuves": [
+      "PR0041",
+      "PR0042"
+    ],
     "notes": []
   },
   "P0028": {
@@ -909,13 +961,22 @@
     "generation": 3,
     "branche": "Filz",
     "statut": "acquis",
-    "naissance": null,
+    "naissance": {
+      "date": "14 JUN 1892",
+      "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
+      "preuves": [
+        "PR0025"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0039",
+    "mere": "P0040",
+    "filiation_preuves": [
+      "PR0025",
+      "PR0026"
+    ],
     "notes": [
       "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
     ]
@@ -929,6 +990,87 @@
     "generation": 3,
     "branche": "Bisoffi",
     "statut": "acquis",
+    "naissance": {
+      "date": "6 AUG 1896",
+      "lieu": "Trambileno, Trentin, Italie",
+      "preuves": [
+        "PR0028"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0041",
+    "mere": "P0042",
+    "filiation_preuves": [
+      "PR0028"
+    ],
+    "notes": [
+      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
+    ]
+  },
+  "P0039": {
+    "id": "P0039",
+    "nom": "Filz",
+    "prenoms": "Cesare Basilio",
+    "sexe": "M",
+    "sosa": 28,
+    "generation": 4,
+    "branche": "Filz",
+    "statut": "prouve",
+    "naissance": {
+      "date": "4 NOV 1865",
+      "lieu": "Serrada (Folgaria), Trentin, Italie",
+      "preuves": [
+        "PR0031"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0045",
+    "mere": "P0046",
+    "filiation_preuves": [
+      "PR0031"
+    ],
+    "notes": []
+  },
+  "P0040": {
+    "id": "P0040",
+    "nom": "Trojer",
+    "prenoms": "Giuseppina",
+    "sexe": "F",
+    "sosa": 29,
+    "generation": 4,
+    "branche": "Filz",
+    "statut": "prouve",
+    "naissance": {
+      "date": "22 SEP 1868",
+      "lieu": "Rovereto, Trentin-Haut-Adige, Italie",
+      "preuves": [
+        "PR0033"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0047",
+    "mere": "P0048",
+    "filiation_preuves": [
+      "PR0033",
+      "PR0034"
+    ],
+    "notes": []
+  },
+  "P0041": {
+    "id": "P0041",
+    "nom": "Bisoffi",
+    "prenoms": "Francesco",
+    "sexe": "M",
+    "sosa": 30,
+    "generation": 4,
+    "branche": "Bisoffi",
+    "statut": "prouve",
     "naissance": null,
     "bapteme": null,
     "deces": null,
@@ -936,8 +1078,366 @@
     "pere": null,
     "mere": null,
     "filiation_preuves": [],
-    "notes": [
-      "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Noms d'après MyHeritage.), 2026-12-19"
-    ]
+    "notes": []
+  },
+  "P0042": {
+    "id": "P0042",
+    "nom": "Bisoffi",
+    "prenoms": "Maria",
+    "sexe": "F",
+    "sosa": 31,
+    "generation": 4,
+    "branche": "Bisoffi",
+    "statut": "prouve",
+    "naissance": {
+      "date": "17 DEC 1865",
+      "lieu": "Trambileno, Trentin, Italie",
+      "preuves": [
+        "PR0040"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0055",
+    "mere": "P0056",
+    "filiation_preuves": [
+      "PR0040"
+    ],
+    "notes": []
+  },
+  "P0043": {
+    "id": "P0043",
+    "nom": "Roch",
+    "prenoms": "Claude Légier Louis",
+    "sexe": "M",
+    "sosa": 96,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": {
+      "date": "ABT 1801",
+      "lieu": "",
+      "preuves": [
+        "PR0029"
+      ]
+    },
+    "bapteme": null,
+    "deces": {
+      "date": "BEF 16 APR 1859",
+      "lieu": "Le Cartot, Fournets-Luisans, Doubs, France",
+      "preuves": [
+        "PR0030"
+      ]
+    },
+    "metiers": [
+      "préposé des douanes",
+      "retraité des douanes"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0044": {
+    "id": "P0044",
+    "nom": "Bourgeois",
+    "prenoms": "Marie Julie Mélitine",
+    "sexe": "F",
+    "sosa": 97,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": {
+      "date": "ABT 1803",
+      "lieu": "",
+      "preuves": [
+        "PR0029",
+        "PR0030"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0045": {
+    "id": "P0045",
+    "nom": "Filz",
+    "prenoms": "Angelo",
+    "sexe": "M",
+    "sosa": 56,
+    "generation": 5,
+    "branche": "Filz",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0046": {
+    "id": "P0046",
+    "nom": "Filz",
+    "prenoms": "Rachele",
+    "sexe": "F",
+    "sosa": 57,
+    "generation": 5,
+    "branche": "Filz",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0047": {
+    "id": "P0047",
+    "nom": "Trojer",
+    "prenoms": "Giuseppe",
+    "sexe": "M",
+    "sosa": 58,
+    "generation": 5,
+    "branche": "Filz",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0048": {
+    "id": "P0048",
+    "nom": "Giacomozzi",
+    "prenoms": "Rosa",
+    "sexe": "F",
+    "sosa": 59,
+    "generation": 5,
+    "branche": "Filz",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0049": {
+    "id": "P0049",
+    "nom": "Curtit",
+    "prenoms": "Pierre Joseph Xavier",
+    "sexe": "M",
+    "sosa": 100,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": {
+      "date": "21 DEC 1857",
+      "lieu": "Chamesol, Doubs, France",
+      "preuves": [
+        "PR0036"
+      ]
+    },
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0050": {
+    "id": "P0050",
+    "nom": "Dusauley",
+    "prenoms": "Jeanne Scholastique",
+    "sexe": "F",
+    "sosa": 101,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivatrice"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0051": {
+    "id": "P0051",
+    "nom": "Pêche",
+    "prenoms": "Fortuné",
+    "sexe": "M",
+    "sosa": 102,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cordonnier"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0052": {
+    "id": "P0052",
+    "nom": "Gauthier",
+    "prenoms": "Marie Victorine",
+    "sexe": "F",
+    "sosa": 103,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horlogère"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0053": {
+    "id": "P0053",
+    "nom": "Mercier",
+    "prenoms": "Louis Joseph",
+    "sexe": "M",
+    "sosa": 104,
+    "generation": 6,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": {
+      "date": "25 NOV 1833",
+      "lieu": "Montbaron, Gournois, Doubs, France",
+      "preuves": [
+        "PR0039"
+      ]
+    },
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0054": {
+    "id": "P0054",
+    "nom": "Willemin",
+    "prenoms": "Mélanie",
+    "sexe": "F",
+    "sosa": 105,
+    "generation": 6,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0055": {
+    "id": "P0055",
+    "nom": "Bisoffi",
+    "prenoms": "Domenico",
+    "sexe": "M",
+    "sosa": 62,
+    "generation": 5,
+    "branche": "Bisoffi",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0056": {
+    "id": "P0056",
+    "nom": "Zencher",
+    "prenoms": "Maria",
+    "sexe": "F",
+    "sosa": 63,
+    "generation": 5,
+    "branche": "Bisoffi",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0057": {
+    "id": "P0057",
+    "nom": "Choulet",
+    "prenoms": "Jean Baptiste Désiré",
+    "sexe": "M",
+    "sosa": 106,
+    "generation": 6,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0058": {
+    "id": "P0058",
+    "nom": "Périot-Comte",
+    "prenoms": "Marie Reine Marceline",
+    "sexe": "F",
+    "sosa": 107,
+    "generation": 6,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
   }
 }

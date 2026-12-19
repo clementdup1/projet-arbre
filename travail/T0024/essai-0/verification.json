@@ -1,0 +1,7 @@
+{
+ "tache": "T0024",
+ "verdict": "confirme",
+ "transcription_independante": "Naissance Maîche 7 nov 1825 n° 20 (vue 278) : enfant féminin née ce jour à 1 h du matin, prénoms Marie Justine, de Jean Baptiste Désiré Choulet, 45 ans, cultivateur à Maîche (déclarant, signe D. Choulet) et de Marie Reine Marcelline [P/S]erriot conte [?], 40 ans, sa légitime épouse. Décès Urtière 6 nov 1866 n° 2 (vues 101-102) : Marie Justine Choulet, 40 ans, cultivatrice à Urtière, épouse d'Eugène Mercier (41 ans, déclarant), née à Maîche le six décembre 1825, fille de Désiré Choulet et de Reine Josephte Marceline Périot-comte ; table annuelle 1866 conforme. Détail : travail/T0024/transcription_verif.md.",
+ "notes": "Images téléchargées par script (ad25.py), URL identiques à la référence. Parents identiques à resultat.json : Jean Baptiste Désiré Choulet et Marie Reine Marceline Périot-Comte (graphie de la naissance lue Perriot/Serriot conte, initiale douteuse ; la lecture Périot-comte de l'acte de décès est nette). Identification : le décès nomme la même personne (Marie Justine Choulet, née à Maîche en 1825, 40 ans) avec les mêmes parents et l'époux Eugène Mercier d'Urtière, ce qui rattache à la mère de Léon Marcellin Mercier (preuves antérieures du dossier, non relues ici). Seul écart : date de naissance 6 déc (décès) vs 7 nov 1825 (acte de naissance, qui gagne), déjà signalé par le chercheur. Prénom de la mère complété de 'Josephte' dans l'acte de décès seulement.",
+ "modele": "opus"
+}

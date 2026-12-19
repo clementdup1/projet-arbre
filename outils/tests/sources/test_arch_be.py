@@ -22,3 +22,9 @@ def test_filtre_lieu_annee():
     total, docs = arch_be.rechercher("De Groote", lieu="Dikkelvenne", maximum=5)
     assert total > 0
     assert all(d["ACTPLACE"] == "Dikkelvenne" for d in docs)
+
+
+def test_registres_gentbrugge():
+    v = arch_be.registres("Gentbrugge (Gent)", 1)
+    assert any(r["bookpart"] == "60201" and r["debut"] == "1900" for r in v)
+    assert any(r["table"] for r in v)
