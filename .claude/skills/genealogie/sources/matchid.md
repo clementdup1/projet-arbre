@@ -34,3 +34,6 @@ Pas de registre : c'est un index. Chercher par nom + prénom + date de naissance
 Piste C (rien à conclure sur l'arbre) : Pierre Fernand Dupin, né 29/01/1910 à Châlons-sur-Marne, **décédé le 14/09/1999 à Châlons-sur-Marne (Châlons-en-Champagne), acte de décès n° 470, 89 ans** ; fichier INSEE 1999, ligne 510856 ; https://deces.matchid.io/id/OSA0-OpHlX7L. Trouvé le 2026-12-19 par `matchid.py Dupin Pierre 29/01/1910`. De même Albertine Yvonne Lefevre, née 19/02/1912 à Fresnes-en-Tardenois, décédée 20/02/2004 à Châlons-sur-Marne, acte n° 91 (`matchid.py Lefevre Albertine 19/02/1912`).
 
 ## Retours terrain
+- 2026-12-19 (T0003) : Michel Armand Roch : deces 05/11/2007 Montbeliard, acte 806 (id 1YEReT1UC-g_), naissance 12/02/1930 Valentigney confirmee comme releve B de l'etat civil de la personne ; aucun parent.
+- 2026-12-19 (T0002) : Marie Cécile Juliette Emma De Groote trouvée (matchid.py De\ Groote Marie 30/03/1950) : la recherche retourne aussi des homonymes d'autres personnes, filtrer par date et lieu. Aucun parent dans le fichier INSEE.
+- 2026-12-19 (T0004) : Pas de résultat pour les décès avant 1970 ni pour les personnes vivantes ; ne nomme jamais les parents.

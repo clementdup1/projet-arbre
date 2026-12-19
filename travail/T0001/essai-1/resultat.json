@@ -1,0 +1,11 @@
+{"tache":"T0001","statut":"bloque","personne":"P0004",
+ "parents":{"pere":null,"mere":null},
+ "preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},
+ "identification":"Aucune preuve : l'acte de naissance de Michel Dupin (4 avril 1949, Châlons-sur-Marne) a moins de 100 ans et n'est pas en ligne ; les actes de mariage de Michel (années 1970 probables) sont également hors accès libre.",
+ "confiance":"faible",
+ "essais":["AD51 etat civil Châlons, recherche année 1949 : aucun résultat","AD51 Châlons 1935-1960 : seuls mariages (jusqu'à ~1941-1950) et décès sont en ligne ; aucune série de naissances après les années 1930 ; la naissance 1949 n'est pas consultable","MatchID : ne nomme pas les parents ; Michel vivant selon les pistes, donc absent du fichier des décès","Pistes MyHeritage et Excel concordent (père Pierre Fernand Dupin 29/01/1910 Châlons, mère Albertine Yvonne Lefevre 19/02/1912 Fresnes-en-Tardenois) mais restent de niveau C","Le mariage des parents (années 1930-40, AD51 2 E 119, mariages 1935-1941 en ligne) ne nommerait pas Michel et ne prouverait pas sa filiation"],
+ "debloquer_par":"acte_naissance_michel_1949_demande_mairie_ou_copie_integrale_par_Clement (Michel Dupin est son grand-père/ascendant : demande d'extrait avec filiation à la mairie de Châlons-en-Champagne, ou livret de famille / acte de mariage de Michel ou de Laurent en possession de la famille)",
+ "besoin_outil":null,
+ "apprentissages":[{"source":"ad51","texte":"Châlons-sur-Marne : le formulaire état civil ne renvoie rien pour 1949 ; pour 1935-1960 on ne trouve que des registres de mariages (jusqu'à ~1941-1950) et de décès, aucun registre de naissances postérieur aux années 1930. Les naissances de moins de 100 ans ne sont pas en ligne."}],
+ "divergences":[]}

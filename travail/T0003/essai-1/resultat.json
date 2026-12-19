@@ -1,0 +1,20 @@
+{"tache":"T0003","statut":"bloque","personne":"P0006",
+ "parents":{"pere":null,"mere":null},
+ "preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},
+ "identification":"",
+ "confiance":"faible",
+ "essais":[
+  "Pistes (C) : MyHeritage et Excel donnent Georges Gaston Arsene Roch (Charquemont 26 JUN 1895) et Marie Alice Mercier (Charquemont 31 JAN 1897) ; non prouve.",
+  "Naissance 12 FEB 1930 a Valentigney : acte de moins de 100 ans, hors numerisation AD25 (registres en ligne 1737-1912, jusqu'a 1922 pour certaines communes) ; non accessible en ligne.",
+  "MatchID (matchid.py Roch Michel 12/02/1930) : releve INSEE du deces trouve (05/11/2007 Montbeliard, acte n. 806, id 1YEReT1UC-g_), mais la base ne nomme pas les parents : ne prouve pas la filiation.",
+  "Mariage de Michel (probablement apres 1950) et deces des parents (Georges 1959, Marie Alice 1973 a Montbeliard) : actes recents, non en ligne ; Montbeliard hors AD25 (site de la ville).",
+  "Fiche matricule du pere (classe 1915) : concerne Georges, ne nomme pas Michel ; ne prouve pas la filiation de Michel.",
+  "data/ressources_numeriques.txt : uniquement des arbres Geneanet (niveau C).",
+  "Chrome non utilise : aucune source en ligne libre ne couvre un acte de 1930 pour cette personne."
+ ],
+ "debloquer_par":"copie_acte_naissance_1930_mairie_Valentigney (Clement, petit-fils, peut demander la copie integrale a la mairie de Valentigney ; acte communicable aux descendants directs) ou livret de famille / acte de mariage de Michel fournis par la famille",
+ "besoin_outil":null,
+ "apprentissages":[{"source":"ad25","texte":"Les naissances de moins de 100 ans (apres 1925 environ) ne sont pas en ligne : pour une personne nee apres 1922, aucune preuve de filiation en acces libre ; passer par une demande a la mairie."},
+  {"source":"matchid","texte":"Michel Armand Roch : deces 05/11/2007 Montbeliard, acte 806 (id 1YEReT1UC-g_), naissance 12/02/1930 Valentigney confirmee comme releve B de l'etat civil de la personne ; aucun parent."}],
+ "divergences":[]}

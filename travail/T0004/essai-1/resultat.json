@@ -1,0 +1,24 @@
+{"tache":"T0004","statut":"bloque","personne":"P0007",
+ "parents":{"pere":null,"mere":null},
+ "preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},
+ "identification":"",
+ "confiance":"faible",
+ "essais":[
+  "MatchID (matchid.py) : Filz Claudine 28/06/1936, Roch Claudine 28/06/1936, Filz Olderico 1892, Bisoffi/Filz Amelia 1896 : aucun résultat (Claudine probablement vivante ; le père est mort en 1964, avant le fichier INSEE 1970 ; la mère morte en 1989 n'apparaît pas sous ces graphies). MatchID ne nomme de toute façon pas les parents.",
+  "AD25 (ad25.py Vieux-Charmont) : registres N/M/D numérisés seulement jusqu'en 1912 (N 1871-1912, M 1875-1912, D 1873-1912) ; la naissance de 1936 n'est pas en ligne (règle CNIL des 100 ans ; AD25 ne met en ligne que 1737-1912, parfois jusqu'en 1922/1932).",
+  "Recensement : Claudine est née le 28 juin 1936, après le recensement de mars 1936 et après celui de 1931 ; elle n'y figure donc pas. Listes AD25 en ligne seulement jusqu'à 1936.",
+  "Fiche matricule : sans objet (femme).",
+  "Recherche web (nom des deux parents + Vieux-Charmont) : aucun relevé en accès libre. Relevés Geneanet/CEGFC du Doubs = Premium (masqués), interdits au projet.",
+  "Mariage de Claudine Filz avec Michel Armand Roch (vers 1950-1960) : postérieur à 1912, non numérisé en ligne.",
+  "Chrome non autorisé pour cette tâche ; il n'aurait rien changé (aucun acte de cette époque en ligne gratuitement)."
+ ],
+ "debloquer_par":"acte_papier : extrait d'acte de naissance avec filiation de Claudine Pierrette Filz (née le 28/06/1936 à Vieux-Charmont), à demander à la mairie de Vieux-Charmont (acte de plus de 75 ans, communicable) ; ou acte de mariage Roch-Filz / livret de famille détenu par la famille de Clément, ou copie intégrale de l'acte de naissance de Michel Roch/Claudine Filz fournie par Clément.",
+ "besoin_outil":null,
+ "apprentissages":[
+  {"source":"ad25","texte":"Les registres d'état civil en ligne s'arrêtent en 1912 (jusqu'à 1922 ou 1932 pour certains) : aucun acte de naissance/mariage postérieur n'est consultable en ligne. Pour les personnes nées après 1912, il faut une copie obtenue en mairie ou un document familial."},
+  {"source":"matchid","texte":"Pas de résultat pour les décès avant 1970 ni pour les personnes vivantes ; ne nomme jamais les parents."}
+ ],
+ "divergences":[
+  "Pistes MyHeritage vs Excel : mère née à Vanza (MyHeritage) ou Trembilleno (Excel) ; grand-père paternel Cesare né 1856 (MyHeritage) ou 1866 (Excel) ; grand-mère Trojer (MyHeritage) ou Traïr (Excel). Non tranché, aucune preuve."
+ ]}
