@@ -46,3 +46,31 @@ def test_export_titre_presse():
     from conftest import preuve
     etat = el.Etat(personnes={}, preuves={"PR0001": preuve("PR0001", "A", type_acte="presse")}, taches={})
     assert "1 TITL Article de presse" in eg.exporter(etat)
+
+
+def test_confirme_archive_le_dossier(racine):
+    """Une tâche prouvée puis rouverte ne doit pas réappliquer l'ancienne vérification."""
+    ecrire(racine, "T0001", resultat(), "confirme")
+    ig.integrer(racine, "T0001")
+    d = racine / "travail" / "T0001"
+    assert not (d / "verification.json").exists()
+    assert not (d / "resultat.json").exists()
+    assert list(d.glob("essai-*/verification.json"))
+
+
+def test_rouvrir_pour_la_mere(racine):
+    ecrire(racine, "T0001", resultat(mere=False), "confirme")
+    ig.integrer(racine, "T0001")
+    pere_id = el.charger(racine).personnes["P0004"]["pere"]
+    el.marquer(racine, "T0001", "en_cours", motif="mere_a_prouver")
+    pere = {"nom": "Dupin", "prenoms": "Pierre Fernand", "sexe": "M", "naissance": None, "deces": None,
+            "metiers": [], "existant": pere_id}
+    ecrire(racine, "T0001", resultat(parents={"pere": pere, "mere": resultat()["parents"]["mere"]}), "confirme")
+    ig.integrer(racine, "T0001")
+    e = el.charger(racine)
+    michel = e.personnes["P0004"]
+    assert michel["pere"] == pere_id and michel["mere"]
+    assert e.personnes[michel["mere"]]["sosa"] == 9
+    assert sum(1 for p in e.personnes.values() if p["prenoms"] == "Pierre Fernand") == 1
+    nouvelles = [t for t in e.taches.values() if t["personne"] == michel["mere"]]
+    assert len(nouvelles) == 1 and e.taches["T0001"]["statut"] == "prouve"

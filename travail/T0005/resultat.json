@@ -1,0 +1,148 @@
+{
+ "tache": "T0005",
+ "statut": "trouve",
+ "personne": "P0008",
+ "parents": {
+  "pere": {
+   "nom": "Roch",
+   "prenoms": "Paul Léon Aimé",
+   "sexe": "M",
+   "naissance": {
+    "date": "4 OCT 1864",
+    "lieu": "Charquemont, Doubs, France",
+    "preuves": [
+     "r2"
+    ]
+   },
+   "deces": null,
+   "metiers": [
+    "horloger"
+   ],
+   "existant": null,
+   "homonyme_ecarte": false
+  },
+  "mere": {
+   "nom": "Curtit",
+   "prenoms": "Marie Valentine Irma",
+   "sexe": "F",
+   "naissance": null,
+   "deces": null,
+   "metiers": [
+    "horlogère"
+   ],
+   "existant": null,
+   "homonyme_ecarte": false
+  }
+ },
+ "preuves": [
+  {
+   "ref": "r1",
+   "type_acte": "mariage",
+   "date": "5 JUN 1920",
+   "lieu": "Charquemont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Charquemont, M 1913-1922",
+   "vue": "média 63/84, acte n° 14",
+   "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+   "extrait": "N° 14. Mariage. Le cinq juin mil neuf cent vingt, à six heures [du soir ?], devant Nous [Auguste Chatelain, maire] ... ont comparu publiquement en la maison commune : (1) Roch, Georges Gaston Arsène, horloger, né à Charquemont le vingt-[six ?] juin mil huit cent quatre-vingt-quinze, vingt-cinq ans, domicilié aux Écorces (Doubs), fils de (1) Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de (2) Marie Valentine Irma Curtit, son épouse, horlogère, domiciliée à Charquemont, « nous disons : aux Écorces », d'une part ; et (1) Marie Alice Mercier, horlogère, née à Charquemont le trente-un janvier mil huit cent quatre-vingt-dix-sept, vingt-trois ans, domiciliée à Charquemont, fille de (1) Léon Marcellin Mercier, horloger, et de (2) Marie Alice Jeannerret [lecture à confirmer], horlogère, son épouse, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile Spiney/Grivet [?], horloger à Maîche/Mortiers [?]. Signatures : Alice Mercier, Gaston Roch, Marie Roch, Léon Mercier, Roch Paul, Roch Louis [?], Marie Mercier.",
+   "personnes_citees": [
+    {
+     "nom": "Roch Georges Gaston Arsène",
+     "role": "époux",
+     "age": "25 ans"
+    },
+    {
+     "nom": "Roch Paul Léon Aimé",
+     "role": "père de l'époux",
+     "age": null
+    },
+    {
+     "nom": "Curtit Marie Valentine Irma",
+     "role": "mère de l'époux",
+     "age": null
+    },
+    {
+     "nom": "Mercier Marie Alice",
+     "role": "épouse",
+     "age": "23 ans"
+    },
+    {
+     "nom": "Mercier Léon Marcellin",
+     "role": "père de l'épouse",
+     "age": null
+    },
+    {
+     "nom": "Jeannerret Marie Alice [?]",
+     "role": "mère de l'épouse",
+     "age": null
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  },
+  {
+   "ref": "r2",
+   "type_acte": "naissance",
+   "date": "4 OCT 1864",
+   "lieu": "Charquemont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Charquemont, N 1833-1864",
+   "vue": "média 318/320, acte n° 54",
+   "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+   "extrait": "N° 54. Naissance de Roch, Paul Léon Aimé, 4 octobre 1864 (marge : « 4 8bre 1864 »). Déclaration devant le maire Joseph Alexandre Mongin : Roch, Hippolyte Lucien, âgé de vingt-sept ans, horloger, domicilié au village de Charquemont, présente un enfant de sexe masculin, né le jour même à neuf heures du matin, de lui déclarant et de Poncot [Herminie Honorine], son épouse, âgée de vingt-quatre ans, ... auquel il donne les prénoms de Paul Léon Aimé. Témoins : Marien Vuillemin(?) 50 ans et Pierre Dubois (?) 22 ans [lectures partielles].",
+   "personnes_citees": [
+    {
+     "nom": "Roch Paul Léon Aimé",
+     "role": "enfant",
+     "age": null
+    },
+    {
+     "nom": "Roch Hippolyte Lucien",
+     "role": "père",
+     "age": "27 ans"
+    },
+    {
+     "nom": "Poncot Herminie Honorine",
+     "role": "mère",
+     "age": "24 ans"
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  }
+ ],
+ "filiation_preuves": [
+  "r1"
+ ],
+ "faits_enfant": {
+  "naissance": {
+   "date": "26 JUN 1895",
+   "lieu": "Charquemont, Doubs, France",
+   "preuves": [
+    "r1"
+   ]
+  },
+  "metiers": [
+   "horloger"
+  ]
+ },
+ "identification": "L'acte de mariage n° 14 (Charquemont, 5 juin 1920) nomme l'époux Georges Gaston Arsène Roch, né à Charquemont le 26 juin 1895 (25 ans), fils de Paul Léon Aimé Roch et de Marie Valentine Irma Curtit : mêmes prénoms, même date et lieu de naissance, mêmes parents que la fiche matricule (PR0002, classe 1915, domiciliés Charquemont) ; la date de mariage 5 juin 1920 et l'épouse Marie Alice Mercier (° 31 janv. 1897 Charquemont) concordent avec la mention marginale du relevé CEGFC de sa naissance (piste C) et avec le recensement 1936 (Alice née 1897, enfants nés à Valentigney 1921-1930 ; matricule : domicile Valentigney 23-9-1920, soit juste après le mariage). Aucun homonyme sur la commune : les trois prénoms sont rares. Père : naissance 4 oct. 1864 à Charquemont (acte n° 54, r2) donnant Paul Léon Aimé, fils d'Hippolyte Lucien Roch et d'Herminie Honorine Poncot, ce qui correspond à la piste MyHeritage.",
+ "confiance": "forte",
+ "essais": [
+  "AD25 Charquemont M 1913-1922 (84 vues, doubles pages, 2 actes par vue) : année 1920 à partir de la vue 60 (actes n° 8-9 avril) ; vue 63 : acte n° 14, 5 juin 1920, Roch × Mercier trouvé.",
+  "AD25 Charquemont N 1833-1864 : acte n° 54 (4 oct. 1864), vue 318, naissance du père Paul Léon Aimé Roch.",
+  "Acte de naissance de Georges (26 juin 1895) : introuvable dans N 1893-1912 de Charquemont (essai 1, table annuelle 1895 sans Roch), alors que l'acte de mariage et la matricule le disent né à Charquemont : acte peut-être omis ou transcrit autrement ; non nécessaire puisque le mariage prouve la filiation.",
+  "Mère (Curtit, ° 16 sept. 1870 Charquemont, piste) : naissance non cherchée (hors budget), laissée à null."
+ ],
+ "debloquer_par": null,
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad25",
+   "texte": "Charquemont M 1913-1922 (84 vues, ark sb9v1wlz4xgp) : la visionneuse s'ouvre sans page de conditions ; double page = 2 actes par vue ; juin 1920 aux vues 62-63 (vue 60 = avril 1920, n° 8-9 ; vue 63 = n° 14-15 du 5 juin). Le champ Média accepte la saisie ; clic sur la flèche suivant (832,59) pour avancer. Charquemont N 1833-1864 : octobre 1864 = vue 318 (acte n° 54 = 4 oct. 1864) ; chaque vue ≈ 6 actes. Les mariages de 1920 donnent l'âge, le lieu de naissance et les parents des deux époux ; les Écorces ont leur propre mairie mais l'acte peut être à Charquemont (domicile de l'épouse)."
+  }
+ ],
+ "divergences": [
+  "La fiche matricule (PR0002) et l'acte de mariage disent Georges né à Charquemont le 26 juin 1895 ; son acte de naissance est introuvable dans le registre de Charquemont 1895 (table annuelle sans Roch)."
+ ]
+}

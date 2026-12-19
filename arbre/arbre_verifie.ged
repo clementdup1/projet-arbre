@@ -83,8 +83,11 @@
 2 SURN Roch
 1 SEX M
 1 BIRT
-2 DATE 12 FEB 1930
+2 DATE 1930
 2 PLAC Valentigney, Doubs,  France
+2 SOUR @PR0001@
+3 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+3 QUAY 3
 1 DEAT
 2 DATE 5 NOV 2007
 2 PLAC Montbéliard, Doubs, Bourgogne-Franche-Comté, France
@@ -92,6 +95,8 @@
 1 _SOSA 6
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 NOTE T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)
+1 FAMC @F0004@
 1 FAMS @F0003@
 0 @P0007@ INDI
 1 NAME Claudine Pierrette /Filz/
@@ -106,6 +111,21 @@
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
 1 FAMS @F0003@
+0 @P0008@ INDI
+1 NAME Georges Gaston Arsène /Roch/
+2 GIVN Georges Gaston Arsène
+2 SURN Roch
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1895
+2 PLAC Charquemont, Doubs, France
+2 SOUR @PR0002@
+3 PAGE 1 R 438, matricule 2344, vue média 493/765
+3 QUAY 3
+1 OCCU polisseur sur métaux
+1 REFN P0008
+1 _SOSA 12
+1 FAMS @F0004@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -118,4 +138,35 @@
 1 HUSB @P0006@
 1 WIFE @P0007@
 1 CHIL @P0003@
+0 @F0004@ FAM
+1 HUSB @P0008@
+1 CHIL @P0006@
+1 SOUR @PR0001@
+2 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+2 QUAY 3
+0 @PR0001@ SOUR
+1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
+1 AUTH AD Doubs
+1 PUBL Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd
+2 CONT Vue : média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Ménage lu à la loupe d'écran (manuscrit, image de faible résolution) : Roch, Gaston, né 1895 à Charquemont, chef ; Alice, 1897, épouse ; George, 1924 (Valentigney ?), fils ; Louise ? 1927/19
+2 CONC 28, fille ; Michel, 1930, fils. Lieu de naissance de Michel non lisible avec certitude. Prénom du chef lu « Gaston » (Georges Gaston Arsène).
+1 REFN PR0001
+0 @PR0002@ SOUR
+1 TITL Acte de matricule — Belfort (bureau de recrutement), classe 1915 1915
+1 AUTH AD Territoire de Belfort
+1 PUBL 1 R 438, matricule 2344
+1 NOTE URL : https://archives.territoiredebelfort.fr/ark:/12997/vrn2zh50pxcw/9cf21501-b09e-4960-8510-643076bed577
+2 CONT Vue : média 493/765
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Roch, Georges Gaston Arsène, né le 26 juin 1895 à Charquemont (canton de Maîche, Doubs), polisseur sur métaux, fils de Paul Léon Aimé et de Curtit Marie Valentine Irma, domiciliés à Charquem
+2 CONC ont. Domiciles successifs en marge : 1920 Valentigney ? (lecture douteuse), 1930 Audincourt/Valentigney ? (douteux), 16-12-1931 Grand-Charmont, 14-1-1937 Grand-Charmont, puis Montbéliard (lectures par
+2 CONC tielles). Relevé Grand Mémorial retrouvé (Roch Georges Gaston Arsène, 1895, Charquemont, classe 1915, 1_r_438, matricule 2344).
+1 REFN PR0002
 0 TRLR

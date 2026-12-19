@@ -1,0 +1,20 @@
+{"tache":"T0005","statut":"bloque","personne":"P0008",
+ "parents":{"pere":null,"mere":null},
+ "preuves":[],"filiation_preuves":[],
+ "faits_enfant":{},
+ "identification":"Aucun acte trouve : la naissance du 26 juin 1895 n'est pas dans le registre des naissances de Charquemont 1895.",
+ "confiance":"faible",
+ "essais":[
+  "AD25 Charquemont, registre N 1893-1912 (305 vues), annee 1895 = medias 43 a 53 environ. Vue 45 : actes du 24 mars au 4 mai 1895 (n 12-19). Vue 47 : actes n 27 (Renaud, 11 juin) a n 34 (Isabey, 7 juillet) ; n 30 Gaiffe nee le 25 juin, declaree le 27 juin ; n 31 Brischoux, n 32 Saupe (1er juillet), n 33 Poncet (2 juillet). Aucun Roch entre le 25 juin et le 7 juillet. Vue 48 : actes de juillet-aout 1895 (n 35 a 42), aucun Roch.",
+  "Table alphabetique des naissances 1895 de Charquemont (vues 51-53, 54 actes, signee le 1er juillet 1896 ... lue sur vue 53) : aucun Roch ni Roche ; seules mentions en R : Renaud, Reconnaissance Hanry, Reconnaissance Bonnet, Renguet/Renaud, Richard, Rondot. Donc l'enfant n'est pas ne a Charquemont ni declare a Charquemont en 1895 (sauf acte absent de la table).",
+  "Piste matricule AD90 (PR0002) : ne le 26 juin 1895 a Charquemont, parents Paul Leon Aime Roch et Marie Valentine Irma Curtit domicilies a Charquemont. Contradiction avec le registre : hypotheses a tester = naissance dans une commune voisine (Les Ecorces ou famille Curtit, Les Breseux, Fournet-Blancheroche, Maiche, Montbeliard) transcrite ou non a Charquemont, date de naissance erronee a la matricule, ou transcription tardive par jugement.",
+  "Script ad25.py avec les communes 'Les Ecorces' et 'Les Breseux' : aucun resultat (casse ou libelle du menu a trouver).",
+  "Recherche web 'Roch Georges Gaston Arsene 1895' : rien d'utile.",
+  "Mariage des parents (Paul Leon Aime Roch x Marie Valentine Irma Curtit, vers 1890-1894) non cherche : registre M 1873-1900 (249 vues) a parcourir ; mariage d'Alice Mercier non cherche (hors budget)."
+ ],
+ "debloquer_par":"chemin_inverse : (1) acte de mariage des parents a Charquemont (AD25, M 1873-1900, vues a trouver) pour confirmer les parents et leurs domiciles ; (2) naissances des autres enfants du couple 1890-1905 pour verifier les prenoms ; (3) chercher la naissance de Georges dans les communes voisines (Les Ecorces, Les Breseux, Fournet-Blancheroche, Maiche) ou dans le registre N 1893-1912 de Charquemont a une autre date (verifier 1894 et 1896) ; (4) recensement Charquemont 1896/1901/1906/1911 (AD25) montrant Georges comme fils de Paul Roch ; (5) acte de mariage de Georges avec Alice Mercier (vers 1919-1924) qui nomme ses parents.",
+ "besoin_outil":null,
+ "apprentissages":[
+  {"source":"ad25","texte":"Visionneuse AD25 : le champ 'Media n / total' accepte la saisie directe (triple-clic, taper le numero, Entree) ; pas de page de conditions apparue a l'ouverture de l'URL du registre. Registre N 1893-1912 de Charquemont : media 1 = debut 1893, annee 1895 aux medias 43-53 (environ 4 vues par 8 actes) ; la table alphabetique annuelle des naissances est en fin d'annee (medias 51-53 pour 1895) : utile pour verifier l'absence ou la presence d'un nom sans lire tous les actes. Une vue = double page."}
+ ],
+ "divergences":["La fiche matricule (PR0002) donne Georges Roch ne le 26 juin 1895 a Charquemont ; aucun acte ni entree de table de Charquemont 1895 ne correspond."]}

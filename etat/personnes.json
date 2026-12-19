@@ -133,9 +133,11 @@
     "branche": "Roch",
     "statut": "acquis",
     "naissance": {
-      "date": "12 FEB 1930",
+      "date": "1930",
       "lieu": "Valentigney, Doubs,  France",
-      "preuves": []
+      "preuves": [
+        "PR0001"
+      ]
     },
     "bapteme": null,
     "deces": {
@@ -144,11 +146,14 @@
       "preuves": []
     },
     "metiers": [],
-    "pere": null,
+    "pere": "P0008",
     "mere": null,
-    "filiation_preuves": [],
+    "filiation_preuves": [
+      "PR0001"
+    ],
     "notes": [
-      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+      "acquis — source : arbre MyHeritage de Clément, non prouvé",
+      "T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)"
     ]
   },
   "P0007": {
@@ -174,5 +179,31 @@
     "notes": [
       "acquis — source : arbre MyHeritage de Clément, non prouvé"
     ]
+  },
+  "P0008": {
+    "id": "P0008",
+    "nom": "Roch",
+    "prenoms": "Georges Gaston Arsène",
+    "sexe": "M",
+    "sosa": 12,
+    "generation": 3,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": {
+      "date": "26 JUN 1895",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0002"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "polisseur sur métaux"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
   }
 }

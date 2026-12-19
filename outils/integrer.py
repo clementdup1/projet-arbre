@@ -524,6 +524,7 @@ def _integrer(racine: Path, tache_id: str) -> str:
     elif verif["verdict"] == "confirme":
         crees, divergences = _appliquer_confirme(nouveau, res, verif, tache_id)
         divergences = list(res.get("divergences", [])) + divergences
+        archiver = True  # une tâche rouverte (ex. mere_a_prouver) ne doit pas réappliquer cette vérification
         resume = f"{tache_id} prouvée ({res['confiance']}) : {len(crees)} personne(s) créée(s)"
     elif verif["verdict"] in ("infirme", "incertain"):
         tache["notes"].append(f"Vérification {verif['verdict']} : {verif.get('notes') or ''}")

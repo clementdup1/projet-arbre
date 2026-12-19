@@ -35,3 +35,4 @@
 Piste C (rien à conclure) : **Louis Fernand Dupin**, né en 1876 à Reims (Marne), classe 1896, bureau de recrutement de Châlons-sur-Marne, résidence Suippes (Marne), **registre 1 R 1216, matricule 545** — 1 résultat, trouvé le 2026-12-19 avec l'URL ci-dessus. Niveau B.
 
 ## Retours terrain
+- 2026-12-19 (T0003) : Grand Mémorial : Roch Georges Gaston Arsène (Charquemont 1895, classe 1915, bureau de Belfort, 1_r_438 matricule 2344) ; le lien externe ouvre directement la visionneuse AD90 (Territoire de Belfort) sur la bonne vue, après acceptation des conditions de réutilisation. Les conscrits de l'arrondissement de Montbéliard relèvent de Belfort.

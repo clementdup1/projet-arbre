@@ -64,6 +64,7 @@ Une tâche = prouver les parents d'**une** personne. Budget indicatif : **enviro
    - `reference_a_corriger` : lis le dernier `travail/Txxxx/essai-*/verification.json` ; il dit ce qui n'allait pas dans la référence (URL morte, vue introuvable). Corrige la référence.
    - `recherche_independante` : la tâche sort d'un désaccord entre chercheur et vérificateur. **Ne lis rien dans `travail/Txxxx/essai-*`** et repars de zéro.
    - `chemin_inverse` : les actes directs de la personne sont trop récents pour être en ligne (moins de 75-100 ans). Applique « Chemin inverse » ci-dessous.
+   - `mere_a_prouver` / `pere_a_prouver` : la tâche est rouverte parce qu'un seul parent est prouvé. Mets le parent déjà prouvé avec `"existant": "Pxxxx"` (son id, voir `etat.py chercher`) et propose l'autre parent ; `filiation_preuves` = les documents qui relient la personne à ce second parent.
    - autre ou `null` : déroulé normal.
 2. **Pistes (C).** `python3 outils/pistes.py NOM PRENOM ANNEE` et le champ `pistes` de la tâche : parents supposés, lieux, dates, URL. Elles disent où chercher, jamais quoi conclure.
 3. **Acte de naissance ou de baptême** de la personne (lieu et date connus par un acte déjà prouvé ou par les pistes).

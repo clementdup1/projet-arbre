@@ -1,1 +1,78 @@
-{}
+{
+  "PR0001": {
+    "type_acte": "recensement",
+    "date": "1936",
+    "lieu": "Grand-Charmont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+    "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+    "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+    "extrait": "Ménage lu à la loupe d'écran (manuscrit, image de faible résolution) : Roch, Gaston, né 1895 à Charquemont, chef ; Alice, 1897, épouse ; George, 1924 (Valentigney ?), fils ; Louise ? 1927/1928, fille ; Michel, 1930, fils. Lieu de naissance de Michel non lisible avec certitude. Prénom du chef lu « Gaston » (Georges Gaston Arsène).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Gaston (Georges Gaston Arsène)",
+        "role": "chef de ménage",
+        "age": "né 1895"
+      },
+      {
+        "nom": "Alice",
+        "role": "épouse",
+        "age": "née 1897"
+      },
+      {
+        "nom": "Michel Roch",
+        "role": "fils",
+        "age": "né 1930"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0001",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents selon l'acte : Michel (fils, né 1930, Valentigney par idem) est fils du chef de ménage Gaston Roch ; épouse Alice (née 1897), mère présumée non nommée en filiation. Prénom du chef lu « Gaston » : d'accord avec le chercheur. Identification : Michel 1930 Valentigney = P0006 (12/02/1930 Valentigney). Père = Georges Gaston Arsène Roch (r2) : tient, car j'ai relu moi-même la fiche matricule AD90 1 R 438 n° 2344 (média 493), case « localités successives » : 23-9-1920 Valentigney ; 12-7-1930 Audincourt, rue de Soissons ; 14-12-31 Grand-Charmont, cités Peugeot ; 14-1-37 Grand-Charmont, 29 route de Montbéliard. Le recensement de 1936 tombe dans cette période, et les enfants nés à Valentigney (1921-1930) collent avec le domicile de 1920. CORRECTIONS À FAIRE dans l'extrait r1 : le recensement donne le chef né en **1892** et non en 1895 (comparé au « 5 » de 1895 chez Antonelli et au « 2 » de 1932 sur la même page : c'est bien un 2). Écart de 3 ans avec la matricule (26/06/1895), erreur classique des recensements. La fille se lit « Lucie 1924 » (pas « Louise 1927/1928 »). Le lieu de naissance de Michel est « idem » = Valentigney. Il y a aussi un fils Marcel, né en 1934, en haut de la p. 20. Homonyme examiné : Grand Mémorial donne un Roch Gaston Charles, né le 13/07/1892 « Doubs », recruté à Paris (classe 1912, D4R1 1706, matricule 319). Son année colle avec le recensement, mais rien ne le relie à Valentigney ou Grand-Charmont, alors que la matricule de Georges Gaston Arsène place celui-ci à Grand-Charmont de 1931 à 1937. Homonyme jugé écarté, sans être exclu formellement. Mère : seulement « Alice 1897 », patronyme non prouvé (mere:null correct). Confiance moyenne (recensement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0002": {
+    "type_acte": "matricule",
+    "date": "1915",
+    "lieu": "Belfort (bureau de recrutement), classe 1915",
+    "depot": "AD Territoire de Belfort",
+    "cote": "1 R 438, matricule 2344",
+    "vue": "média 493/765",
+    "url": "https://archives.territoiredebelfort.fr/ark:/12997/vrn2zh50pxcw/9cf21501-b09e-4960-8510-643076bed577",
+    "extrait": "Roch, Georges Gaston Arsène, né le 26 juin 1895 à Charquemont (canton de Maîche, Doubs), polisseur sur métaux, fils de Paul Léon Aimé et de Curtit Marie Valentine Irma, domiciliés à Charquemont. Domiciles successifs en marge : 1920 Valentigney ? (lecture douteuse), 1930 Audincourt/Valentigney ? (douteux), 16-12-1931 Grand-Charmont, 14-1-1937 Grand-Charmont, puis Montbéliard (lectures partielles). Relevé Grand Mémorial retrouvé (Roch Georges Gaston Arsène, 1895, Charquemont, classe 1915, 1_r_438, matricule 2344).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Georges Gaston Arsène",
+        "role": "conscrit",
+        "age": "né 26 juin 1895"
+      },
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0002",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents selon l'acte : Michel (fils, né 1930, Valentigney par idem) est fils du chef de ménage Gaston Roch ; épouse Alice (née 1897), mère présumée non nommée en filiation. Prénom du chef lu « Gaston » : d'accord avec le chercheur. Identification : Michel 1930 Valentigney = P0006 (12/02/1930 Valentigney). Père = Georges Gaston Arsène Roch (r2) : tient, car j'ai relu moi-même la fiche matricule AD90 1 R 438 n° 2344 (média 493), case « localités successives » : 23-9-1920 Valentigney ; 12-7-1930 Audincourt, rue de Soissons ; 14-12-31 Grand-Charmont, cités Peugeot ; 14-1-37 Grand-Charmont, 29 route de Montbéliard. Le recensement de 1936 tombe dans cette période, et les enfants nés à Valentigney (1921-1930) collent avec le domicile de 1920. CORRECTIONS À FAIRE dans l'extrait r1 : le recensement donne le chef né en **1892** et non en 1895 (comparé au « 5 » de 1895 chez Antonelli et au « 2 » de 1932 sur la même page : c'est bien un 2). Écart de 3 ans avec la matricule (26/06/1895), erreur classique des recensements. La fille se lit « Lucie 1924 » (pas « Louise 1927/1928 »). Le lieu de naissance de Michel est « idem » = Valentigney. Il y a aussi un fils Marcel, né en 1934, en haut de la p. 20. Homonyme examiné : Grand Mémorial donne un Roch Gaston Charles, né le 13/07/1892 « Doubs », recruté à Paris (classe 1912, D4R1 1706, matricule 319). Son année colle avec le recensement, mais rien ne le relie à Valentigney ou Grand-Charmont, alors que la matricule de Georges Gaston Arsène place celui-ci à Grand-Charmont de 1931 à 1937. Homonyme jugé écarté, sans être exclu formellement. Mère : seulement « Alice 1897 », patronyme non prouvé (mere:null correct). Confiance moyenne (recensement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  }
+}
