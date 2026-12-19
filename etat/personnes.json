@@ -722,7 +722,7 @@
     "statut": "prouve",
     "naissance": {
       "date": "BET 1824 AND 1825",
-      "lieu": "Montbaron, Gournois, Doubs, France",
+      "lieu": "Montbaron, Goumois, Doubs, France",
       "preuves": [
         "PR0039"
       ]
@@ -1335,7 +1335,7 @@
     "bapteme": null,
     "deces": {
       "date": "25 NOV 1833",
-      "lieu": "Montbaron, Gournois, Doubs, France",
+      "lieu": "Montbaron, Goumois, Doubs, France",
       "preuves": [
         "PR0039"
       ]
