@@ -1,0 +1,7 @@
+{
+ "tache": "T0014",
+ "verdict": "confirme",
+ "transcription_independante": "travail/T0014/transcription_verif.md — AD Doubs, Charquemont M 1873-1900, acte n° 7 du 7 août 1897, vue 216 (page droite) + haut de vue 217. Épouse : « demoiselle Jeanneret, Marie Alice, âgée de vingt un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse) le dix sept septembre mil huit cent soixante quinze […] fille naturelle de Jeanneret, Cécile Elisa, âgée de quarante-deux [?] ans, horlogère domiciliée à Charquemont, ici présente et consentante ». Aucun père nommé. Vue 217 : les époux reconnaissent l'enfant Marie Alice née à Charquemont le 31 janvier 1897.",
+ "notes": "Mère : Cécile Elisa Jeanneret, concordant avec resultat.json ; père non nommé (fille naturelle), concordant. Identité : même acte que PR0011 (T0010), mêmes nom, prénoms, date et lieu de naissance (17 sept. 1875, Villeret) que P0017, et l'acte la lie à la reconnaissance de l'enfant Marie Alice (P0013) : identification solide, pas d'homonymie possible. Âge de la mère : ma première lecture « quarante-six » a été revue (après lecture de resultat.json, signalé) en « quarante-deux [?] » : le scribe forme le d comme un S (« soixante-douze » du père de l'époux, « quarante-deux » des témoins) ; incertain, sans effet sur la filiation. Petite divergence : resultat.json dit l'extrait de naissance délivré à Courtelary ; je lis « délivré à St Imier […] homologué à Courtelary par M. le préfet du district ». Sans effet sur la filiation.",
+ "modele": "opus"
+}

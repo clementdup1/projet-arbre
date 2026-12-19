@@ -1,0 +1,16 @@
+{"tache":"T0016","statut":"trouve","personne":"P0019",
+ "parents":{
+  "pere":{"nom":"Lefèvre","prenoms":"Ernest Alphonse","sexe":"M","naissance":null,"deces":null,"metiers":["cultivateur"],"existant":null,"homonyme_ecarte":false},
+  "mere":{"nom":"Bouchez","prenoms":"Jeanne Albertine","sexe":"F","naissance":null,"deces":null,"metiers":[],"existant":null,"homonyme_ecarte":false}},
+ "preuves":[{"ref":"r1","type_acte":"naissance","date":"20 FEB 1912","lieu":"Fresnes-en-Tardenois, Aisne, France","depot":"Archives départementales de l'Aisne","cote":"1 E 355/10_7","vue":"1","url":"https://archives.aisne.fr/ark:/63271/2283638/daogrp/0/1",
+  "extrait":"Acte n° 1 de 1912, déclaré le 20 février 1912 à 9 h du matin devant Châtelin Antoine Isidore, maire. Comparaît Lefèvre Ernest Alphonse, âgé de trente-trois ans, cultivateur, demeurant à Fresnes, qui présente un enfant du sexe féminin né en cette commune hier, 19 février, à huit heures et demie du soir, de lui déclarant et de Bouchez Jeanne Albertine, dite Georgina [?], âgée de vingt-six ans, sans profession, son épouse, en leur demeure ; prénoms donnés à l'enfant : Albertine Yvonne. Acte rédigé en présence de Bouchez Albert, âgé de trente-neuf ans, cultivateur […]. Marge (écriture manuscrite, partiellement lisible) : mention de mariage à la mairie de [Châlons ?] le 16-4-193[2 ?] avec Dupin Pierre […], « Pour mention », signature [illisible].",
+  "personnes_citees":[{"nom":"Lefèvre Albertine Yvonne","role":"enfant","age":"née le 19 FEB 1912"},{"nom":"Lefèvre Ernest Alphonse","role":"père, déclarant","age":"33"},{"nom":"Bouchez Jeanne Albertine","role":"mère","age":"26"},{"nom":"Bouchez Albert","role":"témoin","age":"39"},{"nom":"Châtelin Antoine Isidore","role":"maire","age":null}],
+  "niveau":"A","consulte_le":"2026-12-19"}],
+ "filiation_preuves":["r1"],
+ "faits_enfant":{"naissance":{"date":"19 FEB 1912","lieu":"Fresnes-en-Tardenois, Aisne, France","preuves":["r1"]}},
+ "identification":"Acte de naissance n° 1 de 1912 de Fresnes-en-Tardenois, nommant Albertine Yvonne Lefèvre, née le 19 février 1912 : correspond exactement au nom, aux prénoms, à la date et au lieu des pistes (MyHeritage, Excel) pour l'épouse de Pierre Fernand Dupin. La marge de l'acte mentionne un mariage (16-4-193x, Dupin Pierre […]) et, en retour, la marge de la naissance de Pierre Fernand Dupin (Châlons 1910, vue par T0001) cite un mariage le 16 avril 19x2 avec Lefèvre Albertine Yvonne : les deux mentions concordent. Un seul acte de ce nom dans le registre de l'année (acte n° 1 ; registre de 9 vues parcouru seulement à la vue 1) ; la naissance 19 février 1912 est aussi confirmée par les pistes. Réserve : la lecture de l'année du mariage en marge reste incertaine, mais le prénom Pierre et le nom Dupin sont lisibles.",
+ "confiance":"forte",
+ "essais":["AD02 Fresnes-en-Tardenois, registre 1 E 355/10_7 (1912), vue 1 : acte n° 1 lu sur l'image (zoom), niveau A"],
+ "debloquer_par":null,"besoin_outil":null,
+ "apprentissages":[{"source":"ad02","texte":"Visionneuse Aisne : la molette de la souris (scroll haut) zoome sur la vue (vz +1 par 5 crans) ; avec le zoom de capture on lit la marge de l'acte n° 1 de 1912 de Fresnes. L'URL ark/…/daogrp/0/1 s'ouvre directement dans Chrome, Anubis passe seul."}],
+ "divergences":[]}

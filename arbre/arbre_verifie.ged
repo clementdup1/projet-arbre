@@ -187,9 +187,16 @@
 2 GIVN Herminie Honorine
 2 SURN Poncot
 1 SEX F
+1 BIRT
+2 DATE 5 JUN 1840
+2 PLAC Dampjoux, Doubs, France
+2 SOUR @PR0014@
+3 PAGE Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4, vue 75/216
+3 QUAY 3
 1 OCCU horlogère
 1 REFN P0012
 1 _SOSA 49
+1 FAMC @F0009@
 1 FAMS @F0007@
 0 @P0013@ INDI
 1 NAME Marie Alice /Mercier/
@@ -220,7 +227,7 @@
 1 OCCU horlogère
 1 REFN P0013
 1 _SOSA 13
-1 FAMC @F0009@
+1 FAMC @F0010@
 1 FAMS @F0005@
 0 @P0014@ INDI
 1 NAME Lucien Pierre Laurent /Curtit/
@@ -256,10 +263,14 @@
 2 SOUR @PR0011@
 3 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
 3 QUAY 3
+2 SOUR @PR0017@
+3 PAGE Urtière, N 1807-1912 (186 vues), registre 1864, 1er acte (déclaration du 1er mars 1864), vue 102, vue 102/186
+3 QUAY 3
 1 OCCU horloger
 1 REFN P0016
 1 _SOSA 26
-1 FAMS @F0009@
+1 FAMC @F0011@
+1 FAMS @F0010@
 0 @P0017@ INDI
 1 NAME Marie Alice /Jeanneret/
 2 GIVN Marie Alice
@@ -271,30 +282,136 @@
 2 SOUR @PR0011@
 3 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
 3 QUAY 3
+2 SOUR @PR0018@
+3 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
+3 QUAY 3
 1 OCCU horlogère
 1 REFN P0017
 1 _SOSA 27
-1 FAMS @F0009@
+1 FAMC @F0012@
+1 FAMS @F0010@
 0 @P0018@ INDI
 1 NAME Pierre Fernand /Dupin/
 2 GIVN Pierre Fernand
 2 SURN Dupin
 1 SEX M
+1 BIRT
+2 DATE 29 JAN 1910
+2 PLAC Châlons-sur-Marne, Marne, France
+2 SOUR @PR0016@
+3 PAGE 2 E 119/478 (Châlons-sur-Marne. Naissances 1910), vue média 12/168, acte n° 39 (page de gauche, en bas)
+3 QUAY 3
 1 REFN P0018
 1 _SOSA 8
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19
+1 FAMC @F0013@
 1 FAMS @F0004@
 0 @P0019@ INDI
 1 NAME Albertine Yvonne /Lefèvre/
 2 GIVN Albertine Yvonne
 2 SURN Lefèvre
 1 SEX F
+1 BIRT
+2 DATE 19 FEB 1912
+2 PLAC Fresnes-en-Tardenois, Aisne, France
+2 SOUR @PR0013@
+3 PAGE 1 E 355/10_7, vue 1
+3 QUAY 3
 1 REFN P0019
 1 _SOSA 9
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19
+1 FAMC @F0014@
 1 FAMS @F0004@
+0 @P0020@ INDI
+1 NAME Ernest Alphonse /Lefèvre/
+2 GIVN Ernest Alphonse
+2 SURN Lefèvre
+1 SEX M
+1 OCCU cultivateur
+1 REFN P0020
+1 _SOSA 18
+1 FAMS @F0014@
+0 @P0021@ INDI
+1 NAME Jeanne Albertine /Bouchez/
+2 GIVN Jeanne Albertine
+2 SURN Bouchez
+1 SEX F
+1 REFN P0021
+1 _SOSA 19
+1 FAMS @F0014@
+0 @P0022@ INDI
+1 NAME Adolphe /Poncot/
+2 GIVN Adolphe
+2 SURN Poncot
+1 SEX M
+1 DEAT
+2 DATE BEF 5 JUN 1840
+2 SOUR @PR0014@
+3 PAGE Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4, vue 75/216
+3 QUAY 3
+1 OCCU douanier de poste
+1 REFN P0022
+1 _SOSA 98
+1 FAMS @F0009@
+0 @P0023@ INDI
+1 NAME Marie /Boichot/
+2 GIVN Marie
+2 SURN Boichot
+1 SEX F
+1 BIRT
+2 DATE ABT 1807
+2 SOUR @PR0014@
+3 PAGE Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4, vue 75/216
+3 QUAY 3
+1 REFN P0023
+1 _SOSA 99
+1 FAMS @F0009@
+0 @P0024@ INDI
+1 NAME Louis Fernand /Dupin/
+2 GIVN Louis Fernand
+2 SURN Dupin
+1 SEX M
+1 OCCU employé au chemin de fer
+1 REFN P0024
+1 _SOSA 16
+1 FAMS @F0013@
+0 @P0025@ INDI
+1 NAME Laure Philomène /Macquart/
+2 GIVN Laure Philomène
+2 SURN Macquart
+1 SEX F
+1 REFN P0025
+1 _SOSA 17
+1 FAMS @F0013@
+0 @P0026@ INDI
+1 NAME Joseph Eugène /Mercier/
+2 GIVN Joseph Eugène
+2 SURN Mercier
+1 SEX M
+1 OCCU cultivateur
+1 REFN P0026
+1 _SOSA 52
+1 FAMS @F0011@
+0 @P0027@ INDI
+1 NAME Justine /Choulet/
+2 GIVN Justine
+2 SURN Choulet
+1 SEX F
+1 OCCU cultivatrice
+1 REFN P0027
+1 _SOSA 53
+1 FAMS @F0011@
+0 @P0028@ INDI
+1 NAME Cécile Elisa /Jeanneret/
+2 GIVN Cécile Elisa
+2 SURN Jeanneret
+1 SEX F
+1 OCCU horlogère
+1 REFN P0028
+1 _SOSA 55
+1 FAMS @F0012@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -349,6 +466,13 @@
 2 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
 2 QUAY 3
 0 @F0009@ FAM
+1 HUSB @P0022@
+1 WIFE @P0023@
+1 CHIL @P0012@
+1 SOUR @PR0014@
+2 PAGE Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4, vue 75/216
+2 QUAY 3
+0 @F0010@ FAM
 1 HUSB @P0016@
 1 WIFE @P0017@
 1 CHIL @P0013@
@@ -357,6 +481,33 @@
 2 QUAY 3
 1 SOUR @PR0012@
 2 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
+2 QUAY 3
+0 @F0011@ FAM
+1 HUSB @P0026@
+1 WIFE @P0027@
+1 CHIL @P0016@
+1 SOUR @PR0017@
+2 PAGE Urtière, N 1807-1912 (186 vues), registre 1864, 1er acte (déclaration du 1er mars 1864), vue 102, vue 102/186
+2 QUAY 3
+0 @F0012@ FAM
+1 WIFE @P0028@
+1 CHIL @P0017@
+1 SOUR @PR0018@
+2 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
+2 QUAY 3
+0 @F0013@ FAM
+1 HUSB @P0024@
+1 WIFE @P0025@
+1 CHIL @P0018@
+1 SOUR @PR0016@
+2 PAGE 2 E 119/478 (Châlons-sur-Marne. Naissances 1910), vue média 12/168, acte n° 39 (page de gauche, en bas)
+2 QUAY 3
+0 @F0014@ FAM
+1 HUSB @P0020@
+1 WIFE @P0021@
+1 CHIL @P0019@
+1 SOUR @PR0013@
+2 PAGE 1 E 355/10_7, vue 1
 2 QUAY 3
 0 @PR0001@ SOUR
 1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
@@ -533,4 +684,92 @@
 2 CONC scrite : « Légitimée par le mariage contracté à Charquemont le 7 [?] août 1897 entre Mercier Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant. » puis « DCD à Montbéliard le 23/6/1973 ». Le p
 2 CONC ère n'est pas nommé dans le corps de l'acte. Tampons violets voisins illisibles ou relatifs aux actes voisins.
 1 REFN PR0012
+0 @PR0013@ SOUR
+1 TITL Acte de naissance — Fresnes-en-Tardenois, Aisne, France 20 FEB 1912
+1 AUTH Archives départementales de l'Aisne
+1 PUBL 1 E 355/10_7
+1 NOTE URL : https://archives.aisne.fr/ark:/63271/2283638/daogrp/0/1
+2 CONT Vue : 1
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 1 de 1912, déclaré le 20 février 1912 à 9 h du matin devant Châtelin Antoine Isidore, maire. Comparaît Lefèvre Ernest Alphonse, âgé de trente-trois ans, cultivateur, demeurant à Fres
+2 CONC nes, qui présente un enfant du sexe féminin né en cette commune hier, 19 février, à huit heures et demie du soir, de lui déclarant et de Bouchez Jeanne Albertine, dite Georgina [?], âgée de vingt-si
+2 CONC x ans, sans profession, son épouse, en leur demeure ; prénoms donnés à l'enfant : Albertine Yvonne. Acte rédigé en présence de Bouchez Albert, âgé de trente-neuf ans, cultivateur […]. Marge (écritur
+2 CONC e manuscrite, partiellement lisible) : mention de mariage à la mairie de [Châlons ?] le 16-4-193[2 ?] avec Dupin Pierre […], « Pour mention », signature [illisible].
+1 REFN PR0013
+0 @PR0014@ SOUR
+1 TITL Acte de naissance — Dampjoux, Doubs, France 5 JUN 1840
+1 AUTH AD Doubs
+1 PUBL Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1
+2 CONT Vue : 75/216
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateu
+2 CONC r à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…
+2 CONC ][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier d
+2 CONC e poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (H
+2 CONC onorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.
+1 REFN PR0014
+0 @PR0015@ SOUR
+1 TITL Acte de naissance — Charquemont, Doubs, France 4 OCT 1864
+1 AUTH AD Doubs
+1 PUBL Charquemont, N 1833-1864, acte n° 54
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966
+2 CONT Vue : 318/320
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Marge : Roch Paul Léon Aimé, 4 [oct.] 1864. Acte n° 54 : devant Mougin Joseph Alexandre, maire de Charquemont, comparait Roch Hippolyte Lucien, âgé de vingt-sept ans, horloger, domicilié a
+2 CONC u village de cette commune, qui présente un enfant de sexe masculin né le jour même [?] à neuf heures du matin, de lui déclarant et de Poncot [initiale P douteuse] Herminie Honorine, son épouse, âgé
+2 CONC e de vingt-quatre ans, ayant mêmes profession et domicile ; l'enfant reçoit les prénoms de Paul Léon Aimé. Témoins : Marion Séverin, 50 ans, et Faivre Lucien, 22 ans, instituteurs [?], domiciliés au v
+2 CONC illage de cette commune. Écriture serrée, lecture du nom de l'épouse limitée par la résolution de la visionneuse.
+1 REFN PR0015
+0 @PR0016@ SOUR
+1 TITL Acte de naissance — Châlons-sur-Marne, Marne, France 29 JAN 1910
+1 AUTH Archives départementales de la Marne
+1 PUBL 2 E 119/478 (Châlons-sur-Marne. Naissances 1910)
+1 NOTE URL : https://archives.marne.fr/ark:/86869/2gd0bhsptcr4/0a5a1159-ee1f-4ee2-b9c1-85134c22bf22
+2 CONT Vue : média 12/168, acte n° 39 (page de gauche, en bas)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : N° 39. En marge : Dupin Pierre Fernand. « Marié à Fère-en-Tardenois le 16 avril 193[2] avec Lefèvre Albertine Yvonne. Mention le 26 mai 193[2]. Le greffier ». Texte : l'an mil neuf cent dix
+2 CONC , le vingt-neuf janvier, à deux heures du matin, devant Nous […] Adjoint au Maire de la ville de Châlons-sur-Marne, a comparu le sieur Louis Fernand Dupin, employé au chemin de fer, âgé de trente-troi
+2 CONC s ans, domicilié à Châlons [rue … illisible], lequel nous a présenté un enfant du sexe masculin qu'il nous a déclaré être né en cette ville aujourd'hui à deux heures du matin, de lui comparant et de d
+2 CONC ame Laure Philomène Macquart, son épouse, âgée de vingt-six ans, sans profession, domiciliée à Châlons ; auquel enfant il a donné le prénom de Pierre Fernand. Témoins : [Paul ?] [Taillemard ?], employ
+2 CONC é au chemin de fer, âgé de quarante-deux ans, et Jean-Baptiste [Hinequin ?], [profession illisible], âgé de quarante-sept ans, domiciliés à Châlons.
+1 REFN PR0016
+0 @PR0017@ SOUR
+1 TITL Acte de naissance — Urtière, Doubs, France 1 MAR 1864
+1 AUTH AD Doubs
+1 PUBL Urtière, N 1807-1912 (186 vues), registre 1864, 1er acte (déclaration du 1er mars 1864), vue 102
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/hdk38zqlps4j/1d20c627-9c95-4d09-9783-6227637d8176
+2 CONT Vue : 102/186
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Registre des actes de naissance, commune d'Urtière, an 1864 (premier feuillet, 1er acte de l'année). « L'an mil huit cent soixante quatre le premier du mois de mars à deux heures du soir pa
+2 CONC r devant nous Marcelin Chardon maire officier de l'état civil de la commune d'Urtière canton de Maîche département du Doubs, est comparu Joseph Eugène Mercier âgé de trente huit ans cultivateur à Urti
+2 CONC ère dessous, lequel nous a présenté un enfant du sexe masculin né le vingt neuf février à cinq heures du matin de lui déclarant en son domicile à Urtière dessous et de Justine Choul[…] (fin de ligne c
+2 CONC oupée par la marge) âgée de trente huit ans cultivatrice son épouse et auquel il a déclaré vouloir donner les prénoms de Léon Marcelin. Les dites déclaration et présentation faites en présence de Just
+2 CONC in Chardon âgé de trente un ans et de Lucien Chardon âgé de vingt trois ans les deux cultivateurs à Urtière dessous ; et ont les père et témoins signé avec nous […] » Signatures : M. Chardon, J. Chard
+2 CONC on, L. Chardon, Eug. Mercier. Prénoms lus « Léon Marcelin » (un seul l) sur l'image.
+1 REFN PR0017
+0 @PR0018@ SOUR
+1 TITL Acte de mariage — Charquemont, Doubs, France 7 AUG 1897
+1 AUTH AD Doubs
+1 PUBL Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c
+2 CONT Vue : 216/249
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 7 (marge : « Mercier Léon Marcellin et Jeanneret Marie Alice », 7 août 1897). Épouse : « demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont
+2 CONC , née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 » ; extrait d'acte de naissance délivré à Courtelary (visé à la Chancellerie d'État de Berne) ; « fille n
+2 CONC aturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, ici présente et consentante ». Aucun père nommé. Relu sur l'image (vue 216, page de droite) le 20
+2 CONC 26-12-19 : nom, prénoms, qualité de la mère et « fille naturelle » lisibles ; âge de la mère non relu avec certitude.
+1 REFN PR0018
 0 TRLR

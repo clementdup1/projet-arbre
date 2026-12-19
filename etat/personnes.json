@@ -301,15 +301,23 @@
     "generation": 5,
     "branche": "Roch",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "5 JUN 1840",
+      "lieu": "Dampjoux, Doubs, France",
+      "preuves": [
+        "PR0014"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
       "horlogère"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0022",
+    "mere": "P0023",
+    "filiation_preuves": [
+      "PR0014"
+    ],
     "notes": []
   },
   "P0013": {
@@ -407,7 +415,8 @@
       "date": "29 FEB 1864",
       "lieu": "Urtière, Doubs, France",
       "preuves": [
-        "PR0011"
+        "PR0011",
+        "PR0017"
       ]
     },
     "bapteme": null,
@@ -415,9 +424,11 @@
     "metiers": [
       "horloger"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0026",
+    "mere": "P0027",
+    "filiation_preuves": [
+      "PR0017"
+    ],
     "notes": []
   },
   "P0017": {
@@ -433,7 +444,8 @@
       "date": "17 SEP 1875",
       "lieu": "Villeret, canton de Berne, Suisse",
       "preuves": [
-        "PR0011"
+        "PR0011",
+        "PR0018"
       ]
     },
     "bapteme": null,
@@ -442,8 +454,10 @@
       "horlogère"
     ],
     "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "mere": "P0028",
+    "filiation_preuves": [
+      "PR0018"
+    ],
     "notes": []
   },
   "P0018": {
@@ -455,13 +469,21 @@
     "generation": 3,
     "branche": "Dupin",
     "statut": "acquis",
-    "naissance": null,
+    "naissance": {
+      "date": "29 JAN 1910",
+      "lieu": "Châlons-sur-Marne, Marne, France",
+      "preuves": [
+        "PR0016"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0024",
+    "mere": "P0025",
+    "filiation_preuves": [
+      "PR0016"
+    ],
     "notes": [
       "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
     ]
@@ -475,6 +497,54 @@
     "generation": 3,
     "branche": "Lefèvre",
     "statut": "acquis",
+    "naissance": {
+      "date": "19 FEB 1912",
+      "lieu": "Fresnes-en-Tardenois, Aisne, France",
+      "preuves": [
+        "PR0013"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0020",
+    "mere": "P0021",
+    "filiation_preuves": [
+      "PR0013"
+    ],
+    "notes": [
+      "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
+    ]
+  },
+  "P0020": {
+    "id": "P0020",
+    "nom": "Lefèvre",
+    "prenoms": "Ernest Alphonse",
+    "sexe": "M",
+    "sosa": 18,
+    "generation": 4,
+    "branche": "Lefèvre",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0021": {
+    "id": "P0021",
+    "nom": "Bouchez",
+    "prenoms": "Jeanne Albertine",
+    "sexe": "F",
+    "sosa": 19,
+    "generation": 4,
+    "branche": "Lefèvre",
+    "statut": "prouve",
     "naissance": null,
     "bapteme": null,
     "deces": null,
@@ -482,8 +552,154 @@
     "pere": null,
     "mere": null,
     "filiation_preuves": [],
-    "notes": [
-      "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
-    ]
+    "notes": []
+  },
+  "P0022": {
+    "id": "P0022",
+    "nom": "Poncot",
+    "prenoms": "Adolphe",
+    "sexe": "M",
+    "sosa": 98,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": {
+      "date": "BEF 5 JUN 1840",
+      "lieu": null,
+      "preuves": [
+        "PR0014"
+      ]
+    },
+    "metiers": [
+      "douanier de poste"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0023": {
+    "id": "P0023",
+    "nom": "Boichot",
+    "prenoms": "Marie",
+    "sexe": "F",
+    "sosa": 99,
+    "generation": 6,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": {
+      "date": "ABT 1807",
+      "lieu": null,
+      "preuves": [
+        "PR0014"
+      ]
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0024": {
+    "id": "P0024",
+    "nom": "Dupin",
+    "prenoms": "Louis Fernand",
+    "sexe": "M",
+    "sosa": 16,
+    "generation": 4,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "employé au chemin de fer"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0025": {
+    "id": "P0025",
+    "nom": "Macquart",
+    "prenoms": "Laure Philomène",
+    "sexe": "F",
+    "sosa": 17,
+    "generation": 4,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0026": {
+    "id": "P0026",
+    "nom": "Mercier",
+    "prenoms": "Joseph Eugène",
+    "sexe": "M",
+    "sosa": 52,
+    "generation": 5,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0027": {
+    "id": "P0027",
+    "nom": "Choulet",
+    "prenoms": "Justine",
+    "sexe": "F",
+    "sosa": 53,
+    "generation": 5,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivatrice"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0028": {
+    "id": "P0028",
+    "nom": "Jeanneret",
+    "prenoms": "Cécile Elisa",
+    "sexe": "F",
+    "sosa": 55,
+    "generation": 5,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horlogère"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
   }
 }
