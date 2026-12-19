@@ -1756,5 +1756,180 @@
       "modele": "sonnet",
       "date": "2026-12-19"
     }
+  },
+  "PR0049": {
+    "id": "PR0049",
+    "type_acte": "mariage",
+    "date": "1846",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Geneanet (relevé)",
+    "cote": "https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890",
+    "vue": null,
+    "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890",
+    "extrait": "epoux : Fortuné PÊCHE; epouse : Marie Victorine GAUTHIER",
+    "personnes_citees": [
+      {
+        "nom": "Fortuné PÊCHE",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Marie Victorine GAUTHIER",
+        "role": "epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "geneanet",
+    "moteur": "index"
+  },
+  "PR0050": {
+    "id": "PR0050",
+    "type_acte": "naissance",
+    "date": "6 août 1896 (baptême 7 août 1896)",
+    "lieu": "San Mauro Abate, Trambileno, Trento, Italie",
+    "depot": "FamilySearch (index)",
+    "cote": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+    "vue": null,
+    "url": null,
+    "extrait": "enfant : Amelia Ermenegilda Bisoffi; pere : Francesco Bisoffi; mere : Maria Bisoffi",
+    "personnes_citees": [
+      {
+        "nom": "Amelia Ermenegilda Bisoffi",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Francesco Bisoffi",
+        "role": "pere",
+        "age": null
+      },
+      {
+        "nom": "Maria Bisoffi",
+        "role": "mere",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0051": {
+    "id": "PR0051",
+    "type_acte": "mariage",
+    "date": "12 juin 1865",
+    "lieu": "Saulces-Monclin, Ardennes, France",
+    "depot": "FamilySearch (index)",
+    "cote": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+    "vue": null,
+    "url": null,
+    "extrait": "epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Joseph Favre; mere_epouse : Victoire Barbazon",
+    "personnes_citees": [
+      {
+        "nom": "Louise Adèle Favre",
+        "role": "epouse",
+        "age": null
+      },
+      {
+        "nom": "Jean Baptiste MacQuart",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Pierre Joseph Favre",
+        "role": "pere_epouse",
+        "age": null
+      },
+      {
+        "nom": "Victoire Barbazon",
+        "role": "mere_epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0052": {
+    "id": "PR0052",
+    "type_acte": "mariage",
+    "date": "28 mai 1865 (publication des bans)",
+    "lieu": "Saulces-Monclin, Ardennes, France",
+    "depot": "FamilySearch (index)",
+    "cote": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+    "vue": null,
+    "url": null,
+    "extrait": "epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Favre; mere_epouse : Victoire Barbazon",
+    "personnes_citees": [
+      {
+        "nom": "Louise Adèle Favre",
+        "role": "epouse",
+        "age": "naissance 1843"
+      },
+      {
+        "nom": "Jean Baptiste MacQuart",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Pierre Favre",
+        "role": "pere_epouse",
+        "age": null
+      },
+      {
+        "nom": "Victoire Barbazon",
+        "role": "mere_epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0053": {
+    "id": "PR0053",
+    "type_acte": "mariage",
+    "date": "4 juin 1865 (publication des bans)",
+    "lieu": "Saulces-Monclin, Ardennes, France",
+    "depot": "FamilySearch (index)",
+    "cote": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+    "vue": null,
+    "url": null,
+    "extrait": "epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Favre; mere_epouse : Victoire Barbazon",
+    "personnes_citees": [
+      {
+        "nom": "Louise Adèle Favre",
+        "role": "epouse",
+        "age": "naissance 1843"
+      },
+      {
+        "nom": "Jean Baptiste MacQuart",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Pierre Favre",
+        "role": "pere_epouse",
+        "age": null
+      },
+      {
+        "nom": "Victoire Barbazon",
+        "role": "mere_epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
   }
 }

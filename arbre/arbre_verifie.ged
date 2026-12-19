@@ -569,6 +569,7 @@
 1 SEX F
 1 REFN P0034
 1 _SOSA 35
+1 FAMC @F0027@
 1 FAMS @F0023@
 0 @P0035@ INDI
 1 NAME Henri Jean Baptiste /Bouchez/
@@ -603,11 +604,18 @@
 2 GIVN Amelia
 2 SURN Bisoffi
 1 SEX F
+1 BIRT
+2 DATE 6 août 1896 (baptême 7 août 1896)
+2 PLAC San Mauro Abate, Trambileno, Trento, Italie
+2 SOUR @PR0050@
+3 PAGE Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937
+3 QUAY 2
 1 REFN P0038
 1 _SOSA 15
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19
 1 NOTE Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre).
+1 FAMC @F0028@
 1 FAMS @F0007@
 0 @P0043@ INDI
 1 NAME Claude Légier Louis /Roch/
@@ -761,7 +769,7 @@
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201
 2 CONC , 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19
-1 FAMC @F0027@
+1 FAMC @F0029@
 1 FAMS @F0005@
 0 @P0061@ INDI
 1 NAME Jules Albert /Jeanneret/
@@ -797,7 +805,7 @@
 1 OCCU cultivateur
 1 REFN P0063
 1 _SOSA 22
-1 FAMS @F0027@
+1 FAMS @F0029@
 0 @P0064@ INDI
 1 NAME Juliette Adélaïde /Copin/
 2 GIVN Juliette Adélaïde
@@ -812,8 +820,8 @@
 1 OCCU cultivatrice
 1 REFN P0064
 1 _SOSA 23
-1 FAMC @F0028@
-1 FAMS @F0027@
+1 FAMC @F0030@
+1 FAMS @F0029@
 0 @P0065@ INDI
 1 NAME François /Copin/
 2 GIVN François
@@ -827,8 +835,8 @@
 3 QUAY 3
 1 REFN P0065
 1 _SOSA 46
-1 FAMC @F0029@
-1 FAMS @F0028@
+1 FAMC @F0031@
+1 FAMS @F0030@
 0 @P0066@ INDI
 1 NAME Hortense /Lefebvre/
 2 GIVN Hortense
@@ -836,7 +844,7 @@
 1 SEX F
 1 REFN P0066
 1 _SOSA 47
-1 FAMS @F0028@
+1 FAMS @F0030@
 0 @P0067@ INDI
 1 NAME François /Copin/
 2 GIVN François
@@ -844,7 +852,7 @@
 1 SEX M
 1 REFN P0067
 1 _SOSA 92
-1 FAMS @F0029@
+1 FAMS @F0031@
 0 @P0068@ INDI
 1 NAME Suzanne /Sevez [?]/
 2 GIVN Suzanne
@@ -852,7 +860,43 @@
 1 SEX F
 1 REFN P0068
 1 _SOSA 93
-1 FAMS @F0029@
+1 FAMS @F0031@
+0 @P0069@ INDI
+1 NAME Francesco /Bisoffi/
+2 GIVN Francesco
+2 SURN Bisoffi
+1 SEX M
+1 REFN P0069
+1 _SOSA 30
+1 NOTE créé par le moteur d'index depuis PR0050
+1 FAMS @F0028@
+0 @P0070@ INDI
+1 NAME Maria /Bisoffi/
+2 GIVN Maria
+2 SURN Bisoffi
+1 SEX F
+1 REFN P0070
+1 _SOSA 31
+1 NOTE créé par le moteur d'index depuis PR0050
+1 FAMS @F0028@
+0 @P0071@ INDI
+1 NAME Pierre Joseph /Favre/
+2 GIVN Pierre Joseph
+2 SURN Favre
+1 SEX M
+1 REFN P0071
+1 _SOSA 70
+1 NOTE créé par le moteur d'index depuis PR0051
+1 FAMS @F0027@
+0 @P0072@ INDI
+1 NAME Victoire /Barbazon/
+2 GIVN Victoire
+2 SURN Barbazon
+1 SEX F
+1 REFN P0072
+1 _SOSA 71
+1 NOTE créé par le moteur d'index depuis PR0051
+1 FAMS @F0027@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -1041,20 +1085,40 @@
 2 PAGE Charquemont, D 1873-1912, acte n° 15 de 1909, vue 269/303
 2 QUAY 3
 0 @F0027@ FAM
+1 HUSB @P0071@
+1 WIFE @P0072@
+1 CHIL @P0034@
+1 SOUR @PR0051@
+2 PAGE France, Ardennes, registres paroissiaux et d'état civil, 1558-1893
+2 QUAY 2
+1 SOUR @PR0052@
+2 PAGE France, Ardennes, registres paroissiaux et d'état civil, 1558-1893
+2 QUAY 2
+1 SOUR @PR0053@
+2 PAGE France, Ardennes, registres paroissiaux et d'état civil, 1558-1893
+2 QUAY 2
+0 @F0028@ FAM
+1 HUSB @P0069@
+1 WIFE @P0070@
+1 CHIL @P0038@
+1 SOUR @PR0050@
+2 PAGE Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937
+2 QUAY 2
+0 @F0029@ FAM
 1 HUSB @P0063@
 1 WIFE @P0064@
 1 CHIL @P0060@
 1 SOUR @PR0044@
 2 PAGE 1 E 126/4_10 (acte n° 5), vue 3/5
 2 QUAY 3
-0 @F0028@ FAM
+0 @F0030@ FAM
 1 HUSB @P0065@
 1 WIFE @P0066@
 1 CHIL @P0064@
 1 SOUR @PR0045@
 2 PAGE 1 Mi EC 294 R 001 (NMD 1838-1890), vue 487/598
 2 QUAY 3
-0 @F0029@ FAM
+0 @F0031@ FAM
 1 HUSB @P0067@
 1 WIFE @P0068@
 1 CHIL @P0065@
@@ -1673,4 +1737,59 @@
 2 CONT Vérification : confirme 2026-12-19
 2 CONT Extrait : Table décennale des mariages 1873-1882 : Copin François x Lefebvre Hortense, 12 9bre 1879 [date lue sur vignette, un chiffre d'année incertain].
 1 REFN PR0048
+0 @PR0049@ SOUR
+1 TITL Acte de mariage — Charquemont, Doubs, France 1846
+1 AUTH Geneanet (relevé)
+1 PUBL https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890
+1 NOTE URL : https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890
+2 CONT Vue : None
+2 CONT Niveau : B (relevé, image non vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification :
+2 CONT Extrait : epoux : Fortuné PÊCHE; epouse : Marie Victorine GAUTHIER
+1 REFN PR0049
+0 @PR0050@ SOUR
+1 TITL Acte de naissance — San Mauro Abate, Trambileno, Trento, Italie 6 août 1896 (baptême 7 août 1896)
+1 AUTH FamilySearch (index)
+1 PUBL Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937
+1 NOTE URL : None
+2 CONT Vue : None
+2 CONT Niveau : B (relevé, image non vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification :
+2 CONT Extrait : enfant : Amelia Ermenegilda Bisoffi; pere : Francesco Bisoffi; mere : Maria Bisoffi
+1 REFN PR0050
+0 @PR0051@ SOUR
+1 TITL Acte de mariage — Saulces-Monclin, Ardennes, France 12 juin 1865
+1 AUTH FamilySearch (index)
+1 PUBL France, Ardennes, registres paroissiaux et d'état civil, 1558-1893
+1 NOTE URL : None
+2 CONT Vue : None
+2 CONT Niveau : B (relevé, image non vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification :
+2 CONT Extrait : epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Joseph Favre; mere_epouse : Victoire Barbazon
+1 REFN PR0051
+0 @PR0052@ SOUR
+1 TITL Acte de mariage — Saulces-Monclin, Ardennes, France 28 mai 1865 (publication des bans)
+1 AUTH FamilySearch (index)
+1 PUBL France, Ardennes, registres paroissiaux et d'état civil, 1558-1893
+1 NOTE URL : None
+2 CONT Vue : None
+2 CONT Niveau : B (relevé, image non vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification :
+2 CONT Extrait : epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Favre; mere_epouse : Victoire Barbazon
+1 REFN PR0052
+0 @PR0053@ SOUR
+1 TITL Acte de mariage — Saulces-Monclin, Ardennes, France 4 juin 1865 (publication des bans)
+1 AUTH FamilySearch (index)
+1 PUBL France, Ardennes, registres paroissiaux et d'état civil, 1558-1893
+1 NOTE URL : None
+2 CONT Vue : None
+2 CONT Niveau : B (relevé, image non vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification :
+2 CONT Extrait : epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Favre; mere_epouse : Victoire Barbazon
+1 REFN PR0053
 0 TRLR

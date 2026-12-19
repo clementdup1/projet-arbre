@@ -1,0 +1,1540 @@
+{
+  "nati": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1877-12-29",
+        "annee": 1877,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1965835",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1965835)",
+        "extrait": "Gioseffa Maria Teresa Bisoffi né le 1877-12-29 (Rovereto - S. Marco / Rovereto), fils/fille de Luigi Bisoffi et de Virginia Sottoriva",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Gioseffa Maria Teresa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Luigi"
+          },
+          {
+            "role": "mere",
+            "nom": "Sottoriva",
+            "prenoms": "Virginia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1862-01-05",
+        "annee": 1862,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1967130",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1967130)",
+        "extrait": "Liduina Teresa Maria Bisoffi né le 1862-01-05 (Rovereto - S. Marco / Rovereto), fils/fille de Giacomo Bisoffi et de Carlotta Isnenghi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Liduina Teresa Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giacomo"
+          },
+          {
+            "role": "mere",
+            "nom": "Isnenghi",
+            "prenoms": "Carlotta"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1862-07-09",
+        "annee": 1862,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1967171",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1967171)",
+        "extrait": "Carlotta Virginia Maria Bisoffi né le 1862-07-09 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Emilia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Carlotta Virginia Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Emilia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1872-06-01",
+        "annee": 1872,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1968573",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1968573)",
+        "extrait": "Amalia Gioseffa Maria Bisoffi né le 1872-06-01 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Emilia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Amalia Gioseffa Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Emilia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1875-07-26",
+        "annee": 1875,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1966593",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1966593)",
+        "extrait": "Domenico Luigi Maria Bisoffi né le 1875-07-26 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Emilia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico Luigi Maria",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Emilia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1875-11-28",
+        "annee": 1875,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1969192",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1969192)",
+        "extrait": "Virginia Cesarina Maria Bisoffi né le 1875-11-28 (Rovereto - S. Marco / Rovereto), fils/fille de Santo Bisoffi et de Anna Flor",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Virginia Cesarina Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Santo"
+          },
+          {
+            "role": "mere",
+            "nom": "Flor",
+            "prenoms": "Anna"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1870-04-19",
+        "annee": 1870,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1965396",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1965396)",
+        "extrait": "Clotilde Francesca Maria Bisoffi né le 1870-04-19 (Rovereto - S. Marco / Rovereto), fils/fille de Giacomo Bisoffi et de Carlotta Isnenghi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Clotilde Francesca Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giacomo"
+          },
+          {
+            "role": "mere",
+            "nom": "Isnenghi",
+            "prenoms": "Carlotta"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1859-08-05",
+        "annee": 1859,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1966362",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1966362)",
+        "extrait": "Maria Rosa Teresa Bisoffi né le 1859-08-05 (Rovereto - S. Marco / Rovereto), fils/fille de Giacomo Bisoffi et de Carlotta Isnenghi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Rosa Teresa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giacomo"
+          },
+          {
+            "role": "mere",
+            "nom": "Isnenghi",
+            "prenoms": "Carlotta"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1869-07-04",
+        "annee": 1869,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1968132",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1968132)",
+        "extrait": "Maria Marcellina Margarita Bisoffi né le 1869-07-04 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Emiglia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Marcellina Margarita",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Emiglia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1864-09-24",
+        "annee": 1864,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1967785",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1967785)",
+        "extrait": "Carlotta Emilia Maria Bisoffi né le 1864-09-24 (Rovereto - S. Marco / Rovereto), fils/fille de Giacomo Bisoffi et de Carlotta Isnenghi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Carlotta Emilia Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giacomo"
+          },
+          {
+            "role": "mere",
+            "nom": "Isnenghi",
+            "prenoms": "Carlotta"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1859-09-02",
+        "annee": 1859,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975451",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975451)",
+        "extrait": "Emilia Luigia Marianna Bisoffi né le 1859-09-02 (Rovereto - S. Maria / Rovereto), fils/fille de Giuseppe Bisoffi et de Carlotta Cumer",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Emilia Luigia Marianna",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Cumer",
+            "prenoms": "Carlotta"
+          }
+        ],
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1855-07-24",
+        "annee": 1855,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975260",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975260)",
+        "extrait": "Giuditta Maria Luigia Bisoffi né le 1855-07-24 (Rovereto - S. Maria / Rovereto), fils/fille de Giuseppe Bisoffi et de Angela Deorsoli",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Giuditta Maria Luigia",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Deorsoli",
+            "prenoms": "Angela"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1870-07-22",
+        "annee": 1870,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975946",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975946)",
+        "extrait": "Adele Giuseppina Maria Bisoffi né le 1870-07-22 (Rovereto - S. Maria / Rovereto), fils/fille de Fortunato Bisoffi et de Maria Conci",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Adele Giuseppina Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Fortunato"
+          },
+          {
+            "role": "mere",
+            "nom": "Conci",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1866-01-06",
+        "annee": 1866,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975727",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975727)",
+        "extrait": "Giuseppina Maria Rosa Bisoffi né le 1866-01-06 (Rovereto - S. Maria / Rovereto), fils/fille de Fortunato Bisoffi et de Maria Covi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppina Maria Rosa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Fortunato"
+          },
+          {
+            "role": "mere",
+            "nom": "Covi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1867-07-26",
+        "annee": 1867,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975799",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975799)",
+        "extrait": "Elisabetta Maria Anna Bisoffi né le 1867-07-26 (Rovereto - S. Maria / Rovereto), fils/fille de Fortunato Bisoffi et de Maria Covi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Elisabetta Maria Anna",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Fortunato"
+          },
+          {
+            "role": "mere",
+            "nom": "Covi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1866-10-12",
+        "annee": 1866,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975766",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975766)",
+        "extrait": "Maria Gioseffa Angela Bisoffi né le 1866-10-12 (Rovereto - S. Maria / Rovereto), fils/fille de Giuseppe Bisoffi et de Carolina Cumer",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Gioseffa Angela",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Cumer",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1851-05-11",
+        "annee": 1851,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1963323",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1963323)",
+        "extrait": "Teresa Angela Maria Bisoffi né le 1851-05-11 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Emilia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Teresa Angela Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Emilia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1857-06-04",
+        "annee": 1857,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1964574",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1964574)",
+        "extrait": "Francesco Maria Bisoffi né le 1857-06-04 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Amelia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Maria",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Amelia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1879-07-11",
+        "annee": 1879,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033318",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033318)",
+        "extrait": "Maria Teresa Bisoffi né le 1879-07-11 (Trambileno - S. Mauro / Trambileno), fils/fille de Davide Bisoffi et de Maria Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Teresa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Davide"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1879-09-08",
+        "annee": 1879,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033332",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033332)",
+        "extrait": "Carolina Maria Bisoffi né le 1879-09-08 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Maria Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Carolina Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1879-09-30",
+        "annee": 1879,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033340",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033340)",
+        "extrait": "Emma Maria Francesca Bisoffi né le 1879-09-30 (Trambileno - S. Mauro / Trambileno), fils/fille de Francesco Bisoffi et de Maria Fogolari",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Emma Maria Francesca",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco"
+          },
+          {
+            "role": "mere",
+            "nom": "Fogolari",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1876-09-29",
+        "annee": 1876,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033174",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033174)",
+        "extrait": "Ermenegilda Maria Bisoffi né le 1876-09-29 (Trambileno - S. Mauro / Trambileno), fils/fille de Giacomo Bisoffi et de Fortunata Fronza",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Ermenegilda Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giacomo"
+          },
+          {
+            "role": "mere",
+            "nom": "Fronza",
+            "prenoms": "Fortunata"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1871-07-07",
+        "annee": 1871,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032880",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032880)",
+        "extrait": "Angelica Maria Bisoffi né le 1871-07-07 (Trambileno - S. Mauro / Trambileno), fils/fille de Alessio Bisoffi et de Domenica Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Angelica Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Alessio"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenica"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1870-06-28",
+        "annee": 1870,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032833",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032833)",
+        "extrait": "Maria Melania Bisoffi né le 1870-06-28 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Angela Comper",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Melania",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Comper",
+            "prenoms": "Angela"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1875-11-06",
+        "annee": 1875,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033125",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033125)",
+        "extrait": "Maria Melania Bisoffi né le 1875-11-06 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Battista Bisoffi et de Teresa Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Melania",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni Battista"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1873-06-17",
+        "annee": 1873,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032984",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032984)",
+        "extrait": "Maria Teresa Bisoffi né le 1873-06-17 (Trambileno - S. Mauro / Trambileno), fils/fille de Davide Bisoffi et de Maria Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Teresa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Davide"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1865-09-12",
+        "annee": 1865,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032584",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032584)",
+        "extrait": "Maria Paulina Bisoffi né le 1865-09-12 (Trambileno - S. Mauro / Trambileno), fils/fille de Giuseppe Bisoffi et de Rosa Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Paulina",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1865-11-07",
+        "annee": 1865,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032594",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032594)",
+        "extrait": "Maria Angela Bisoffi né le 1865-11-07 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Carolina Pernat",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Angela",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Pernat",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1865-12-17",
+        "annee": 1865,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032606",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032606)",
+        "extrait": "Maria Teresa Bisoffi né le 1865-12-17 (Trambileno - S. Mauro / Trambileno), fils/fille de Domenico Bisoffi et de Maria Zencher",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Teresa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Zencher",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1866-03-10",
+        "annee": 1866,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032612",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032612)",
+        "extrait": "Teresa Francesca Maria Bisoffi né le 1866-03-10 (Trambileno - S. Mauro / Trambileno), fils/fille de Valentino Bisoffi et de Rosa Patoner",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Teresa Francesca Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Valentino"
+          },
+          {
+            "role": "mere",
+            "nom": "Patoner",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1867-08-15",
+        "annee": 1867,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032688",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032688)",
+        "extrait": "Santa Maria Bisoffi né le 1867-08-15 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Carolina Pernat",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Santa Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Pernat",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1868-05-11",
+        "annee": 1868,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032726",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032726)",
+        "extrait": "Carolina Maria Bisoffi né le 1868-05-11 (Trambileno - S. Mauro / Trambileno), fils/fille de Domenico Bisoffi et de Rosa Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Carolina Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1868-05-11",
+        "annee": 1868,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032727",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032727)",
+        "extrait": "Virginia Maria Bisoffi né le 1868-05-11 (Trambileno - S. Mauro / Trambileno), fils/fille de Domenico Bisoffi et de Rosa Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Virginia Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1868-06-17",
+        "annee": 1868,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032729",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032729)",
+        "extrait": "Maria Santa Bisoffi né le 1868-06-17 (Trambileno - S. Mauro / Trambileno), fils/fille de Cristano Bisoffi et de Maria Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Santa",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Cristano"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1863-05-05",
+        "annee": 1863,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032464",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032464)",
+        "extrait": "Giuseppe Davide Maria Bisoffi né le 1863-05-05 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Racchelle Pernat",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe Davide Maria",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Pernat",
+            "prenoms": "Racchelle"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1866-07-21",
+        "annee": 1866,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032637",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032637)",
+        "extrait": "Agnese Adelaide Maria Bisoffi né le 1866-07-21 (Trambileno - S. Mauro / Trambileno), fils/fille de Giuseppe Bisoffi et de Teresa Comper",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Agnese Adelaide Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Comper",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1867-05-28",
+        "annee": 1867,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032672",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032672)",
+        "extrait": "Melania Maria Bisoffi né le 1867-05-28 (Trambileno - S. Mauro / Trambileno), fils/fille de Marco Bisoffi et de Teresa Fogolari",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Melania Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Marco"
+          },
+          {
+            "role": "mere",
+            "nom": "Fogolari",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1870-02-10",
+        "annee": 1870,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032811",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032811)",
+        "extrait": "Gioseffa Maria Bisoffi né le 1870-02-10 (Trambileno - S. Mauro / Trambileno), fils/fille de Paolo Bisoffi et de Carolina Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Gioseffa Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Paolo"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1851-03-29",
+        "annee": 1851,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031832",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031832)",
+        "extrait": "Teresa Maria Bisoffi né le 1851-03-29 (Trambileno - S. Mauro / Trambileno), fils/fille de Valentino Bisoffi et de Catterina Cipriani",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Teresa Maria",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Valentino"
+          },
+          {
+            "role": "mere",
+            "nom": "Cipriani",
+            "prenoms": "Catterina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1856-12-08",
+        "annee": 1856,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032136",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032136)",
+        "extrait": "Maria Virginia Bisoffi né le 1856-12-08 (Trambileno - S. Mauro / Trambileno), fils/fille de Francesco Bisoffi et de Carlina Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Virginia",
+            "sexe": "F"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Carlina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      }
+    ]
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "15 août 1867",
+        "lieu": "San Mauro Abate, Trambileno, Trento, Italy",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Santa Maria"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Pernat",
+            "prenoms": "Carolina"
+          }
+        ],
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "annee": 1867,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "13 septembre 1865",
+        "lieu": "San Mauro Abate, Trambileno, Trento, Italy",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Paulina"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Rosa"
+          }
+        ],
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "annee": 1865,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "12 juillet 1879",
+        "lieu": "San Mauro Abate, Trambileno, Trento, Italy",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Maria Teresa"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Davide"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "annee": 1879,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "",
+        "lieu": "",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Amelia Ermenegilda"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "annee": null,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      }
+    ]
+  }
+}

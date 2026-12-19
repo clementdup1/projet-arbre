@@ -1,0 +1,178 @@
+{
+  "matchid": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "10/02/1983",
+        "annee": 1983,
+        "lieu": "Nice (06)",
+        "ref": "772",
+        "url": "https://deces.matchid.io/id/t6pXjvwAE5eC",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Rose Amelie Bisori, né le 16/03/1900 à Nice (06), décédé le 10/02/1983 à Nice (06)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Bisori",
+            "prenoms": "Rose Amelie",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "16/03/1900",
+          "lieu": "Nice (06)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      }
+    ]
+  },
+  "nati": {
+    "le": "2026-12-19",
+    "actes": []
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "6 août 1896 (baptême 7 août 1896)",
+        "lieu": "San Mauro Abate, Trambileno, Trento, Italie",
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Amelia Ermenegilda"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "annee": 1896,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "23 juillet 1896 (baptême 28 juillet 1896)",
+        "lieu": "San Mauro Abate, Trambileno, Trento, Italie",
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Amalia Ancilla"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco"
+          },
+          {
+            "role": "mere",
+            "nom": "Marcolini",
+            "prenoms": "Albina"
+          }
+        ],
+        "annee": 1896,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "",
+        "lieu": "Trentin, Italie (non précisé dans l'index)",
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "personnes": [
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Amelia"
+          },
+          {
+            "role": "conjoint",
+            "nom": "Filz",
+            "prenoms": "Olderico"
+          },
+          {
+            "role": "enfant",
+            "nom": "Filz",
+            "prenoms": "Cesare Mario"
+          }
+        ],
+        "annee": null,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "",
+        "lieu": "Trentin, Italie (non précisé dans l'index)",
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "personnes": [
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Amelia"
+          },
+          {
+            "role": "conjoint",
+            "nom": "Filz",
+            "prenoms": "Olderico"
+          },
+          {
+            "role": "enfant",
+            "nom": "Filz",
+            "prenoms": "Lino Cesare Maria"
+          }
+        ],
+        "annee": null,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "",
+        "lieu": "Trentin, Italie (non précisé dans l'index)",
+        "collection": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "personnes": [
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Amelia"
+          },
+          {
+            "role": "conjoint",
+            "nom": "Filz",
+            "prenoms": "Olderico"
+          },
+          {
+            "role": "enfant",
+            "nom": "Filz",
+            "prenoms": "Guiseppina Francesca Maria"
+          }
+        ],
+        "annee": null,
+        "ref": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "depot": "FamilySearch (index)"
+      }
+    ]
+  }
+}

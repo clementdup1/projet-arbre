@@ -1,0 +1,76 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "geneanet",
+        "type": "mariage",
+        "date": "1836",
+        "lieu": "Dampjoux, Doubs, France",
+        "collection": "Archives : Mariages (Doubs, France)",
+        "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Poncot&prenom=Adolphe&type_periode=between&from=1780&to=1884",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Ponçot",
+            "prenoms": "Adolphe"
+          },
+          {
+            "role": "epouse",
+            "nom": "Boichot",
+            "prenoms": "Marie"
+          }
+        ],
+        "annee": 1836,
+        "ref": "https://www.geneanet.org/fonds/individus/?go=1&nom=Poncot&prenom=Adolphe&type_periode=between&from=1780&to=1884",
+        "depot": "Geneanet (relevé)"
+      },
+      {
+        "source": "geneanet",
+        "type": "mariage",
+        "date": "entre 1775 et 1850",
+        "lieu": "Dampjoux, Doubs, France",
+        "collection": "Actes de mariages relevés par le CEGFC",
+        "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Poncot&prenom=Adolphe&type_periode=between&from=1780&to=1884",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Ponçot",
+            "prenoms": "Adolphe"
+          },
+          {
+            "role": "epouse",
+            "nom": "Boichot",
+            "prenoms": "Marie"
+          }
+        ],
+        "annee": 1775,
+        "ref": "https://www.geneanet.org/fonds/individus/?go=1&nom=Poncot&prenom=Adolphe&type_periode=between&from=1780&to=1884",
+        "depot": "Geneanet (relevé)"
+      },
+      {
+        "source": "geneanet",
+        "type": "mariage",
+        "date": "entre 1825 et 1875",
+        "lieu": "Charquemont, Doubs, France (mention Dampjoux)",
+        "collection": "Relevés de mariages, Doubs",
+        "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Poncot&prenom=Adolphe&type_periode=between&from=1780&to=1884",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Ponçot",
+            "prenoms": "Adolphe"
+          },
+          {
+            "role": "epouse",
+            "nom": "Boichot",
+            "prenoms": "Marie Joseph Delphine"
+          }
+        ],
+        "annee": 1825,
+        "ref": "https://www.geneanet.org/fonds/individus/?go=1&nom=Poncot&prenom=Adolphe&type_periode=between&from=1780&to=1884",
+        "depot": "Geneanet (relevé)"
+      }
+    ]
+  }
+}

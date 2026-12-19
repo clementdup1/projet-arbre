@@ -1,0 +1,127 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "12 juin 1865",
+        "lieu": "Saulces-Monclin, Ardennes, France",
+        "collection": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "personnes": [
+          {
+            "role": "epouse",
+            "nom": "Favre",
+            "prenoms": "Louise Adèle"
+          },
+          {
+            "role": "epoux",
+            "nom": "MacQuart",
+            "prenoms": "Jean Baptiste"
+          },
+          {
+            "role": "pere_epouse",
+            "nom": "Favre",
+            "prenoms": "Pierre Joseph"
+          },
+          {
+            "role": "mere_epouse",
+            "nom": "Barbazon",
+            "prenoms": "Victoire"
+          }
+        ],
+        "annee": 1865,
+        "ref": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "28 mai 1865 (publication des bans)",
+        "lieu": "Saulces-Monclin, Ardennes, France",
+        "collection": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "personnes": [
+          {
+            "role": "epouse",
+            "nom": "Favre",
+            "prenoms": "Louise Adèle",
+            "age": "naissance 1843"
+          },
+          {
+            "role": "epoux",
+            "nom": "MacQuart",
+            "prenoms": "Jean Baptiste"
+          },
+          {
+            "role": "pere_epouse",
+            "nom": "Favre",
+            "prenoms": "Pierre"
+          },
+          {
+            "role": "mere_epouse",
+            "nom": "Barbazon",
+            "prenoms": "Victoire"
+          }
+        ],
+        "annee": 1865,
+        "ref": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "4 juin 1865 (publication des bans)",
+        "lieu": "Saulces-Monclin, Ardennes, France",
+        "collection": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "personnes": [
+          {
+            "role": "epouse",
+            "nom": "Favre",
+            "prenoms": "Louise Adèle",
+            "age": "naissance 1843"
+          },
+          {
+            "role": "epoux",
+            "nom": "MacQuart",
+            "prenoms": "Jean Baptiste"
+          },
+          {
+            "role": "pere_epouse",
+            "nom": "Favre",
+            "prenoms": "Pierre"
+          },
+          {
+            "role": "mere_epouse",
+            "nom": "Barbazon",
+            "prenoms": "Victoire"
+          }
+        ],
+        "annee": 1865,
+        "ref": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "Recensement 1896 (naissance vers 1845)",
+        "lieu": "Marne, France",
+        "collection": "France, Marne, recensement de la population, 1896",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Favre",
+            "prenoms": "Louiese Adèle"
+          },
+          {
+            "role": "conjoint",
+            "nom": "MacQuart",
+            "prenoms": "Jean Baptiste"
+          }
+        ],
+        "annee": 1896,
+        "ref": "France, Marne, recensement de la population, 1896",
+        "depot": "FamilySearch (index)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1372 @@
+{
+  "nati": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1867-02-22",
+        "annee": 1867,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1965467",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1965467)",
+        "extrait": "Primo Leopoldo Luigi Francesco Bisoffi né le 1867-02-22 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Emilia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Primo Leopoldo Luigi Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Emilia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1837-06-07",
+        "annee": 1837,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1974264",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1974264)",
+        "extrait": "Salviano Giuseppe Francesco Bisoffi né le 1837-06-07 (Rovereto - S. Maria / Rovereto), fils/fille de Giuseppe Bisoffi et de Rosa Dalbosco",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Salviano Giuseppe Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Dalbosco",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1864-10-09",
+        "annee": 1864,
+        "lieu": "Rovereto - S. Maria / Rovereto",
+        "ref": "nascita_1975687",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1975687)",
+        "extrait": "Giuseppe Francesco Bisoffi né le 1864-10-09 (Rovereto - S. Maria / Rovereto), fils/fille de Giuseppe Bisoffi et de Carolina Cumer",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Cumer",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1844-01-15",
+        "annee": 1844,
+        "lieu": "Arco - S. Maria Assunta / Arco",
+        "ref": "nascita_1998861",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1998861)",
+        "extrait": "Angelo Francesco Bisoffi né le 1844-01-15 (Arco - S. Maria Assunta / Arco), fils/fille de Domenico Bisoffi et de Domenica Fiorio",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Angelo Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Fiorio",
+            "prenoms": "Domenica"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1857-06-04",
+        "annee": 1857,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1964574",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1964574)",
+        "extrait": "Francesco Maria Bisoffi né le 1857-06-04 (Rovereto - S. Marco / Rovereto), fils/fille de Giosue' Bisoffi et de Amelia Veronesi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Maria",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giosue'"
+          },
+          {
+            "role": "mere",
+            "nom": "Veronesi",
+            "prenoms": "Amelia"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1836-07-30",
+        "annee": 1836,
+        "lieu": "Rovereto - S. Marco / Rovereto",
+        "ref": "nascita_1959816",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1959816)",
+        "extrait": "Francesco Antonio Bisoffi né le 1836-07-30 (Rovereto - S. Marco / Rovereto), fils/fille de Sebastiano Bisoffi et de Teodora Benedetti",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Antonio",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Sebastiano"
+          },
+          {
+            "role": "mere",
+            "nom": "Benedetti",
+            "prenoms": "Teodora"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1879-06-12",
+        "annee": 1879,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033306",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033306)",
+        "extrait": "Francesco Giuseppe Bisoffi né le 1879-06-12 (Trambileno - S. Mauro / Trambileno), fils/fille de Marco Bisoffi et de Teresa Fogolari",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giuseppe",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Marco"
+          },
+          {
+            "role": "mere",
+            "nom": "Fogolari",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1879-06-26",
+        "annee": 1879,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033311",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033311)",
+        "extrait": "Francesco Basilio Bisoffi né le 1879-06-26 (Trambileno - S. Mauro / Trambileno), fils/fille de Giuseppe Bisoffi et de Rosa Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Basilio",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1876-07-19",
+        "annee": 1876,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033160",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033160)",
+        "extrait": "Francesco Giuseppe Bisoffi né le 1876-07-19 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Angela Comper",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giuseppe",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Comper",
+            "prenoms": "Angela"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1876-07-30",
+        "annee": 1876,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033162",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033162)",
+        "extrait": "Valentino Francesco Bisoffi né le 1876-07-30 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Maria Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Valentino Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1872-04-14",
+        "annee": 1872,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032928",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032928)",
+        "extrait": "Francesco Giovanni Battista Bisoffi né le 1872-04-14 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Rachele Pernat",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giovanni Battista",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Pernat",
+            "prenoms": "Rachele"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1870-07-07",
+        "annee": 1870,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032835",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032835)",
+        "extrait": "Francesco Bisoffi né le 1870-07-07 (Trambileno - S. Mauro / Trambileno), fils/fille de Cristano Bisoffi et de Maria Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Cristano"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1870-12-23",
+        "annee": 1870,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032855",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032855)",
+        "extrait": "Attilio Francesco Bisoffi né le 1870-12-23 (Trambileno - S. Mauro / Trambileno), fils/fille de Angelo Bisoffi et de Santa Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Attilio Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Angelo"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Santa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1871-03-24",
+        "annee": 1871,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032865",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032865)",
+        "extrait": "Luigi Francesco Bisoffi né le 1871-03-24 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Battista Bisoffi et de Teresa Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Luigi Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni Battista"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1875-08-07",
+        "annee": 1875,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033107",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033107)",
+        "extrait": "Francesco Bisoffi né le 1875-08-07 (Trambileno - S. Mauro / Trambileno), fils/fille de Paolo Bisoffi et de Carolina Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Paolo"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1874-05-21",
+        "annee": 1874,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033039",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033039)",
+        "extrait": "Francesco Giovanni Bisoffi né le 1874-05-21 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Maria Rigo",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giovanni",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Rigo",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1874-09-18",
+        "annee": 1874,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2033068",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2033068)",
+        "extrait": "Francesco Giuseppe Bisoffi né le 1874-09-18 (Trambileno - S. Mauro / Trambileno), fils/fille de Davide Bisoffi et de Maria Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giuseppe",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Davide"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1864-10-24",
+        "annee": 1864,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032544",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032544)",
+        "extrait": "Francesco Giuseppe Domenico Bisoffi né le 1864-10-24 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Battista Bisoffi et de Teresa Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giuseppe Domenico",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni Battista"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1863-12-19",
+        "annee": 1863,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032496",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032496)",
+        "extrait": "Francesco Marco Bisoffi né le 1863-12-19 (Trambileno - S. Mauro / Trambileno), fils/fille de Alessio Bisoffi et de Domenica Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Marco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Alessio"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenica"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1865-11-18",
+        "annee": 1865,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032599",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032599)",
+        "extrait": "Francesco Angelo Bisoffi né le 1865-11-18 (Trambileno - S. Mauro / Trambileno), fils/fille de Angelo Bisoffi et de Irene Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Angelo",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Angelo"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Irene"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1868-07-30",
+        "annee": 1868,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032739",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032739)",
+        "extrait": "Angelo Francesco Bisoffi né le 1868-07-30 (Trambileno - S. Mauro / Trambileno), fils/fille de Domenico Bisoffi et de Maria Zencher",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Angelo Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Zencher",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1869-03-21",
+        "annee": 1869,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032764",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032764)",
+        "extrait": "Lodovico Francesco Bisoffi né le 1869-03-21 (Trambileno - S. Mauro / Trambileno), fils/fille de Alessio Bisoffi et de Domenica Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Lodovico Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Alessio"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenica"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1863-07-27",
+        "annee": 1863,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032475",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032475)",
+        "extrait": "Francesco Bisoffi né le 1863-07-27 (Trambileno - S. Mauro / Trambileno), fils/fille de Cristano Bisoffi et de Maria Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Cristano"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1869-08-07",
+        "annee": 1869,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032788",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032788)",
+        "extrait": "Cesare Francesco Bisoffi né le 1869-08-07 (Trambileno - S. Mauro / Trambileno), fils/fille de Angelo Bisoffi et de Irene Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Cesare Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Angelo"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Irene"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1847-05-31",
+        "annee": 1847,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031653",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031653)",
+        "extrait": "Domenico Francesco Bisoffi né le 1847-05-31 (Trambileno - S. Mauro / Trambileno), fils/fille de Cristano Bisoffi et de Catterina Potrich",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Cristano"
+          },
+          {
+            "role": "mere",
+            "nom": "Potrich",
+            "prenoms": "Catterina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1847-10-03",
+        "annee": 1847,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031671",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031671)",
+        "extrait": "Francesco Paolo Bisoffi né le 1847-10-03 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Angela Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Paolo",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Angela"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1852-08-04",
+        "annee": 1852,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031901",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031901)",
+        "extrait": "Giuseppe Francesco Bisoffi né le 1852-08-04 (Trambileno - S. Mauro / Trambileno), fils/fille de Valentino Bisoffi et de Catterina Cipriani",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Valentino"
+          },
+          {
+            "role": "mere",
+            "nom": "Cipriani",
+            "prenoms": "Catterina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1852-12-31",
+        "annee": 1852,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031924",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031924)",
+        "extrait": "Francesco Bisoffi né le 1852-12-31 (Trambileno - S. Mauro / Trambileno), fils/fille de Domenico Bisoffi et de Maria Zencher",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Zencher",
+            "prenoms": "Maria"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1853-01-19",
+        "annee": 1853,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031926",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031926)",
+        "extrait": "Francesco Giovanni Bisoffi né le 1853-01-19 (Trambileno - S. Mauro / Trambileno), fils/fille de Giuseppe Bisoffi et de Teresa Comper",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giovanni",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Comper",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1849-03-21",
+        "annee": 1849,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031737",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031737)",
+        "extrait": "Francesco Domenico Bisoffi né le 1849-03-21 (Trambileno - S. Mauro / Trambileno), fils/fille de Nicolo' Bisoffi et de Irene Chiesa",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Domenico",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Nicolo'"
+          },
+          {
+            "role": "mere",
+            "nom": "Chiesa",
+            "prenoms": "Irene"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1849-03-26",
+        "annee": 1849,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031738",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031738)",
+        "extrait": "Francesco Giovanni Bisoffi né le 1849-03-26 (Trambileno - S. Mauro / Trambileno), fils/fille de Cristano Bisoffi et de Maddalena Fogolari",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giovanni",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Cristano"
+          },
+          {
+            "role": "mere",
+            "nom": "Fogolari",
+            "prenoms": "Maddalena"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1849-01-08",
+        "annee": 1849,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031721",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031721)",
+        "extrait": "Pietro Francesco Giuseppe Bisoffi né le 1849-01-08 (Trambileno - S. Mauro / Trambileno), fils/fille de Giuseppe Bisoffi et de Teresa Comper",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Pietro Francesco Giuseppe",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giuseppe"
+          },
+          {
+            "role": "mere",
+            "nom": "Comper",
+            "prenoms": "Teresa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1846-08-11",
+        "annee": 1846,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031618",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031618)",
+        "extrait": "Antonio Francesco Bisoffi né le 1846-08-11 (Trambileno - S. Mauro / Trambileno), fils/fille de Dominico Bisoffi et de Rosa Bisoffi",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Antonio Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Dominico"
+          },
+          {
+            "role": "mere",
+            "nom": "Bisoffi",
+            "prenoms": "Rosa"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1857-01-04",
+        "annee": 1857,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032139",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032139)",
+        "extrait": "Francesco Giuseppe Bisoffi né le 1857-01-04 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Carolina Pernat",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giuseppe",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Pernat",
+            "prenoms": "Carolina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1861-04-27",
+        "annee": 1861,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2032354",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2032354)",
+        "extrait": "Francesco Giuseppe Bisoffi né le 1861-04-27 (Trambileno - S. Mauro / Trambileno), fils/fille de Domenico Bisoffi et de Cattarina Potrich",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giuseppe",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Domenico"
+          },
+          {
+            "role": "mere",
+            "nom": "Potrich",
+            "prenoms": "Cattarina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1853-04-04",
+        "annee": 1853,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031944",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031944)",
+        "extrait": "Francesco Beniamino Bisoffi né le 1853-04-04 (Trambileno - S. Mauro / Trambileno), fils/fille de Cristano Bisoffi et de Catterina Potrich",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Beniamino",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Cristano"
+          },
+          {
+            "role": "mere",
+            "nom": "Potrich",
+            "prenoms": "Catterina"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1853-06-05",
+        "annee": 1853,
+        "lieu": "Trambileno - S. Mauro / Trambileno",
+        "ref": "nascita_2031950",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2031950)",
+        "extrait": "Francesco Giovanni Bisoffi né le 1853-06-05 (Trambileno - S. Mauro / Trambileno), fils/fille de Giovanni Bisoffi et de Luigia Les",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giovanni",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Giovanni"
+          },
+          {
+            "role": "mere",
+            "nom": "Les",
+            "prenoms": "Luigia"
+          }
+        ],
+        "_score": 9,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre",
+          "lieu"
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1837-02-15",
+        "annee": 1837,
+        "lieu": "Arco - S. Maria Assunta / Arco",
+        "ref": "nascita_1815212",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1815212)",
+        "extrait": "Geremia Giuseppe Francesco Bisoffi né le 1837-02-15 (Arco - S. Maria Assunta / Arco), fils/fille de Dominico Bisoffi et de Dominica Fiorio",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Bisoffi",
+            "prenoms": "Geremia Giuseppe Francesco",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Bisoffi",
+            "prenoms": "Dominico"
+          },
+          {
+            "role": "mere",
+            "nom": "Fiorio",
+            "prenoms": "Dominica"
+          }
+        ],
+        "_score": 7,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      }
+    ]
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": []
+  }
+}

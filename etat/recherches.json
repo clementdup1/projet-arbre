@@ -1,0 +1,529 @@
+{
+  "P0038": {
+    "personne": "P0038",
+    "statut": "trouve",
+    "sources": {
+      "matchid": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 1
+      },
+      "nati": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0
+      },
+      "eclaireur": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 5,
+        "detail": "La recherche avec lieu Vieux-Charmont et conjoint donne 0 résultat. La recherche large (Amelia Bisoffi) donne 1146 résultats. Trois fiches « Mère » nomment Amelia Bisoffi avec le conjoint Olderico Fil"
+      }
+    },
+    "essais": 2,
+    "notes": [],
+    "maj_le": "2026-12-19",
+    "integres": [
+      "familysearch|naissance|6 août 1896 (baptême 7 août 1896)|Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937"
+    ]
+  },
+  "P0059": {
+    "personne": "P0059",
+    "statut": "pause_sans_index",
+    "sources": {
+      "matchid": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 10
+      },
+      "agatha": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 7
+      },
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat avec le lieu ; recherche élargie (1920-1924, conjoint Delsaux) : résultats uniquement belges/sans rapport. Geneanet : aucun acte avec conjoint Fernande Delsaux (seuls des Jul"
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (matchid, agatha, eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0037": {
+    "personne": "P0037",
+    "statut": "pause_homonymes",
+    "sources": {
+      "matchid": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0
+      },
+      "nati": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 2
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "homonymes : nati 1892-06-14 Sacco - S. Giovanni Battista / Rovereto | nati 1892-06-14 Serrada - S. Cristina / Folgaria"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0063": {
+    "personne": "P0063",
+    "statut": "pause_sans_index",
+    "sources": {
+      "matchid": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 4
+      },
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat avec la recherche complète (lieu + conjoint Copin). Recherche élargie (Jules Delsaux 1860-1904, filtre conjoint sans effet) : 1147 résultats, tous dans le Nord, le Pas-de-Cal"
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (matchid, eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0017": {
+    "personne": "P0017",
+    "statut": "pause_sans_index",
+    "sources": {
+      "matchid": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0
+      },
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat pour la recherche demandée et pour la recherche élargie (sans lieu ni dates, conjoint Léon Mercier). Geneanet (Jeanneret Marie 1875-1935) : 2540 résultats, mais la première p"
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (matchid, eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0066": {
+    "personne": "P0066",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat avec le lieu Haynecourt, puis 0 résultat sans le lieu (Hortense Lefebvre, 1835-1864, conjoint François Copin). Geneanet : 4 891 résultats pour Hortense Lefebvre 1835-1924, ma"
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0029": {
+    "personne": "P0029",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat pour la recherche avec lieu Reims et pour la recherche élargie (sans lieu, avec conjoint Lassaux) ; la liste est peut-être vide faute de connexion, non vérifié. Geneanet : 1 "
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0030": {
+    "personne": "P0030",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat pour la recherche demandée (Reims, 1831-1860, conjoint Paul Émile Dupin) et pour la recherche élargie (sans lieu ni dates, conjoint Dupin). La page n'indiquait pas de connexi"
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0033": {
+    "personne": "P0033",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat (recherche stricte puis élargie sans lieu, avec conjoint Favre). Geneanet : 3952 résultats pour Macquart Jean, mais aucun acte pertinent sur la première page (mariage Paris 1"
+      }
+    },
+    "essais": 2,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0034": {
+    "personne": "P0034",
+    "statut": "trouve",
+    "sources": {
+      "eclaireur": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 4,
+        "detail": "Index FamilySearch (recherche élargie sans lieu). Mariage 12 juin 1865 à Saulces-Monclin (Ardennes) : parents Pierre Joseph Favre et Victoire Barbazon, époux Jean Baptiste MacQuart. Les bans la disent"
+      }
+    },
+    "essais": 2,
+    "notes": [],
+    "maj_le": "2026-12-19",
+    "integres": [
+      "familysearch|mariage|12 juin 1865|France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+      "familysearch|mariage|28 mai 1865 (publication des bans)|France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+      "familysearch|mariage|4 juin 1865 (publication des bans)|France, Ardennes, registres paroissiaux et d'état civil, 1558-1893"
+    ]
+  },
+  "P0031": {
+    "personne": "P0031",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0032": {
+    "personne": "P0032",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0035": {
+    "personne": "P0035",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0036": {
+    "personne": "P0036",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0067": {
+    "personne": "P0067",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0068": {
+    "personne": "P0068",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0053": {
+    "personne": "P0053",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0054": {
+    "personne": "P0054",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0057": {
+    "personne": "P0057",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0058": {
+    "personne": "P0058",
+    "statut": "attente_chrome",
+    "sources": {},
+    "essais": 1,
+    "notes": [],
+    "maj_le": "2026-12-19"
+  },
+  "P0061": {
+    "personne": "P0061",
+    "statut": "pause_homonymes",
+    "sources": {
+      "eclaireur": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 6,
+        "detail": "Recherche initiale (avec lieu et conjoint) vide ; recherche élargie (1794-1838, sans lieu) : 1009 résultats, seuls les premiers lus. Le baptême de 1812 à Saint-Imier correspond à l'indice. L'index mon"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "homonymes : familysearch 29 juin 1863 (enterrement) Saint-Imier, Berne, Suisse | familysearch 19 avril 1812 (baptême) Saint-Imier, Bern, Switzerland | familysearch 24 octobre 1846 Tavannes, Bern, Switzerland | familysearch 27 octobre 1846 (publication des bans) Renan, Bern, Switzerland"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0062": {
+    "personne": "P0062",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : recherche initiale (avec lieu) = 0 résultat. Recherche élargie (Marianne Ilste + conjoint Jules Albert Jeanneret, sans lieu) = résultats flous sans rapport (Joulia, Ilhe, etc.), aucun a"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0022": {
+    "personne": "P0022",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 3,
+        "detail": "FamilySearch : 0 résultat avec le lieu Dampjoux ; recherche élargie sans lieu = que des Poncet/Ponceot (autres personnes), rien de pertinent. Geneanet : 3 relevés de mariage Adolphe Ponçot x Marie (Jo"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0023": {
+    "personne": "P0023",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : 0 résultat avec la recherche demandée (Marie Boichot, 1807, Dampjoux, conjoint Adolphe Poncot) et 0 sans le lieu (conjoint Poncot seul). Une recherche sur 1800-1815 a donné 1035 résulta"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0043": {
+    "personne": "P0043",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : recherche exacte = 0 résultat ; recherche élargie (Claude Roch 1799-1803, conjointe Marie Bourgeois) = résultats sans lien (Nevers, Saône-et-Loire, Savoie…), aucun à Charquemont ni avec"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0044": {
+    "personne": "P0044",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : la recherche exacte (Marie Julie Mélitine Bourgeois, 1803, Charquemont, conjoint Roch) donne 0 résultat. Deux recherches élargies ont donné des homonymes sans rapport : Pas-de-Calais, S"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0049": {
+    "personne": "P0049",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : la recherche demandée donne 1 résultat sans rapport (recensement canadien 1911). La recherche élargie (Pierre Joseph Curtit, 1784-1828, sans lieu) donne 3 429 résultats flous : Curtilla"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0050": {
+    "personne": "P0050",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : recherche avec lieu = 1 résultat sans rapport (Dusaule, immigration 1845). Recherche élargie sans lieu = 5417 résultats sans rapport, aucun acte de Jeanne Scholastique Dusauley. Geneane"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0051": {
+    "personne": "P0051",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 1,
+        "detail": "FamilySearch : 0 résultat avec Charquemont et conjoint, et 0 résultat en exact avec Doubs. La recherche large ne renvoie que des homonymes approximatifs (Pic), sans rapport. Geneanet : 6 résultats, do"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : un parent introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19",
+    "integres": [
+      "geneanet|mariage|1846|https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890"
+    ]
+  },
+  "P0052": {
+    "personne": "P0052",
+    "statut": "pause_sans_index",
+    "sources": {
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : la recherche avec lieu Charquemont donne 82 résultats, la recherche plus large avec Doubs 92. Aucun ne concerne Marie Victorine Gauthier ni son conjoint Fortuné Pêche (homonymes d'autre"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "2026-12-19 : les deux parents introuvable(s) dans les index (eclaireur)"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0069": {
+    "personne": "P0069",
+    "statut": "pause_homonymes",
+    "sources": {
+      "nati": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 38
+      },
+      "eclaireur": {
+        "statut": "vide",
+        "le": "2026-12-19",
+        "actes": 0,
+        "detail": "FamilySearch : la recherche avec lieu et conjoint donne 3 résultats sans rapport (Bistolfi à Turin, Bistolf et Gisoffi dans des listes de passagers de New York). La recherche élargie, sans lieu ni con"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "parent de P0038, trouvé par familysearch",
+      "homonymes : nati 1879-06-12 Trambileno - S. Mauro / Trambileno | nati 1879-06-26 Trambileno - S. Mauro / Trambileno | nati 1876-07-19 Trambileno - S. Mauro / Trambileno | nati 1876-07-30 Trambileno - S. Mauro / Trambileno"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0070": {
+    "personne": "P0070",
+    "statut": "pause_homonymes",
+    "sources": {
+      "nati": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 40
+      },
+      "eclaireur": {
+        "statut": "ok",
+        "le": "2026-12-19",
+        "actes": 4,
+        "detail": "La recherche précise (avec le lieu) ne donne rien. La recherche large liste des Maria Bisoffi nées entre 1851 et 1880 ; je n'ai gardé celles de San Mauro Abate. Aucune n'est confirmée comme étant la b"
+      }
+    },
+    "essais": 1,
+    "notes": [
+      "parent de P0038, trouvé par familysearch",
+      "homonymes : nati 1879-07-11 Trambileno - S. Mauro / Trambileno | nati 1879-09-08 Trambileno - S. Mauro / Trambileno | nati 1879-09-30 Trambileno - S. Mauro / Trambileno | nati 1876-09-29 Trambileno - S. Mauro / Trambileno"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0071": {
+    "personne": "P0071",
+    "statut": "a_chercher",
+    "sources": {},
+    "essais": 0,
+    "notes": [
+      "parent de P0034, trouvé par familysearch"
+    ],
+    "maj_le": "2026-12-19"
+  },
+  "P0072": {
+    "personne": "P0072",
+    "statut": "a_chercher",
+    "sources": {},
+    "essais": 0,
+    "notes": [
+      "parent de P0034, trouvé par familysearch"
+    ],
+    "maj_le": "2026-12-19"
+  }
+}

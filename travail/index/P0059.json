@@ -1,0 +1,512 @@
+{
+  "matchid": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "06/07/2004",
+        "annee": 2004,
+        "lieu": "Saint-Amand / Saint-Amand-les-Eaux (59)",
+        "ref": "000000163",
+        "url": "https://deces.matchid.io/id/IZ0Ix_LYEFv_",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Degroote, né le 28/09/1922 à Saint-Amand-Les-Eaux / Saint-Amand (59), décédé le 06/07/2004 à Saint-Amand / Saint-Amand-les-Eaux (59)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "28/09/1922",
+          "lieu": "Saint-Amand-Les-Eaux / Saint-Amand (59)"
+        },
+        "_score": 11,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année exacte",
+          "lieu"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "01/05/1976",
+        "annee": 1976,
+        "lieu": "Valence (26)",
+        "ref": "278",
+        "url": "https://deces.matchid.io/id/pvBBTHUe25BK",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Georges Degroote, né le 01/05/1920 à Lille (59), décédé le 01/05/1976 à Valence (26)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien Georges",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "01/05/1920",
+          "lieu": "Lille (59)"
+        },
+        "_score": 6,
+        "_detail": [
+          "nom",
+          "prénoms 2",
+          "année ±3"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "20/04/1997",
+        "annee": 1997,
+        "lieu": "Senlis (60)",
+        "ref": "00147",
+        "url": "https://deces.matchid.io/id/GnfMklBiW6p-",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Louis Degroote, né le 11/06/1916 à Villeneuve-sur-Verberie (60), décédé le 20/04/1997 à Senlis (60)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien Louis",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "11/06/1916",
+          "lieu": "Villeneuve-sur-Verberie (60)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1916 ≠ 1922"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "10/10/1975",
+        "annee": 1975,
+        "lieu": "La Madeleine (59)",
+        "ref": "142",
+        "url": "https://deces.matchid.io/id/cs3P3TTLLWiy",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Lucien Degroote, né le 27/08/1905 à Lille (59), décédé le 10/10/1975 à La Madeleine (59)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien Lucien",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "27/08/1905",
+          "lieu": "Lille (59)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1905 ≠ 1922"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "23/06/1980",
+        "annee": 1980,
+        "lieu": "Arras (62)",
+        "ref": "523",
+        "url": "https://deces.matchid.io/id/l9ccjWwDR9_G",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Henri Degroote, né le 26/04/1895 à Dunkerque (59), décédé le 23/06/1980 à Arras (62)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien Henri",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "26/04/1895",
+          "lieu": "Dunkerque (59)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1895 ≠ 1922"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "18/05/1990",
+        "annee": 1990,
+        "lieu": "Tourcoing (59)",
+        "ref": "483",
+        "url": "https://deces.matchid.io/id/EMelB5oDze2D",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Robert Degroote, né le 16/02/1921 à Halluin (59), décédé le 18/05/1990 à Tourcoing (59)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien Robert",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "16/02/1921",
+          "lieu": "Halluin (59)"
+        },
+        "_score": 8,
+        "_detail": [
+          "nom",
+          "prénoms 2",
+          "année exacte"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "29/11/2010",
+        "annee": 2010,
+        "lieu": "Tourcoing (59)",
+        "ref": "965",
+        "url": "https://deces.matchid.io/id/Iby85EJO99k2",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Henri Degroote, né le 15/06/1921 à Tourcoing (59), décédé le 29/11/2010 à Tourcoing (59)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Degroote",
+            "prenoms": "Julien Henri",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "15/06/1921",
+          "lieu": "Tourcoing (59)"
+        },
+        "_score": 8,
+        "_detail": [
+          "nom",
+          "prénoms 2",
+          "année exacte"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "18/02/1977",
+        "annee": 1977,
+        "lieu": "Le Kremlin-Bicêtre (94)",
+        "ref": "191",
+        "url": "https://deces.matchid.io/id/l0mgtTl3Xnyo",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Alexandre Grante, né le 15/07/1895 à Paris / Paris 13e Arrondissement (75), décédé le 18/02/1977 à Le Kremlin-Bicêtre (94)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Grante",
+            "prenoms": "Julien Alexandre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "15/07/1895",
+          "lieu": "Paris / Paris 13e Arrondissement (75)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "nom différent"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "14/12/1996",
+        "annee": 1996,
+        "lieu": "Orléans (45)",
+        "ref": "01814",
+        "url": "https://deces.matchid.io/id/3iVx4sVC5_2l",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien Hildevert Grante, né le 05/03/1905 à Le Tronquay (27), décédé le 14/12/1996 à Orléans (45)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Grante",
+            "prenoms": "Julien Hildevert",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "05/03/1905",
+          "lieu": "Le Tronquay (27)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "nom différent"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "26/02/1972",
+        "annee": 1972,
+        "lieu": "Orléans (45)",
+        "ref": "40",
+        "url": "https://deces.matchid.io/id/lcPXScxpIz-_",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Julien De Craieye, né le 24/03/1914 à Vaux-le-Pénil (77), décédé le 26/02/1972 à Orléans (45)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "De Craieye",
+            "prenoms": "Julien",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "24/03/1914",
+          "lieu": "Vaux-le-Pénil (77)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "nom différent"
+        ]
+      }
+    ]
+  },
+  "agatha": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "NN",
+        "annee": null,
+        "lieu": "Brugge",
+        "ref": "OVWVL_00740960, acte n° 598",
+        "url": "https://agatha.arch.be/en/data/acts/OVWVL_00740960",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : Julien DeGroote; pere : Henri DeGroote; mere : Marie Dumon",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "DeGroote",
+            "prenoms": "Julien"
+          },
+          {
+            "role": "pere",
+            "nom": "DeGroote",
+            "prenoms": "Henri"
+          },
+          {
+            "role": "mere",
+            "nom": "Dumon",
+            "prenoms": "Marie"
+          }
+        ],
+        "_score": 6,
+        "_detail": [
+          "nom",
+          "prénoms 3"
+        ]
+      },
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "NN",
+        "annee": null,
+        "lieu": "Brugge",
+        "ref": "OVWVL_00765677, acte n° 969",
+        "url": "https://agatha.arch.be/en/data/acts/OVWVL_00765677",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : Julien DeGroote; pere : Telesphore DeGroote; mere : Ludovica Schoonooghe",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "DeGroote",
+            "prenoms": "Julien"
+          },
+          {
+            "role": "pere",
+            "nom": "DeGroote",
+            "prenoms": "Telesphore"
+          },
+          {
+            "role": "mere",
+            "nom": "Schoonooghe",
+            "prenoms": "Ludovica"
+          }
+        ],
+        "_score": 6,
+        "_detail": [
+          "nom",
+          "prénoms 3"
+        ]
+      },
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "08/09/1896",
+        "annee": 1896,
+        "lieu": "Oostende",
+        "ref": "WVLERF_ERFWVL_00101424, acte n° NN",
+        "url": "https://agatha.arch.be/en/data/acts/WVLERF_ERFWVL_00101424",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : August Marchand",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Marchand",
+            "prenoms": "August"
+          }
+        ],
+        "_score": -1000,
+        "_detail": [
+          "nom différent"
+        ]
+      },
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "26/07/1846",
+        "annee": 1846,
+        "lieu": "Kortrijk",
+        "ref": "Visu-516_9999_999_1073194_000_H_0073-00000015, acte n° 431",
+        "url": "https://agatha.arch.be/en/data/acts/Visu-516_9999_999_1073194_000_H_0073-00000015",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : Catherine Annette De Groote; pere : Julien De Groote; mere : Jossine Fançoise Monnier",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "De Groote",
+            "prenoms": "Catherine Annette"
+          },
+          {
+            "role": "pere",
+            "nom": "De Groote",
+            "prenoms": "Julien"
+          },
+          {
+            "role": "mere",
+            "nom": "Monnier",
+            "prenoms": "Jossine Fançoise"
+          }
+        ],
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "23/04/1878",
+        "annee": 1878,
+        "lieu": "Brugge",
+        "ref": "GSU_004665033_00716_4_00815618, acte n° NN",
+        "url": "https://agatha.arch.be/en/data/acts/GSU_004665033_00716_4_00815618",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : Julien Theophile De Groote; pere : Henricus Bernardus De Groote; mere : Maria Theresia Joanna Dumon",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "De Groote",
+            "prenoms": "Julien Theophile"
+          },
+          {
+            "role": "pere",
+            "nom": "De Groote",
+            "prenoms": "Henricus Bernardus"
+          },
+          {
+            "role": "mere",
+            "nom": "Dumon",
+            "prenoms": "Maria Theresia Joanna"
+          }
+        ],
+        "_score": 5,
+        "_detail": [
+          "nom",
+          "prénoms 2"
+        ]
+      },
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "14/6/1912",
+        "annee": 1912,
+        "lieu": "Brugge",
+        "ref": "OVWVL_00884072, acte n° 484",
+        "url": "https://agatha.arch.be/en/data/acts/OVWVL_00884072",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : Etienne Victor Wychuyse; pere : Victor Francois Wychuyse; mere : Mathilde Julienne Marie DeGroote",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Wychuyse",
+            "prenoms": "Etienne Victor"
+          },
+          {
+            "role": "pere",
+            "nom": "Wychuyse",
+            "prenoms": "Victor Francois"
+          },
+          {
+            "role": "mere",
+            "nom": "DeGroote",
+            "prenoms": "Mathilde Julienne Marie"
+          }
+        ],
+        "_score": -1000,
+        "_detail": [
+          "nom différent"
+        ]
+      },
+      {
+        "source": "agatha",
+        "type": "deces",
+        "date": "3/11/1915",
+        "annee": 1915,
+        "lieu": "Brugge",
+        "ref": "OVWVL_00908688, acte n° 1255",
+        "url": "https://agatha.arch.be/en/data/acts/OVWVL_00908688",
+        "depot": "Archives de l'État en Belgique (Agatha, index)",
+        "extrait": "defunt : Elizabeth Gabriella Wychuyse; pere : Victor Francois Jean Wychuyse; mere : Mathilde Julienne Marie DeGroote",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Wychuyse",
+            "prenoms": "Elizabeth Gabriella"
+          },
+          {
+            "role": "pere",
+            "nom": "Wychuyse",
+            "prenoms": "Victor Francois Jean"
+          },
+          {
+            "role": "mere",
+            "nom": "DeGroote",
+            "prenoms": "Mathilde Julienne Marie"
+          }
+        ],
+        "_score": -1000,
+        "_detail": [
+          "nom différent"
+        ]
+      }
+    ]
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": []
+  }
+}

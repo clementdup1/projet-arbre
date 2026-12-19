@@ -1,0 +1,127 @@
+{
+  "matchid": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "17/10/1972",
+        "annee": 1972,
+        "lieu": "Vieux-Condé (59)",
+        "ref": "102",
+        "url": "https://deces.matchid.io/id/GZhHaNs5hXi5",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Jules Emile Delsaux, né le 01/12/1899 à Marquion (62), décédé le 17/10/1972 à Vieux-Condé (59)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Delsaux",
+            "prenoms": "Jules Emile",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "01/12/1899",
+          "lieu": "Marquion (62)"
+        },
+        "_score": 6,
+        "_detail": [
+          "nom",
+          "prénoms 2",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "12/05/1977",
+        "annee": 1977,
+        "lieu": "Arras (62)",
+        "ref": "351",
+        "url": "https://deces.matchid.io/id/f9aW2rqinWK7",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Jules Delsaut, né le 03/04/1900 à Liévin (62), décédé le 12/05/1977 à Arras (62)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Delsaut",
+            "prenoms": "Jules",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "03/04/1900",
+          "lieu": "Liévin (62)"
+        },
+        "_score": 5,
+        "_detail": [
+          "nom proche",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "28/07/1975",
+        "annee": 1975,
+        "lieu": "Douchy-les-Mines (59)",
+        "ref": "48",
+        "url": "https://deces.matchid.io/id/WAaaCXpesD3Y",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Jules Delsaut, né le 15/10/1895 à Denain (59), décédé le 28/07/1975 à Douchy-les-Mines (59)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Delsaut",
+            "prenoms": "Jules",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "15/10/1895",
+          "lieu": "Denain (59)"
+        },
+        "_score": 5,
+        "_detail": [
+          "nom proche",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "18/06/1971",
+        "annee": 1971,
+        "lieu": "Rainans (39)",
+        "ref": "2",
+        "url": "https://deces.matchid.io/id/B37zOgAfBY5Q",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Jules Arsene Delvaux, né le 11/06/1904 à Villerupt (54), décédé le 18/06/1971 à Rainans (39)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Delvaux",
+            "prenoms": "Jules Arsene",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "11/06/1904",
+          "lieu": "Villerupt (54)"
+        },
+        "_score": 4,
+        "_detail": [
+          "nom proche",
+          "prénoms 2",
+          "année dans la fenêtre"
+        ]
+      }
+    ]
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": []
+  }
+}

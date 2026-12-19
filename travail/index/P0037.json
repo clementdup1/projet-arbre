@@ -1,0 +1,69 @@
+{
+  "matchid": {
+    "le": "2026-12-19",
+    "actes": []
+  },
+  "nati": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1892-06-14",
+        "annee": 1892,
+        "lieu": "Serrada - S. Cristina / Folgaria",
+        "ref": "nascita_1346123",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_1346123)",
+        "extrait": "Olderico Filz né le 1892-06-14 (Serrada - S. Cristina / Folgaria), fils/fille de Cesare Filz et de Giuseppina Troier",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Filz",
+            "prenoms": "Olderico",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Filz",
+            "prenoms": "Cesare"
+          },
+          {
+            "role": "mere",
+            "nom": "Troier",
+            "prenoms": "Giuseppina"
+          }
+        ]
+      },
+      {
+        "source": "nati",
+        "type": "naissance",
+        "date": "1892-06-14",
+        "annee": 1892,
+        "lieu": "Sacco - S. Giovanni Battista / Rovereto",
+        "ref": "nascita_2019508",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "url": "https://www.natitrentino.mondotrentino.net/ (fiche nascita_2019508)",
+        "extrait": "Olderico Guerrino Filz né le 1892-06-14 (Sacco - S. Giovanni Battista / Rovereto), fils/fille de Basilio Filz et de Giuseppina Trojer",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Filz",
+            "prenoms": "Olderico Guerrino",
+            "sexe": "M"
+          },
+          {
+            "role": "pere",
+            "nom": "Filz",
+            "prenoms": "Basilio"
+          },
+          {
+            "role": "mere",
+            "nom": "Trojer",
+            "prenoms": "Giuseppina"
+          }
+        ]
+      }
+    ]
+  }
+}

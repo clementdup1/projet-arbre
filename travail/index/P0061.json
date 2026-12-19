@@ -1,0 +1,169 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "19 avril 1812 (baptême)",
+        "lieu": "Saint-Imier, Bern, Switzerland",
+        "collection": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Jeanneret",
+            "prenoms": "Jules Albert"
+          },
+          {
+            "role": "pere",
+            "nom": "Jeanneret",
+            "prenoms": "Philippe Henry"
+          },
+          {
+            "role": "mere",
+            "nom": "Portaler",
+            "prenoms": "Madelaine"
+          }
+        ],
+        "annee": 1812,
+        "ref": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "24 octobre 1846",
+        "lieu": "Tavannes, Bern, Switzerland",
+        "collection": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Jules Albert"
+          },
+          {
+            "role": "epouse",
+            "nom": "Iltize",
+            "prenoms": "Marianne"
+          },
+          {
+            "role": "pere_epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Philiippe Henry"
+          }
+        ],
+        "annee": 1846,
+        "ref": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "24 octobre 1846",
+        "lieu": "Corgémont, Bern, Switzerland",
+        "collection": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Jules Albert"
+          },
+          {
+            "role": "epouse",
+            "nom": "Ikisse",
+            "prenoms": "Marianne"
+          },
+          {
+            "role": "pere_epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Philippe Henri"
+          }
+        ],
+        "annee": 1846,
+        "ref": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "27 octobre 1846 (publication des bans)",
+        "lieu": "Renan, Bern, Switzerland",
+        "collection": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Jules Albert"
+          },
+          {
+            "role": "epouse",
+            "nom": "Jetissé",
+            "prenoms": "Marianne"
+          },
+          {
+            "role": "pere_epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Philippe Henri"
+          },
+          {
+            "role": "mere_epoux",
+            "nom": "Portalèse",
+            "prenoms": "Madeleine"
+          }
+        ],
+        "annee": 1846,
+        "ref": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "deces",
+        "date": "29 juin 1863 (enterrement)",
+        "lieu": "Saint-Imier, Berne, Suisse",
+        "collection": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Jeanneret",
+            "prenoms": "Jules Albert"
+          },
+          {
+            "role": "pere",
+            "nom": "Jeanneret",
+            "prenoms": "Philippe Henry"
+          }
+        ],
+        "annee": 1863,
+        "ref": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "mariage",
+        "date": "29 novembre 1834",
+        "lieu": "Renan, Bern, Switzerland",
+        "collection": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Jules Albert"
+          },
+          {
+            "role": "epouse",
+            "nom": "Tissot Daquette",
+            "prenoms": "Zélie"
+          },
+          {
+            "role": "pere_epoux",
+            "nom": "Jeanneret",
+            "prenoms": "Philippe Henri"
+          }
+        ],
+        "annee": 1834,
+        "ref": "Suisse, Registres paroissiaux catholiques et luthériens, 1418-1996",
+        "depot": "FamilySearch (index)"
+      }
+    ]
+  }
+}

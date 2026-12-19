@@ -923,9 +923,13 @@
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0071",
+    "mere": "P0072",
+    "filiation_preuves": [
+      "PR0051",
+      "PR0052",
+      "PR0053"
+    ],
     "notes": []
   },
   "P0035": {
@@ -996,13 +1000,21 @@
     "generation": 3,
     "branche": "Bisoffi",
     "statut": "acquis",
-    "naissance": null,
+    "naissance": {
+      "date": "6 août 1896 (baptême 7 août 1896)",
+      "lieu": "San Mauro Abate, Trambileno, Trento, Italie",
+      "preuves": [
+        "PR0050"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0069",
+    "mere": "P0070",
+    "filiation_preuves": [
+      "PR0050"
+    ],
     "notes": [
       "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19",
       "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre)."
@@ -1464,5 +1476,85 @@
     "mere": null,
     "filiation_preuves": [],
     "notes": []
+  },
+  "P0069": {
+    "id": "P0069",
+    "nom": "Bisoffi",
+    "prenoms": "Francesco",
+    "sexe": "M",
+    "sosa": 30,
+    "generation": 4,
+    "branche": "Bisoffi",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "créé par le moteur d'index depuis PR0050"
+    ]
+  },
+  "P0070": {
+    "id": "P0070",
+    "nom": "Bisoffi",
+    "prenoms": "Maria",
+    "sexe": "F",
+    "sosa": 31,
+    "generation": 4,
+    "branche": "Bisoffi",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "créé par le moteur d'index depuis PR0050"
+    ]
+  },
+  "P0071": {
+    "id": "P0071",
+    "nom": "Favre",
+    "prenoms": "Pierre Joseph",
+    "sexe": "M",
+    "sosa": 70,
+    "generation": 6,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "créé par le moteur d'index depuis PR0051"
+    ]
+  },
+  "P0072": {
+    "id": "P0072",
+    "nom": "Barbazon",
+    "prenoms": "Victoire",
+    "sexe": "F",
+    "sosa": 71,
+    "generation": 6,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "créé par le moteur d'index depuis PR0051"
+    ]
   }
 }

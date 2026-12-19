@@ -1,0 +1,30 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "geneanet",
+        "type": "mariage",
+        "date": "1846",
+        "lieu": "Charquemont, Doubs, France",
+        "collection": "Archives : Mariages (Doubs, France)",
+        "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890",
+        "personnes": [
+          {
+            "role": "epoux",
+            "nom": "PÊCHE",
+            "prenoms": "Fortuné"
+          },
+          {
+            "role": "epouse",
+            "nom": "GAUTHIER",
+            "prenoms": "Marie Victorine"
+          }
+        ],
+        "annee": 1846,
+        "ref": "https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890",
+        "depot": "Geneanet (relevé)"
+      }
+    ]
+  }
+}
