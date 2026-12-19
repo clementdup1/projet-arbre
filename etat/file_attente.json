@@ -1,0 +1,813 @@
+{
+  "T0001": {
+    "id": "T0001",
+    "personne": "P0004",
+    "generation": 2,
+    "branche": "Dupin",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "pistes": [
+      {
+        "fichier": "1bb463_4631577p61j24bb2bkhf46_A.ged",
+        "id": "I500026",
+        "nom": "Dupin",
+        "prenoms": "Michel",
+        "naissance": [
+          "4 APR 1949",
+          "Châlons-sur-Marne, Champagne, France"
+        ],
+        "deces": [
+          null,
+          null
+        ],
+        "pere": {
+          "id": "I500125",
+          "nom": "Dupin",
+          "prenoms": "Pierre Fernand",
+          "naissance": [
+            "29 JAN 1910",
+            "Châlons-En-Champagne, Marne, Grand Est, France"
+          ],
+          "deces": [
+            "14 SEP 1999",
+            "Châlons-En-Champagne, Marne, Grand Est, France"
+          ]
+        },
+        "mere": {
+          "id": "I500132",
+          "nom": "Lefevre",
+          "prenoms": "Albertine Yvonne",
+          "naissance": [
+            "19 FEB 1912",
+            "Fresnes-en-Tardenois, Aisne, Picardie, France"
+          ],
+          "deces": [
+            "20 FEB 2004",
+            "Châlons-en-Champagne, Marne, Champagne-Ardenne, France"
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I500126",
+            "nom": "Dupin",
+            "prenoms": "Louis Fernand",
+            "naissance": [
+              "29 MAR 1876",
+              "Reims-la-Brûlée, Marne, Grand Est, France"
+            ],
+            "deces": [
+              "12 SEP 1968",
+              "Châlons-En-Champagne, Marne, Grand Est, France"
+            ]
+          },
+          {
+            "id": "I500127",
+            "nom": "Macquart",
+            "prenoms": "Laure Philomene",
+            "naissance": [
+              "23 APR 1883",
+              "Sainte-Menehould, Marne, France"
+            ],
+            "deces": [
+              "29 SEP 1979",
+              "Châlons-sur-Marne, Champagne, France"
+            ]
+          },
+          {
+            "id": "I500266",
+            "nom": "Lefevre",
+            "prenoms": "Ernest Alphonse",
+            "naissance": [
+              "20 OCT 1878",
+              "Beuvardes, Aisne, Hauts-De-France, France"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500269",
+            "nom": "Bouchez",
+            "prenoms": "Jeanne Albertine",
+            "naissance": [
+              "4 SEP 1885",
+              "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": []
+      },
+      {
+        "fichier": "Arbre_Genealogique_Laurent_DUPIN.ged",
+        "id": "I474",
+        "nom": "Dupin",
+        "prenoms": "Michel",
+        "naissance": [
+          "4 APR 1949",
+          "Châlons-sur-Marne (Fr-51)"
+        ],
+        "deces": [
+          null,
+          null
+        ],
+        "pere": {
+          "id": "I452",
+          "nom": "Dupin",
+          "prenoms": "Pierre Fernand",
+          "naissance": [
+            "29 JAN 1910",
+            "Châlons en Champagne (Fr-51)"
+          ],
+          "deces": [
+            "14 SEP 1999",
+            "Châlons en Champagne (Fr-51)"
+          ]
+        },
+        "mere": {
+          "id": "I451",
+          "nom": "Lefevre",
+          "prenoms": "Albertine Yvonne",
+          "naissance": [
+            "19 FEB 1912",
+            "Fresnes en Tardenois (Fr-02)"
+          ],
+          "deces": [
+            "20 FEB 2004",
+            "Châlons en Champagne (Fr-51)"
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I432",
+            "nom": "Dupin",
+            "prenoms": "Louis Fernand",
+            "naissance": [
+              "29 MAR 1876",
+              "Reims (Fr-51)"
+            ],
+            "deces": [
+              "12 SEP 1968",
+              "Châlons en Champagne (Fr-51)"
+            ]
+          },
+          {
+            "id": "I431",
+            "nom": "Macquart",
+            "prenoms": "Laure Philomène",
+            "naissance": [
+              "23 APR 1883",
+              "Ste Ménéhould (Fr-51) - La Grange aux Bois"
+            ],
+            "deces": [
+              "29 SEP 1979",
+              "Châlons/Marne (Fr-51)"
+            ]
+          },
+          {
+            "id": "I1456",
+            "nom": "Bouchez",
+            "prenoms": "Célénie Lucie",
+            "naissance": [
+              "20 FEB 1879",
+              "Fresnes en Tardenois (Fr-02)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": []
+      }
+    ],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0002": {
+    "id": "T0002",
+    "personne": "P0005",
+    "generation": 2,
+    "branche": "De Groote",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "pistes": [
+      {
+        "fichier": "1bb463_4631577p61j24bb2bkhf46_A.ged",
+        "id": "I500124",
+        "nom": "De Groote",
+        "prenoms": "Marie-Cécile Juliette Emma",
+        "naissance": [
+          "30 MAR 1950",
+          "Bourgignon-sous-Montbavin, Aisne, France"
+        ],
+        "deces": [
+          "23 SEP 2013",
+          "Seloncourt, Doubs, France"
+        ],
+        "pere": {
+          "id": "I500143",
+          "nom": "De Groote",
+          "prenoms": "Julien Oscar",
+          "naissance": [
+            "2 AUG 1910",
+            "Gentbrugge, Belgique"
+          ],
+          "deces": [
+            "12 SEP 1989",
+            "Charmes, Aisne, France"
+          ]
+        },
+        "mere": {
+          "id": "I500144",
+          "nom": "Delsaux",
+          "prenoms": "Fernande Juliette Jeanne Azélie",
+          "naissance": [
+            "4 MAY 1920",
+            "Bourgignon-sous-Montbavin, Aisne, France"
+          ],
+          "deces": [
+            "28 SEP 1951",
+            null
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I500145",
+            "nom": "De Groote",
+            "prenoms": "Aloysius Isidorus",
+            "naissance": [
+              "ABT 1882",
+              null
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500146",
+            "nom": "De Pryck",
+            "prenoms": "Marie Stephanie",
+            "naissance": [
+              "ABT 1885",
+              null
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500317",
+            "nom": "Delsaux",
+            "prenoms": "Jules Edouard Henri Joseph",
+            "naissance": [
+              "25 AUG 1880",
+              "Épinoy, Pas-de-Calais, Hauts-de-France, France"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500318",
+            "nom": "Copin",
+            "prenoms": "Juliette Adélaïde",
+            "naissance": [
+              "6 NOV 1880",
+              "Haynecourt, Nord, France"
+            ],
+            "deces": [
+              "ABT 1948",
+              null
+            ]
+          }
+        ],
+        "urls": [
+          "https://www.myheritage.fr/research/collection-10823/france-deces?itemId=21100470-&action=showRecord"
+        ]
+      },
+      {
+        "fichier": "Arbre_Genealogique_Laurent_DUPIN.ged",
+        "id": "I473",
+        "nom": "De Groote",
+        "prenoms": "Marie-Cécile Juliette Emma",
+        "naissance": [
+          "30 MAR 1950",
+          "Bourgignon sous Montbavin (Fr-02)"
+        ],
+        "deces": [
+          "((s) 23/09/2013)",
+          "Seloncourt (Fr-25)"
+        ],
+        "pere": {
+          "id": "I1185",
+          "nom": "De Groote",
+          "prenoms": "Julien Oscar",
+          "naissance": [
+            "26 MAY 1910",
+            "Nederzwalm-Hermelgem (Be)"
+          ],
+          "deces": [
+            "((s) 12/09/1989)",
+            "Charmes (Fr-02)"
+          ]
+        },
+        "mere": {
+          "id": "I1184",
+          "nom": "Delsaux",
+          "prenoms": "Fernande",
+          "naissance": [
+            "4 MAY 1920",
+            null
+          ],
+          "deces": [
+            "28 SEP 1951",
+            "Bourgignon sous Montbavin (Fr-02)"
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I1139",
+            "nom": "De Groote",
+            "prenoms": "Isidore",
+            "naissance": [
+              "27 FEB 1880",
+              "Dickelvenne (Be)"
+            ],
+            "deces": [
+              "12 APR 1953",
+              "Monceau-le-Neuf-et-Faucouzy (Fr-02)"
+            ]
+          },
+          {
+            "id": "I1138",
+            "nom": "Leyman",
+            "prenoms": "Marie Emma",
+            "naissance": [
+              "26 AUG 1879",
+              "Baaigem (Be)"
+            ],
+            "deces": [
+              "1940",
+              null
+            ]
+          },
+          {
+            "id": "I1144",
+            "nom": "De Groote",
+            "prenoms": "Francisca Celina",
+            "naissance": [
+              "9 JAN 1874",
+              "Meilegem (Be)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I1145",
+            "nom": "Dekens",
+            "prenoms": "Achille",
+            "naissance": [
+              "18 JAN 1878",
+              "Meilegem (Be)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": []
+      }
+    ],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0003": {
+    "id": "T0003",
+    "personne": "P0006",
+    "generation": 2,
+    "branche": "Roch",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "pistes": [
+      {
+        "fichier": "1bb463_4631577p61j24bb2bkhf46_A.ged",
+        "id": "I500005",
+        "nom": "Roch",
+        "prenoms": "Michel Armand",
+        "naissance": [
+          "12 FEB 1930",
+          "Valentigney, Doubs,  France"
+        ],
+        "deces": [
+          "5 NOV 2007",
+          "Montbéliard, Doubs, Bourgogne-Franche-Comté, France"
+        ],
+        "pere": {
+          "id": "I500006",
+          "nom": "Roch",
+          "prenoms": "Georges Gaston Arsène",
+          "naissance": [
+            "26 JUN 1895",
+            "Charquemont, Doubs, Franche-Comté, France"
+          ],
+          "deces": [
+            null,
+            null
+          ]
+        },
+        "mere": {
+          "id": "I500007",
+          "nom": "Mercier",
+          "prenoms": "Marie Alice",
+          "naissance": [
+            "31 JAN 1897",
+            "Charquemont, Doubs, Franche-Comté, France"
+          ],
+          "deces": [
+            "23 JUN 1973",
+            "Montbéliard, Doubs, Bourgogne-Franche-Comté, France"
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I500027",
+            "nom": "Roch",
+            "prenoms": "Paul Léon Aimé",
+            "naissance": [
+              "4 OCT 1864",
+              "Charquemont, Doubs, Franche-Comté, France"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500028",
+            "nom": "Curtit",
+            "prenoms": "Marie Valentine Irma",
+            "naissance": [
+              "16 SEP 1870",
+              "Charquemont, Doubs, Franche-Comté, France"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500276",
+            "nom": "Mercier",
+            "prenoms": "Léon Marcellin",
+            "naissance": [
+              "29 FEB 1864",
+              "Urtière, 25470, Doubs, France"
+            ],
+            "deces": [
+              "13 OCT 1939",
+              "Charquemont, Doubs, Franche-Comté, France"
+            ]
+          },
+          {
+            "id": "I500277",
+            "nom": "Jeanneret",
+            "prenoms": "Marie Alice",
+            "naissance": [
+              "17 SEP 1875",
+              "Villeret, 2613, Suisse"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": [
+          "https://www.myheritage.fr/profile-OYYV76N36QOW5HX4VHCNGFEGHPC5IZA-1500007/michel-roch"
+        ]
+      },
+      {
+        "fichier": "Arbre_Genealogique_Laurent_DUPIN.ged",
+        "id": "I2537",
+        "nom": "Roch",
+        "prenoms": "Michel Armand",
+        "naissance": [
+          "12 FEB 1930",
+          "Valentigney (Fr-25)"
+        ],
+        "deces": [
+          "5 NOV 2007",
+          "Montbéliard (Fr-25)"
+        ],
+        "pere": {
+          "id": "I2513",
+          "nom": "Roch",
+          "prenoms": "Georges Gaston Arsène",
+          "naissance": [
+            "26 JUN 1895",
+            "Charquemont (Fr-25)"
+          ],
+          "deces": [
+            "11 APR 1959",
+            "Montbéliard (Fr-25)"
+          ]
+        },
+        "mere": {
+          "id": "I2514",
+          "nom": "Mercier",
+          "prenoms": "Marie Alice",
+          "naissance": [
+            "31 JAN 1897",
+            "Charquemont (Fr-25)"
+          ],
+          "deces": [
+            "23 JUN 1973",
+            "Montbéliard (Fr-25)"
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I2495",
+            "nom": "Roch",
+            "prenoms": "Paul Léon Aimé",
+            "naissance": [
+              "4 OCT 1864",
+              "Charquemont (Fr-25)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I2496",
+            "nom": "Curtit",
+            "prenoms": "Marie Valentine Irma",
+            "naissance": [
+              "16 SEP 1870",
+              "Charquemont (Fr-25)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I2498",
+            "nom": "Mercier",
+            "prenoms": "Léon Marcelin",
+            "naissance": [
+              "29 FEB 1864",
+              "Urtière (Fr-25)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I2497",
+            "nom": "Jeanneret",
+            "prenoms": "Marie Alice",
+            "naissance": [
+              "17 SEP 1875",
+              "Villeret (CH)"
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": []
+      }
+    ],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0004": {
+    "id": "T0004",
+    "personne": "P0007",
+    "generation": 2,
+    "branche": "Filz",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "pistes": [
+      {
+        "fichier": "1bb463_4631577p61j24bb2bkhf46_A.ged",
+        "id": "I500004",
+        "nom": "Filz",
+        "prenoms": "Claudine Pierrette",
+        "naissance": [
+          "28 JUN 1936",
+          "Vieux-Charmont, Doubs, Franche-Comté, France"
+        ],
+        "deces": [
+          null,
+          null
+        ],
+        "pere": {
+          "id": "I500010",
+          "nom": "Filz",
+          "prenoms": "Olderico Guerrino",
+          "naissance": [
+            "14 JUN 1892",
+            "Rovereto, Trentin-Haut-Adige, Italie"
+          ],
+          "deces": [
+            "1964",
+            null
+          ]
+        },
+        "mere": {
+          "id": "I500023",
+          "nom": "Bisoffi",
+          "prenoms": "Amelia",
+          "naissance": [
+            "6 AUG 1896",
+            "Vanza, Trentin, Italie"
+          ],
+          "deces": [
+            "9 AUG 1989",
+            null
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I500013",
+            "nom": "Filz",
+            "prenoms": "Cesare Basilio (Giovanni)",
+            "naissance": [
+              "11 JUN 1856",
+              "Serrada, Trentin, Italie"
+            ],
+            "deces": [
+              "ABT 1909",
+              null
+            ]
+          },
+          {
+            "id": "I500014",
+            "nom": "Trojer",
+            "prenoms": "Giuseppina Liduina Anna",
+            "naissance": [
+              "14 OCT 1868",
+              null
+            ],
+            "deces": [
+              "16 JUL 1949",
+              null
+            ]
+          },
+          {
+            "id": "I500024",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco Giovanni",
+            "naissance": [
+              "1862",
+              null
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I500025",
+            "nom": "Zenker",
+            "prenoms": "Maria",
+            "naissance": [
+              "17 DEC 1865",
+              null
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": []
+      },
+      {
+        "fichier": "Arbre_Genealogique_Laurent_DUPIN.ged",
+        "id": "I2536",
+        "nom": "Filz",
+        "prenoms": "Claudine Pierrette",
+        "naissance": [
+          "28 JUN 1936",
+          "Vieux-Charmont (Fr-25)"
+        ],
+        "deces": [
+          null,
+          "---"
+        ],
+        "pere": {
+          "id": "I2504",
+          "nom": "Filz",
+          "prenoms": "Olderico",
+          "naissance": [
+            "14 JUN 1892",
+            "Rovereto (Italie)"
+          ],
+          "deces": [
+            null,
+            null
+          ]
+        },
+        "mere": {
+          "id": "I2503",
+          "nom": "Bisoffi",
+          "prenoms": "Amélia",
+          "naissance": [
+            "6 AUG 1896",
+            "Trembilleno (Italie)"
+          ],
+          "deces": [
+            null,
+            null
+          ]
+        },
+        "grands_parents": [
+          {
+            "id": "I2486",
+            "nom": "Filz",
+            "prenoms": "Cesaré",
+            "naissance": [
+              "1866",
+              null
+            ],
+            "deces": [
+              "ABT 1909",
+              null
+            ]
+          },
+          {
+            "id": "I2487",
+            "nom": "Traïr",
+            "prenoms": "Giuseppina",
+            "naissance": [
+              "14 OCT 1868",
+              null
+            ],
+            "deces": [
+              "16 JUL 1949",
+              null
+            ]
+          },
+          {
+            "id": "I2485",
+            "nom": "Bisoffi",
+            "prenoms": "Francesco",
+            "naissance": [
+              "1862",
+              null
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          },
+          {
+            "id": "I2484",
+            "nom": "Zenker",
+            "prenoms": "Maria",
+            "naissance": [
+              "1865",
+              null
+            ],
+            "deces": [
+              null,
+              null
+            ]
+          }
+        ],
+        "urls": []
+      }
+    ],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  }
+}

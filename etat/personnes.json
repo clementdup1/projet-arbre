@@ -1,0 +1,178 @@
+{
+  "P0001": {
+    "id": "P0001",
+    "nom": "Dupin",
+    "prenoms": "Clément",
+    "sexe": "M",
+    "sosa": 1,
+    "generation": 0,
+    "branche": "Dupin",
+    "statut": "acquis",
+    "naissance": {
+      "date": "17 APR 2003",
+      "lieu": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0002",
+    "mere": "P0003",
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  },
+  "P0002": {
+    "id": "P0002",
+    "nom": "Dupin",
+    "prenoms": "Laurent Pierre",
+    "sexe": "M",
+    "sosa": 2,
+    "generation": 1,
+    "branche": "Dupin",
+    "statut": "acquis",
+    "naissance": {
+      "date": "12 SEP 1971",
+      "lieu": "Chalon sur marne",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0004",
+    "mere": "P0005",
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  },
+  "P0003": {
+    "id": "P0003",
+    "nom": "Roch",
+    "prenoms": "Isabelle Alice Amélie",
+    "sexe": "F",
+    "sosa": 3,
+    "generation": 1,
+    "branche": "Roch",
+    "statut": "acquis",
+    "naissance": {
+      "date": "7 APR 1972",
+      "lieu": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": "P0006",
+    "mere": "P0007",
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  },
+  "P0004": {
+    "id": "P0004",
+    "nom": "Dupin",
+    "prenoms": "Michel",
+    "sexe": "M",
+    "sosa": 4,
+    "generation": 2,
+    "branche": "Dupin",
+    "statut": "acquis",
+    "naissance": {
+      "date": "4 APR 1949",
+      "lieu": "Châlons-sur-Marne, Champagne, France",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  },
+  "P0005": {
+    "id": "P0005",
+    "nom": "De Groote",
+    "prenoms": "Marie-Cécile Juliette Emma",
+    "sexe": "F",
+    "sosa": 5,
+    "generation": 2,
+    "branche": "De Groote",
+    "statut": "acquis",
+    "naissance": {
+      "date": "30 MAR 1950",
+      "lieu": "Bourgignon-sous-Montbavin, Aisne, France",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": {
+      "date": "23 SEP 2013",
+      "lieu": "Seloncourt, Doubs, France",
+      "preuves": []
+    },
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  },
+  "P0006": {
+    "id": "P0006",
+    "nom": "Roch",
+    "prenoms": "Michel Armand",
+    "sexe": "M",
+    "sosa": 6,
+    "generation": 2,
+    "branche": "Roch",
+    "statut": "acquis",
+    "naissance": {
+      "date": "12 FEB 1930",
+      "lieu": "Valentigney, Doubs,  France",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": {
+      "date": "5 NOV 2007",
+      "lieu": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+      "preuves": []
+    },
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  },
+  "P0007": {
+    "id": "P0007",
+    "nom": "Filz",
+    "prenoms": "Claudine Pierrette",
+    "sexe": "F",
+    "sosa": 7,
+    "generation": 2,
+    "branche": "Filz",
+    "statut": "acquis",
+    "naissance": {
+      "date": "28 JUN 1936",
+      "lieu": "Vieux-Charmont, Doubs, Franche-Comté, France",
+      "preuves": []
+    },
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    ]
+  }
+}

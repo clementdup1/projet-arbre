@@ -1,0 +1,121 @@
+0 HEAD
+1 SOUR ArbreVerifie
+2 NAME Arbre vérifié (projet-arbre)
+1 DATE 19 DEC 2026
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG French
+0 @P0001@ INDI
+1 NAME Clément /Dupin/
+2 GIVN Clément
+2 SURN Dupin
+1 SEX M
+1 BIRT
+2 DATE 17 APR 2003
+2 PLAC Montbéliard, Doubs, Bourgogne-Franche-Comté, France
+1 REFN P0001
+1 _SOSA 1
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMC @F0001@
+0 @P0002@ INDI
+1 NAME Laurent Pierre /Dupin/
+2 GIVN Laurent Pierre
+2 SURN Dupin
+1 SEX M
+1 BIRT
+2 DATE 12 SEP 1971
+2 PLAC Chalon sur marne
+1 REFN P0002
+1 _SOSA 2
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMC @F0002@
+1 FAMS @F0001@
+0 @P0003@ INDI
+1 NAME Isabelle Alice Amélie /Roch/
+2 GIVN Isabelle Alice Amélie
+2 SURN Roch
+1 SEX F
+1 BIRT
+2 DATE 7 APR 1972
+2 PLAC Montbéliard, Doubs, Bourgogne-Franche-Comté, France
+1 REFN P0003
+1 _SOSA 3
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMC @F0003@
+1 FAMS @F0001@
+0 @P0004@ INDI
+1 NAME Michel /Dupin/
+2 GIVN Michel
+2 SURN Dupin
+1 SEX M
+1 BIRT
+2 DATE 4 APR 1949
+2 PLAC Châlons-sur-Marne, Champagne, France
+1 REFN P0004
+1 _SOSA 4
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMS @F0002@
+0 @P0005@ INDI
+1 NAME Marie-Cécile Juliette Emma /De Groote/
+2 GIVN Marie-Cécile Juliette Emma
+2 SURN De Groote
+1 SEX F
+1 BIRT
+2 DATE 30 MAR 1950
+2 PLAC Bourgignon-sous-Montbavin, Aisne, France
+1 DEAT
+2 DATE 23 SEP 2013
+2 PLAC Seloncourt, Doubs, France
+1 REFN P0005
+1 _SOSA 5
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMS @F0002@
+0 @P0006@ INDI
+1 NAME Michel Armand /Roch/
+2 GIVN Michel Armand
+2 SURN Roch
+1 SEX M
+1 BIRT
+2 DATE 12 FEB 1930
+2 PLAC Valentigney, Doubs,  France
+1 DEAT
+2 DATE 5 NOV 2007
+2 PLAC Montbéliard, Doubs, Bourgogne-Franche-Comté, France
+1 REFN P0006
+1 _SOSA 6
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMS @F0003@
+0 @P0007@ INDI
+1 NAME Claudine Pierrette /Filz/
+2 GIVN Claudine Pierrette
+2 SURN Filz
+1 SEX F
+1 BIRT
+2 DATE 28 JUN 1936
+2 PLAC Vieux-Charmont, Doubs, Franche-Comté, France
+1 REFN P0007
+1 _SOSA 7
+1 NOTE ACQUIS
+1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMS @F0003@
+0 @F0001@ FAM
+1 HUSB @P0002@
+1 WIFE @P0003@
+1 CHIL @P0001@
+0 @F0002@ FAM
+1 HUSB @P0004@
+1 WIFE @P0005@
+1 CHIL @P0002@
+0 @F0003@ FAM
+1 HUSB @P0006@
+1 WIFE @P0007@
+1 CHIL @P0003@
+0 TRLR
