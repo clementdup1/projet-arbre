@@ -1,0 +1,84 @@
+{
+ "tache": "T0010",
+ "statut": "trouve",
+ "personne": "P0013",
+ "parents": {
+  "pere": {
+   "nom": "Mercier", "prenoms": "Léon Marcellin", "sexe": "M",
+   "naissance": {"date": "29 FEB 1864", "lieu": "Urtière, Doubs, France", "preuves": ["r1"]},
+   "deces": null,
+   "metiers": ["horloger"],
+   "existant": null, "homonyme_ecarte": false
+  },
+  "mere": {
+   "nom": "Jeanneret", "prenoms": "Marie Alice", "sexe": "F",
+   "naissance": {"date": "17 SEP 1875", "lieu": "Villeret, canton de Berne, Suisse", "preuves": ["r1"]},
+   "deces": null,
+   "metiers": ["horlogère"],
+   "existant": null, "homonyme_ecarte": false
+  }
+ },
+ "preuves": [
+  {
+   "ref": "r1",
+   "type_acte": "mariage",
+   "date": "7 AUG 1897",
+   "lieu": "Charquemont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)",
+   "vue": "216/249",
+   "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c",
+   "extrait": "Acte n° 7, marge : « Mariage entre Mercier Léon Marcellin et Jeanneret Marie Alice, le 7 août 1897 ». Texte : l'an 1897, le sept du mois d'août, à huit heures du soir, devant le maire de Charquemont, comparaissent Léon Marcellin Mercier, âgé de trente-trois ans, horloger domicilié à Charquemont, né à Urtière (même canton) le vingt-neuf février 1864 selon son acte de naissance délivré à la mairie d'Urtière, fils majeur de Mercier Joseph Eugène, âgé de soixante-douze ans, horloger domicilié à Charquemont, présent et consentant, et de son épouse feue [Choulet ?] Marie Justine, en son vivant cultivatrice domiciliée à Urtière, décédée le six novembre 1866 ; et demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 selon son acte de naissance, fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, présente et consentante. Pas de contrat de mariage. Fin de l'acte (vue 217, haut de la page gauche) : « Et aussitôt les dits époux ont déclaré qu'il est né d'eux à Charquemont le trente-un janvier dernier un enfant du sexe féminin, inscrit sur les registres de l'état civil de notre commune sous les noms de Marie-Alice, fille de Jeanneret Marie Alice, et qu'ils reconnaissent pour leur fille. » Témoins : Mercier Henri, 23 ans, horloger, neveu de l'époux ; […]. Signatures lisibles : Léon Mercier, Marie Jeanneret, Henri Mercier […].",
+   "personnes_citees": [
+    {"nom": "Mercier Léon Marcellin", "role": "époux, reconnaît l'enfant", "age": "33 ans"},
+    {"nom": "Jeanneret Marie Alice", "role": "épouse, mère de l'enfant", "age": "21 ans"},
+    {"nom": "Mercier Joseph Eugène", "role": "père de l'époux", "age": "72 ans"},
+    {"nom": "[Choulet ?] Marie Justine", "role": "mère de l'époux, décédée", "age": null},
+    {"nom": "Jeanneret Cécile Elisa", "role": "mère de l'épouse", "age": "42 ans [?]"},
+    {"nom": "Marie-Alice (enfant née le 31 janvier 1897)", "role": "enfant reconnue", "age": null}
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  },
+  {
+   "ref": "r2",
+   "type_acte": "naissance",
+   "date": "31 JAN 1897",
+   "lieu": "Charquemont, Doubs, France",
+   "depot": "AD Doubs",
+   "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+   "vue": "55/305",
+   "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+   "extrait": "Acte n° 5 (page gauche, milieu), marge : « Naissance de Jeanneret, Marie Alice », 31 janvier 1897. Texte : l'an 1897, le trente-un janvier, comparaît la sage-femme (âgée de vingt-sept ans [?]), qui déclare que ce jour à une heure du matin la demoiselle Marie Alice Jeanneret, âgée de vingt et un ans, horlogère domiciliée à Charquemont, est accouchée dans la maison Laurent Louis d'un enfant du sexe féminin, auquel elle donne les prénoms de Marie Alice. Témoins : Devaux Géphirin, 22 ans, instituteur, et Malfregeot Paul, 36 ans, buraliste, domiciliés à Charquemont. Mention marginale manuscrite : « Légitimée par le mariage contracté à Charquemont le 7 [?] août 1897 entre Mercier Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant. » puis « DCD à Montbéliard le 23/6/1973 ». Le père n'est pas nommé dans le corps de l'acte. Tampons violets voisins illisibles ou relatifs aux actes voisins.",
+   "personnes_citees": [
+    {"nom": "Jeanneret Marie Alice", "role": "mère", "age": "21 ans"},
+    {"nom": "Jeanneret Marie Alice (enfant, légitimée Mercier)", "role": "enfant née", "age": null},
+    {"nom": "Mercier Léon Marcellin", "role": "père légitimant (mention marginale)", "age": null}
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  }
+ ],
+ "filiation_preuves": ["r1", "r2"],
+ "faits_enfant": {
+  "naissance": {"date": "31 JAN 1897", "lieu": "Charquemont, Doubs, France", "preuves": ["r2"]},
+  "deces": {"date": "23 JUN 1973", "lieu": "Montbéliard, Doubs, France", "preuves": ["r2"]}
+ },
+ "identification": "L'acte de mariage n° 7 du 7 août 1897 à Charquemont fait déclarer aux époux (Léon Marcellin Mercier et Marie Alice Jeanneret, mère) qu'ils reconnaissent l'enfant née d'eux à Charquemont le 31 janvier 1897, inscrite sous les noms de Marie-Alice, fille de Jeanneret Marie Alice. L'acte de naissance n° 5 de 1897 (31 janv. 1897, Charquemont) nomme la mère Marie Alice Jeanneret (21 ans, horlogère) et porte en marge la légitimation par le mariage Mercier x Jeanneret du 7 août 1897 (même date que l'acte de mariage vu) ainsi que le décès à Montbéliard le 23/6/1973, déjà retenu pour P0013. Concordances : date de naissance, commune, prénoms, âge de la mère (21 ans), mère donnée comme mère dans les deux actes. L'acte de mariage Roch × Mercier de 1920 (PR0007) nomme les mêmes parents (Léon Marcellin Mercier, horloger, et Marie Alice Jeanneret, horlogère, domiciliés à Charquemont). Un seul enfant née le 31 janvier 1897 à Charquemont de mère Jeanneret Marie Alice vu dans le registre (n° 5) ; le seul acte ouvert du côté mariage est le n° 7 de 1897, daté du 7 août, sans homonyme parmi les autres mariages de 1897 (n° 6 à n° 14 parcourus). Père : la reconnaissance par l'époux dans l'acte de mariage et la légitimation marginale suffisent à l'identifier (nom, prénoms, âge, naissance à Urtière) ; la légitimation par mariage implique juridiquement la filiation paternelle.",
+ "confiance": "forte",
+ "essais": [
+  "AD25 Charquemont M 1873-1900 (249 vues) : vues 216-225 parcourues ; mariages de 1897 n° 6 (21 mai, vue 216), n° 7 (7 août, Mercier x Jeanneret, vue 216-217), n° 8-9 (sept., vue 217), n° 10 (2 oct., vue 218), n° 11-12 (12 oct., vue 219), n° 13-14 (oct.-nov., vue 220)",
+  "AD25 Charquemont N 1893-1912 vue 55 : acte de naissance n° 5 de 1897 relu sur l'image avec mention marginale de légitimation (7 août 1897) et de décès (23/6/1973)",
+  "etat.py chercher : ni Léon Marcellin Mercier ni Marie Alice Jeanneret ne sont dans l'arbre (pas d'implexe)"
+ ],
+ "debloquer_par": null,
+ "besoin_outil": null,
+ "apprentissages": [
+  {"source": "ad25", "texte": "Charquemont M 1873-1900 (249 vues, ark 321t0kwhnfc4) : vue 216 = actes n° 6-7 de 1897 (21 mai, 7 août), vue 217 = n° 8-9 (sept. 1897), vue 218 = n° 10, vue 219 = n° 11-12, vue 220 = n° 13-14 (nov. 1897), vue 225 = n° 6-7 de 1898 ; environ 5-6 vues par an. L'acte de mariage Mercier x Jeanneret (7 août 1897) contient la reconnaissance de l'enfant (acte à cheval sur deux vues : la reconnaissance est en haut de la vue 217)."},
+  {"source": "ad25", "texte": "Visionneuse AD25 : cliquer la loupe de la barre du bas puis scroll up sur l'image zoome l'image ; l'action zoom de l'outil n'ajoute que du grossissement logiciel. Les URL de vue renvoyées par l'onglet suivent la vue avec un décalage d'un chargement : relever l'URL après une attente."}
+ ],
+ "divergences": [
+  "MyHeritage / Excel donnent le père de Léon Marcellin comme « Eugène Joseph » ou « Jean Joseph Auguste » Mercier ; l'acte de 1897 donne « Mercier Joseph Eugène », 72 ans, horloger à Charquemont (cohérent avec Eugène Joseph né 1825). Écart de prénom seulement, noté pour la tâche suivante.",
+  "La mention marginale de l'acte de naissance PR0008 lue « 1er/7 août » par T0003 se lit 7 août 1897, conforme à l'acte de mariage."
+ ]
+}

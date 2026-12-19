@@ -136,7 +136,8 @@
       "date": "1930",
       "lieu": "Valentigney, Doubs,  France",
       "preuves": [
-        "PR0001"
+        "PR0001",
+        "PR0006"
       ]
     },
     "bapteme": null,
@@ -147,9 +148,11 @@
     },
     "metiers": [],
     "pere": "P0008",
-    "mere": null,
+    "mere": "P0013",
     "filiation_preuves": [
-      "PR0001"
+      "PR0001",
+      "PR0006",
+      "PR0007"
     ],
     "notes": [
       "acquis — source : arbre MyHeritage de Clément, non prouvé",
@@ -248,15 +251,25 @@
     "generation": 4,
     "branche": "Roch",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "16 SEP 1870",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0009",
+        "PR0010"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
       "horlogère"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0014",
+    "mere": "P0015",
+    "filiation_preuves": [
+      "PR0009",
+      "PR0010"
+    ],
     "notes": []
   },
   "P0011": {
@@ -294,6 +307,83 @@
     "metiers": [
       "horlogère"
     ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0013": {
+    "id": "P0013",
+    "nom": "Mercier",
+    "prenoms": "Marie Alice",
+    "sexe": "F",
+    "sosa": 13,
+    "generation": 3,
+    "branche": "Mercier",
+    "statut": "prouve",
+    "naissance": {
+      "date": "31 JAN 1897",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0007",
+        "PR0008"
+      ]
+    },
+    "bapteme": null,
+    "deces": {
+      "date": "23 JUN 1973",
+      "lieu": "Montbéliard, Doubs, France",
+      "preuves": [
+        "PR0008"
+      ]
+    },
+    "metiers": [
+      "horlogère"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0014": {
+    "id": "P0014",
+    "nom": "Curtit",
+    "prenoms": "Lucien Pierre Laurent",
+    "sexe": "M",
+    "sosa": 50,
+    "generation": 5,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "horloger"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0015": {
+    "id": "P0015",
+    "nom": "Pêche",
+    "prenoms": "Reine Elisa",
+    "sexe": "F",
+    "sosa": 51,
+    "generation": 5,
+    "branche": "Roch",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": {
+      "date": "16 AUG 1884",
+      "lieu": "Charquemont, Doubs, France",
+      "preuves": [
+        "PR0010"
+      ]
+    },
+    "metiers": [],
     "pere": null,
     "mere": null,
     "filiation_preuves": [],

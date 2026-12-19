@@ -213,5 +213,225 @@
       "modele": "opus",
       "date": "2026-12-19"
     }
+  },
+  "PR0006": {
+    "type_acte": "recensement",
+    "date": "1936",
+    "lieu": "Grand-Charmont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+    "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+    "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+    "extrait": "Relu à fort zoom (image grise, basse résolution) : ménage Roch, 5 lignes consécutives en bas de page : « Roch Gaston [année lue 1892 ou 1895, douteuse], Charquemont, chef » ; « Alice 1897, épouse » ; « George 1921 ou 1924, Valentigney, fils » ; « Louise 1924, fille » ; « Michel 1930, fils ». Lieu de naissance de Michel non renseigné ou illisible. Même page : autres ménages de Grand-Charmont (ouvriers d'usine Peugeot).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Gaston (Georges Gaston Arsène)",
+        "role": "chef de ménage",
+        "age": "né 1892/1895 à Charquemont"
+      },
+      {
+        "nom": "Alice",
+        "role": "épouse",
+        "age": "née 1897"
+      },
+      {
+        "nom": "Michel Roch",
+        "role": "fils",
+        "age": "né 1930"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0006",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère proposée : Marie Alice Mercier — confirmée. Identification de l'épouse « Alice 1897 » du recensement avec la mariée de 1920 : (1) le chef de ménage est Georges Gaston Arsène Roch (prénom d'usage Gaston, signature au mariage ; domiciles de sa matricule Valentigney 1920 puis Grand-Charmont 1931-1937, déjà vérifiés pour PR0001) ; (2) il a épousé le 5/6/1920 Marie Alice Mercier, née à Charquemont le 31/01/1897 ; (3) l'épouse du ménage de 1936 s'appelle Alice (prénom d'usage, elle signe « Alice Mercier »), est née en 1897 et, par le guillemet de la colonne lieu, à Charquemont — trois concordances que le chercheur n'avait pas toutes relevées (lieu) ; (4) les enfants naissent à Valentigney à partir de 1921, après le mariage, au domicile déclaré du père en sept. 1920. Aucune mention de divorce sur l'acte de mariage ; un remariage avec une autre Alice née en 1897 à Charquemont est invraisemblable. Limite : le recensement ne donne pas le patronyme de l'épouse ni le lien mère-enfant explicite (seulement « épouse » du chef et « fils ») ; l'acte de naissance de Michel (1930) n'est pas en ligne. Confiance moyenne, comme pour le père. Lectures : le chercheur lit « Jeanneret » et « Curtit » (je lisais Jeannerot/Cattet sur le mariage ; l'acte de 1897 donne nettement Jeanneret) — sans effet. Deuxième enfant : je lis plutôt « Lucie 1924 » (comme le 1er vérificateur) que « Louise ». Année du chef 1892/1895 douteuse, sans effet sur l'identification. Naissance 31/01/1897 Charquemont (r2, r3) et décès 23/06/1973 Montbéliard (mention r3) vus et conformes.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0007": {
+    "type_acte": "mariage",
+    "date": "5 JUN 1920",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, M 1913-1922, acte n° 14",
+    "vue": "63/84",
+    "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+    "extrait": "Acte n° 14 (page gauche), le cinq juin mil neuf cent vingt, à six heures : Roch Georges Gaston Arsène, horloger, né à Charquemont le 26 juin 1895 (25 ans), domicilié aux Écorces (Doubs), fils de Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de Marie Valentine Irma Curtit, sans profession, horlogère, domiciliée à Charquemont ; et Marie Alice Mercier, horlogère, née à Charquemont le trente un janvier mil huit cent quatre-vingt-dix-sept (23 ans), domiciliée à Charquemont, fille de Léon Marcellin Mercier, horloger, et de Marie Alice Jeanneret, horlogère, sans profession, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile [Gyenot ?], horloger à Morteau. Maire : Auguste Chatelain. Signatures : Alice Mercier, Gaston Roch, Léon Mercier, Marie Roch, Roch Paul…",
+    "personnes_citees": [
+      {
+        "nom": "Roch Georges Gaston Arsène",
+        "role": "époux",
+        "age": "25 ans"
+      },
+      {
+        "nom": "Mercier Marie Alice",
+        "role": "épouse",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "père de l'épouse",
+        "age": null
+      },
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "mère de l'épouse",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0007",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère proposée : Marie Alice Mercier — confirmée. Identification de l'épouse « Alice 1897 » du recensement avec la mariée de 1920 : (1) le chef de ménage est Georges Gaston Arsène Roch (prénom d'usage Gaston, signature au mariage ; domiciles de sa matricule Valentigney 1920 puis Grand-Charmont 1931-1937, déjà vérifiés pour PR0001) ; (2) il a épousé le 5/6/1920 Marie Alice Mercier, née à Charquemont le 31/01/1897 ; (3) l'épouse du ménage de 1936 s'appelle Alice (prénom d'usage, elle signe « Alice Mercier »), est née en 1897 et, par le guillemet de la colonne lieu, à Charquemont — trois concordances que le chercheur n'avait pas toutes relevées (lieu) ; (4) les enfants naissent à Valentigney à partir de 1921, après le mariage, au domicile déclaré du père en sept. 1920. Aucune mention de divorce sur l'acte de mariage ; un remariage avec une autre Alice née en 1897 à Charquemont est invraisemblable. Limite : le recensement ne donne pas le patronyme de l'épouse ni le lien mère-enfant explicite (seulement « épouse » du chef et « fils ») ; l'acte de naissance de Michel (1930) n'est pas en ligne. Confiance moyenne, comme pour le père. Lectures : le chercheur lit « Jeanneret » et « Curtit » (je lisais Jeannerot/Cattet sur le mariage ; l'acte de 1897 donne nettement Jeanneret) — sans effet. Deuxième enfant : je lis plutôt « Lucie 1924 » (comme le 1er vérificateur) que « Louise ». Année du chef 1892/1895 douteuse, sans effet sur l'identification. Naissance 31/01/1897 Charquemont (r2, r3) et décès 23/06/1973 Montbéliard (mention r3) vus et conformes.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0008": {
+    "type_acte": "naissance",
+    "date": "31 JAN 1897",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+    "vue": "55/305",
+    "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+    "extrait": "Acte n° 5 de 1897 (page gauche, en bas) : « Naissance de Jeanneret, Marie Alice », le 31 janvier 1897 à une heure du matin à Charquemont, fille née de la demoiselle Marie Alice Jeanneret, 21 ans, horlogère, domiciliée à Charquemont (enfant déclaré par la sage-femme, prénoms Marie Alice ; témoins Devaux Géphirin 22 ans instituteur et Paul Malfregeot 36 ans buraliste). Mention marginale manuscrite : légitimée par le mariage contracté à Charquemont [date 1897 lue « 1er/7 août », douteuse] entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant ; « DCD à Montbéliard le 23/6/1973 ». Pas de mention du mariage Roch dans les tampons violets lisibles (illisibles pour la plupart, plusieurs concernent les actes voisins).",
+    "personnes_citees": [
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "mère",
+        "age": "21 ans"
+      },
+      {
+        "nom": "Mercier Marie Alice (légitimée)",
+        "role": "enfant née",
+        "age": null
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "père légitimant (mention marginale)",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0008",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère proposée : Marie Alice Mercier — confirmée. Identification de l'épouse « Alice 1897 » du recensement avec la mariée de 1920 : (1) le chef de ménage est Georges Gaston Arsène Roch (prénom d'usage Gaston, signature au mariage ; domiciles de sa matricule Valentigney 1920 puis Grand-Charmont 1931-1937, déjà vérifiés pour PR0001) ; (2) il a épousé le 5/6/1920 Marie Alice Mercier, née à Charquemont le 31/01/1897 ; (3) l'épouse du ménage de 1936 s'appelle Alice (prénom d'usage, elle signe « Alice Mercier »), est née en 1897 et, par le guillemet de la colonne lieu, à Charquemont — trois concordances que le chercheur n'avait pas toutes relevées (lieu) ; (4) les enfants naissent à Valentigney à partir de 1921, après le mariage, au domicile déclaré du père en sept. 1920. Aucune mention de divorce sur l'acte de mariage ; un remariage avec une autre Alice née en 1897 à Charquemont est invraisemblable. Limite : le recensement ne donne pas le patronyme de l'épouse ni le lien mère-enfant explicite (seulement « épouse » du chef et « fils ») ; l'acte de naissance de Michel (1930) n'est pas en ligne. Confiance moyenne, comme pour le père. Lectures : le chercheur lit « Jeanneret » et « Curtit » (je lisais Jeannerot/Cattet sur le mariage ; l'acte de 1897 donne nettement Jeanneret) — sans effet. Deuxième enfant : je lis plutôt « Lucie 1924 » (comme le 1er vérificateur) que « Louise ». Année du chef 1892/1895 douteuse, sans effet sur l'identification. Naissance 31/01/1897 Charquemont (r2, r3) et décès 23/06/1973 Montbéliard (mention r3) vus et conformes.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0009": {
+    "type_acte": "naissance",
+    "date": "18 SEP 1870",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Naissances N 1865-1892, acte n° 57 de 1870",
+    "vue": "87/423",
+    "url": "https://archives.doubs.fr/ark:/25993/17sj3pqcdtxr/87ad224a-47fd-490d-af58-f01aafc83f53",
+    "extrait": "Marge : N°57 Naissance de Curtit Marie Valentine Irma, 16 sept 1870. Corps de l'acte (déclaration du dix-huit septembre 1870 [lu : « dix-huit Septembre »], sept heures du matin [?], devant Petit Michel Napoléon Joseph, maire de Charquemont, canton de Maiche, Doubs) : est comparu Curtit Lucien Pierre Laurent, âgé de vingt-six ans, horloger, domicilié au village de Charquemont, lequel a présenté un enfant du sexe féminin, né en son domicile « le jour d'avant-hier à onze heures du soir » [?], de lui déclarant et de Pêche Reine Elisa son épouse, âgée de vingt-quatre ans, même profession et domicile que son mari ; auquel enfant il a donné les prénoms de Marie Valentine Irma. Témoins : Joubert Constant et Malfroyet Laurent Joseph [graphies ?], les deux âgés de quarante-six ans [?], horlogers, domiciliés au village de Charquemont. Signatures […].",
+    "personnes_citees": [
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "enfant",
+        "age": "née le 16 sept 1870"
+      },
+      {
+        "nom": "Curtit Lucien Pierre Laurent",
+        "role": "père",
+        "age": "26"
+      },
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "mère",
+        "age": "24"
+      },
+      {
+        "nom": "Joubert Constant",
+        "role": "témoin",
+        "age": "46 [?]"
+      },
+      {
+        "nom": "Malfroyet Laurent Joseph",
+        "role": "témoin",
+        "age": "46 [?]"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0009",
+    "tache": "T0007",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Lucien Pierre Laurent Curtit et Reine Elisa Pêche (nom de la mère lu Pêche/Peche dans les deux actes, initiale P sûre). Identification solide : le mariage relie l'épouse de Paul Léon Aimé Roch (né 4 oct 1864 à Charquemont, P0009) à la naissance du 16 sept 1870, mêmes trois prénoms, mêmes parents, même lieu ; âges cohérents (père 26 ans en 1870, 43 en 1887). Dates : naissance 16 SEP 1870 (déclaration 18 SEP), décès de la mère 16 AUG 1884 confirmés. Écarts mineurs sans incidence sur ce lien : âge du père au mariage lu nettement « quarante trois » (le chercheur hésitait 40-43) ; nom de la mère de l'époux lu Jouget/Jonget[?] et non « Poncot » (à revoir pour la tâche de P0009, pas pour celle-ci) ; témoin lu Malfroy[?] (chercheur : Malfroyet). En marge vue 87, tampon « DÉCÉDÉE à Besançon le 1er juin 1951[?] » placé entre les n° 56 et 57 : rattachement incertain, non retenu.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0010": {
+    "type_acte": "mariage",
+    "date": "16 DEC 1887",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Mariages M 1873-1900, acte n° 15 de 1887",
+    "vue": "131/249",
+    "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/a1478e77-4781-43de-9a69-761a697398e1",
+    "extrait": "Marge : N°15 Mariage entre Roch Paul Léon Aimé et Curtit Marie Valentine Irma, le 16 décembre [lu : « 16 xbre »]. Corps de l'acte : « L'an mil huit cent quatre vingt sept, le seize du mois de Décembre, à sept heures du soir » devant Pierre Ernest [?], maire de Charquemont : comparu Roch Paul Léon Aimé, âgé de vingt-trois ans, horloger, domicilié à Charquemont où il est né le quatre octobre mil huit cent soixante-quatre, mineur, fils de feu Roch Hippolyte Lucien, décédé à Charquemont le vingt-six avril dernier, et de Poncot Herminie Honorine, âgée de quarante-huit ans, horlogère [domicile : Charquemont], d'une part ; et Demoiselle Curtit Marie Valentine Irma, âgée de dix-sept ans, horlogère, domiciliée à Charquemont où elle est née le seize septembre mil huit cent soixante-dix, mineure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize août mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]",
+    "personnes_citees": [
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "époux",
+        "age": "23"
+      },
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "épouse",
+        "age": "17"
+      },
+      {
+        "nom": "Curtit Lucien Pierre Laurent",
+        "role": "père de l'épouse",
+        "age": "40-43 [?]"
+      },
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "mère de l'épouse, décédée",
+        "age": null
+      },
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "père de l'époux, décédé",
+        "age": null
+      },
+      {
+        "nom": "Poncot Herminie Honorine",
+        "role": "mère de l'époux",
+        "age": "48"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0010",
+    "tache": "T0007",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Lucien Pierre Laurent Curtit et Reine Elisa Pêche (nom de la mère lu Pêche/Peche dans les deux actes, initiale P sûre). Identification solide : le mariage relie l'épouse de Paul Léon Aimé Roch (né 4 oct 1864 à Charquemont, P0009) à la naissance du 16 sept 1870, mêmes trois prénoms, mêmes parents, même lieu ; âges cohérents (père 26 ans en 1870, 43 en 1887). Dates : naissance 16 SEP 1870 (déclaration 18 SEP), décès de la mère 16 AUG 1884 confirmés. Écarts mineurs sans incidence sur ce lien : âge du père au mariage lu nettement « quarante trois » (le chercheur hésitait 40-43) ; nom de la mère de l'époux lu Jouget/Jonget[?] et non « Poncot » (à revoir pour la tâche de P0009, pas pour celle-ci) ; témoin lu Malfroy[?] (chercheur : Malfroyet). En marge vue 87, tampon « DÉCÉDÉE à Besançon le 1er juin 1951[?] » placé entre les n° 56 et 57 : rattachement incertain, non retenu.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
   }
 }

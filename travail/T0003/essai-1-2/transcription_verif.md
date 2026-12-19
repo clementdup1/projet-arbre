@@ -27,3 +27,8 @@ Marge : « N° 14 / MARIAGE / Epoux : Roch, Georges Gaston Arsène / Epouse : Me
 Signatures : « Alice Mercier », « Gaston Roch », « Léon Mercier », « Marie Roch », « Roch Paul », … , A. Chatelain.
 
 Pas de mention marginale visible (divorce, etc.) sur la vue.
+
+## 3. (contrôle, après lecture de resultat.json) Naissance Charquemont 31 janv. 1897, acte n° 5 (N 1893-1912, vue 55/305)
+
+« L'an mil huit cent quatre vingt dix sept, le trente un du mois de janvier, à quatre heures du soir, par devant nous Alcime [?] Binétruy, maire [...] de Charquemont [...], est comparue [?] [...] âgée de vingt sept ans, sage femme jurée domiciliée à Charquemont, laquelle nous a déclaré que ce jour à une heure du matin, la demoiselle Marie Alice Jeanneret, âgée de vingt un ans, horlogère domiciliée à Charquemont, est accouchée dans la maison [?] d'un enfant du sexe féminin qu'elle nous présente et auquel elle donne les prénoms de Marie Alice. [...] Devaux Zéphirin, 22 ans, instituteur, et Malfrogeot [?] Paul, 36 ans, buraliste [...] »
+Marge : « N° 5 / Naissance de Jeanneret, Marie Alice / 31 janvier 1897 » ; mention manuscrite sous des tampons violets : « [5 ?] juin 1920 [...] Charq[uemont ?] » (probable mention de mariage, illisible) ; « Légitimée par le mariage contracté à Charquemont le [1er ?] août 1897 entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant » ; « DCD à Montbéliard le 23/6/1973 ».

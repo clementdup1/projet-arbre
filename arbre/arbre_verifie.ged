@@ -88,6 +88,9 @@
 2 SOUR @PR0001@
 3 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
 3 QUAY 3
+2 SOUR @PR0006@
+3 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+3 QUAY 3
 1 DEAT
 2 DATE 5 NOV 2007
 2 PLAC Montbéliard, Doubs, Bourgogne-Franche-Comté, France
@@ -155,9 +158,19 @@
 2 GIVN Marie Valentine Irma
 2 SURN Curtit
 1 SEX F
+1 BIRT
+2 DATE 16 SEP 1870
+2 PLAC Charquemont, Doubs, France
+2 SOUR @PR0009@
+3 PAGE Charquemont, Naissances N 1865-1892, acte n° 57 de 1870, vue 87/423
+3 QUAY 3
+2 SOUR @PR0010@
+3 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
+3 QUAY 3
 1 OCCU horlogère
 1 REFN P0010
 1 _SOSA 25
+1 FAMC @F0007@
 1 FAMS @F0005@
 0 @P0011@ INDI
 1 NAME Hippolyte Lucien /Roch/
@@ -177,6 +190,53 @@
 1 REFN P0012
 1 _SOSA 49
 1 FAMS @F0006@
+0 @P0013@ INDI
+1 NAME Marie Alice /Mercier/
+2 GIVN Marie Alice
+2 SURN Mercier
+1 SEX F
+1 BIRT
+2 DATE 31 JAN 1897
+2 PLAC Charquemont, Doubs, France
+2 SOUR @PR0007@
+3 PAGE Charquemont, M 1913-1922, acte n° 14, vue 63/84
+3 QUAY 3
+2 SOUR @PR0008@
+3 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
+3 QUAY 3
+1 DEAT
+2 DATE 23 JUN 1973
+2 PLAC Montbéliard, Doubs, France
+2 SOUR @PR0008@
+3 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
+3 QUAY 3
+1 OCCU horlogère
+1 REFN P0013
+1 _SOSA 13
+1 FAMS @F0004@
+0 @P0014@ INDI
+1 NAME Lucien Pierre Laurent /Curtit/
+2 GIVN Lucien Pierre Laurent
+2 SURN Curtit
+1 SEX M
+1 OCCU horloger
+1 REFN P0014
+1 _SOSA 50
+1 FAMS @F0007@
+0 @P0015@ INDI
+1 NAME Reine Elisa /Pêche/
+2 GIVN Reine Elisa
+2 SURN Pêche
+1 SEX F
+1 DEAT
+2 DATE 16 AUG 1884
+2 PLAC Charquemont, Doubs, France
+2 SOUR @PR0010@
+3 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
+3 QUAY 3
+1 REFN P0015
+1 _SOSA 51
+1 FAMS @F0007@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -191,9 +251,16 @@
 1 CHIL @P0003@
 0 @F0004@ FAM
 1 HUSB @P0008@
+1 WIFE @P0013@
 1 CHIL @P0006@
 1 SOUR @PR0001@
 2 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+2 QUAY 3
+1 SOUR @PR0006@
+2 PAGE Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l, vue média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+2 QUAY 3
+1 SOUR @PR0007@
+2 PAGE Charquemont, M 1913-1922, acte n° 14, vue 63/84
 2 QUAY 3
 0 @F0005@ FAM
 1 HUSB @P0009@
@@ -208,6 +275,16 @@
 1 CHIL @P0009@
 1 SOUR @PR0005@
 2 PAGE Charquemont, N 1833-1864, vue média 318/320, acte n° 54
+2 QUAY 3
+0 @F0007@ FAM
+1 HUSB @P0014@
+1 WIFE @P0015@
+1 CHIL @P0010@
+1 SOUR @PR0009@
+2 PAGE Charquemont, Naissances N 1865-1892, acte n° 57 de 1870, vue 87/423
+2 QUAY 3
+1 SOUR @PR0010@
+2 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
 2 QUAY 3
 0 @PR0001@ SOUR
 1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
@@ -278,4 +355,77 @@
 2 CONC ue son mari, auquel enfant il a donné les prénoms de Paul Léon Aimé. Les dites déclaration et présentation faites en présence de Marion Séverin âgé de cinquante ans, et de Faivre Lucien âgé de vingt d
 2 CONC eux ans, les deux instituteurs domiciliés au village de notre commune [...] » (lecture de l'image zoomée ; fin de l'acte et signatures non transcrites)
 1 REFN PR0005
+0 @PR0006@ SOUR
+1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
+1 AUTH AD Doubs
+1 PUBL Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd
+2 CONT Vue : média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Relu à fort zoom (image grise, basse résolution) : ménage Roch, 5 lignes consécutives en bas de page : « Roch Gaston [année lue 1892 ou 1895, douteuse], Charquemont, chef » ; « Alice 1897, é
+2 CONC pouse » ; « George 1921 ou 1924, Valentigney, fils » ; « Louise 1924, fille » ; « Michel 1930, fils ». Lieu de naissance de Michel non renseigné ou illisible. Même page : autres ménages de Grand-Charm
+2 CONC ont (ouvriers d'usine Peugeot).
+1 REFN PR0006
+0 @PR0007@ SOUR
+1 TITL Acte de mariage — Charquemont, Doubs, France 5 JUN 1920
+1 AUTH AD Doubs
+1 PUBL Charquemont, M 1913-1922, acte n° 14
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91
+2 CONT Vue : 63/84
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 14 (page gauche), le cinq juin mil neuf cent vingt, à six heures : Roch Georges Gaston Arsène, horloger, né à Charquemont le 26 juin 1895 (25 ans), domicilié aux Écorces (Doubs), fil
+2 CONC s de Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de Marie Valentine Irma Curtit, sans profession, horlogère, domiciliée à Charquemont ; et Marie Alice Mercier, horlogère, née à Charquem
+2 CONC ont le trente un janvier mil huit cent quatre-vingt-dix-sept (23 ans), domiciliée à Charquemont, fille de Léon Marcellin Mercier, horloger, et de Marie Alice Jeanneret, horlogère, sans profession, dom
+2 CONC iciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile [Gyenot ?], horloger à Morteau. Maire : Auguste Chatelain. Signatures : Alice Mercier, Gaston Roch
+2 CONC , Léon Mercier, Marie Roch, Roch Paul…
+1 REFN PR0007
+0 @PR0008@ SOUR
+1 TITL Acte de naissance — Charquemont, Doubs, France 31 JAN 1897
+1 AUTH AD Doubs
+1 PUBL Charquemont, N 1893-1912, acte n° 5 de 1897
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e
+2 CONT Vue : 55/305
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : moyenne
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Acte n° 5 de 1897 (page gauche, en bas) : « Naissance de Jeanneret, Marie Alice », le 31 janvier 1897 à une heure du matin à Charquemont, fille née de la demoiselle Marie Alice Jeanneret, 2
+2 CONC 1 ans, horlogère, domiciliée à Charquemont (enfant déclaré par la sage-femme, prénoms Marie Alice ; témoins Devaux Géphirin 22 ans instituteur et Paul Malfregeot 36 ans buraliste). Mention marginale m
+2 CONC anuscrite : légitimée par le mariage contracté à Charquemont [date 1897 lue « 1er/7 août », douteuse] entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant ; « DCD à Montbéliard l
+2 CONC e 23/6/1973 ». Pas de mention du mariage Roch dans les tampons violets lisibles (illisibles pour la plupart, plusieurs concernent les actes voisins).
+1 REFN PR0008
+0 @PR0009@ SOUR
+1 TITL Acte de naissance — Charquemont, Doubs, France 18 SEP 1870
+1 AUTH Archives départementales du Doubs
+1 PUBL Charquemont, Naissances N 1865-1892, acte n° 57 de 1870
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/17sj3pqcdtxr/87ad224a-47fd-490d-af58-f01aafc83f53
+2 CONT Vue : 87/423
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Marge : N°57 Naissance de Curtit Marie Valentine Irma, 16 sept 1870. Corps de l'acte (déclaration du dix-huit septembre 1870 [lu : « dix-huit Septembre »], sept heures du matin [?], devant P
+2 CONC etit Michel Napoléon Joseph, maire de Charquemont, canton de Maiche, Doubs) : est comparu Curtit Lucien Pierre Laurent, âgé de vingt-six ans, horloger, domicilié au village de Charquemont, lequel a pr
+2 CONC ésenté un enfant du sexe féminin, né en son domicile « le jour d'avant-hier à onze heures du soir » [?], de lui déclarant et de Pêche Reine Elisa son épouse, âgée de vingt-quatre ans, même professio
+2 CONC n et domicile que son mari ; auquel enfant il a donné les prénoms de Marie Valentine Irma. Témoins : Joubert Constant et Malfroyet Laurent Joseph [graphies ?], les deux âgés de quarante-six ans [?], h
+2 CONC orlogers, domiciliés au village de Charquemont. Signatures […].
+1 REFN PR0009
+0 @PR0010@ SOUR
+1 TITL Acte de mariage — Charquemont, Doubs, France 16 DEC 1887
+1 AUTH Archives départementales du Doubs
+1 PUBL Charquemont, Mariages M 1873-1900, acte n° 15 de 1887
+1 NOTE URL : https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/a1478e77-4781-43de-9a69-761a697398e1
+2 CONT Vue : 131/249
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Marge : N°15 Mariage entre Roch Paul Léon Aimé et Curtit Marie Valentine Irma, le 16 décembre [lu : « 16 xbre »]. Corps de l'acte : « L'an mil huit cent quatre vingt sept, le seize du mois d
+2 CONC e Décembre, à sept heures du soir » devant Pierre Ernest [?], maire de Charquemont : comparu Roch Paul Léon Aimé, âgé de vingt-trois ans, horloger, domicilié à Charquemont où il est né le quatre octob
+2 CONC re mil huit cent soixante-quatre, mineur, fils de feu Roch Hippolyte Lucien, décédé à Charquemont le vingt-six avril dernier, et de Poncot Herminie Honorine, âgée de quarante-huit ans, horlogère [domi
+2 CONC cile : Charquemont], d'une part ; et Demoiselle Curtit Marie Valentine Irma, âgée de dix-sept ans, horlogère, domiciliée à Charquemont où elle est née le seize septembre mil huit cent soixante-dix, mi
+2 CONC neure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize a
+2 CONC oût mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]
+1 REFN PR0010
 0 TRLR
