@@ -1,0 +1,12 @@
+# Règles Chrome (Claude in Chrome)
+
+- Les scripts et les API passent en premier ; Chrome sert quand une visionneuse JavaScript ou une connexion l'impose.
+- **Coût de Chrome** : chaque capture reste dans le contexte et est relue à tous les appels suivants. Ordre de préférence : `get_page_text` / `find` / `javascript_tool` (texte), puis `browser_batch` (plusieurs actions en un appel), puis `computer` (capture ou zoom ciblé sur une région, jamais l'écran entier si une région suffit). Moins de 10 captures par agent, plafond de 40 appels, jamais de relecture d'une image déjà vue.
+- Chaque agent travaille dans **son propre onglet** (`tabs_create_mcp`) et le **ferme à la fin**.
+- Ne ferme **jamais** un onglet que tu n'as pas créé toi-même, même vide : il peut appartenir à Clément ou à un autre agent. Note l'id de ton onglet et ne ferme que celui-là.
+- **Au plus 2 agents** utilisent Chrome en même temps (l'orchestrateur te dit si tu as droit à Chrome).
+- Navigation autorisée sur tout site utile à la recherche généalogique ou documentaire (archives, généalogie, bibliothèques, presse numérisée, avis de décès, registres de toute sorte), **en lecture seule** (autorisation de Clément, 2026-12-19). Une page anti-robot que le navigateur franchit seul (attente, Anubis, Cloudflare, case « je ne suis pas un robot ») peut être passée. Aucun formulaire de compte, aucun paiement, aucune saisie d'identifiants : si une connexion est nécessaire, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>` et Clément se connecte lui-même.
+- **Autorisé par Clément (2026-12-19)** : cliquer « Accepter » sur une page de conditions de réutilisation, d'avertissement ou de confidentialité d'un site d'archives (AD de la Marne, du Nord, du Doubs, Nati in Trentino et équivalents), quand ce clic ne crée aucun compte et ne demande aucune donnée personnelle (ni nom, ni courriel). Si la page demande un courriel ou une inscription, c'est une connexion : `bloque`. Respecte les conditions acceptées (usage personnel, source citée).
+- Les comptes gratuits (FamilySearch, Archives de l'État en Belgique, Geneanet), si Clément les a ouverts dans Chrome, sont utilisés via sa session.
+- Ne déclenche pas de boîte de dialogue (alert/confirm). Si le navigateur ne répond plus après 2-3 essais, note-le et passe à une autre piste.
+- Une image d'acte peut être téléchargée temporairement dans le scratchpad pour la lire ; elle n'est **pas conservée** dans le projet.

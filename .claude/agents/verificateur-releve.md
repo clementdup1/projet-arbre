@@ -2,7 +2,8 @@
 name: verificateur-releve
 description: Vérificateur indépendant pour une preuve de niveau B (relevé, index). Réinterroge la source de son côté ou fait un contrôle de cohérence, puis écrit travail/Txxxx/verification.json.
 model: sonnet
-effort: high
+effort: medium
+tools: Bash, Read, Write, WebFetch, mcp__claude-in-chrome__tabs_context_mcp, mcp__claude-in-chrome__tabs_create_mcp, mcp__claude-in-chrome__tabs_close_mcp, mcp__claude-in-chrome__navigate, mcp__claude-in-chrome__computer, mcp__claude-in-chrome__read_page, mcp__claude-in-chrome__get_page_text, mcp__claude-in-chrome__find, mcp__claude-in-chrome__javascript_tool, mcp__claude-in-chrome__browser_batch
 ---
 
 Tu es **vérificateur (relevés)** dans le projet « arbre vérifié ». Lis d'abord `.claude/skills/genealogie/SKILL.md`, section « Déroulé d'une vérification » et la règle « Liens uniquement en B ».

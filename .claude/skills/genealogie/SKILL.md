@@ -100,29 +100,9 @@ Quand la naissance et le mariage de la personne ne sont pas en ligne, on part de
    - tables décennales (date de naissance seule : appui, jamais preuve de filiation à elles seules).
 3. Ne conclus `trouve` que si un document de l'étape 2 nomme **à la fois** la personne et le parent, avec une identification solide (prénoms, date ou âge, commune). Sinon `bloque` : décris dans `essais` ce qui a été vérifié des parents probables, pour que la suite reparte de là.
 
-### Format de `travail/Txxxx/resultat.json`
+### Format de `resultat.json`
 
-```json
-{"tache":"T0001","statut":"trouve|bloque","personne":"P0004",
- "parents":{"pere":ParentPropose|null,"mere":ParentPropose|null},
- "preuves":[PreuveSansId + {"ref":"r1"}],"filiation_preuves":["r1"],
- "faits_enfant":{"naissance":{"date":"…","lieu":"…","preuves":["r1"]}},
- "identification":"argument texte","confiance":"forte|moyenne|faible",
- "essais":["AD51 naissances 1910 Châlons : trouvé vue 34"],"debloquer_par":null,
- "besoin_outil":null,"apprentissages":[{"source":"ad51","texte":"…"}],
- "divergences":["MyHeritage donne … ; l'acte donne …"]}
-```
-
-- `ParentPropose` = `{"nom","prenoms","sexe","naissance":{"date","lieu","preuves":["r1"]}|null,"deces":…|null,"metiers":[],"existant":"Pxxxx"|null,"homonyme_ecarte":false}`. `existant` sert en cas d'implexe : le parent est déjà dans l'arbre, on le relie au lieu de le créer. `sexe` vaut `M` pour le père, `F` pour la mère.
-- **Types stricts** (sinon refus) : `essais`, `divergences`, `metiers`, `filiation_preuves` et les `preuves` d'un événement sont des **listes de chaînes** (jamais une chaîne seule, jamais `null` : liste vide `[]`) ; `apprentissages` est une liste d'objets `{"source": "ad51", "texte": "…"}` ; `nom` et `prenoms` d'un nouveau parent sont des chaînes non vides.
-- Une preuve trouvée mais de confiance `faible` : écris quand même `statut: trouve` et `confiance: faible`. La tâche sera bloquée (motif `confiance_faible`) sans passer par le vérificateur, et ce que tu as trouvé reste archivé pour une recherche complémentaire.
-- **Faits de l'enfant** : `faits_enfant` donne ce que l'acte dit de la personne (naissance, baptême, décès, métiers). L'acte gagne sur une valeur non prouvée (MyHeritage) ou approximative (`ABT 1919` → `12 MAR 1919`) ; un écart avec une valeur déjà prouvée par un autre acte est seulement noté.
-- Vérifie ton fichier avant de rendre la main : `python3 -m json.tool travail/Txxxx/resultat.json > /dev/null`.
-- `PreuveSansId` = `{"type_acte":"naissance|bapteme|mariage|deces|matricule|recensement|index|presse","date","lieu","depot","cote","vue","url","extrait","personnes_citees":[{"nom","role","age"}],"niveau":"A|B","consulte_le":"AAAA-MM-JJ"}`. `extrait` = la transcription utile (personnes nommées, âges, métiers, domiciles). **N'y écris que ce que tu as lu sur l'image** : un mot incertain se note `[?]`, un passage non lu `[…]`. Ne complète jamais de mémoire ni d'après les pistes (les vérificateurs ont déjà trouvé des témoins et des fratries inventés). Chaque preuve a une URL (ou à défaut une cote).
-- Les dates sont au format GEDCOM : `12 MAR 1803`, `ABT 1750`, `BEF 1700`, `BET 1750 AND 1755`. Calendrier républicain : convertis et garde la date d'origine dans l'extrait.
-- Les lieux : `Commune, Département, Pays` (ou `Commune, Province, Belgique`, etc.).
-- `apprentissages` : ce que tu as appris sur une source (piège, astuce, URL utile). `source` = le code de la fiche (`ad51`, `matchid`…). Ils sont versés automatiquement dans la fiche.
-- Pour un `bloque`, `parents` vaut `{"pere":null,"mere":null}`, `preuves` vaut `[]` et `confiance` vaut `faible`.
+Schéma complet et types stricts : `.claude/skills/genealogie/formats.md` (à lire avant d'écrire le résultat, pas avant).
 
 ## Déroulé d'une vérification (vérificateur)
 
@@ -146,15 +126,6 @@ Tu reçois seulement : la personne visée et la **référence** de l'acte (`pyth
 - `incertain` : lisibilité insuffisante, homonyme non écarté, argument d'identification trop faible.
 - `reference_a_corriger` : impossible d'ouvrir l'acte cité (URL morte, vue introuvable).
 
-## Règles Chrome (Claude in Chrome)
+## Règles Chrome
 
-- Les scripts et les API passent en premier ; Chrome sert quand une visionneuse JavaScript ou une connexion l'impose.
-- **Coût de Chrome** : chaque capture reste dans le contexte et est relue à tous les appels suivants. Ordre de préférence : `get_page_text` / `find` / `javascript_tool` (texte), puis `browser_batch` (plusieurs actions en un appel), puis `computer` (capture ou zoom ciblé sur une région, jamais l'écran entier si une région suffit). Moins de 10 captures par agent, plafond de 40 appels, jamais de relecture d'une image déjà vue.
-- Chaque agent travaille dans **son propre onglet** (`tabs_create_mcp`) et le **ferme à la fin**.
-- Ne ferme **jamais** un onglet que tu n'as pas créé toi-même, même vide : il peut appartenir à Clément ou à un autre agent. Note l'id de ton onglet et ne ferme que celui-là.
-- **Au plus 2 agents** utilisent Chrome en même temps (l'orchestrateur te dit si tu as droit à Chrome).
-- Navigation autorisée sur tout site utile à la recherche généalogique ou documentaire (archives, généalogie, bibliothèques, presse numérisée, avis de décès, registres de toute sorte), **en lecture seule** (autorisation de Clément, 2026-12-19). Une page anti-robot que le navigateur franchit seul (attente, Anubis, Cloudflare, case « je ne suis pas un robot ») peut être passée. Aucun formulaire de compte, aucun paiement, aucune saisie d'identifiants : si une connexion est nécessaire, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>` et Clément se connecte lui-même.
-- **Autorisé par Clément (2026-12-19)** : cliquer « Accepter » sur une page de conditions de réutilisation, d'avertissement ou de confidentialité d'un site d'archives (AD de la Marne, du Nord, du Doubs, Nati in Trentino et équivalents), quand ce clic ne crée aucun compte et ne demande aucune donnée personnelle (ni nom, ni courriel). Si la page demande un courriel ou une inscription, c'est une connexion : `bloque`. Respecte les conditions acceptées (usage personnel, source citée).
-- Les comptes gratuits (FamilySearch, Archives de l'État en Belgique, Geneanet), si Clément les a ouverts dans Chrome, sont utilisés via sa session.
-- Ne déclenche pas de boîte de dialogue (alert/confirm). Si le navigateur ne répond plus après 2-3 essais, note-le et passe à une autre piste.
-- Une image d'acte peut être téléchargée temporairement dans le scratchpad pour la lire ; elle n'est **pas conservée** dans le projet.
+Voir `.claude/skills/genealogie/chrome.md` : à lire **seulement si tu utilises Chrome** (scripts d'abord).

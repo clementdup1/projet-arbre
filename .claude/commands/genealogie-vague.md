@@ -15,7 +15,7 @@ Tu es l'**orchestrateur** du projet « arbre vérifié ». Déroule une vague de
 
 ## Lancer un agent
 
-Utilise l'outil Agent en arrière-plan avec `subagent_type` = `chercheur`, `verificateur` ou `verificateur-releve` (`technicien` pour un besoin d'outil). Si ces types ne sont pas reconnus, lance un agent générique avec le modèle voulu (chercheur : sonnet ; vérificateur : opus ; vérificateur-releve et technicien : sonnet) et commence le prompt par : « Lis `.claude/agents/<role>.md` et suis-le. »
+Utilise l'outil Agent en arrière-plan avec `subagent_type` = `chercheur`, `verificateur` ou `verificateur-releve` (`technicien` pour un besoin d'outil). Si ces types ne sont pas reconnus, lance un agent générique avec le modèle voulu (chercheur : sonnet ; vérificateur : sonnet ; vérificateur-releve et technicien : sonnet) et commence le prompt par : « Lis `.claude/agents/<role>.md` et suis-le. »
 
 Prompt type d'un chercheur : « Tâche Txxxx. Racine du projet : <chemin>. Chrome : autorisé | non autorisé. » (ajoute « recherche indépendante, ne lis pas travail/Txxxx/essai-* » pour une tâche sortie de conflit).
 Prompt type d'un vérificateur : « Tâche Txxxx. Racine : <chemin>. Chrome : autorisé | non autorisé. »
@@ -31,7 +31,7 @@ Prompt type d'un vérificateur : « Tâche Txxxx. Racine : <chemin>. Chrome : au
 4. Lance un chercheur par tâche, **en parallèle, en arrière-plan**. Puis attends les notifications (ne sonde pas).
 5. À chaque chercheur terminé : `python3 outils/integrer.py Txxxx`.
    - `bloquée` : rien d'autre (si le statut signale un `besoin_outil`, note-le pour un technicien en fin de vague).
-   - `en attente de vérification` : `python3 outils/reference.py Txxxx | grep niveau_max` → `A` : agent `verificateur` (opus) ; `B` : agent `verificateur-releve` (sonnet).
+   - `en attente de vérification` : `python3 outils/reference.py Txxxx | grep niveau_max` → `A` : agent `verificateur` (sonnet ; si `incertain` ou désaccord, relance une fois avec `model: opus`) ; `B` : agent `verificateur-releve` (sonnet).
    - `bloquée (confiance faible…)` : rien d'autre ; elle sera reprise par une recherche complémentaire.
    - `REFUS` : le résultat est mal formé. Relance le même chercheur une fois avec le message d'erreur (« corrige travail/Txxxx/resultat.json : <message> »). Second refus : `python3 outils/integrer.py --bloquer Txxxx resultat_malforme` (archive le dossier, régénère les rapports et le GEDCOM).
    - `AVERTISSEMENT` dans la sortie : l'état est sauvé mais un effet secondaire a échoué ; lance `python3 outils/export_gedcom.py` et note-le dans `JOURNAL.md`.
@@ -40,6 +40,6 @@ Prompt type d'un vérificateur : « Tâche Txxxx. Racine : <chemin>. Chrome : au
    - `conflit` : la tâche porte le motif `recherche_independante` ; elle sera relancée à l'étape 2 de la vague suivante (une seule fois, `integrer` bloque au deuxième désaccord).
 7. Fin de vague : `python3 outils/etat.py resume`, puis ajoute **une ligne** à `JOURNAL.md` : date, tâches prouvées / bloquées / en conflit, génération max, besoins d'outil éventuels.
 8. Si des `besoin_outil` ont été signalés : lance un `technicien` avec la liste.
-9. **`/clear` systématique après 2 à 3 vagues** (ton contexte grossit à chaque notification et sortie d'outil, et chaque appel le relit) : écris l'état dans `JOURNAL.md` et demande à Clément `/clear` puis `/genealogie-reprendre`. Ne dépasse pas 3 vagues sans `/clear`, même si le contexte semble raisonnable.
+9. **Une vague = une session.** Fin de vague : écris l'état dans `JOURNAL.md`, puis demande à Clément `/clear` et `/genealogie-reprendre`. Ne lance jamais une seconde vague dans la même session (contexte visé < 50 k).
 
-Après 2 ou 3 vagues propres, propose à Clément de passer en boucle automatique (`/loop /genealogie-vague`).
+
