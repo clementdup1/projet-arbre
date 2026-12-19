@@ -138,7 +138,8 @@ def exporter(etat: el.Etat) -> str:
     for pr_id in sorted(preuves):
         pr = preuves[pr_id]
         L.append(f"0 @{pr_id}@ SOUR")
-        titre = f"Acte de {pr.get('type_acte', '?')} — {pr.get('lieu', '')} {pr.get('date', '')}".strip()
+        nature = "Article de presse" if pr.get("type_acte") == "presse" else f"Acte de {pr.get('type_acte', '?')}"
+        titre = f"{nature} — {pr.get('lieu', '')} {pr.get('date', '')}".strip()
         L += _ligne(1, "TITL", titre)
         if pr.get("depot"):
             L += _ligne(1, "AUTH", pr["depot"])

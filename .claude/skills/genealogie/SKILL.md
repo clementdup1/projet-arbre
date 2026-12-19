@@ -32,6 +32,7 @@ Dans le GEDCOM : `QUAY 3` pour A, `QUAY 2` pour B. Un niveau C est refusé par `
 4. La fiche matricule militaire (nés vers 1850-1920 en France), qui nomme les parents.
 5. Le recensement, quand le ménage indique « fils » ou « fille » du chef. C'est une preuve de moindre force, à croiser.
 6. Les tables décennales et les index. Elles valent preuve de niveau B pour un acte précis.
+7. La presse (`type_acte: presse`) : rubrique d'état civil ou faire-part d'un journal numérisé (Gallica, presse régionale, BelgicaPress, Retronews en accès libre), qui nomme l'enfant **et** ses parents (« Naissances : Michel, fils de M. et Mme Pierre Dupin, 12 rue … »). Image vue = niveau A. Identification à soigner (date, commune, domicile).
 
 ### Règle d'identité
 
@@ -62,6 +63,7 @@ Une tâche = prouver les parents d'**une** personne. Budget indicatif : **enviro
    Le champ `motif` de la tâche dit d'où elle vient :
    - `reference_a_corriger` : lis le dernier `travail/Txxxx/essai-*/verification.json` ; il dit ce qui n'allait pas dans la référence (URL morte, vue introuvable). Corrige la référence.
    - `recherche_independante` : la tâche sort d'un désaccord entre chercheur et vérificateur. **Ne lis rien dans `travail/Txxxx/essai-*`** et repars de zéro.
+   - `chemin_inverse` : les actes directs de la personne sont trop récents pour être en ligne (moins de 75-100 ans). Applique « Chemin inverse » ci-dessous.
    - autre ou `null` : déroulé normal.
 2. **Pistes (C).** `python3 outils/pistes.py NOM PRENOM ANNEE` et le champ `pistes` de la tâche : parents supposés, lieux, dates, URL. Elles disent où chercher, jamais quoi conclure.
 3. **Acte de naissance ou de baptême** de la personne (lieu et date connus par un acte déjà prouvé ou par les pistes).
@@ -78,6 +80,18 @@ Dès qu'une preuve solide est trouvée (catégorie 1 ou 2), arrête-toi : écris
 Si un outil manque (une source utile mais pénible à interroger), remplis `besoin_outil` : le technicien sera lancé.
 
 Écris `travail/Txxxx/resultat.json` (format ci-dessous) puis vérifie qu'il se lit : `python3 -m json.tool travail/Txxxx/resultat.json > /dev/null`. Tu peux aussi garder des notes dans `travail/Txxxx/notes.md`.
+
+### Chemin inverse (motif `chemin_inverse`, demandé par Clément le 2026-12-19)
+
+Quand la naissance et le mariage de la personne ne sont pas en ligne, on part des parents probables (pistes C) et on redescend :
+1. **Vérifier les parents probables** par leurs propres actes en ligne : naissance (souvent avant 1912-1922, donc en ligne), mariage (qui donne leurs domiciles, leurs métiers et, en marge, parfois les enfants), fiche matricule du père, décès. Ces actes vont dans `preuves` et dans la `naissance` / le `deces` du parent proposé, **pas** dans `filiation_preuves`.
+2. **Redescendre** vers la personne avec un document qui la relie à eux :
+   - recensement où elle figure comme « fils » / « fille » du chef de ménage (1931, 1936, 1946 si en ligne, en France ; Belgique : registres de population) ;
+   - mentions marginales sur l'acte de naissance ou de mariage des parents ;
+   - acte de mariage d'un frère ou d'une sœur qui nomme les mêmes parents, avec un domicile commun (preuve d'appui, à croiser) ;
+   - presse locale numérisée : naissances, mariages, faire-part, avis de décès qui nomment les enfants (avis de décès récents : libramemoria, dansnoscoeurs, avis-de-deces.net, quand ils sont en accès libre) ;
+   - tables décennales (date de naissance seule : appui, jamais preuve de filiation à elles seules).
+3. Ne conclus `trouve` que si un document de l'étape 2 nomme **à la fois** la personne et le parent, avec une identification solide (prénoms, date ou âge, commune). Sinon `bloque` : décris dans `essais` ce qui a été vérifié des parents probables, pour que la suite reparte de là.
 
 ### Format de `travail/Txxxx/resultat.json`
 
@@ -97,7 +111,7 @@ Si un outil manque (une source utile mais pénible à interroger), remplis `beso
 - Une preuve trouvée mais de confiance `faible` : écris quand même `statut: trouve` et `confiance: faible`. La tâche sera bloquée (motif `confiance_faible`) sans passer par le vérificateur, et ce que tu as trouvé reste archivé pour une recherche complémentaire.
 - **Faits de l'enfant** : `faits_enfant` donne ce que l'acte dit de la personne (naissance, baptême, décès, métiers). L'acte gagne sur une valeur non prouvée (MyHeritage) ou approximative (`ABT 1919` → `12 MAR 1919`) ; un écart avec une valeur déjà prouvée par un autre acte est seulement noté.
 - Vérifie ton fichier avant de rendre la main : `python3 -m json.tool travail/Txxxx/resultat.json > /dev/null`.
-- `PreuveSansId` = `{"type_acte":"naissance|bapteme|mariage|deces|matricule|recensement|index","date","lieu","depot","cote","vue","url","extrait","personnes_citees":[{"nom","role","age"}],"niveau":"A|B","consulte_le":"AAAA-MM-JJ"}`. `extrait` = la transcription utile (personnes nommées, âges, métiers, domiciles). Chaque preuve a une URL (ou à défaut une cote).
+- `PreuveSansId` = `{"type_acte":"naissance|bapteme|mariage|deces|matricule|recensement|index|presse","date","lieu","depot","cote","vue","url","extrait","personnes_citees":[{"nom","role","age"}],"niveau":"A|B","consulte_le":"AAAA-MM-JJ"}`. `extrait` = la transcription utile (personnes nommées, âges, métiers, domiciles). Chaque preuve a une URL (ou à défaut une cote).
 - Les dates sont au format GEDCOM : `12 MAR 1803`, `ABT 1750`, `BEF 1700`, `BET 1750 AND 1755`. Calendrier républicain : convertis et garde la date d'origine dans l'extrait.
 - Les lieux : `Commune, Département, Pays` (ou `Commune, Province, Belgique`, etc.).
 - `apprentissages` : ce que tu as appris sur une source (piège, astuce, URL utile). `source` = le code de la fiche (`ad51`, `matchid`…). Ils sont versés automatiquement dans la fiche.
@@ -128,7 +142,7 @@ Tu reçois seulement : la personne visée et la **référence** de l'acte (`pyth
 - Les scripts et les API passent en premier ; Chrome sert quand une visionneuse JavaScript ou une connexion l'impose.
 - Chaque agent travaille dans **son propre onglet** (`tabs_create_mcp`) et le **ferme à la fin**.
 - **Au plus 2 agents** utilisent Chrome en même temps (l'orchestrateur te dit si tu as droit à Chrome).
-- Navigation limitée aux sites d'archives et de généalogie, **en lecture seule**. Aucun formulaire de compte, aucun paiement, aucune saisie d'identifiants : si une connexion est nécessaire, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>` et Clément se connecte lui-même.
+- Navigation autorisée sur tout site utile à la recherche généalogique ou documentaire (archives, généalogie, bibliothèques, presse numérisée, avis de décès, registres de toute sorte), **en lecture seule** (autorisation de Clément, 2026-12-19). Une page anti-robot que le navigateur franchit seul (attente, Anubis, Cloudflare, case « je ne suis pas un robot ») peut être passée. Aucun formulaire de compte, aucun paiement, aucune saisie d'identifiants : si une connexion est nécessaire, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>` et Clément se connecte lui-même.
 - **Autorisé par Clément (2026-12-19)** : cliquer « Accepter » sur une page de conditions de réutilisation, d'avertissement ou de confidentialité d'un site d'archives (AD de la Marne, du Nord, du Doubs, Nati in Trentino et équivalents), quand ce clic ne crée aucun compte et ne demande aucune donnée personnelle (ni nom, ni courriel). Si la page demande un courriel ou une inscription, c'est une connexion : `bloque`. Respecte les conditions acceptées (usage personnel, source citée).
 - Les comptes gratuits (FamilySearch, Archives de l'État en Belgique, Geneanet), si Clément les a ouverts dans Chrome, sont utilisés via sa session.
 - Ne déclenche pas de boîte de dialogue (alert/confirm). Si le navigateur ne répond plus après 2-3 essais, note-le et passe à une autre piste.

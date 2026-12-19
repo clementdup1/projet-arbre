@@ -21,6 +21,7 @@ def main(argv=None) -> int:
     m = sous.add_parser("marquer")
     m.add_argument("tache")
     m.add_argument("statut", choices=el.STATUTS_TACHE)
+    m.add_argument("--motif", help="pose le motif (ex. chemin_inverse) et efface debloquer_par")
     sous.add_parser("reinitialiser-en-cours")
     ch = sous.add_parser("chercher", help="chercher une personne déjà dans l'arbre (implexe)")
     ch.add_argument("nom")
@@ -41,8 +42,8 @@ def main(argv=None) -> int:
                 el.sauver(args.racine, etat)
         print(" ".join(ids) if ids else "(aucune tâche a_faire)")
     elif args.cmd == "marquer":
-        el.marquer(args.racine, args.tache, args.statut)
-        print(f"{args.tache} -> {args.statut}")
+        el.marquer(args.racine, args.tache, args.statut, motif=args.motif)
+        print(f"{args.tache} -> {args.statut}" + (f" (motif {args.motif})" if args.motif else ""))
     elif args.cmd == "reinitialiser-en-cours":
         remis = el.reinitialiser_en_cours(args.racine)
         print("remises en a_faire : " + (" ".join(remis) if remis else "aucune"))

@@ -21,7 +21,7 @@ from pistes import annee as annee_de, normaliser  # noqa: E402
 
 VERDICTS = ("confirme", "infirme", "incertain", "reference_a_corriger")
 CONFIANCES = ("forte", "moyenne", "faible")
-TYPES_ACTE = ("naissance", "bapteme", "mariage", "deces", "matricule", "recensement", "index")
+TYPES_ACTE = ("naissance", "bapteme", "mariage", "deces", "matricule", "recensement", "index", "presse")
 EVENEMENTS = ("naissance", "bapteme", "deces")
 SEXE_DU_ROLE = {"pere": "M", "mere": "F"}
 DATE_PRECISE = re.compile(r"^\d{1,2} [A-Z]{3} \d{4}$")

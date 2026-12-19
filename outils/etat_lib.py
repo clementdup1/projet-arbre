@@ -137,7 +137,8 @@ def _reinitialiser(racine: Path) -> list[str]:
     return remis
 
 
-def marquer(racine: Path, tache_id: str, statut: str) -> None:
+def marquer(racine: Path, tache_id: str, statut: str, motif: str | None = None) -> None:
+    """Change le statut d'une tâche ; avec un motif, le pose et efface debloquer_par (réouverture)."""
     if statut not in STATUTS_TACHE:
         raise ValueError(f"statut inconnu : {statut}")
     with verrou(racine):
@@ -145,6 +146,9 @@ def marquer(racine: Path, tache_id: str, statut: str) -> None:
         if tache_id not in etat.taches:
             raise KeyError(f"tâche inconnue : {tache_id}")
         etat.taches[tache_id]["statut"] = statut
+        if motif:
+            etat.taches[tache_id]["motif"] = motif
+            etat.taches[tache_id]["debloquer_par"] = None
         etat.taches[tache_id]["maj_le"] = aujourdhui()
         sauver(racine, etat)
 
