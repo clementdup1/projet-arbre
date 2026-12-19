@@ -1,0 +1,126 @@
+---
+name: genealogie
+description: Règles de preuve, déroulé d'une tâche et formats du projet « arbre vérifié ». À lire avant toute recherche, vérification ou construction d'outil généalogique dans ce projet (chercheur, vérificateur, technicien).
+---
+
+# Généalogie — arbre vérifié
+
+But : un arbre ascendant où **chaque lien parent → enfant est prouvé par un document en accès libre**.
+On ne recopie jamais un arbre en ligne. On reconstruit, preuve à l'appui.
+
+## Règles absolues
+
+- **Tu n'écris que dans ton dossier `travail/Txxxx/`** (sauf le technicien : `outils/sources/` et les fiches). Jamais dans `etat/`, `arbre/`, `rapports/` ni `data/`. Seul `outils/integrer.py` modifie l'état.
+- **Lis la fiche de la source avant d'y chercher** : `.claude/skills/genealogie/sources/<code>.md`. Les fiches transverses sont dans `methodes/` (paléographie, calendrier républicain, latin, registres du Trentin).
+- **Renvoie au principal 10 lignes au plus** : statut et une ligne de résumé. Tout le détail va dans les fichiers.
+- **Gratuit uniquement.** Aucun abonnement, aucun paiement, aucune API facturée.
+- **Transcription** : on transcrit à la lettre ce qui est lisible, on marque `[?]` ce qui est douteux, **on n'invente jamais**. Un mot illisible reste `[illisible]`.
+
+## Niveaux de preuve
+
+- **A — image vue.** L'acte est consulté en image (URL stable ou à défaut cote + vue + URL de la visionneuse). Le chercheur le transcrit, puis un vérificateur le relit sans connaître la conclusion du chercheur.
+- **B — relevé.** Un index ou relevé fiable cite un acte précis (date, lieu, cote ou référence) sans que l'image soit vue. Exemples : index des Archives de l'État en Belgique, base des naissances du Trentin, relevés d'associations, MatchID. **Accepté par Clément**, le lien est marqué « relevé, image non vue ». Le vérificateur réinterroge la source de son côté.
+- **C — piste.** Arbres en ligne, notre Excel, notre GEDCOM MyHeritage, correspondances MyHeritage. **Jamais suffisant.** Sert seulement à savoir où et quoi chercher.
+
+Dans le GEDCOM : `QUAY 3` pour A, `QUAY 2` pour B. Un niveau C est refusé par `integrer.py`.
+
+### Documents qui prouvent une filiation, par ordre de préférence
+
+1. L'acte de naissance ou de baptême de l'enfant, qui nomme les parents.
+2. L'acte de mariage de l'enfant. Après 1792 en France, il nomme les parents et donne souvent l'âge et le lieu de naissance. Avant 1792, c'est variable.
+3. L'acte de décès de l'enfant, s'il nomme les parents (souvent au XIXᵉ siècle).
+4. La fiche matricule militaire (nés vers 1850-1920 en France), qui nomme les parents.
+5. Le recensement, quand le ménage indique « fils » ou « fille » du chef. C'est une preuve de moindre force, à croiser.
+6. Les tables décennales et les index. Elles valent preuve de niveau B pour un acte précis.
+
+### Règle d'identité
+
+Prouver « l'acte nomme Jean X et Marie Y comme parents d'un Pierre X » ne suffit pas. Il faut que **ce Pierre X soit bien la personne de notre arbre**. Chaque résultat contient donc un **argument d'identification** : âge et lieu de naissance donnés dans un acte déjà prouvé, cohérence des dates, du métier et du conjoint, absence d'homonyme dans la paroisse sur la période. Un homonyme possible non écarté donne une confiance réduite, voire un blocage.
+
+### Règles complémentaires
+
+- **Sources inaccessibles par script.** Une visionneuse JavaScript se consulte via Chrome, ce qui permet le niveau A. Si une connexion est requise et que Clément n'est pas connecté, on cherche un relevé (B). S'il n'y en a pas, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>`.
+- **Liens uniquement en B.** Acceptés, sans limite de nombre à la suite. Quand le relevé ne peut pas être réinterrogé de façon indépendante (une seule transcription existante), le vérificateur ne fait pas que répéter le chercheur : il contrôle la cohérence (dates, âges, lieux, homonymes, autres actes de la famille). Si cette cohérence n'apporte rien de plus, la confiance reste `moyenne` et c'est noté.
+- **Référence inexploitable.** Si le vérificateur ne peut pas ouvrir l'acte cité (URL morte, vue introuvable), ce n'est pas un `conflit` : verdict `reference_a_corriger`. La tâche revient au chercheur une seule fois, puis passe en `bloque`.
+- **En cas de désaccord avec MyHeritage ou l'Excel, l'acte gagne.** Note l'écart dans `divergences`.
+
+### Confiance et entrée dans l'arbre
+
+- `forte` : acte de catégorie 1 ou 2 en niveau A, avec identification solide.
+- `moyenne` : niveau B, recensement ou acte de décès.
+- `faible` : le lien n'entre pas dans l'arbre et reste en attente.
+- Un lien n'entre dans le GEDCOM que si le **vérificateur confirme**.
+
+## Déroulé d'une tâche (chercheur)
+
+Une tâche = prouver les parents d'**une** personne. Budget indicatif : **environ 40 appels d'outils**. Liste de contrôle bornée, dans l'ordre :
+
+1. **Contexte.** Lis ta tâche et la personne :
+   ```bash
+   python3 -c "import json;e=json.load(open('etat/file_attente.json'))['T0001'];p=json.load(open('etat/personnes.json'))[e['personne']];print(json.dumps({'tache':e,'personne':p},ensure_ascii=False,indent=1))"
+   ```
+   Si `motif` vaut `reference_a_corriger`, lis `travail/Txxxx/essai-*/verification.json` : il dit ce qui n'allait pas dans la référence.
+   Si la tâche sort d'un `conflit`, c'est une **recherche indépendante** : ne lis pas `travail/Txxxx/essai-*`.
+2. **Pistes (C).** `python3 outils/pistes.py NOM PRENOM ANNEE` et le champ `pistes` de la tâche : parents supposés, lieux, dates, URL. Elles disent où chercher, jamais quoi conclure.
+3. **Acte de naissance ou de baptême** de la personne (lieu et date connus par un acte déjà prouvé ou par les pistes).
+4. **Acte de mariage** de la personne (puis, si utile, mariage des parents).
+5. **Acte de décès** de la personne.
+6. **Fiche matricule** (hommes nés vers 1850-1920 en France).
+7. **Recensement** (ménage avec « fils » / « fille »).
+8. **Index et relevés** (tables décennales, relevés d'associations, bases d'archives) → niveau B.
+
+Dès qu'une preuve solide est trouvée (catégorie 1 ou 2), arrête-toi : écris le résultat. Liste épuisée sans preuve → `statut: bloque` avec `debloquer_par` et tout ce que tu as essayé dans `essais`. **On passe immédiatement à la suite**, on ne s'acharne pas.
+
+Si un outil manque (une source utile mais pénible à interroger), remplis `besoin_outil` : le technicien sera lancé.
+
+Écris `travail/Txxxx/resultat.json` (format ci-dessous) puis vérifie qu'il se lit : `python3 -m json.tool travail/Txxxx/resultat.json > /dev/null`. Tu peux aussi garder des notes dans `travail/Txxxx/notes.md`.
+
+### Format de `travail/Txxxx/resultat.json`
+
+```json
+{"tache":"T0001","statut":"trouve|bloque","personne":"P0004",
+ "parents":{"pere":ParentPropose|null,"mere":ParentPropose|null},
+ "preuves":[PreuveSansId + {"ref":"r1"}],"filiation_preuves":["r1"],
+ "faits_enfant":{"naissance":{"date":"…","lieu":"…","preuves":["r1"]}},
+ "identification":"argument texte","confiance":"forte|moyenne|faible",
+ "essais":["AD51 naissances 1910 Châlons : trouvé vue 34"],"debloquer_par":null,
+ "besoin_outil":null,"apprentissages":[{"source":"ad51","texte":"…"}],
+ "divergences":["MyHeritage donne … ; l'acte donne …"]}
+```
+
+- `ParentPropose` = `{"nom","prenoms","sexe","naissance":{"date","lieu","preuves":["r1"]}|null,"deces":…|null,"metiers":[],"existant":"Pxxxx"|null}`. `existant` sert en cas d'implexe : le parent est déjà dans l'arbre, on le relie au lieu de le créer.
+- `PreuveSansId` = `{"type_acte":"naissance|bapteme|mariage|deces|matricule|recensement|index","date","lieu","depot","cote","vue","url","extrait","personnes_citees":[{"nom","role","age"}],"niveau":"A|B","consulte_le":"AAAA-MM-JJ"}`. `extrait` = la transcription utile (personnes nommées, âges, métiers, domiciles). Chaque preuve a une URL (ou à défaut une cote).
+- Les dates sont au format GEDCOM : `12 MAR 1803`, `ABT 1750`, `BEF 1700`, `BET 1750 AND 1755`. Calendrier républicain : convertis et garde la date d'origine dans l'extrait.
+- Les lieux : `Commune, Département, Pays` (ou `Commune, Province, Belgique`, etc.).
+- `apprentissages` : ce que tu as appris sur une source (piège, astuce, URL utile). `source` = le code de la fiche (`ad51`, `matchid`…). Ils sont versés automatiquement dans la fiche.
+- Pour un `bloque`, `parents` vaut `{"pere":null,"mere":null}`, `preuves` vaut `[]` et `confiance` vaut `faible`.
+
+## Déroulé d'une vérification (vérificateur)
+
+Tu reçois seulement : la personne visée et la **référence** de l'acte (`python3 outils/reference.py Txxxx` : type, date, lieu, dépôt, cote, vue, URL, niveau). La question : « qui sont les parents de X selon cet acte ? ».
+
+1. **Ne lis pas `resultat.json`** avant d'avoir écrit ta transcription.
+2. Ouvre l'acte toi-même (niveau A : l'image ; niveau B : réinterroge le relevé de ton côté, ou fais le contrôle de cohérence décrit plus haut).
+3. Écris ta transcription dans `travail/Txxxx/transcription_verif.md`.
+4. Ensuite seulement, lis `travail/Txxxx/resultat.json` et compare : les parents, l'identité de la personne (argument d'identification), les dates.
+5. Écris `travail/Txxxx/verification.json` :
+
+```json
+{"tache":"T0001","verdict":"confirme|infirme|incertain|reference_a_corriger",
+ "transcription_independante":"…","notes":"…","modele":"opus|sonnet"}
+```
+
+- `confirme` : ton acte nomme les mêmes parents pour la même personne, et l'identification tient.
+- `infirme` : l'acte dit autre chose, ou ce n'est pas la bonne personne.
+- `incertain` : lisibilité insuffisante, homonyme non écarté, argument d'identification trop faible.
+- `reference_a_corriger` : impossible d'ouvrir l'acte cité (URL morte, vue introuvable).
+
+## Règles Chrome (Claude in Chrome)
+
+- Les scripts et les API passent en premier ; Chrome sert quand une visionneuse JavaScript ou une connexion l'impose.
+- Chaque agent travaille dans **son propre onglet** (`tabs_create_mcp`) et le **ferme à la fin**.
+- **Au plus 2 agents** utilisent Chrome en même temps (l'orchestrateur te dit si tu as droit à Chrome).
+- Navigation limitée aux sites d'archives et de généalogie, **en lecture seule**. Aucun formulaire de compte, aucun paiement, aucune saisie d'identifiants : si une connexion est nécessaire, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>` et Clément se connecte lui-même.
+- Les comptes gratuits (FamilySearch, Archives de l'État en Belgique, Geneanet), si Clément les a ouverts dans Chrome, sont utilisés via sa session.
+- Ne déclenche pas de boîte de dialogue (alert/confirm). Si le navigateur ne répond plus après 2-3 essais, note-le et passe à une autre piste.
+- Une image d'acte peut être téléchargée temporairement dans le scratchpad pour la lire ; elle n'est **pas conservée** dans le projet.
