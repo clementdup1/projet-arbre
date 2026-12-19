@@ -1,6 +1,7 @@
-"""Intègre le travail d'une tâche (travail/Txxxx/) dans l'état. Seul point d'écriture de etat/.
+"""Intègre le travail d'une tâche (travail/Txxxx/) dans l'état. Seul point d'écriture de etat/ (avec etat.py).
 
 Usage : python3 outils/integrer.py --racine RACINE T0001
+        python3 outils/integrer.py --racine RACINE --bloquer T0001 MOTIF [--debloquer-par TEXTE]
 Refuse (code 1, état intact) tout résultat ou vérification mal formé.
 """
 from __future__ import annotations
@@ -16,111 +17,284 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import etat_lib as el  # noqa: E402
 import export_gedcom  # noqa: E402
+from pistes import annee as annee_de, normaliser  # noqa: E402
 
 VERDICTS = ("confirme", "infirme", "incertain", "reference_a_corriger")
 CONFIANCES = ("forte", "moyenne", "faible")
 TYPES_ACTE = ("naissance", "bapteme", "mariage", "deces", "matricule", "recensement", "index")
 EVENEMENTS = ("naissance", "bapteme", "deces")
-CHAMPS_RESULTAT = ("tache", "statut", "personne")
-CHAMPS_TROUVE = ("parents", "preuves", "filiation_preuves", "identification", "confiance")
-CHAMPS_PREUVE = ("ref", "type_acte", "date", "lieu", "url", "extrait", "niveau")
-CHAMPS_PARENT = ("nom", "prenoms", "sexe")
+SEXE_DU_ROLE = {"pere": "M", "mere": "F"}
+DATE_PRECISE = re.compile(r"^\d{1,2} [A-Z]{3} \d{4}$")
 
 
 class ErreurIntegration(Exception):
     pass
 
 
-# --------------------------------------------------------------------------- validation
+# --------------------------------------------------------------------------- validation des types
 
-def _lire(chemin: Path, quoi: str) -> dict:
-    if not chemin.exists():
-        raise ErreurIntegration(f"{quoi} absent : {chemin}")
-    try:
-        d = json.loads(chemin.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as e:
-        raise ErreurIntegration(f"{quoi} n'est pas du JSON valide ({chemin}) : {e}") from e
-    if not isinstance(d, dict):
-        raise ErreurIntegration(f"{quoi} doit être un objet JSON : {chemin}")
-    return d
+def _err(msg: str):
+    raise ErreurIntegration(msg)
+
+
+def _objet(v, ou: str, null_ok: bool = False) -> None:
+    if v is None and null_ok:
+        return
+    if not isinstance(v, dict):
+        _err(f"{ou} doit être un objet{' ou null' if null_ok else ''} (reçu : {type(v).__name__})")
+
+
+def _chaine(v, ou: str, vide_ok: bool = False, null_ok: bool = False) -> None:
+    if v is None and null_ok:
+        return
+    if not isinstance(v, str):
+        _err(f"{ou} doit être une chaîne (reçu : {type(v).__name__})")
+    if not vide_ok and not v.strip():
+        _err(f"{ou} est vide")
+
+
+def _liste(v, ou: str, de=str) -> None:
+    if not isinstance(v, list):
+        _err(f"{ou} doit être une liste (reçu : {type(v).__name__})")
+    for i, x in enumerate(v):
+        if not isinstance(x, de):
+            _err(f"{ou}[{i}] doit être {'une chaîne' if de is str else 'un objet'} (reçu : {type(x).__name__})")
 
 
 def _exiger(d: dict, champs, ou: str) -> None:
     manquants = [c for c in champs if c not in d]
     if manquants:
-        raise ErreurIntegration(f"{ou} : champ(s) manquant(s) {', '.join(manquants)}")
+        _err(f"{ou} : champ(s) manquant(s) {', '.join(manquants)}")
 
 
-def _refs_evenement(ev, ou: str, refs: set) -> None:
+def _lire(chemin: Path, quoi: str) -> dict:
+    if not chemin.exists():
+        _err(f"{quoi} absent : {chemin}")
+    try:
+        d = json.loads(chemin.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        raise ErreurIntegration(f"{quoi} n'est pas du JSON valide ({chemin}) : {e}") from e
+    _objet(d, quoi)
+    return d
+
+
+def _valider_evenement(ev, ou: str, refs: set) -> None:
+    _objet(ev, ou, null_ok=True)
     if ev is None:
         return
-    if not isinstance(ev, dict):
-        raise ErreurIntegration(f"{ou} doit être un objet ou null")
+    _chaine(ev.get("date"), f"{ou}.date", null_ok=True, vide_ok=True)
+    _chaine(ev.get("lieu"), f"{ou}.lieu", null_ok=True, vide_ok=True)
+    _liste(ev.get("preuves", []), f"{ou}.preuves")
     for r in ev.get("preuves", []):
         if r not in refs:
-            raise ErreurIntegration(f"{ou} cite la preuve inconnue « {r} »")
+            _err(f"{ou} cite la preuve inconnue « {r} »")
+
+
+def _valider_commun(res: dict) -> None:
+    _liste(res.get("essais", []), "essais")
+    _liste(res.get("divergences", []), "divergences")
+    _liste(res.get("apprentissages", []), "apprentissages", de=dict)
+    for i, a in enumerate(res.get("apprentissages", [])):
+        _chaine(a.get("source"), f"apprentissages[{i}].source")
+        _chaine(a.get("texte"), f"apprentissages[{i}].texte")
+    _chaine(res.get("debloquer_par"), "debloquer_par", null_ok=True, vide_ok=True)
+    _chaine(res.get("besoin_outil"), "besoin_outil", null_ok=True, vide_ok=True)
+
+
+def _ascendants(etat: el.Etat, pid: str) -> set:
+    vus, pile = set(), [pid]
+    while pile:
+        p = etat.personnes.get(pile.pop())
+        for role in ("pere", "mere"):
+            q = p and p.get(role)
+            if q and q not in vus:
+                vus.add(q)
+                pile.append(q)
+    return vus
+
+
+def _doublons(etat: el.Etat, parent: dict) -> list[str]:
+    an = annee_de((parent.get("naissance") or {}).get("date"))
+    trouves = []
+    for p in etat.personnes.values():
+        if normaliser(p.get("nom")) != normaliser(parent["nom"]) or \
+                normaliser(p.get("prenoms")) != normaliser(parent["prenoms"]):
+            continue
+        ap = annee_de((p.get("naissance") or {}).get("date"))
+        if an and ap and abs(an - ap) > 2:
+            continue
+        trouves.append(p["id"])
+    return sorted(trouves)
 
 
 def valider_resultat(res: dict, tache_id: str, tache: dict, etat: el.Etat) -> None:
-    _exiger(res, CHAMPS_RESULTAT, "resultat.json")
+    _exiger(res, ("tache", "statut", "personne"), "resultat.json")
     if res["tache"] != tache_id:
-        raise ErreurIntegration(f"resultat.json concerne {res['tache']}, pas {tache_id}")
+        _err(f"resultat.json concerne {res['tache']}, pas {tache_id}")
     if res["personne"] != tache["personne"]:
-        raise ErreurIntegration(f"resultat.json vise {res['personne']} mais la tâche vise {tache['personne']}")
+        _err(f"resultat.json vise {res['personne']} mais la tâche vise {tache['personne']}")
     if res["statut"] not in ("trouve", "bloque"):
-        raise ErreurIntegration(f"statut de résultat inconnu : {res['statut']!r} (trouve|bloque)")
+        _err(f"statut de résultat inconnu : {res['statut']!r} (trouve|bloque)")
+    _valider_commun(res)
     if res["statut"] == "bloque":
         return
-    _exiger(res, CHAMPS_TROUVE, "resultat.json (trouve)")
+    _exiger(res, ("parents", "preuves", "filiation_preuves", "identification", "confiance"), "resultat.json (trouve)")
     if res["confiance"] not in CONFIANCES:
-        raise ErreurIntegration(f"confiance inconnue : {res['confiance']!r}")
+        _err(f"confiance inconnue : {res['confiance']!r}")
+    _chaine(res["identification"], "identification", vide_ok=True)
+    _liste(res["preuves"], "preuves", de=dict)
     refs = set()
     for i, pr in enumerate(res["preuves"]):
-        _exiger(pr, CHAMPS_PREUVE, f"preuves[{i}]")
+        ou = f"preuves[{i}]"
+        _exiger(pr, ("ref", "type_acte", "date", "lieu", "url", "extrait", "niveau"), ou)
+        for c in ("ref", "type_acte", "niveau"):
+            _chaine(pr[c], f"{ou}.{c}")
+        for c in ("date", "lieu", "url", "extrait"):
+            _chaine(pr[c], f"{ou}.{c}", vide_ok=True, null_ok=(c == "url"))
+        for c in ("depot", "cote", "vue"):
+            if pr.get(c) is not None and not isinstance(pr[c], (str, int)):
+                _err(f"{ou}.{c} doit être une chaîne")
         if pr["niveau"] not in ("A", "B"):
-            raise ErreurIntegration(f"preuves[{i}] : niveau {pr['niveau']!r} hors A/B (C n'est jamais une preuve)")
+            _err(f"{ou} : niveau {pr['niveau']!r} hors A/B (C n'est jamais une preuve)")
         if pr["type_acte"] not in TYPES_ACTE:
-            raise ErreurIntegration(f"preuves[{i}] : type_acte inconnu {pr['type_acte']!r}")
+            _err(f"{ou} : type_acte inconnu {pr['type_acte']!r} ({'|'.join(TYPES_ACTE)})")
+        if pr.get("confiance") is not None and pr["confiance"] not in ("forte", "moyenne"):
+            _err(f"{ou}.confiance {pr['confiance']!r} : une preuve « faible » n'entre pas dans l'arbre")
+        if "personnes_citees" in pr:
+            _liste(pr["personnes_citees"], f"{ou}.personnes_citees", de=dict)
         if not pr["url"] and not pr.get("cote"):
-            raise ErreurIntegration(f"preuves[{i}] : ni URL ni cote")
+            _err(f"{ou} : ni URL ni cote")
         if pr["ref"] in refs:
-            raise ErreurIntegration(f"preuves : référence en double « {pr['ref']} »")
+            _err(f"preuves : référence en double « {pr['ref']} »")
         refs.add(pr["ref"])
+    _liste(res["filiation_preuves"], "filiation_preuves")
     if not res["filiation_preuves"]:
-        raise ErreurIntegration("filiation_preuves est vide")
+        _err("filiation_preuves est vide")
     for r in res["filiation_preuves"]:
         if r not in refs:
-            raise ErreurIntegration(f"filiation_preuves cite la preuve inconnue « {r} »")
+            _err(f"filiation_preuves cite la preuve inconnue « {r} »")
+
     parents = res["parents"]
-    if not isinstance(parents, dict) or not (parents.get("pere") or parents.get("mere")):
-        raise ErreurIntegration("parents : au moins un parent est requis pour un résultat « trouve »")
+    _objet(parents, "parents")
+    for role in ("pere", "mere"):
+        _objet(parents.get(role), f"parents.{role}", null_ok=True)
+    if not (parents.get("pere") or parents.get("mere")):
+        _err("parents : au moins un parent est requis pour un résultat « trouve »")
+    enfant_id = res["personne"]
+    enfant = etat.personnes[enfant_id]
     for role in ("pere", "mere"):
         p = parents.get(role)
         if p is None:
             continue
+        ou = f"parents.{role}"
+        if p.get("sexe") is not None and p["sexe"] != SEXE_DU_ROLE[role]:
+            _err(f"{ou}.sexe vaut {p['sexe']!r} ; attendu {SEXE_DU_ROLE[role]!r}")
+        for ev in EVENEMENTS:
+            _valider_evenement(p.get(ev), f"{ou}.{ev}", refs)
+        _liste(p.get("metiers") or [], f"{ou}.metiers")
         if p.get("existant"):
-            if p["existant"] not in etat.personnes:
-                raise ErreurIntegration(f"parents.{role}.existant : {p['existant']} n'existe pas dans l'état")
+            ex = p["existant"]
+            _chaine(ex, f"{ou}.existant")
+            if ex not in etat.personnes:
+                _err(f"{ou}.existant : {ex} n'existe pas dans l'état")
+            if ex == enfant_id or enfant_id in _ascendants(etat, ex):
+                _err(f"{ou}.existant : {ex} est {enfant_id} lui-même ou un de ses descendants (cycle)")
+            sexe_ex = etat.personnes[ex].get("sexe")
+            if sexe_ex and sexe_ex != SEXE_DU_ROLE[role]:
+                _err(f"{ou}.existant : {ex} est de sexe {sexe_ex}, incompatible avec le rôle {role}")
         else:
-            _exiger(p, CHAMPS_PARENT, f"parents.{role}")
-        for ev in ("naissance", "bapteme", "deces"):
-            _refs_evenement(p.get(ev), f"parents.{role}.{ev}", refs)
-    for ev, val in (res.get("faits_enfant") or {}).items():
-        if ev in EVENEMENTS:
-            _refs_evenement(val, f"faits_enfant.{ev}", refs)
-    enfant = etat.personnes[res["personne"]]
-    for role in ("pere", "mere"):
-        p = parents.get(role)
-        if p and enfant.get(role) and p.get("existant") != enfant[role]:
-            raise ErreurIntegration(f"{res['personne']} a déjà un {role} ({enfant[role]}) dans l'état")
+            _exiger(p, ("nom", "prenoms"), ou)
+            _chaine(p["nom"], f"{ou}.nom")
+            _chaine(p["prenoms"], f"{ou}.prenoms")
+            if not p.get("homonyme_ecarte"):
+                dbl = _doublons(etat, p)
+                if dbl:
+                    _err(f"{ou} : {p['prenoms']} {p['nom']} ressemble à {', '.join(dbl)} déjà dans l'arbre. "
+                         f"Renseigne « existant » si c'est la même personne (implexe), sinon mets "
+                         f"« homonyme_ecarte »: true")
+        if enfant.get(role) and p.get("existant") != enfant[role]:
+            _err(f"{enfant_id} a déjà un {role} ({enfant[role]}) dans l'état")
+
+    faits = res.get("faits_enfant") or {}
+    _objet(faits, "faits_enfant")
+    for cle, val in faits.items():
+        if cle in EVENEMENTS:
+            _valider_evenement(val, f"faits_enfant.{cle}", refs)
+        elif cle == "metiers":
+            _liste(val, "faits_enfant.metiers")
 
 
 def valider_verification(v: dict, tache_id: str) -> None:
     _exiger(v, ("tache", "verdict"), "verification.json")
     if v["tache"] != tache_id:
-        raise ErreurIntegration(f"verification.json concerne {v['tache']}, pas {tache_id}")
+        _err(f"verification.json concerne {v['tache']}, pas {tache_id}")
     if v["verdict"] not in VERDICTS:
-        raise ErreurIntegration(f"verdict inconnu : {v['verdict']!r} ({'|'.join(VERDICTS)})")
+        _err(f"verdict inconnu : {v['verdict']!r} ({'|'.join(VERDICTS)})")
+    _chaine(v.get("notes", ""), "verification.notes", vide_ok=True, null_ok=True)
+
+
+# --------------------------------------------------------------------------- fusion des faits (l'acte gagne)
+
+def _approximative(date: str) -> bool:
+    return not DATE_PRECISE.match(date.strip())
+
+
+def _compatible(approx: str, precise: str) -> bool:
+    ans = [int(a) for a in re.findall(r"\b(\d{4})\b", approx)]
+    n = annee_de(precise)
+    if not ans or not n:
+        return False
+    if approx.strip().startswith("BEF"):
+        return n <= max(ans)
+    if approx.strip().startswith("AFT"):
+        return n >= min(ans)
+    return min(ans) - 2 <= n <= max(ans) + 2
+
+
+def _commune(lieu: str) -> str:
+    return normaliser(lieu.split(",")[0])
+
+
+def _fusionner_fait(enfant: dict, cle: str, nouveau: dict, tache_id: str) -> list[str]:
+    """Fusionne un événement prouvé par un acte. Renvoie les divergences à signaler à Clément."""
+    actuel = enfant.get(cle)
+    if not actuel:
+        enfant[cle] = nouveau
+        return []
+    sans_preuve = not actuel.get("preuves")
+    remplacer, conflits, divergences = {}, [], []
+    a, n = actuel.get("date"), nouveau.get("date")
+    if n and a != n:
+        if not a or (_approximative(a) and _compatible(a, n)):
+            remplacer["date"] = n
+        elif sans_preuve:
+            remplacer["date"] = n
+            divergences.append(f"{cle} : date {a!r} (MyHeritage / non prouvée) remplacée par {n!r} d'après l'acte")
+        else:
+            conflits.append(f"date {a!r} ≠ {n!r}")
+    a, n = actuel.get("lieu"), nouveau.get("lieu")
+    if n and a != n:
+        if not a or (_commune(a) == _commune(n) and len(n) > len(a)):
+            remplacer["lieu"] = n
+        elif _commune(a) == _commune(n):
+            pass  # même commune, forme existante au moins aussi complète
+        elif sans_preuve:
+            remplacer["lieu"] = n
+            divergences.append(f"{cle} : lieu {a!r} (MyHeritage / non prouvé) remplacé par {n!r} d'après l'acte")
+        else:
+            conflits.append(f"lieu {a!r} ≠ {n!r}")
+    if conflits:
+        msg = (f"{tache_id} : {cle} — un acte donne {nouveau.get('date')} à {nouveau.get('lieu')} "
+               f"({'; '.join(conflits)}), valeur déjà prouvée conservée")
+        enfant.setdefault("notes", []).append(msg)
+        return [f"{cle} : deux actes divergent ({'; '.join(conflits)}), valeur déjà prouvée conservée"]
+    if remplacer:
+        ancien = f"{actuel.get('date')} à {actuel.get('lieu')}"
+        actuel.update(remplacer)
+        enfant.setdefault("notes", []).append(f"{tache_id} : {cle} précisé(e) par l'acte (avant : {ancien})")
+    actuel.setdefault("preuves", [])
+    actuel["preuves"] += [p for p in nouveau["preuves"] if p not in actuel["preuves"]]
+    return divergences
 
 
 # --------------------------------------------------------------------------- application
@@ -129,6 +303,7 @@ def _nouvelle_tache(etat: el.Etat, personne: dict) -> str:
     tid = el.nouvel_id(etat.taches, "T")
     etat.taches[tid] = {"id": tid, "personne": personne["id"], "generation": personne["generation"],
                         "branche": personne["branche"], "statut": "a_faire", "tentatives": 0,
+                        "conflits": 0, "corrections_reference": 0,
                         "pistes": [], "notes": [], "debloquer_par": None, "motif": None,
                         "cree_le": el.aujourdhui(), "maj_le": el.aujourdhui()}
     return tid
@@ -141,26 +316,7 @@ def _evenement(ev, carte: dict):
             "preuves": [carte[r] for r in ev.get("preuves", [])]}
 
 
-def _fusionner_fait(enfant: dict, cle: str, nouveau: dict, tache_id: str) -> None:
-    actuel = enfant.get(cle)
-    if not actuel:
-        enfant[cle] = nouveau
-        return
-    differences = [f"{c} {actuel.get(c)!r} ≠ {nouveau.get(c)!r}" for c in ("date", "lieu")
-                   if actuel.get(c) and nouveau.get(c) and actuel.get(c) != nouveau.get(c)]
-    if differences:
-        enfant.setdefault("notes", []).append(
-            f"{tache_id} : {cle} — l'acte donne {nouveau.get('date')} à {nouveau.get('lieu')} "
-            f"({'; '.join(differences)}), valeur existante conservée")
-        return
-    for c in ("date", "lieu"):
-        if not actuel.get(c) and nouveau.get(c):
-            actuel[c] = nouveau[c]
-    actuel.setdefault("preuves", [])
-    actuel["preuves"] += [p for p in nouveau["preuves"] if p not in actuel["preuves"]]
-
-
-def _appliquer_confirme(etat: el.Etat, res: dict, verif: dict, tache_id: str) -> list[str]:
+def _appliquer_confirme(etat: el.Etat, res: dict, verif: dict, tache_id: str) -> tuple[list[str], list[str]]:
     tache = etat.taches[tache_id]
     enfant = etat.personnes[res["personne"]]
     carte = {}
@@ -172,16 +328,17 @@ def _appliquer_confirme(etat: el.Etat, res: dict, verif: dict, tache_id: str) ->
             "id": pid, "tache": tache_id,
             "confiance": pr.get("confiance") or res["confiance"],
             "consulte_le": pr.get("consulte_le") or el.aujourdhui(),
-            "verification": {"verdict": verif["verdict"], "notes": verif.get("notes", ""),
+            "verification": {"verdict": verif["verdict"], "notes": verif.get("notes") or "",
                              "modele": verif.get("modele"), "date": el.aujourdhui()},
         })
         for c in ("depot", "cote", "vue"):
-            donnees.setdefault(c, "")
+            donnees[c] = "" if donnees.get(c) is None else str(donnees[c])
+        donnees["url"] = donnees.get("url") or ""
         donnees.setdefault("personnes_citees", [])
         etat.preuves[pid] = donnees
 
     crees = []
-    for role, decalage, sexe in (("pere", 0, "M"), ("mere", 1, "F")):
+    for role, decalage in (("pere", 0), ("mere", 1)):
         p = res["parents"].get(role)
         if not p:
             continue
@@ -195,9 +352,9 @@ def _appliquer_confirme(etat: el.Etat, res: dict, verif: dict, tache_id: str) ->
         gen = el.sosa_vers_generation(sosa)
         pid = el.nouvel_id(etat.personnes, "P")
         etat.personnes[pid] = {
-            "id": pid, "nom": p["nom"], "prenoms": p["prenoms"], "sexe": p.get("sexe") or sexe,
+            "id": pid, "nom": p["nom"].strip(), "prenoms": p["prenoms"].strip(), "sexe": SEXE_DU_ROLE[role],
             "sosa": sosa, "generation": gen,
-            "branche": p["nom"] if gen == 3 else enfant["branche"],
+            "branche": p["nom"].strip() if gen == 3 else enfant["branche"],
             "statut": "prouve",
             "naissance": _evenement(p.get("naissance"), carte),
             "bapteme": _evenement(p.get("bapteme"), carte),
@@ -211,27 +368,41 @@ def _appliquer_confirme(etat: el.Etat, res: dict, verif: dict, tache_id: str) ->
 
     enfant["filiation_preuves"] = enfant.get("filiation_preuves", []) + [
         carte[r] for r in res["filiation_preuves"] if carte[r] not in enfant.get("filiation_preuves", [])]
+    divergences = []
     for cle, ev in (res.get("faits_enfant") or {}).items():
         if cle in EVENEMENTS and ev:
-            _fusionner_fait(enfant, cle, _evenement(ev, carte), tache_id)
+            divergences += _fusionner_fait(enfant, cle, _evenement(ev, carte), tache_id)
         elif cle == "metiers":
             enfant["metiers"] = enfant.get("metiers", []) + [m for m in ev if m not in enfant.get("metiers", [])]
     tache["statut"] = "prouve"
     tache["motif"] = None
     tache["notes"].append(f"Prouvé ({res['confiance']}) : {res['identification']}")
-    return crees
+    return crees, divergences
 
 
 def _archiver(dossier: Path, tentative: int) -> None:
+    """Déplace tout le contenu du dossier de travail (sauf les essais précédents) dans essai-N/."""
+    if not dossier.exists():
+        return
     cible = dossier / f"essai-{tentative}"
-    n = tentative
+    n = 1
     while cible.exists():
         n += 1
         cible = dossier / f"essai-{tentative}-{n}"
+    elements = [e for e in dossier.iterdir() if not e.name.startswith("essai-")]
+    if not elements:
+        return
     cible.mkdir(parents=True)
-    for nom in ("resultat.json", "verification.json"):
-        if (dossier / nom).exists():
-            shutil.move(str(dossier / nom), str(cible / nom))
+    for e in elements:
+        shutil.move(str(e), str(cible / e.name))
+
+
+def _bloquer(tache: dict, motif: str, debloquer_par: str | None) -> None:
+    tache["statut"] = "bloque"
+    tache["motif"] = motif
+    tache["debloquer_par"] = debloquer_par or tache.get("debloquer_par") or f"à examiner ({motif})"
+    tache["tentatives"] = tache.get("tentatives", 0) + 1
+    tache["maj_le"] = el.aujourdhui()
 
 
 # --------------------------------------------------------------------------- rapports et fiches
@@ -246,7 +417,7 @@ def ajouter_apprentissages(racine: Path, apprentissages: list, tache_id: str) ->
     for a in apprentissages or []:
         if not a.get("texte"):
             continue
-        fiche = dossier / f"{_nom_fiche(a.get('source', 'divers'))}.md"
+        fiche = dossier / f"{_nom_fiche(a.get('source') or 'divers')}.md"
         fiche.parent.mkdir(parents=True, exist_ok=True)
         texte = fiche.read_text(encoding="utf-8") if fiche.exists() else f"# {a.get('source', 'divers')}\n"
         if "## Retours terrain" not in texte:
@@ -255,15 +426,15 @@ def ajouter_apprentissages(racine: Path, apprentissages: list, tache_id: str) ->
         fiche.write_text(texte, encoding="utf-8")
 
 
-def ajouter_divergences(racine: Path, etat: el.Etat, res: dict, tache_id: str) -> None:
-    if not res.get("divergences"):
+def ajouter_divergences(racine: Path, etat: el.Etat, personne_id: str, divergences: list, tache_id: str) -> None:
+    if not divergences:
         return
     chemin = racine / "rapports" / "divergences.md"
     chemin.parent.mkdir(parents=True, exist_ok=True)
     texte = chemin.read_text(encoding="utf-8") if chemin.exists() else \
         "# Divergences avec l'arbre MyHeritage\n\nL'acte gagne : ces écarts sont à revoir par Clément.\n"
-    p = etat.personnes[res["personne"]]
-    for d in res["divergences"]:
+    p = etat.personnes[personne_id]
+    for d in divergences:
         texte = texte.rstrip("\n") + f"\n- {el.aujourdhui()} {tache_id} ({p['id']} {p['prenoms']} {p['nom']}) : {d}\n"
     chemin.write_text(texte, encoding="utf-8")
 
@@ -287,15 +458,38 @@ def regenerer_bloquees(racine: Path, etat: el.Etat) -> None:
     chemin.write_text("\n".join(lignes).rstrip() + "\n", encoding="utf-8")
 
 
-# --------------------------------------------------------------------------- point d'entrée
+def _effets(racine: Path, etapes: list) -> list[str]:
+    """Exécute les effets postérieurs à la sauvegarde ; une erreur devient un avertissement, pas un plantage."""
+    avertissements = []
+    for nom, fonction in etapes:
+        try:
+            fonction()
+        except Exception as e:  # noqa: BLE001 - l'état est déjà sauvé : on signale sans interrompre
+            avertissements.append(f"{nom} : {e}")
+    return avertissements
+
+
+def _avec_avertissements(resume: str, avertissements: list[str]) -> str:
+    if not avertissements:
+        return resume
+    return resume + " — AVERTISSEMENT : " + " ; ".join(avertissements) + \
+        " (relancer : python3 outils/export_gedcom.py)"
+
+
+# --------------------------------------------------------------------------- points d'entrée
 
 def integrer(racine: Path, tache_id: str) -> str:
     racine = Path(racine)
+    with el.verrou(racine):
+        return _integrer(racine, tache_id)
+
+
+def _integrer(racine: Path, tache_id: str) -> str:
     etat = el.charger(racine)
     if tache_id not in etat.taches:
-        raise ErreurIntegration(f"tâche inconnue : {tache_id}")
+        _err(f"tâche inconnue : {tache_id}")
     if etat.taches[tache_id]["statut"] == "prouve":
-        raise ErreurIntegration(f"{tache_id} est déjà prouvée : intégration refusée")
+        _err(f"{tache_id} est déjà prouvée : intégration refusée")
     dossier = racine / "travail" / tache_id
     res = _lire(dossier / "resultat.json", "resultat.json")
     valider_resultat(res, tache_id, etat.taches[tache_id], etat)
@@ -303,73 +497,107 @@ def integrer(racine: Path, tache_id: str) -> str:
     if (dossier / "verification.json").exists():
         verif = _lire(dossier / "verification.json", "verification.json")
         valider_verification(verif, tache_id)
-    if res["statut"] == "trouve" and verif and verif["verdict"] == "confirme" and res["confiance"] == "faible":
-        raise ErreurIntegration("confiance « faible » : le lien n'entre pas dans l'arbre")
 
     nouveau = copy.deepcopy(etat)
     tache = nouveau.taches[tache_id]
     tache["maj_le"] = el.aujourdhui()
-    archiver = False
-    consomme = True  # les apprentissages sont versés quand le résultat est consommé
+    archiver, consomme = False, True
+    divergences: list[str] = []
 
     if res["statut"] == "bloque":
-        tache["statut"] = "bloque"
-        tache["debloquer_par"] = res.get("debloquer_par")
         tache["notes"] += [f"Essai : {e}" for e in res.get("essais", [])]
         if res.get("besoin_outil"):
             tache["notes"].append(f"Besoin d'outil : {res['besoin_outil']}")
-        tache["tentatives"] += 1
+        _bloquer(tache, "recherche_epuisee", res.get("debloquer_par"))
         archiver = True
         resume = f"{tache_id} bloquée (débloquer par : {tache['debloquer_par']})"
+    elif res["confiance"] == "faible":
+        tache["notes"] += [f"Essai : {e}" for e in res.get("essais", [])]
+        tache["notes"].append(f"Trouvé mais confiance faible : {res['identification']}")
+        _bloquer(tache, "confiance_faible", res.get("debloquer_par") or "recherche complémentaire")
+        archiver = True
+        resume = f"{tache_id} bloquée (confiance faible : le lien n'entre pas dans l'arbre)"
     elif verif is None:
         tache["statut"] = "a_verifier"
         consomme = False
         resume = f"{tache_id} en attente de vérification"
     elif verif["verdict"] == "confirme":
-        crees = _appliquer_confirme(nouveau, res, verif, tache_id)
+        crees, divergences = _appliquer_confirme(nouveau, res, verif, tache_id)
+        divergences = list(res.get("divergences", [])) + divergences
         resume = f"{tache_id} prouvée ({res['confiance']}) : {len(crees)} personne(s) créée(s)"
     elif verif["verdict"] in ("infirme", "incertain"):
-        tache["notes"].append(f"Vérification {verif['verdict']} : {verif.get('notes', '')}")
-        if tache["tentatives"] >= 1:
-            tache["statut"], tache["motif"] = "bloque", "conflit_persistant"
-            tache["debloquer_par"] = tache.get("debloquer_par") or "arbitrage de Clément"
+        tache["notes"].append(f"Vérification {verif['verdict']} : {verif.get('notes') or ''}")
+        if tache.get("conflits", 0) >= 1:
+            _bloquer(tache, "conflit_persistant", "arbitrage de Clément")
         else:
-            tache["statut"] = "conflit"
-        tache["tentatives"] += 1
+            tache["statut"], tache["motif"] = "conflit", "recherche_independante"
+            tache["tentatives"] = tache.get("tentatives", 0) + 1
+        tache["conflits"] = tache.get("conflits", 0) + 1
         archiver = True
         resume = f"{tache_id} -> {tache['statut']} (vérification {verif['verdict']})"
     else:  # reference_a_corriger
-        tache["notes"].append(f"Référence à corriger : {verif.get('notes', '')}")
-        if tache.get("motif") == "reference_a_corriger":
-            tache["statut"] = "bloque"
-            tache["debloquer_par"] = tache.get("debloquer_par") or "référence inexploitable"
+        tache["notes"].append(f"Référence à corriger : {verif.get('notes') or ''}")
+        if tache.get("corrections_reference", 0) >= 1:
+            _bloquer(tache, "reference_a_corriger", "référence inexploitable")
         else:
             tache["statut"], tache["motif"] = "a_faire", "reference_a_corriger"
-        tache["tentatives"] += 1
+            tache["tentatives"] = tache.get("tentatives", 0) + 1
+        tache["corrections_reference"] = tache.get("corrections_reference", 0) + 1
         archiver = True
         resume = f"{tache_id} -> {tache['statut']} (référence à corriger)"
 
     el.sauver(racine, nouveau)
+    etapes = []
     if archiver:
-        _archiver(dossier, tache["tentatives"])
+        etapes.append(("archivage", lambda: _archiver(dossier, tache["tentatives"])))
     if consomme:
-        ajouter_apprentissages(racine, res.get("apprentissages"), tache_id)
-    if verif and verif["verdict"] == "confirme":
-        ajouter_divergences(racine, nouveau, res, tache_id)
-    regenerer_bloquees(racine, nouveau)
-    export_gedcom.ecrire(racine)
-    return resume
+        etapes.append(("apprentissages", lambda: ajouter_apprentissages(racine, res.get("apprentissages"), tache_id)))
+    if divergences:
+        etapes.append(("divergences", lambda: ajouter_divergences(racine, nouveau, res["personne"], divergences, tache_id)))
+    etapes.append(("bloquees.md", lambda: regenerer_bloquees(racine, nouveau)))
+    etapes.append(("GEDCOM", lambda: export_gedcom.ecrire(racine)))
+    return _avec_avertissements(resume, _effets(racine, etapes))
+
+
+def bloquer(racine: Path, tache_id: str, motif: str, debloquer_par: str | None = None) -> str:
+    """Bloque une tâche à la main (résultat irrécupérable, refus répétés) : archive, rapports, GEDCOM."""
+    racine = Path(racine)
+    with el.verrou(racine):
+        etat = el.charger(racine)
+        if tache_id not in etat.taches:
+            _err(f"tâche inconnue : {tache_id}")
+        tache = etat.taches[tache_id]
+        if tache["statut"] == "prouve":
+            _err(f"{tache_id} est prouvée : on ne la bloque pas")
+        tache["notes"].append(f"Bloquée à la main : {motif}")
+        _bloquer(tache, motif, debloquer_par)
+        el.sauver(racine, etat)
+        avert = _effets(racine, [
+            ("archivage", lambda: _archiver(racine / "travail" / tache_id, tache["tentatives"])),
+            ("bloquees.md", lambda: regenerer_bloquees(racine, etat)),
+            ("GEDCOM", lambda: export_gedcom.ecrire(racine)),
+        ])
+        return _avec_avertissements(f"{tache_id} bloquée ({motif})", avert)
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--racine", type=Path, default=Path(__file__).resolve().parents[1])
+    ap.add_argument("--bloquer", action="store_true", help="bloquer la tâche avec le MOTIF donné")
+    ap.add_argument("--debloquer-par", default=None)
     ap.add_argument("tache")
+    ap.add_argument("motif", nargs="?")
     args = ap.parse_args(argv)
     try:
-        print(integrer(args.racine, args.tache))
+        if args.bloquer:
+            print(bloquer(args.racine, args.tache, args.motif or "bloque_a_la_main", args.debloquer_par))
+        else:
+            print(integrer(args.racine, args.tache))
     except ErreurIntegration as e:
         print(f"REFUS {args.tache} : {e}", file=sys.stderr)
+        return 1
+    except Exception as e:  # noqa: BLE001 - toute erreur avant sauvegarde laisse l'état intact
+        print(f"REFUS {args.tache} (erreur inattendue, état intact) : {type(e).__name__}: {e}", file=sys.stderr)
         return 1
     return 0
 

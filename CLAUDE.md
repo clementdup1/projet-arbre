@@ -24,7 +24,7 @@ Conception : `docs/specs/2026-12-19-arbre-verifie-design.md`. Mise en place : `d
 | `.claude/agents/` | `chercheur`, `verificateur`, `verificateur-releve`, `technicien` |
 
 Commandes : `python3 outils/etat.py resume | prochaine-vague --n 4 | marquer Txxxx statut | reinitialiser-en-cours`,
-`python3 outils/integrer.py Txxxx`, `python3 outils/reference.py Txxxx`, `python3 outils/pistes.py NOM PRENOM ANNEE`.
+`python3 outils/integrer.py Txxxx` (ou `--bloquer Txxxx MOTIF`), `python3 outils/etat.py chercher NOM PRENOMS`, `python3 outils/reference.py Txxxx`, `python3 outils/pistes.py NOM PRENOM ANNEE`.
 
 ## Règles absolues
 

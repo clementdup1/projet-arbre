@@ -158,10 +158,13 @@ def test_verification_malformee_refusee(racine):
     assert octets_etat(racine) == avant
 
 
-def test_confirme_faible_refuse(racine):
+def test_confirme_faible_bloque(racine):
+    """« faible » n'entre jamais dans l'arbre : la tâche est bloquée (et non coincée en refus répétés)."""
     ecrire(racine, "T0001", resultat(confiance="faible"), "confirme")
-    with pytest.raises(ig.ErreurIntegration):
-        ig.integrer(racine, "T0001")
+    ig.integrer(racine, "T0001")
+    e = el.charger(racine)
+    assert e.taches["T0001"]["statut"] == "bloque" and e.taches["T0001"]["motif"] == "confiance_faible"
+    assert len(e.personnes) == 2 and not e.preuves
 
 
 def test_sans_verification_a_verifier(racine):
@@ -231,6 +234,11 @@ def test_apprentissage_ajoute_a_fiche(racine):
 
 
 def test_faits_enfant_ne_pas_ecraser(racine):
+    """Une valeur déjà prouvée n'est pas écrasée par un autre acte (voir test_correctifs pour l'acte qui gagne)."""
+    e = el.charger(racine)
+    e.preuves["PR0050"] = {"id": "PR0050", "niveau": "A"}
+    e.personnes["P0004"]["naissance"]["preuves"] = ["PR0050"]
+    el.sauver(racine, e)
     res = resultat()
     res["faits_enfant"]["naissance"]["date"] = "5 APR 1949"
     ecrire(racine, "T0001", res, "confirme")

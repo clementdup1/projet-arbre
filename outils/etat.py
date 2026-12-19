@@ -22,18 +22,23 @@ def main(argv=None) -> int:
     m.add_argument("tache")
     m.add_argument("statut", choices=el.STATUTS_TACHE)
     sous.add_parser("reinitialiser-en-cours")
+    ch = sous.add_parser("chercher", help="chercher une personne déjà dans l'arbre (implexe)")
+    ch.add_argument("nom")
+    ch.add_argument("prenoms")
+    ch.add_argument("annee", nargs="?", type=int)
     args = ap.parse_args(argv)
 
     if args.cmd == "resume":
         print("\n".join(el.resume(el.charger(args.racine))))
     elif args.cmd == "prochaine-vague":
-        etat = el.charger(args.racine)
-        ids = el.prochaine_vague(etat, args.n)
-        for tid in ids:
-            etat.taches[tid]["statut"] = "en_cours"
-            etat.taches[tid]["maj_le"] = el.aujourdhui()
-        if ids:
-            el.sauver(args.racine, etat)
+        with el.verrou(args.racine):
+            etat = el.charger(args.racine)
+            ids = el.prochaine_vague(etat, args.n)
+            for tid in ids:
+                etat.taches[tid]["statut"] = "en_cours"
+                etat.taches[tid]["maj_le"] = el.aujourdhui()
+            if ids:
+                el.sauver(args.racine, etat)
         print(" ".join(ids) if ids else "(aucune tâche a_faire)")
     elif args.cmd == "marquer":
         el.marquer(args.racine, args.tache, args.statut)
@@ -41,6 +46,14 @@ def main(argv=None) -> int:
     elif args.cmd == "reinitialiser-en-cours":
         remis = el.reinitialiser_en_cours(args.racine)
         print("remises en a_faire : " + (" ".join(remis) if remis else "aucune"))
+    elif args.cmd == "chercher":
+        trouves = el.chercher_personnes(el.charger(args.racine), args.nom, args.prenoms, args.annee)
+        for p in trouves[:20]:
+            n = p.get("naissance") or {}
+            print(f"{p['id']} {p['prenoms']} {p['nom']} (sexe {p.get('sexe')}, sosa {p.get('sosa')}) "
+                  f"° {n.get('date') or '?'} {n.get('lieu') or ''}".rstrip())
+        if not trouves:
+            print("aucune personne correspondante dans l'arbre")
     return 0
 
 

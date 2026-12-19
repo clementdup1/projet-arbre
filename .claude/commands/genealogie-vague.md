@@ -9,6 +9,7 @@ Tu es l'**orchestrateur** du projet « arbre vérifié ». Déroule une vague de
 
 - Tu **ne lis jamais** `travail/*/resultat.json`, `verification.json`, `transcription_verif.md`, `notes.md`, ni aucune page web. Tu ne lis que : `python3 outils/etat.py resume` (15 lignes), les statuts courts des agents (10 lignes), la sortie d'une ligne de `integrer.py`, et `python3 outils/reference.py Txxxx | grep niveau_max`.
 - Tu n'écris toi-même que dans `JOURNAL.md`. L'état ne change que par `outils/integrer.py` et `outils/etat.py`.
+- Lance `integrer.py` **une tâche à la fois**, jamais deux dans le même message (l'état est verrouillé, mais l'ordre des résultats doit rester lisible).
 - Au plus **2 agents avec Chrome** à la fois (chercheurs et vérificateurs confondus). Dis explicitement à chaque agent s'il a droit à Chrome.
 
 ## Lancer un agent
@@ -23,14 +24,19 @@ Prompt type d'un vérificateur : « Tâche Txxxx. Racine : <chemin>. Chrome : au
 1. `python3 outils/etat.py resume`.
 2. **Reliquats d'abord** :
    - tâches `a_verifier` : lance le vérificateur (étape 5) ;
-   - tâches `conflit` (une seule relance permise, `integrer` bloque au 2ᵉ désaccord) : `python3 outils/etat.py marquer Txxxx en_cours` puis un chercheur en **recherche indépendante**.
+   - tâches `conflit` (une seule relance permise, `integrer` bloque au 2ᵉ désaccord) : `python3 outils/etat.py marquer Txxxx en_cours` puis un chercheur en **recherche indépendante** (le motif est déjà dans la tâche ; rappelle-le dans le prompt).
+   - tâches `a_faire` avec motif `reference_a_corriger` : elles partent dans la vague normale ; le chercheur lit le motif.
 3. `python3 outils/etat.py prochaine-vague --n N` : passe N tâches `a_faire` en `en_cours` (génération la plus basse d'abord, branches alternées) et affiche leurs ids.
 4. Lance un chercheur par tâche, **en parallèle, en arrière-plan**. Puis attends les notifications (ne sonde pas).
 5. À chaque chercheur terminé : `python3 outils/integrer.py Txxxx`.
    - `bloquée` : rien d'autre (si le statut signale un `besoin_outil`, note-le pour un technicien en fin de vague).
    - `en attente de vérification` : `python3 outils/reference.py Txxxx | grep niveau_max` → `A` : agent `verificateur` (opus) ; `B` : agent `verificateur-releve` (sonnet).
-   - `REFUS` : le résultat est mal formé. Relance le même chercheur une fois avec le message d'erreur (« corrige travail/Txxxx/resultat.json : <message> »). Second refus : `python3 outils/etat.py marquer Txxxx bloque`.
+   - `bloquée (confiance faible…)` : rien d'autre ; elle sera reprise par une recherche complémentaire.
+   - `REFUS` : le résultat est mal formé. Relance le même chercheur une fois avec le message d'erreur (« corrige travail/Txxxx/resultat.json : <message> »). Second refus : `python3 outils/integrer.py --bloquer Txxxx resultat_malforme` (archive le dossier, régénère les rapports et le GEDCOM).
+   - `AVERTISSEMENT` dans la sortie : l'état est sauvé mais un effet secondaire a échoué ; lance `python3 outils/export_gedcom.py` et note-le dans `JOURNAL.md`.
 6. À chaque vérificateur terminé : `python3 outils/integrer.py Txxxx` (prouvée / conflit / à refaire / bloquée).
+   - `REFUS` : `verification.json` est mal formé. Relance le même vérificateur une fois avec le message. Second refus : `python3 outils/integrer.py --bloquer Txxxx verification_malformee`.
+   - `conflit` : la tâche porte le motif `recherche_independante` ; elle sera relancée à l'étape 2 de la vague suivante (une seule fois, `integrer` bloque au deuxième désaccord).
 7. Fin de vague : `python3 outils/etat.py resume`, puis ajoute **une ligne** à `JOURNAL.md` : date, tâches prouvées / bloquées / en conflit, génération max, besoins d'outil éventuels.
 8. Si des `besoin_outil` ont été signalés : lance un `technicien` avec la liste.
 9. Enchaîne une nouvelle vague tant que ton contexte reste raisonnable. Sinon : écris l'état dans `JOURNAL.md` et propose à Clément `/clear` puis `/genealogie-reprendre`.

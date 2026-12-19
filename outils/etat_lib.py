@@ -1,10 +1,12 @@
 """Lecture / écriture de l'état du projet (etat/*.json) et choix des vagues."""
 from __future__ import annotations
 
+import fcntl
 import json
 import os
 import re
 import tempfile
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -53,9 +55,36 @@ def charger(racine: Path) -> Etat:
 
 
 def sauver(racine: Path, etat: Etat) -> None:
+    """Écrit d'abord les trois fichiers temporaires, puis les met en place : la fenêtre d'état déchiré est minimale."""
     dossier = Path(racine) / "etat"
-    for attr, nom in FICHIERS.items():
-        ecrire_json_atomique(dossier / nom, getattr(etat, attr))
+    dossier.mkdir(parents=True, exist_ok=True)
+    temporaires = []
+    try:
+        for attr, nom in FICHIERS.items():
+            fd, tmp = tempfile.mkstemp(dir=dossier, prefix=f".{nom}.", suffix=".tmp")
+            temporaires.append((tmp, dossier / nom))
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(getattr(etat, attr), f, ensure_ascii=False, indent=2)
+                f.write("\n")
+        for tmp, cible in temporaires:
+            os.replace(tmp, cible)
+    finally:
+        for tmp, _ in temporaires:
+            if os.path.exists(tmp):
+                os.unlink(tmp)
+
+
+@contextmanager
+def verrou(racine: Path):
+    """Verrou exclusif sur l'état : toute séquence charger → modifier → sauver doit le tenir. Non réentrant."""
+    chemin = Path(racine) / "etat" / ".verrou"
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    with open(chemin, "a") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
 
 
 def nouvel_id(d: dict, prefixe: str) -> str:
@@ -91,6 +120,11 @@ def prochaine_vague(etat: Etat, n: int) -> list[str]:
 
 def reinitialiser_en_cours(racine: Path) -> list[str]:
     racine = Path(racine)
+    with verrou(racine):
+        return _reinitialiser(racine)
+
+
+def _reinitialiser(racine: Path) -> list[str]:
     etat = charger(racine)
     remis = []
     for tid, t in sorted(etat.taches.items()):
@@ -106,12 +140,28 @@ def reinitialiser_en_cours(racine: Path) -> list[str]:
 def marquer(racine: Path, tache_id: str, statut: str) -> None:
     if statut not in STATUTS_TACHE:
         raise ValueError(f"statut inconnu : {statut}")
-    etat = charger(racine)
-    if tache_id not in etat.taches:
-        raise KeyError(f"tâche inconnue : {tache_id}")
-    etat.taches[tache_id]["statut"] = statut
-    etat.taches[tache_id]["maj_le"] = aujourdhui()
-    sauver(racine, etat)
+    with verrou(racine):
+        etat = charger(racine)
+        if tache_id not in etat.taches:
+            raise KeyError(f"tâche inconnue : {tache_id}")
+        etat.taches[tache_id]["statut"] = statut
+        etat.taches[tache_id]["maj_le"] = aujourdhui()
+        sauver(racine, etat)
+
+
+def chercher_personnes(etat: Etat, nom: str, prenoms: str, annee: int | None = None) -> list[dict]:
+    """Personnes de l'état dont le nom correspond et dont les prénoms contiennent ceux demandés (±2 ans)."""
+    from pistes import annee as annee_de, normaliser
+    voulus = set(normaliser(prenoms).split())
+    trouves = []
+    for p in sorted(etat.personnes.values(), key=lambda p: p["id"]):
+        if normaliser(p.get("nom")) != normaliser(nom) or not voulus <= set(normaliser(p.get("prenoms")).split()):
+            continue
+        a = annee_de((p.get("naissance") or {}).get("date"))
+        if annee and a and abs(a - annee) > 2:
+            continue
+        trouves.append(p)
+    return trouves
 
 
 def resume(etat: Etat) -> list[str]:

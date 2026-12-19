@@ -59,8 +59,10 @@ Une tâche = prouver les parents d'**une** personne. Budget indicatif : **enviro
    ```bash
    python3 -c "import json;e=json.load(open('etat/file_attente.json'))['T0001'];p=json.load(open('etat/personnes.json'))[e['personne']];print(json.dumps({'tache':e,'personne':p},ensure_ascii=False,indent=1))"
    ```
-   Si `motif` vaut `reference_a_corriger`, lis `travail/Txxxx/essai-*/verification.json` : il dit ce qui n'allait pas dans la référence.
-   Si la tâche sort d'un `conflit`, c'est une **recherche indépendante** : ne lis pas `travail/Txxxx/essai-*`.
+   Le champ `motif` de la tâche dit d'où elle vient :
+   - `reference_a_corriger` : lis le dernier `travail/Txxxx/essai-*/verification.json` ; il dit ce qui n'allait pas dans la référence (URL morte, vue introuvable). Corrige la référence.
+   - `recherche_independante` : la tâche sort d'un désaccord entre chercheur et vérificateur. **Ne lis rien dans `travail/Txxxx/essai-*`** et repars de zéro.
+   - autre ou `null` : déroulé normal.
 2. **Pistes (C).** `python3 outils/pistes.py NOM PRENOM ANNEE` et le champ `pistes` de la tâche : parents supposés, lieux, dates, URL. Elles disent où chercher, jamais quoi conclure.
 3. **Acte de naissance ou de baptême** de la personne (lieu et date connus par un acte déjà prouvé ou par les pistes).
 4. **Acte de mariage** de la personne (puis, si utile, mariage des parents).
@@ -68,6 +70,8 @@ Une tâche = prouver les parents d'**une** personne. Budget indicatif : **enviro
 6. **Fiche matricule** (hommes nés vers 1850-1920 en France).
 7. **Recensement** (ménage avec « fils » / « fille »).
 8. **Index et relevés** (tables décennales, relevés d'associations, bases d'archives) → niveau B.
+
+**Avant d'écrire le résultat, cherche chaque parent trouvé dans l'arbre** : `python3 outils/etat.py chercher NOM PRENOMS ANNEE`. Si c'est la même personne (implexe), mets son id dans `existant`. Si c'est un homonyme que tu as écarté (autre lieu, autres parents), mets `"homonyme_ecarte": true` dans le parent : sans cela, `integrer.py` refuse un parent qui ressemble à une personne déjà présente.
 
 Dès qu'une preuve solide est trouvée (catégorie 1 ou 2), arrête-toi : écris le résultat. Liste épuisée sans preuve → `statut: bloque` avec `debloquer_par` et tout ce que tu as essayé dans `essais`. **On passe immédiatement à la suite**, on ne s'acharne pas.
 
@@ -88,7 +92,11 @@ Si un outil manque (une source utile mais pénible à interroger), remplis `beso
  "divergences":["MyHeritage donne … ; l'acte donne …"]}
 ```
 
-- `ParentPropose` = `{"nom","prenoms","sexe","naissance":{"date","lieu","preuves":["r1"]}|null,"deces":…|null,"metiers":[],"existant":"Pxxxx"|null}`. `existant` sert en cas d'implexe : le parent est déjà dans l'arbre, on le relie au lieu de le créer.
+- `ParentPropose` = `{"nom","prenoms","sexe","naissance":{"date","lieu","preuves":["r1"]}|null,"deces":…|null,"metiers":[],"existant":"Pxxxx"|null,"homonyme_ecarte":false}`. `existant` sert en cas d'implexe : le parent est déjà dans l'arbre, on le relie au lieu de le créer. `sexe` vaut `M` pour le père, `F` pour la mère.
+- **Types stricts** (sinon refus) : `essais`, `divergences`, `metiers`, `filiation_preuves` et les `preuves` d'un événement sont des **listes de chaînes** (jamais une chaîne seule, jamais `null` : liste vide `[]`) ; `apprentissages` est une liste d'objets `{"source": "ad51", "texte": "…"}` ; `nom` et `prenoms` d'un nouveau parent sont des chaînes non vides.
+- Une preuve trouvée mais de confiance `faible` : écris quand même `statut: trouve` et `confiance: faible`. La tâche sera bloquée (motif `confiance_faible`) sans passer par le vérificateur, et ce que tu as trouvé reste archivé pour une recherche complémentaire.
+- **Faits de l'enfant** : `faits_enfant` donne ce que l'acte dit de la personne (naissance, baptême, décès, métiers). L'acte gagne sur une valeur non prouvée (MyHeritage) ou approximative (`ABT 1919` → `12 MAR 1919`) ; un écart avec une valeur déjà prouvée par un autre acte est seulement noté.
+- Vérifie ton fichier avant de rendre la main : `python3 -m json.tool travail/Txxxx/resultat.json > /dev/null`.
 - `PreuveSansId` = `{"type_acte":"naissance|bapteme|mariage|deces|matricule|recensement|index","date","lieu","depot","cote","vue","url","extrait","personnes_citees":[{"nom","role","age"}],"niveau":"A|B","consulte_le":"AAAA-MM-JJ"}`. `extrait` = la transcription utile (personnes nommées, âges, métiers, domiciles). Chaque preuve a une URL (ou à défaut une cote).
 - Les dates sont au format GEDCOM : `12 MAR 1803`, `ABT 1750`, `BEF 1700`, `BET 1750 AND 1755`. Calendrier républicain : convertis et garde la date d'origine dans l'extrait.
 - Les lieux : `Commune, Département, Pays` (ou `Commune, Province, Belgique`, etc.).
