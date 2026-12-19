@@ -77,6 +77,7 @@
 1 _SOSA 5
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
+1 FAMC @F0005@
 1 FAMS @F0002@
 0 @P0006@ INDI
 1 NAME Michel Armand /Roch/
@@ -100,7 +101,7 @@
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
 1 NOTE T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)
-1 FAMC @F0005@
+1 FAMC @F0006@
 1 FAMS @F0003@
 0 @P0007@ INDI
 1 NAME Claudine Pierrette /Filz/
@@ -114,7 +115,7 @@
 1 _SOSA 7
 1 NOTE ACQUIS
 1 NOTE acquis — source : arbre MyHeritage de Clément, non prouvé
-1 FAMC @F0006@
+1 FAMC @F0007@
 1 FAMS @F0003@
 0 @P0008@ INDI
 1 NAME Georges Gaston Arsène /Roch/
@@ -134,8 +135,8 @@
 1 OCCU horloger
 1 REFN P0008
 1 _SOSA 12
-1 FAMC @F0007@
-1 FAMS @F0005@
+1 FAMC @F0008@
+1 FAMS @F0006@
 0 @P0009@ INDI
 1 NAME Paul Léon Aimé /Roch/
 2 GIVN Paul Léon Aimé
@@ -153,8 +154,8 @@
 1 OCCU horloger
 1 REFN P0009
 1 _SOSA 24
-1 FAMC @F0008@
-1 FAMS @F0007@
+1 FAMC @F0009@
+1 FAMS @F0008@
 0 @P0010@ INDI
 1 NAME Marie Valentine Irma /Curtit/
 2 GIVN Marie Valentine Irma
@@ -172,8 +173,8 @@
 1 OCCU horlogère
 1 REFN P0010
 1 _SOSA 25
-1 FAMC @F0009@
-1 FAMS @F0007@
+1 FAMC @F0010@
+1 FAMS @F0008@
 0 @P0011@ INDI
 1 NAME Hippolyte Lucien /Roch/
 2 GIVN Hippolyte Lucien
@@ -188,8 +189,8 @@
 1 OCCU horloger
 1 REFN P0011
 1 _SOSA 48
-1 FAMC @F0010@
-1 FAMS @F0008@
+1 FAMC @F0011@
+1 FAMS @F0009@
 0 @P0012@ INDI
 1 NAME Herminie Honorine /Poncot/
 2 GIVN Herminie Honorine
@@ -204,8 +205,8 @@
 1 OCCU horlogère
 1 REFN P0012
 1 _SOSA 49
-1 FAMC @F0011@
-1 FAMS @F0008@
+1 FAMC @F0012@
+1 FAMS @F0009@
 0 @P0013@ INDI
 1 NAME Marie Alice /Mercier/
 2 GIVN Marie Alice
@@ -235,8 +236,8 @@
 1 OCCU horlogère
 1 REFN P0013
 1 _SOSA 13
-1 FAMC @F0012@
-1 FAMS @F0005@
+1 FAMC @F0013@
+1 FAMS @F0006@
 0 @P0014@ INDI
 1 NAME Lucien Pierre Laurent /Curtit/
 2 GIVN Lucien Pierre Laurent
@@ -251,8 +252,8 @@
 1 OCCU horloger
 1 REFN P0014
 1 _SOSA 50
-1 FAMC @F0013@
-1 FAMS @F0009@
+1 FAMC @F0014@
+1 FAMS @F0010@
 0 @P0015@ INDI
 1 NAME Reine Elisa /Pêche/
 2 GIVN Reine Elisa
@@ -278,8 +279,8 @@
 3 QUAY 3
 1 REFN P0015
 1 _SOSA 51
-1 FAMC @F0014@
-1 FAMS @F0009@
+1 FAMC @F0015@
+1 FAMS @F0010@
 0 @P0016@ INDI
 1 NAME Léon Marcellin /Mercier/
 2 GIVN Léon Marcellin
@@ -297,8 +298,8 @@
 1 OCCU horloger
 1 REFN P0016
 1 _SOSA 26
-1 FAMC @F0015@
-1 FAMS @F0012@
+1 FAMC @F0016@
+1 FAMS @F0013@
 0 @P0017@ INDI
 1 NAME Marie Alice /Jeanneret/
 2 GIVN Marie Alice
@@ -316,8 +317,8 @@
 1 OCCU horlogère
 1 REFN P0017
 1 _SOSA 27
-1 FAMC @F0016@
-1 FAMS @F0012@
+1 FAMC @F0017@
+1 FAMS @F0013@
 0 @P0018@ INDI
 1 NAME Pierre Fernand /Dupin/
 2 GIVN Pierre Fernand
@@ -333,7 +334,7 @@
 1 _SOSA 8
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19
-1 FAMC @F0017@
+1 FAMC @F0018@
 1 FAMS @F0004@
 0 @P0019@ INDI
 1 NAME Albertine Yvonne /Lefèvre/
@@ -350,7 +351,7 @@
 1 _SOSA 9
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19
-1 FAMC @F0018@
+1 FAMC @F0019@
 1 FAMS @F0004@
 0 @P0020@ INDI
 1 NAME Ernest Alphonse /Lefèvre/
@@ -369,8 +370,8 @@
 1 OCCU cultivateur
 1 REFN P0020
 1 _SOSA 18
-1 FAMC @F0019@
-1 FAMS @F0018@
+1 FAMC @F0020@
+1 FAMS @F0019@
 0 @P0021@ INDI
 1 NAME Jeanne Albertine /Bouchez/
 2 GIVN Jeanne Albertine
@@ -384,8 +385,8 @@
 3 QUAY 3
 1 REFN P0021
 1 _SOSA 19
-1 FAMC @F0020@
-1 FAMS @F0018@
+1 FAMC @F0021@
+1 FAMS @F0019@
 0 @P0022@ INDI
 1 NAME Adolphe /Poncot/
 2 GIVN Adolphe
@@ -399,7 +400,7 @@
 1 OCCU douanier de poste
 1 REFN P0022
 1 _SOSA 98
-1 FAMS @F0011@
+1 FAMS @F0012@
 0 @P0023@ INDI
 1 NAME Marie /Boichot/
 2 GIVN Marie
@@ -412,7 +413,7 @@
 3 QUAY 3
 1 REFN P0023
 1 _SOSA 99
-1 FAMS @F0011@
+1 FAMS @F0012@
 0 @P0024@ INDI
 1 NAME Louis Fernand /Dupin/
 2 GIVN Louis Fernand
@@ -428,8 +429,8 @@
 1 OCCU boulanger
 1 REFN P0024
 1 _SOSA 16
-1 FAMC @F0021@
-1 FAMS @F0017@
+1 FAMC @F0022@
+1 FAMS @F0018@
 0 @P0025@ INDI
 1 NAME Laure Philomène /Macquart/
 2 GIVN Laure Philomène
@@ -449,8 +450,8 @@
 3 QUAY 3
 1 REFN P0025
 1 _SOSA 17
-1 FAMC @F0022@
-1 FAMS @F0017@
+1 FAMC @F0023@
+1 FAMS @F0018@
 0 @P0026@ INDI
 1 NAME Joseph Eugène /Mercier/
 2 GIVN Joseph Eugène
@@ -466,8 +467,8 @@
 1 OCCU horloger
 1 REFN P0026
 1 _SOSA 52
-1 FAMC @F0023@
-1 FAMS @F0015@
+1 FAMC @F0024@
+1 FAMS @F0016@
 0 @P0027@ INDI
 1 NAME Justine /Choulet/
 2 GIVN Justine
@@ -488,8 +489,8 @@
 1 OCCU cultivatrice
 1 REFN P0027
 1 _SOSA 53
-1 FAMC @F0024@
-1 FAMS @F0015@
+1 FAMC @F0025@
+1 FAMS @F0016@
 0 @P0028@ INDI
 1 NAME Cécile Elisa /Jeanneret/
 2 GIVN Cécile Elisa
@@ -498,7 +499,7 @@
 1 OCCU horlogère
 1 REFN P0028
 1 _SOSA 55
-1 FAMS @F0016@
+1 FAMS @F0017@
 0 @P0029@ INDI
 1 NAME Paul Émile /Dupin/
 2 GIVN Paul Émile
@@ -512,7 +513,7 @@
 3 QUAY 3
 1 REFN P0029
 1 _SOSA 32
-1 FAMS @F0021@
+1 FAMS @F0022@
 0 @P0030@ INDI
 1 NAME Marie Adeline /Lassaux/
 2 GIVN Marie Adeline
@@ -520,7 +521,7 @@
 1 SEX F
 1 REFN P0030
 1 _SOSA 33
-1 FAMS @F0021@
+1 FAMS @F0022@
 0 @P0031@ INDI
 1 NAME Pierre Antoine /Lefèvre/
 2 GIVN Pierre Antoine
@@ -530,7 +531,7 @@
 1 OCCU cultivateur
 1 REFN P0031
 1 _SOSA 36
-1 FAMS @F0019@
+1 FAMS @F0020@
 0 @P0032@ INDI
 1 NAME Elodie Victorine /Cellier/
 2 GIVN Elodie Victorine
@@ -538,7 +539,7 @@
 1 SEX F
 1 REFN P0032
 1 _SOSA 37
-1 FAMS @F0019@
+1 FAMS @F0020@
 0 @P0033@ INDI
 1 NAME Jean Baptiste /Macquart/
 2 GIVN Jean Baptiste
@@ -547,7 +548,7 @@
 1 OCCU employé au chemin de fer de l'Est
 1 REFN P0033
 1 _SOSA 34
-1 FAMS @F0022@
+1 FAMS @F0023@
 0 @P0034@ INDI
 1 NAME Louise Adèle /Favre/
 2 GIVN Louise Adèle
@@ -555,7 +556,7 @@
 1 SEX F
 1 REFN P0034
 1 _SOSA 35
-1 FAMS @F0022@
+1 FAMS @F0023@
 0 @P0035@ INDI
 1 NAME Henri Jean Baptiste /Bouchez/
 2 GIVN Henri Jean Baptiste
@@ -564,7 +565,7 @@
 1 OCCU cultivateur
 1 REFN P0035
 1 _SOSA 38
-1 FAMS @F0020@
+1 FAMS @F0021@
 0 @P0036@ INDI
 1 NAME Joséphine Clarisse /Bappeneau/
 2 GIVN Joséphine Clarisse
@@ -572,7 +573,7 @@
 1 SEX F
 1 REFN P0036
 1 _SOSA 39
-1 FAMS @F0020@
+1 FAMS @F0021@
 0 @P0037@ INDI
 1 NAME Olderico Guerrino /Filz/
 2 GIVN Olderico Guerrino
@@ -589,8 +590,8 @@
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Nom
 2 CONC s d'après MyHeritage.), 2026-12-19
-1 FAMC @F0025@
-1 FAMS @F0006@
+1 FAMC @F0026@
+1 FAMS @F0007@
 0 @P0038@ INDI
 1 NAME Amelia /Bisoffi/
 2 GIVN Amelia
@@ -607,8 +608,8 @@
 1 NOTE ACQUIS
 1 NOTE ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve (Lien accepté sans preuve sur décision de Clément (2026-12-19) : acte de naissance de 1936 (Vieux-Charmont) non en ligne. Nom
 2 CONC s d'après MyHeritage.), 2026-12-19
-1 FAMC @F0026@
-1 FAMS @F0006@
+1 FAMC @F0027@
+1 FAMS @F0007@
 0 @P0039@ INDI
 1 NAME Cesare Basilio /Filz/
 2 GIVN Cesare Basilio
@@ -622,8 +623,8 @@
 3 QUAY 2
 1 REFN P0039
 1 _SOSA 28
-1 FAMC @F0027@
-1 FAMS @F0025@
+1 FAMC @F0028@
+1 FAMS @F0026@
 0 @P0040@ INDI
 1 NAME Giuseppina /Trojer/
 2 GIVN Giuseppina
@@ -637,8 +638,8 @@
 3 QUAY 2
 1 REFN P0040
 1 _SOSA 29
-1 FAMC @F0028@
-1 FAMS @F0025@
+1 FAMC @F0029@
+1 FAMS @F0026@
 0 @P0041@ INDI
 1 NAME Francesco /Bisoffi/
 2 GIVN Francesco
@@ -646,7 +647,7 @@
 1 SEX M
 1 REFN P0041
 1 _SOSA 30
-1 FAMS @F0026@
+1 FAMS @F0027@
 0 @P0042@ INDI
 1 NAME Maria /Bisoffi/
 2 GIVN Maria
@@ -660,8 +661,8 @@
 3 QUAY 2
 1 REFN P0042
 1 _SOSA 31
-1 FAMC @F0029@
-1 FAMS @F0026@
+1 FAMC @F0030@
+1 FAMS @F0027@
 0 @P0043@ INDI
 1 NAME Claude Légier Louis /Roch/
 2 GIVN Claude Légier Louis
@@ -682,7 +683,7 @@
 1 OCCU retraité des douanes
 1 REFN P0043
 1 _SOSA 96
-1 FAMS @F0010@
+1 FAMS @F0011@
 0 @P0044@ INDI
 1 NAME Marie Julie Mélitine /Bourgeois/
 2 GIVN Marie Julie Mélitine
@@ -698,7 +699,7 @@
 3 QUAY 3
 1 REFN P0044
 1 _SOSA 97
-1 FAMS @F0010@
+1 FAMS @F0011@
 0 @P0045@ INDI
 1 NAME Angelo /Filz/
 2 GIVN Angelo
@@ -706,7 +707,7 @@
 1 SEX M
 1 REFN P0045
 1 _SOSA 56
-1 FAMS @F0027@
+1 FAMS @F0028@
 0 @P0046@ INDI
 1 NAME Rachele /Filz/
 2 GIVN Rachele
@@ -714,7 +715,7 @@
 1 SEX F
 1 REFN P0046
 1 _SOSA 57
-1 FAMS @F0027@
+1 FAMS @F0028@
 0 @P0047@ INDI
 1 NAME Giuseppe /Trojer/
 2 GIVN Giuseppe
@@ -722,7 +723,7 @@
 1 SEX M
 1 REFN P0047
 1 _SOSA 58
-1 FAMS @F0028@
+1 FAMS @F0029@
 0 @P0048@ INDI
 1 NAME Rosa /Giacomozzi/
 2 GIVN Rosa
@@ -730,7 +731,7 @@
 1 SEX F
 1 REFN P0048
 1 _SOSA 59
-1 FAMS @F0028@
+1 FAMS @F0029@
 0 @P0049@ INDI
 1 NAME Pierre Joseph Xavier /Curtit/
 2 GIVN Pierre Joseph Xavier
@@ -745,7 +746,7 @@
 1 OCCU cultivateur
 1 REFN P0049
 1 _SOSA 100
-1 FAMS @F0013@
+1 FAMS @F0014@
 0 @P0050@ INDI
 1 NAME Jeanne Scholastique /Dusauley/
 2 GIVN Jeanne Scholastique
@@ -754,7 +755,7 @@
 1 OCCU cultivatrice
 1 REFN P0050
 1 _SOSA 101
-1 FAMS @F0013@
+1 FAMS @F0014@
 0 @P0051@ INDI
 1 NAME Fortuné /Pêche/
 2 GIVN Fortuné
@@ -763,7 +764,7 @@
 1 OCCU cordonnier
 1 REFN P0051
 1 _SOSA 102
-1 FAMS @F0014@
+1 FAMS @F0015@
 0 @P0052@ INDI
 1 NAME Marie Victorine /Gauthier/
 2 GIVN Marie Victorine
@@ -772,7 +773,7 @@
 1 OCCU horlogère
 1 REFN P0052
 1 _SOSA 103
-1 FAMS @F0014@
+1 FAMS @F0015@
 0 @P0053@ INDI
 1 NAME Louis Joseph /Mercier/
 2 GIVN Louis Joseph
@@ -787,7 +788,7 @@
 1 OCCU cultivateur
 1 REFN P0053
 1 _SOSA 104
-1 FAMS @F0023@
+1 FAMS @F0024@
 0 @P0054@ INDI
 1 NAME Mélanie /Willemin/
 2 GIVN Mélanie
@@ -795,7 +796,7 @@
 1 SEX F
 1 REFN P0054
 1 _SOSA 105
-1 FAMS @F0023@
+1 FAMS @F0024@
 0 @P0055@ INDI
 1 NAME Domenico /Bisoffi/
 2 GIVN Domenico
@@ -803,7 +804,7 @@
 1 SEX M
 1 REFN P0055
 1 _SOSA 62
-1 FAMS @F0029@
+1 FAMS @F0030@
 0 @P0056@ INDI
 1 NAME Maria /Zencher/
 2 GIVN Maria
@@ -811,7 +812,7 @@
 1 SEX F
 1 REFN P0056
 1 _SOSA 63
-1 FAMS @F0029@
+1 FAMS @F0030@
 0 @P0057@ INDI
 1 NAME Jean Baptiste Désiré /Choulet/
 2 GIVN Jean Baptiste Désiré
@@ -820,7 +821,7 @@
 1 OCCU cultivateur
 1 REFN P0057
 1 _SOSA 106
-1 FAMS @F0024@
+1 FAMS @F0025@
 0 @P0058@ INDI
 1 NAME Marie Reine Marceline /Périot-Comte/
 2 GIVN Marie Reine Marceline
@@ -828,7 +829,29 @@
 1 SEX F
 1 REFN P0058
 1 _SOSA 107
-1 FAMS @F0024@
+1 FAMS @F0025@
+0 @P0059@ INDI
+1 NAME Julien Oscar /De Groote/
+2 GIVN Julien Oscar
+2 SURN De Groote
+1 SEX M
+1 REFN P0059
+1 _SOSA 10
+1 NOTE ACQUIS
+1 NOTE ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201
+2 CONC , 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19
+1 FAMS @F0005@
+0 @P0060@ INDI
+1 NAME Fernande /Delsaux/
+2 GIVN Fernande
+2 SURN Delsaux
+1 SEX F
+1 REFN P0060
+1 _SOSA 11
+1 NOTE ACQUIS
+1 NOTE ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201
+2 CONC , 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19
+1 FAMS @F0005@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -846,6 +869,10 @@
 1 WIFE @P0019@
 1 CHIL @P0004@
 0 @F0005@ FAM
+1 HUSB @P0059@
+1 WIFE @P0060@
+1 CHIL @P0005@
+0 @F0006@ FAM
 1 HUSB @P0008@
 1 WIFE @P0013@
 1 CHIL @P0006@
@@ -858,25 +885,25 @@
 1 SOUR @PR0007@
 2 PAGE Charquemont, M 1913-1922, acte n° 14, vue 63/84
 2 QUAY 3
-0 @F0006@ FAM
+0 @F0007@ FAM
 1 HUSB @P0037@
 1 WIFE @P0038@
 1 CHIL @P0007@
-0 @F0007@ FAM
+0 @F0008@ FAM
 1 HUSB @P0009@
 1 WIFE @P0010@
 1 CHIL @P0008@
 1 SOUR @PR0003@
 2 PAGE Charquemont, M 1913-1922, vue média 63/84, acte n° 14
 2 QUAY 3
-0 @F0008@ FAM
+0 @F0009@ FAM
 1 HUSB @P0011@
 1 WIFE @P0012@
 1 CHIL @P0009@
 1 SOUR @PR0005@
 2 PAGE Charquemont, N 1833-1864, vue média 318/320, acte n° 54
 2 QUAY 3
-0 @F0009@ FAM
+0 @F0010@ FAM
 1 HUSB @P0014@
 1 WIFE @P0015@
 1 CHIL @P0010@
@@ -886,7 +913,7 @@
 1 SOUR @PR0010@
 2 PAGE Charquemont, Mariages M 1873-1900, acte n° 15 de 1887, vue 131/249
 2 QUAY 3
-0 @F0010@ FAM
+0 @F0011@ FAM
 1 HUSB @P0043@
 1 WIFE @P0044@
 1 CHIL @P0011@
@@ -896,14 +923,14 @@
 1 SOUR @PR0030@
 2 PAGE Charquemont, M 1843-1872, acte n° 6 de 1859, vue média 112/233, page de gauche, bas (acte n° 6, suite sur la page de droite)
 2 QUAY 3
-0 @F0011@ FAM
+0 @F0012@ FAM
 1 HUSB @P0022@
 1 WIFE @P0023@
 1 CHIL @P0012@
 1 SOUR @PR0014@
 2 PAGE Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4, vue 75/216
 2 QUAY 3
-0 @F0012@ FAM
+0 @F0013@ FAM
 1 HUSB @P0016@
 1 WIFE @P0017@
 1 CHIL @P0013@
@@ -913,14 +940,14 @@
 1 SOUR @PR0012@
 2 PAGE Charquemont, N 1893-1912, acte n° 5 de 1897, vue 55/305
 2 QUAY 3
-0 @F0013@ FAM
+0 @F0014@ FAM
 1 HUSB @P0049@
 1 WIFE @P0050@
 1 CHIL @P0014@
 1 SOUR @PR0035@
 2 PAGE Chamesol, Naissances N 1823-1872, acte n° 10 de 1844, vue 124/288
 2 QUAY 3
-0 @F0014@ FAM
+0 @F0015@ FAM
 1 HUSB @P0051@
 1 WIFE @P0052@
 1 CHIL @P0015@
@@ -930,34 +957,34 @@
 1 SOUR @PR0038@
 2 PAGE Charquemont, Décès D 1873-1912, acte n° 20 de 1884, vue 82/303
 2 QUAY 3
-0 @F0015@ FAM
+0 @F0016@ FAM
 1 HUSB @P0026@
 1 WIFE @P0027@
 1 CHIL @P0016@
 1 SOUR @PR0017@
 2 PAGE Urtière, N 1807-1912 (186 vues), registre 1864, 1er acte (déclaration du 1er mars 1864), vue 102, vue 102/186
 2 QUAY 3
-0 @F0016@ FAM
+0 @F0017@ FAM
 1 WIFE @P0028@
 1 CHIL @P0017@
 1 SOUR @PR0018@
 2 PAGE Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217), vue 216/249
 2 QUAY 3
-0 @F0017@ FAM
+0 @F0018@ FAM
 1 HUSB @P0024@
 1 WIFE @P0025@
 1 CHIL @P0018@
 1 SOUR @PR0016@
 2 PAGE 2 E 119/478 (Châlons-sur-Marne. Naissances 1910), vue média 12/168, acte n° 39 (page de gauche, en bas)
 2 QUAY 3
-0 @F0018@ FAM
+0 @F0019@ FAM
 1 HUSB @P0020@
 1 WIFE @P0021@
 1 CHIL @P0019@
 1 SOUR @PR0013@
 2 PAGE 1 E 355/10_7, vue 1
 2 QUAY 3
-0 @F0019@ FAM
+0 @F0020@ FAM
 1 HUSB @P0031@
 1 WIFE @P0032@
 1 CHIL @P0020@
@@ -967,35 +994,35 @@
 1 SOUR @PR0022@
 2 PAGE 5Mi1589 (état civil, collection des microfilms, Fresnes-en-Tardenois 1886-1905; original 1 E 382/9-10), vue 206 (acte n° 11, début à gauche, suite et fin en vue 207 à gauche)
 2 QUAY 3
-0 @F0020@ FAM
+0 @F0021@ FAM
 1 HUSB @P0035@
 1 WIFE @P0036@
 1 CHIL @P0021@
 1 SOUR @PR0024@
 2 PAGE 5Mi1435, vue 282
 2 QUAY 3
-0 @F0021@ FAM
+0 @F0022@ FAM
 1 HUSB @P0029@
 1 WIFE @P0030@
 1 CHIL @P0024@
 1 SOUR @PR0019@
 2 PAGE 2 E 563/43 (Sainte-Menehould. Mariages 1892-1900), vue média 315/343, acte n° 4 (page de gauche)
 2 QUAY 3
-0 @F0022@ FAM
+0 @F0023@ FAM
 1 HUSB @P0033@
 1 WIFE @P0034@
 1 CHIL @P0025@
 1 SOUR @PR0023@
 2 PAGE 2 E 563/22 (Sainte-Menehould. Naissances 1883-1891), vue média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)
 2 QUAY 3
-0 @F0023@ FAM
+0 @F0024@ FAM
 1 HUSB @P0053@
 1 WIFE @P0054@
 1 CHIL @P0026@
 1 SOUR @PR0039@
 2 PAGE Urtière, M 1793-1912 (166 vues), registre de 1849, acte n° 1 (début vue 77, fin vue 78), vue 77/166
 2 QUAY 3
-0 @F0024@ FAM
+0 @F0025@ FAM
 1 HUSB @P0057@
 1 WIFE @P0058@
 1 CHIL @P0027@
@@ -1005,7 +1032,7 @@
 1 SOUR @PR0042@
 2 PAGE Urtière, D an II-1912 (168 vues), registre 1866, acte n° 2 (début vue 101, fin en tête de vue 102 avec la table annuelle), vue 101-102/168
 2 QUAY 3
-0 @F0025@ FAM
+0 @F0026@ FAM
 1 HUSB @P0039@
 1 WIFE @P0040@
 1 CHIL @P0037@
@@ -1015,21 +1042,21 @@
 1 SOUR @PR0026@
 2 PAGE fiche Serrada - S. Cristina, Folgaria (pas de n° de scheda)
 2 QUAY 2
-0 @F0026@ FAM
+0 @F0027@ FAM
 1 HUSB @P0041@
 1 WIFE @P0042@
 1 CHIL @P0038@
 1 SOUR @PR0028@
 2 PAGE Scheda objet eZ 754837, remoteId nascita_2034139, id_access 910410 (volume, page et numéro d'acte non renseignés dans la base)
 2 QUAY 2
-0 @F0027@ FAM
+0 @F0028@ FAM
 1 HUSB @P0045@
 1 WIFE @P0046@
 1 CHIL @P0039@
 1 SOUR @PR0031@
 2 PAGE Fiche nascita_1345586 (id_access 150365, read/67491), paroisse Serrada - S. Cristina, comune Folgaria
 2 QUAY 2
-0 @F0028@ FAM
+0 @F0029@ FAM
 1 HUSB @P0047@
 1 WIFE @P0048@
 1 CHIL @P0040@
@@ -1039,7 +1066,7 @@
 1 SOUR @PR0034@
 2 PAGE id_access 843896, 843990, 841689, 844509, 845135 (Rovereto - S. Marco) ; 1449766 (Villazzano)
 2 QUAY 2
-0 @F0029@ FAM
+0 @F0030@ FAM
 1 HUSB @P0055@
 1 WIFE @P0056@
 1 CHIL @P0042@

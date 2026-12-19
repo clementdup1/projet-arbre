@@ -209,7 +209,7 @@
     "personne": "P0005",
     "generation": 2,
     "branche": "De Groote",
-    "statut": "bloque",
+    "statut": "prouve",
     "tentatives": 3,
     "pistes": [
       {
@@ -421,10 +421,11 @@
       "Essai : AGATHA (session de Clement ouverte, utilisateur affiche en haut a droite ; aucun identifiant saisi) : images accessibles. Liste des registres par script : Gentbrugge (PLACEPOINT 1175) naissances 1909-1910 = BOOKPART 60365 (236 vues, image https://agatha.arch.be/en/data/images/514/514_9997_997_44021_229/0_0001) ; table decennale des naissances 1901-1910 = BOOKPART 337231 (https://agatha.arch.be/en/data/images/514/514_9997_997_00322_000/0_0001).",
       "Essai : NAISSANCE DE JULIEN OSCAR DE GROOTE TROUVEE, NIVEAU A (image vue) : Gentbrugge, registre des naissances 1910, acte n 201, vue 183 sur 236 du volume 1909-1910 (3 actes par vue, acte du bas), table decennale 1901-1910 vue 31, De Groote, Julien Oscar, n 201, 1910. Acte du 2 aout 1910 (date en marge '2 Augusti'), vers 10 h du matin devant Gustaaf Le Fevre de Ten Hove, echevin officier de l'etat civil : comparait Aloysius Isidorus De Groote, 'oud acht en twintig jaren' [age lu a la zoom, a confirmer], profession [illisible ou smeder ?] alhier, qui declare que 'heden om vijf ure voormiddag' [?] est ne un enfant de sexe masculin de lui et de son epouse Marie Stephanie De Pryck, 'oud vijf en twintig jaren, zonder beroep' ; prenoms donnes Julien Oscar ; temoins Oscar De Pryck (27 ans, manoeuvrier) et Jan Vincke [?] (59 ans, timmerman), tous deux de Gendbrugge. Pas de mention marginale lisible (ni mariage ni deces). Donc MyHeritage a raison (2 AUG 1910 Gentbrugge) ; l'Excel (26 MAY 1910 Nederzwalm-Hermelgem) est faux.",
       "Essai : Ce qui est prouve : Julien Oscar De Groote, ne Gentbrugge 2 aout 1910 (ou 1er selon la lecture 'heden'/'gisteren'), fils de Aloysius Isidorus De Groote (28 ans) et Marie Stephanie De Pryck (25 ans). Concorde avec les pistes (I500145 Aloysius Isidorus ABT 1882 ; I500146 Marie Stephanie De Pryck ABT 1885). Ce qui n'est PAS prouve : que ce Julien Oscar soit le pere de Marie-Cecile (P0005) : aucun document en ligne ne nomme Marie-Cecile avec lui (acte 1950 de Bourguignon-sous-Montbavin, mariage De Groote x Delsaux vers 1946-49 et deces 1989 a Charmes : tous hors ligne ; pas de mention marginale de mariage sur l'acte de Gentbrugge).",
-      "Essai : Non fait faute de budget : mariage du pere hors Gentbrugge ; mariage Isidore De Groote x Marie Stephanie De Pryck (Gentbrugge 1909 ? registre mariages) ; presse (avis de deces 2013 de Marie-Cecile, L'Est Republicain / libramemoria) ; recensements 1936 Aisne autres communes ; WebSearch non relance (essai deja fait lors de l'essai precedent)."
+      "Essai : Non fait faute de budget : mariage du pere hors Gentbrugge ; mariage Isidore De Groote x Marie Stephanie De Pryck (Gentbrugge 1909 ? registre mariages) ; presse (avis de deces 2013 de Marie-Cecile, L'Est Republicain / libramemoria) ; recensements 1936 Aisne autres communes ; WebSearch non relance (essai deja fait lors de l'essai precedent).",
+      "Lien acquis sur décision de Clément : ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck"
     ],
-    "debloquer_par": "chemin_inverse_presse_ou_acte_recent: avis de deces/mariage de Marie-Cecile De Groote nommant son pere Julien (presse ou copie integrale d'acte, demande de Clement a la mairie de Bourguignon-sous-Montbavin ou a Seloncourt), OU decision de Clement d'accepter le lien Marie-Cecile -> Julien Oscar De Groote / Fernande Delsaux comme acquis (integrer.py --acquerir), puis nouvelle tache pour prouver les parents de Julien Oscar par l'acte de Gentbrugge n 201 (niveau A, deja lu)",
-    "motif": "recherche_epuisee",
+    "debloquer_par": null,
+    "motif": "lien_acquis",
     "cree_le": "2026-12-19",
     "maj_le": "2026-12-19"
   },
@@ -1735,6 +1736,38 @@
     "personne": "P0058",
     "generation": 6,
     "branche": "Mercier",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0056": {
+    "id": "T0056",
+    "personne": "P0059",
+    "generation": 3,
+    "branche": "De Groote",
+    "statut": "a_faire",
+    "tentatives": 0,
+    "conflits": 0,
+    "corrections_reference": 0,
+    "pistes": [],
+    "notes": [],
+    "debloquer_par": null,
+    "motif": null,
+    "cree_le": "2026-12-19",
+    "maj_le": "2026-12-19"
+  },
+  "T0057": {
+    "id": "T0057",
+    "personne": "P0060",
+    "generation": 3,
+    "branche": "Delsaux",
     "statut": "a_faire",
     "tentatives": 0,
     "conflits": 0,

@@ -116,8 +116,8 @@
       "preuves": []
     },
     "metiers": [],
-    "pere": null,
-    "mere": null,
+    "pere": "P0059",
+    "mere": "P0060",
     "filiation_preuves": [],
     "notes": [
       "acquis — source : arbre MyHeritage de Clément, non prouvé"
@@ -1439,5 +1439,45 @@
     "mere": null,
     "filiation_preuves": [],
     "notes": []
+  },
+  "P0059": {
+    "id": "P0059",
+    "nom": "De Groote",
+    "prenoms": "Julien Oscar",
+    "sexe": "M",
+    "sosa": 10,
+    "generation": 3,
+    "branche": "De Groote",
+    "statut": "acquis",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19"
+    ]
+  },
+  "P0060": {
+    "id": "P0060",
+    "nom": "Delsaux",
+    "prenoms": "Fernande",
+    "sexe": "F",
+    "sosa": 11,
+    "generation": 3,
+    "branche": "Delsaux",
+    "statut": "acquis",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": [
+      "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19"
+    ]
   }
 }
