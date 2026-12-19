@@ -37,4 +37,4 @@ Commandes : `python3 outils/etat.py resume | prochaine-vague --n 4 | marquer Txx
 - Personnes acquises (sans preuve, note `ACQUIS`) : Clément (sosa 1), Laurent Pierre Dupin (2), Isabelle Alice Amélie Roch (3), Michel Dupin (4), Marie-Cécile Juliette Emma De Groote (5), Michel Armand Roch (6), Claudine Pierrette Filz (7).
 - En cas de désaccord, **l'acte gagne** ; l'écart va dans `rapports/divergences.md`.
 - L'orchestrateur ne lit jamais de transcriptions ni de pages web ; les sous-agents renvoient 10 lignes au plus.
-- Chrome : scripts d'abord ; un onglet par agent, fermé à la fin ; au plus 2 agents sur Chrome ; lecture seule, jamais d'identifiants ni de paiement.
+- Chrome : scripts d'abord ; un onglet par agent, fermé à la fin ; au plus 2 agents sur Chrome ; lecture seule, jamais d'identifiants ni de paiement ; cliquer « Accepter » sur une page de conditions de réutilisation sans compte ni donnée personnelle est autorisé (Clément, 2026-12-19).

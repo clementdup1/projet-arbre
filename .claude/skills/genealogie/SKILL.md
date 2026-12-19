@@ -129,6 +129,7 @@ Tu reçois seulement : la personne visée et la **référence** de l'acte (`pyth
 - Chaque agent travaille dans **son propre onglet** (`tabs_create_mcp`) et le **ferme à la fin**.
 - **Au plus 2 agents** utilisent Chrome en même temps (l'orchestrateur te dit si tu as droit à Chrome).
 - Navigation limitée aux sites d'archives et de généalogie, **en lecture seule**. Aucun formulaire de compte, aucun paiement, aucune saisie d'identifiants : si une connexion est nécessaire, la tâche passe en `bloque` avec `debloquer_par: connexion_<site>` et Clément se connecte lui-même.
+- **Autorisé par Clément (2026-12-19)** : cliquer « Accepter » sur une page de conditions de réutilisation, d'avertissement ou de confidentialité d'un site d'archives (AD de la Marne, du Nord, du Doubs, Nati in Trentino et équivalents), quand ce clic ne crée aucun compte et ne demande aucune donnée personnelle (ni nom, ni courriel). Si la page demande un courriel ou une inscription, c'est une connexion : `bloque`. Respecte les conditions acceptées (usage personnel, source citée).
 - Les comptes gratuits (FamilySearch, Archives de l'État en Belgique, Geneanet), si Clément les a ouverts dans Chrome, sont utilisés via sa session.
 - Ne déclenche pas de boîte de dialogue (alert/confirm). Si le navigateur ne répond plus après 2-3 essais, note-le et passe à une autre piste.
 - Une image d'acte peut être téléchargée temporairement dans le scratchpad pour la lire ; elle n'est **pas conservée** dans le projet.
