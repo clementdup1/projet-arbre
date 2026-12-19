@@ -1,0 +1,7 @@
+{
+ "tache": "T0017",
+ "verdict": "confirme",
+ "transcription_independante": "travail/T0017/transcription_verif.md — Naissance Beuvardes n° 57, 20 oct. 1878 (5Mi1161 vue 234 p. droite) : Ernest Alphonse, fils de Pierre Antoine Lefèvre, manouvrier, 31 ans, déclarant, et de Elodie Victorine Cellier, son épouse, 22 ans ; témoin Pierre Marie Antoine Lefèvre, 61 ans, aïeul. Mariage Fresnes-en-Tardenois n° 11, 9 juil. 1904 (5Mi1589 vues 206-207) : Ernest Alphonse Lefèvre, cultivateur, né à Beuvardes le 20 oct. 1878, fils majeur de Pierre Antoine Lefèvre (57 ans) et Elodie Victorine Cellier (48 ans), présents et consentants, épouse Jeanne Albertine Bouchez (née à Fresnes le 3 sept. 1885).",
+ "notes": "Parents identiques dans ma lecture et dans resultat.json (Pierre Antoine Lefèvre × Elodie Victorine Cellier), confirmés par deux actes en image. Identification solide : le mariage de 1904 cite la naissance du 20 oct. 1878 à Beuvardes et l'épouse Jeanne Albertine Bouchez = mère d'Albertine Yvonne (Fresnes 1912, père Ernest Alphonse Lefèvre 33 ans, cultivateur) ; âges concordants (31→57, 22→48 ; 33 ans en fév. 1912). Écarts mineurs sans effet sur la filiation : l'âge de l'époux est '25 ans 8 mois dix-neuf jours' (je lis 'dix-neuf', et le calcul 20/10/1878→9/7/1904 donne bien 19 jours ; le chercheur a écrit 'neuf jours') ; je lis Duflot Jules 'beau-frère de l'époux' (chercheur : 'de l'épouse'). Les URL ark/…/daogrp/0/234 et /206 s'ouvrent directement dans Chrome (une visionneuse 0/0 au premier chargement de 206, correcte après rechargement).",
+ "modele": "opus"
+}

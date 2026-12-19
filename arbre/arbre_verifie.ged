@@ -329,17 +329,34 @@
 2 GIVN Ernest Alphonse
 2 SURN Lefèvre
 1 SEX M
+1 BIRT
+2 DATE 20 OCT 1878
+2 PLAC Beuvardes, Aisne, France
+2 SOUR @PR0021@
+3 PAGE 5Mi1161 (état civil, collection des microfilms, Beuvardes 1870-1879), vue 234 (page de droite, acte n° 57)
+3 QUAY 3
+2 SOUR @PR0022@
+3 PAGE 5Mi1589 (état civil, collection des microfilms, Fresnes-en-Tardenois 1886-1905; original 1 E 382/9-10), vue 206 (acte n° 11, début à gauche, suite et fin en vue 207 à gauche)
+3 QUAY 3
 1 OCCU cultivateur
 1 REFN P0020
 1 _SOSA 18
+1 FAMC @F0015@
 1 FAMS @F0014@
 0 @P0021@ INDI
 1 NAME Jeanne Albertine /Bouchez/
 2 GIVN Jeanne Albertine
 2 SURN Bouchez
 1 SEX F
+1 BIRT
+2 DATE 3 SEP 1885
+2 PLAC Fresnes-en-Tardenois, Aisne, France
+2 SOUR @PR0024@
+3 PAGE 5Mi1435, vue 282
+3 QUAY 3
 1 REFN P0021
 1 _SOSA 19
+1 FAMC @F0016@
 1 FAMS @F0014@
 0 @P0022@ INDI
 1 NAME Adolphe /Poncot/
@@ -373,17 +390,38 @@
 2 GIVN Louis Fernand
 2 SURN Dupin
 1 SEX M
+1 BIRT
+2 DATE 29 MAR 1876
+2 PLAC Reims, Marne, France
+2 SOUR @PR0019@
+3 PAGE 2 E 563/43 (Sainte-Menehould. Mariages 1892-1900), vue média 315/343, acte n° 4 (page de gauche)
+3 QUAY 3
 1 OCCU employé au chemin de fer
+1 OCCU boulanger
 1 REFN P0024
 1 _SOSA 16
+1 FAMC @F0017@
 1 FAMS @F0013@
 0 @P0025@ INDI
 1 NAME Laure Philomène /Macquart/
 2 GIVN Laure Philomène
 2 SURN Macquart
 1 SEX F
+1 BIRT
+2 DATE 23 APR 1883
+2 PLAC Sainte-Menehould, Marne, France
+2 SOUR @PR0023@
+3 PAGE 2 E 563/22 (Sainte-Menehould. Naissances 1883-1891), vue média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)
+3 QUAY 3
+1 DEAT
+2 DATE 29 SEP 1979
+2 PLAC Châlons-sur-Marne, Marne, France
+2 SOUR @PR0023@
+3 PAGE 2 E 563/22 (Sainte-Menehould. Naissances 1883-1891), vue média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)
+3 QUAY 3
 1 REFN P0025
 1 _SOSA 17
+1 FAMC @F0018@
 1 FAMS @F0013@
 0 @P0026@ INDI
 1 NAME Joseph Eugène /Mercier/
@@ -412,6 +450,80 @@
 1 REFN P0028
 1 _SOSA 55
 1 FAMS @F0012@
+0 @P0029@ INDI
+1 NAME Paul Émile /Dupin/
+2 GIVN Paul Émile
+2 SURN Dupin
+1 SEX M
+1 DEAT
+2 DATE 7 FEB 1893
+2 PLAC Villejuif [?], Seine, France
+2 SOUR @PR0019@
+3 PAGE 2 E 563/43 (Sainte-Menehould. Mariages 1892-1900), vue média 315/343, acte n° 4 (page de gauche)
+3 QUAY 3
+1 REFN P0029
+1 _SOSA 32
+1 FAMS @F0017@
+0 @P0030@ INDI
+1 NAME Marie Adeline /Lassaux/
+2 GIVN Marie Adeline
+2 SURN Lassaux
+1 SEX F
+1 REFN P0030
+1 _SOSA 33
+1 FAMS @F0017@
+0 @P0031@ INDI
+1 NAME Pierre Antoine /Lefèvre/
+2 GIVN Pierre Antoine
+2 SURN Lefèvre
+1 SEX M
+1 OCCU manouvrier
+1 OCCU cultivateur
+1 REFN P0031
+1 _SOSA 36
+1 FAMS @F0015@
+0 @P0032@ INDI
+1 NAME Elodie Victorine /Cellier/
+2 GIVN Elodie Victorine
+2 SURN Cellier
+1 SEX F
+1 REFN P0032
+1 _SOSA 37
+1 FAMS @F0015@
+0 @P0033@ INDI
+1 NAME Jean Baptiste /Macquart/
+2 GIVN Jean Baptiste
+2 SURN Macquart
+1 SEX M
+1 OCCU employé au chemin de fer de l'Est
+1 REFN P0033
+1 _SOSA 34
+1 FAMS @F0018@
+0 @P0034@ INDI
+1 NAME Louise Adèle /Favre/
+2 GIVN Louise Adèle
+2 SURN Favre
+1 SEX F
+1 REFN P0034
+1 _SOSA 35
+1 FAMS @F0018@
+0 @P0035@ INDI
+1 NAME Henri Jean Baptiste /Bouchez/
+2 GIVN Henri Jean Baptiste
+2 SURN Bouchez
+1 SEX M
+1 OCCU cultivateur
+1 REFN P0035
+1 _SOSA 38
+1 FAMS @F0016@
+0 @P0036@ INDI
+1 NAME Joséphine Clarisse /Bappeneau/
+2 GIVN Joséphine Clarisse
+2 SURN Bappeneau
+1 SEX F
+1 REFN P0036
+1 _SOSA 39
+1 FAMS @F0016@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -508,6 +620,37 @@
 1 CHIL @P0019@
 1 SOUR @PR0013@
 2 PAGE 1 E 355/10_7, vue 1
+2 QUAY 3
+0 @F0015@ FAM
+1 HUSB @P0031@
+1 WIFE @P0032@
+1 CHIL @P0020@
+1 SOUR @PR0021@
+2 PAGE 5Mi1161 (état civil, collection des microfilms, Beuvardes 1870-1879), vue 234 (page de droite, acte n° 57)
+2 QUAY 3
+1 SOUR @PR0022@
+2 PAGE 5Mi1589 (état civil, collection des microfilms, Fresnes-en-Tardenois 1886-1905; original 1 E 382/9-10), vue 206 (acte n° 11, début à gauche, suite et fin en vue 207 à gauche)
+2 QUAY 3
+0 @F0016@ FAM
+1 HUSB @P0035@
+1 WIFE @P0036@
+1 CHIL @P0021@
+1 SOUR @PR0024@
+2 PAGE 5Mi1435, vue 282
+2 QUAY 3
+0 @F0017@ FAM
+1 HUSB @P0029@
+1 WIFE @P0030@
+1 CHIL @P0024@
+1 SOUR @PR0019@
+2 PAGE 2 E 563/43 (Sainte-Menehould. Mariages 1892-1900), vue média 315/343, acte n° 4 (page de gauche)
+2 QUAY 3
+0 @F0018@ FAM
+1 HUSB @P0033@
+1 WIFE @P0034@
+1 CHIL @P0025@
+1 SOUR @PR0023@
+2 PAGE 2 E 563/22 (Sainte-Menehould. Naissances 1883-1891), vue média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)
 2 QUAY 3
 0 @PR0001@ SOUR
 1 TITL Acte de recensement — Grand-Charmont, Doubs, France 1936
@@ -772,4 +915,99 @@
 2 CONC aturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, ici présente et consentante ». Aucun père nommé. Relu sur l'image (vue 216, page de droite) le 20
 2 CONC 26-12-19 : nom, prénoms, qualité de la mère et « fille naturelle » lisibles ; âge de la mère non relu avec certitude.
 1 REFN PR0018
+0 @PR0019@ SOUR
+1 TITL Acte de mariage — Sainte-Menehould, Marne, France 20 JAN 1900
+1 AUTH Archives départementales de la Marne
+1 PUBL 2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)
+1 NOTE URL : https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d
+2 CONT Vue : média 315/343, acte n° 4 (page de gauche)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fe
+2 CONC rnand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-ving
+2 CONC t-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en br
+2 CONC evet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il apper
+2 CONC t des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'act
+2 CONC e de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturièr
+2 CONC e ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chem
+2 CONC ins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.
+1 REFN PR0019
+0 @PR0020@ SOUR
+1 TITL Acte de index — Sainte-Menehould, Marne, France 1893-1902
+1 AUTH Archives départementales de la Marne
+1 PUBL 125 M 158 (Sainte-Menehould. Table décennale 1893-1902)
+1 NOTE URL : https://archives.marne.fr/ark:/86869/wg2ldqtb67rm/90c9b72b-a99f-476e-b47b-dc1636760129
+2 CONT Vue : média 24/50, rubrique mariages, n° 84
+2 CONT Niveau : B (relevé, image non vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : n° 84 : Dupin Louis Fernand / Macquart Laure Philomène, mariage le 20 janv. 00. Appui pour la date seulement (pas de filiation).
+1 REFN PR0020
+0 @PR0021@ SOUR
+1 TITL Acte de naissance — Beuvardes, Aisne, France 20 OCT 1878
+1 AUTH Archives départementales de l'Aisne
+1 PUBL 5Mi1161 (état civil, collection des microfilms, Beuvardes 1870-1879)
+1 NOTE URL : https://archives.aisne.fr/ark:/63271/vta251d2ec40abf18f1/daogrp/0/234
+2 CONT Vue : 234 (page de droite, acte n° 57)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Marge : « N° 57. Naissance : Lefèvre Ernest Alphonse, légitime ». Texte : « L'An mil huit cent soixante dix huit, le vingt octobre, à cinq heures du soir, en la Mairie et par devant nous Hub
+2 CONC ert Cyprien Lourdez, maire et officier de l'Etat civil de la commune de Beuvardes, canton de Fère-en-Tardenois, département de l'Aisne, a comparu Pierre Antoine Lefèvre, manouvrier, âgé de trente et u
+2 CONC n ans, demeurant à Beuvardes, lequel nous a présenté un enfant du sexe masculin né en son domicile aujourd'hui à dix heures du matin, de lui déclarant et de Elodie Victorine Cellier, son épouse, san
+2 CONC s profession, âgée de vingt-deux ans, auquel enfant il a été donné les prénoms de Ernest Alphonse. Le présent acte a été rédigé en présence de Pierre Marie Antoine Lefèvre, âgé de soixante et un ans
+2 CONC , et de Jules Lourdez, âgé de trente-deux ans, tous deux cultivateurs domiciliés en cette commune, le premier est aïeul et le second oncle de l'enfant. » Signatures Lefèvre, Lourdez […]. (Le registr
+2 CONC e est indiqué par le titre de la visionneuse 5Mi1161 ; la vue s'ouvre par la fiche de recherche, voir apprentissages.)
+1 REFN PR0021
+0 @PR0022@ SOUR
+1 TITL Acte de mariage — Fresnes-en-Tardenois, Aisne, France 9 JUL 1904
+1 AUTH Archives départementales de l'Aisne
+1 PUBL 5Mi1589 (état civil, collection des microfilms, Fresnes-en-Tardenois 1886-1905; original 1 E 382/9-10)
+1 NOTE URL : https://archives.aisne.fr/ark:/63271/vtae7f62647af916c8a/daogrp/0/206
+2 CONT Vue : 206 (acte n° 11, début à gauche, suite et fin en vue 207 à gauche)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Marge : « N° 11. Mariage de Lefèvre Ernest Alphonse, âgé de 25 ans 8 mois, avec Bouchez Jeanne Albertine, âgée de 18 ans 10 mois, célibataires. 9 juillet ». Texte : « L'an mil neuf cent quat
+2 CONC re, le neuvième jour du mois de juillet, à onze heures du matin, [en] la Mairie […] devant nous David Jean Baptiste Alphonse, Maire et Officier de l'état civil de la commune de Fresnes, canton de Fère
+2 CONC -en-Tardenois […] Ont comparu Ernest Alphonse Lefèvre, cultivateur, âgé de vingt cinq ans huit mois neuf jours, né à Beuvardes, le vingt octobre mil huit cent soixante dix huit, ainsi qu'il résulte d
+2 CONC e son acte de naissance qu'il nous a représenté, domicilié à Beuvardes, soldat de la classe mil huit cent quatre vingt dix huit, faisant partie de la réserve active, fils majeur de Pierre Antoine Lefè
+2 CONC vre, âgé de cinquante sept ans, et de Elodie Victorine Cellier, âgée de quarante huit ans, tous deux cultivateurs et domiciliés à Beuvardes, ici présents et consentants, d'une part, et Jeanne Albertin
+2 CONC e Bouchez, sans profession, âgée de dix huit ans dix mois six jours, née à Fresnes, le trois septembre mil huit cent quatre vingt cinq […] fille mineure de Henri Jean Baptiste Bouchez, âgé de cinquant
+2 CONC e sept ans, et de Joséphine Clarisse Rappeneau, âgée de cinquante et un ans […] ». Témoins (vue 207) : Lefèvre Jules Pierre Alex[andre?], 24 ans, cultivateur, Beuvardes, frère de l'époux ; Duflot Jule
+2 CONC s, 29 ans, beau-frère de l'épouse ; Rappeneau Louis Arsène, 62 ans, oncle maternel de l'épouse ; Bouchez Louis Célestin, 67 ans, oncle paternel de l'épouse. Signatures dont Lefèvre.
+1 REFN PR0022
+0 @PR0023@ SOUR
+1 TITL Acte de naissance — Sainte-Menehould, Marne, France 23 APR 1883
+1 AUTH Archives départementales de la Marne
+1 PUBL 2 E 563/22 (Sainte-Menehould. Naissances 1883-1891)
+1 NOTE URL : https://archives.marne.fr/ark:/86869/lj268b57z4cv/75a30776-ff11-41ed-a8d3-b3b7b9ef45af
+2 CONT Vue : média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : N° 34. En marge : Macquart Laure Philomène. « Mariée à Sainte-Menehould le vingt janvier 1900 avec Louis Fernand Dupin. Mention le 25 janvier 1900. Le greffier ». « Décédée à Châlons (Marne
+2 CONC ) le 29 septembre 1979. PH 31/1/83 ». Texte : « L'an mil huit cent quatre-vingt-trois, le vingt-quatre Avril, à onze [?] heures du matin, [...] a comparu à la Mairie : Jean Baptiste Macquart, âgé de t
+2 CONC rente neuf ans, employé au chemin de fer de l'Est, domicilié à la Grange-aux-Bois, section de Sainte-Menehould, lequel nous a présenté un enfant du sexe féminin, né hier vingt trois Avril, à quatre he
+2 CONC ures et demie du matin, en son domicile ci-dessus désigné, de lui déclarant et de Louise Adèle Favre, son épouse, âgée de trente sept ans, garde-barrière [et demeurant avec lui au dit La Grange-aux-Bo
+2 CONC is]. Et auquel enfant il a déclaré vouloir donner les prénoms de Laure Philomène. Les dites présentation et déclaration faites en présence de Léon Hippolyte [Jaunet ?], âgé de trente quatre ans, mécan
+2 CONC icien, et de François Zéphir [Cottez ?], âgé de trente deux ans, employé de Sous-Préfecture, tous deux domiciliés à Sainte-Menehould. Lequel ont ainsi que le père signé […] ». Heure de la déclaratio
+2 CONC n lue [?] (début de ligne peu net).
+1 REFN PR0023
+0 @PR0024@ SOUR
+1 TITL Acte de naissance — Fresnes-en-Tardenois, Aisne, France 4 SEP 1885
+1 AUTH Archives départementales de l'Aisne
+1 PUBL 5Mi1435
+1 NOTE URL : https://archives.aisne.fr/ark:/63271/vta60b610c029bad1fb/daogrp/0/282
+2 CONT Vue : 282
+2 CONT Niveau : A (image vue)
+2 CONT Confiance : forte
+2 CONT Vérification : confirme 2026-12-19
+2 CONT Extrait : Naissance n° 12 (marge : « Bouchez Jeanne Albertine (légitime) », « 3 septembre »). Acte du 4 septembre 1885, à cinq heures du soir, devant Marlier Louis Adolphe, maire de Fresnes. Comparaî
+2 CONC t Henri Jean Baptiste Bouchez, âgé de trente-trois ans, cultivateur, demeurant à Fresnes, qui présente un enfant du sexe féminin né en cette commune hier trois septembre à onze heures du soir [?], d
+2 CONC e lui déclarant et de Bappeneau Joséphine Clarisse, âgée de trente-deux ans, son épouse, en la demeure ; prénoms donnés : Jeanne Albertine. Témoins : Dourlans Louis Hippolyte, 33 ans, boulanger, et Bo
+2 CONC uvry Joseph Nicolas, 38 ans, épicier, tous deux domiciliés à Fresnes, amis du déclarant. Marge (manuscrite, partiellement lisible) : mention […] « Bouchez Jeanne Albertine a contracté mariage avec Lef
+2 CONC èvre Ernest Alphonse [?] », mention faite par le greffier du tribunal le 13 juin 1904 ; inscrit à la mairie de Fresnes le 9 juillet 1904 [?].
+1 REFN PR0024
 0 TRLR

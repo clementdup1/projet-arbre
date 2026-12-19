@@ -1,0 +1,24 @@
+# T0017 — transcription indépendante (vérificateur, opus)
+
+Lue sur l'image le 2026-12-19, visionneuse AD Aisne (Chrome), avant toute lecture de `resultat.json`.
+
+## 1. Naissance, Beuvardes, 20 octobre 1878 — 5Mi1161 (Beuvardes 1870-1879), vue 234, page de droite, acte n° 57
+
+Marge : « N° 57 / Naissance / Lefèvre Ernest Alphonse / Légitime » (pas de mention marginale visible).
+
+« L'An mil huit cent soixante-dix-huit, le vingt octobre, à cinq heures du soir, en la Mairie et pardevant nous Hubert Cyprien Lourdez, maire et officier de l'État civil de la commune de Beuvardes, canton de Fère-en-Tardenois, département de l'Aisne, a comparu Pierre Antoine Lefèvre, manouvrier, âgé de trente et un ans, demeurant à Beuvardes, lequel nous a présenté un enfant du sexe masculin né en son domicile aujourd'hui à dix heures du matin, de lui déclarant et de Elodie Victorine Cellier, son épouse, sans profession, âgée de vingt-deux ans, auquel enfant il a été donné les prénoms de Ernest Alphonse. Le présent acte a été rédigé en présence de Pierre Marie [?] Antoine Lefèvre, âgé de soixante et un ans, et de Jules Lourdez, âgé de trente-deux ans, tous deux cultivateurs domiciliés en cette commune, le premier est aïeul et le second oncle de l'enfant. Et ont, les témoins et le comparant, signé avec nous le présent acte après lecture faite. »
+Signatures : Lefèvre ; Lourdez ; Lefèvre ; Lourdez.
+
+Accents : le nom est écrit « Lefevre » / « Lefèvre » (accent incertain) ; « Elodie » lu « Elodie » [lecture probable].
+
+## 2. Mariage, Fresnes-en-Tardenois, 9 juillet 1904 — 5Mi1589, vue 206 (page gauche + page droite) et vue 207 (page gauche), acte n° 11
+
+Marge : « N° 11 / Mariage de Lefèvre Ernest Alphonse, âgé de 25 ans 8 mois, avec Bouchez Jeanne Albertine, âgée de 18 ans 10 mois, célibataires / 9 juillet ».
+
+« L'an mil neuf cent quatre, le neuvième jour du mois de juillet, à onze heures du matin, en la Mairie, publiquement et pardevant Nous David Jean Baptiste Alphonse, Maire et Officier de l'état civil de la commune de Fresnes, canton de Fère-en-Tardenois, arrondissement de Château-Thierry, département de l'Aisne, Ont comparu Ernest Alphonse Lefèvre, cultivateur, âgé de vingt-cinq ans huit mois dix-neuf jours, né à Beuvardes le vingt octobre mil huit cent soixante-dix-huit, ainsi qu'il résulte de son acte de naissance qu'il nous a représenté, domicilié à Beuvardes, soldat de la classe mil huit cent quatre-vingt-dix-huit, faisant partie de la réserve active, fils majeur de Pierre Antoine Lefèvre, âgé de cinquante-sept ans, et de Elodie Victorine Cellier, âgée de quarante-huit ans, tous deux cultivateurs et domiciliés à Beuvardes, ici présents et consentants, d'une part, et Jeanne Albertine Bouchez, sans profession, âgée de dix-huit ans dix mois six jours, [née à] Fresnes le trois septembre mil huit cent quatre-vingt-cinq, ainsi qu'il résulte des registres de cette commune, domiciliée à Fresnes, fille mineure de Henri Jean Baptiste Bouchez, âgé de cinquante-sept ans, et de Joséphine C[?] Rappeneau, âgée de cinquante et un ans, tous deux cultivateurs et domiciliés à Fresnes, ici présents et consentants, d'autre part. [publications à Fresnes et Beuvardes les dimanches … juin [?] ; pas d'opposition ; pas de contrat [?] …] … déclarons au nom de la loi que Ernest Alphonse Lefèvre et Jeanne Albertine Bouchez sont unis par le mariage. De quoi nous avons rédigé acte en présence de Lefèvre Jules Pierre Al[?], âgé de vingt-quatre ans, cultivateur, domicilié à Beuvardes, frère de l'époux ; Duflot Jules, âgé de vingt-neuf ans, cultivateur, domicilié [à] Cramaille, beau-frère de l'époux ; et Rappeneau Louis Arsène, âgé de soixante-deux ans, [chef ?] de gare, domicilié à Fontenay-sous-Bois, oncle maternel de l'épouse ; Bouchez Louis Célestin, âgé de soixante-sept ans, propriétaire, demeurant à Fresnes, oncle paternel de l'épouse. Et ont les comparants et les témoins signé avec nous le présent acte après lecture faite. »
+Signatures (vue 207 g.) : Bouchez ; Cellier ; Lefèvre ; Lefèvre J. ; A. Davi[d] ; J. Bouchez ; Rappeneau ; Duflot ; Bouchez …
+
+## Conclusion du vérificateur (avant lecture de resultat.json)
+
+Parents d'Ernest Alphonse Lefèvre (né à Beuvardes le 20 octobre 1878) : **Pierre Antoine Lefèvre** (manouvrier, 31 ans en 1878 → né vers 1847) et **Elodie Victorine Cellier** (22 ans en 1878 → née vers 1856). Le mariage de 1904 redit exactement les mêmes parents, présents et consentants, et cite la naissance du 20 octobre 1878 à Beuvardes.
+Lien avec l'arbre : l'époux de 1904 est Ernest Alphonse Lefèvre × Jeanne Albertine Bouchez, cultivateur ; ce sont les noms des parents déclarés dans la naissance d'Albertine Yvonne Lefèvre (Fresnes, 1912 ; déclarant Lefèvre Ernest Alphonse, 33 ans, cultivateur, épouse Bouchez Jeanne Albertine, 26 ans) — âges cohérents (33 ans en février 1912 ↔ né en octobre 1878 ; 26 ans ↔ née en septembre 1885).

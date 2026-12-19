@@ -772,5 +772,283 @@
       "modele": "opus",
       "date": "2026-12-19"
     }
+  },
+  "PR0019": {
+    "type_acte": "mariage",
+    "date": "20 JAN 1900",
+    "lieu": "Sainte-Menehould, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)",
+    "vue": "média 315/343, acte n° 4 (page de gauche)",
+    "url": "https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d",
+    "extrait": "N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fernand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-vingt-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en brevet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il appert des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'acte de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturière ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chemins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.",
+    "personnes_citees": [
+      {
+        "nom": "Dupin Louis Fernand",
+        "role": "époux",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Dupin Paul Émile",
+        "role": "père de l'époux, décédé le 7 février 1893",
+        "age": null
+      },
+      {
+        "nom": "Lassaux Marie Adeline",
+        "role": "mère de l'époux",
+        "age": "59 ans"
+      },
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "épouse",
+        "age": null
+      },
+      {
+        "nom": "Macquart Jean-Baptiste",
+        "role": "père de l'épouse",
+        "age": "55 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0019",
+    "tache": "T0021",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Paul Émile Dupin (décédé à Villejuif le 7 FEB 1893 ; je lis Villejuif sans réel doute), mère Marie Adeline Lassaux, 59 ans. Initiale du nom de la mère : L probable (même tracé que « Louis » et que « Librecy », hameau de Signy-l'Abbaye), C non exclu ; orthographe à confirmer par un autre acte, sans effet sur la filiation. Identification solide : l'acte de naissance de Pierre Fernand Dupin (PR0016, vérifié) nomme ses parents Louis Fernand Dupin, 33 ans en janvier 1910, et Laure Philomène Macquart, 26 ans : même couple, âges exactement cohérents avec les naissances du 29/03/1876 et du 23/04/1883 données ici. Pas d'homonyme dans l'arbre (etat.py chercher). Faits de l'enfant concordants : né à Reims (Marne) le 29 MAR 1876, boulanger en 1900. Petits écarts de lecture sans effet : je lis « couturière » (chercheur : bouturière ?), « Librecy » (chercheur : Libercy ?), mère de l'épouse « Parre [?] » (chercheur : Favre ?) ; MyHeritage « Reims-la-Brûlée » contredit par l'acte qui dit Reims (Marne).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0020": {
+    "type_acte": "index",
+    "date": "1893-1902",
+    "lieu": "Sainte-Menehould, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "125 M 158 (Sainte-Menehould. Table décennale 1893-1902)",
+    "vue": "média 24/50, rubrique mariages, n° 84",
+    "url": "https://archives.marne.fr/ark:/86869/wg2ldqtb67rm/90c9b72b-a99f-476e-b47b-dc1636760129",
+    "extrait": "n° 84 : Dupin Louis Fernand / Macquart Laure Philomène, mariage le 20 janv. 00. Appui pour la date seulement (pas de filiation).",
+    "personnes_citees": [
+      {
+        "nom": "Dupin Louis Fernand",
+        "role": "époux",
+        "age": null
+      },
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "épouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0020",
+    "tache": "T0021",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Paul Émile Dupin (décédé à Villejuif le 7 FEB 1893 ; je lis Villejuif sans réel doute), mère Marie Adeline Lassaux, 59 ans. Initiale du nom de la mère : L probable (même tracé que « Louis » et que « Librecy », hameau de Signy-l'Abbaye), C non exclu ; orthographe à confirmer par un autre acte, sans effet sur la filiation. Identification solide : l'acte de naissance de Pierre Fernand Dupin (PR0016, vérifié) nomme ses parents Louis Fernand Dupin, 33 ans en janvier 1910, et Laure Philomène Macquart, 26 ans : même couple, âges exactement cohérents avec les naissances du 29/03/1876 et du 23/04/1883 données ici. Pas d'homonyme dans l'arbre (etat.py chercher). Faits de l'enfant concordants : né à Reims (Marne) le 29 MAR 1876, boulanger en 1900. Petits écarts de lecture sans effet : je lis « couturière » (chercheur : bouturière ?), « Librecy » (chercheur : Libercy ?), mère de l'épouse « Parre [?] » (chercheur : Favre ?) ; MyHeritage « Reims-la-Brûlée » contredit par l'acte qui dit Reims (Marne).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0021": {
+    "type_acte": "naissance",
+    "date": "20 OCT 1878",
+    "lieu": "Beuvardes, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "5Mi1161 (état civil, collection des microfilms, Beuvardes 1870-1879)",
+    "vue": "234 (page de droite, acte n° 57)",
+    "url": "https://archives.aisne.fr/ark:/63271/vta251d2ec40abf18f1/daogrp/0/234",
+    "extrait": "Marge : « N° 57. Naissance : Lefèvre Ernest Alphonse, légitime ». Texte : « L'An mil huit cent soixante dix huit, le vingt octobre, à cinq heures du soir, en la Mairie et par devant nous Hubert Cyprien Lourdez, maire et officier de l'Etat civil de la commune de Beuvardes, canton de Fère-en-Tardenois, département de l'Aisne, a comparu Pierre Antoine Lefèvre, manouvrier, âgé de trente et un ans, demeurant à Beuvardes, lequel nous a présenté un enfant du sexe masculin né en son domicile aujourd'hui à dix heures du matin, de lui déclarant et de Elodie Victorine Cellier, son épouse, sans profession, âgée de vingt-deux ans, auquel enfant il a été donné les prénoms de Ernest Alphonse. Le présent acte a été rédigé en présence de Pierre Marie Antoine Lefèvre, âgé de soixante et un ans, et de Jules Lourdez, âgé de trente-deux ans, tous deux cultivateurs domiciliés en cette commune, le premier est aïeul et le second oncle de l'enfant. » Signatures Lefèvre, Lourdez […]. (Le registre est indiqué par le titre de la visionneuse 5Mi1161 ; la vue s'ouvre par la fiche de recherche, voir apprentissages.)",
+    "personnes_citees": [
+      {
+        "nom": "Lefèvre Ernest Alphonse",
+        "role": "enfant",
+        "age": "né le 20 OCT 1878"
+      },
+      {
+        "nom": "Lefèvre Pierre Antoine",
+        "role": "père, déclarant (manouvrier)",
+        "age": "31"
+      },
+      {
+        "nom": "Cellier Elodie Victorine",
+        "role": "mère",
+        "age": "22"
+      },
+      {
+        "nom": "Lefèvre Pierre Marie Antoine",
+        "role": "témoin, aïeul",
+        "age": "61"
+      },
+      {
+        "nom": "Lourdez Jules",
+        "role": "témoin, oncle",
+        "age": "32"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0021",
+    "tache": "T0017",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques dans ma lecture et dans resultat.json (Pierre Antoine Lefèvre × Elodie Victorine Cellier), confirmés par deux actes en image. Identification solide : le mariage de 1904 cite la naissance du 20 oct. 1878 à Beuvardes et l'épouse Jeanne Albertine Bouchez = mère d'Albertine Yvonne (Fresnes 1912, père Ernest Alphonse Lefèvre 33 ans, cultivateur) ; âges concordants (31→57, 22→48 ; 33 ans en fév. 1912). Écarts mineurs sans effet sur la filiation : l'âge de l'époux est '25 ans 8 mois dix-neuf jours' (je lis 'dix-neuf', et le calcul 20/10/1878→9/7/1904 donne bien 19 jours ; le chercheur a écrit 'neuf jours') ; je lis Duflot Jules 'beau-frère de l'époux' (chercheur : 'de l'épouse'). Les URL ark/…/daogrp/0/234 et /206 s'ouvrent directement dans Chrome (une visionneuse 0/0 au premier chargement de 206, correcte après rechargement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0022": {
+    "type_acte": "mariage",
+    "date": "9 JUL 1904",
+    "lieu": "Fresnes-en-Tardenois, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "5Mi1589 (état civil, collection des microfilms, Fresnes-en-Tardenois 1886-1905; original 1 E 382/9-10)",
+    "vue": "206 (acte n° 11, début à gauche, suite et fin en vue 207 à gauche)",
+    "url": "https://archives.aisne.fr/ark:/63271/vtae7f62647af916c8a/daogrp/0/206",
+    "extrait": "Marge : « N° 11. Mariage de Lefèvre Ernest Alphonse, âgé de 25 ans 8 mois, avec Bouchez Jeanne Albertine, âgée de 18 ans 10 mois, célibataires. 9 juillet ». Texte : « L'an mil neuf cent quatre, le neuvième jour du mois de juillet, à onze heures du matin, [en] la Mairie […] devant nous David Jean Baptiste Alphonse, Maire et Officier de l'état civil de la commune de Fresnes, canton de Fère-en-Tardenois […] Ont comparu Ernest Alphonse Lefèvre, cultivateur, âgé de vingt cinq ans huit mois neuf jours, né à Beuvardes, le vingt octobre mil huit cent soixante dix huit, ainsi qu'il résulte de son acte de naissance qu'il nous a représenté, domicilié à Beuvardes, soldat de la classe mil huit cent quatre vingt dix huit, faisant partie de la réserve active, fils majeur de Pierre Antoine Lefèvre, âgé de cinquante sept ans, et de Elodie Victorine Cellier, âgée de quarante huit ans, tous deux cultivateurs et domiciliés à Beuvardes, ici présents et consentants, d'une part, et Jeanne Albertine Bouchez, sans profession, âgée de dix huit ans dix mois six jours, née à Fresnes, le trois septembre mil huit cent quatre vingt cinq […] fille mineure de Henri Jean Baptiste Bouchez, âgé de cinquante sept ans, et de Joséphine Clarisse Rappeneau, âgée de cinquante et un ans […] ». Témoins (vue 207) : Lefèvre Jules Pierre Alex[andre?], 24 ans, cultivateur, Beuvardes, frère de l'époux ; Duflot Jules, 29 ans, beau-frère de l'épouse ; Rappeneau Louis Arsène, 62 ans, oncle maternel de l'épouse ; Bouchez Louis Célestin, 67 ans, oncle paternel de l'épouse. Signatures dont Lefèvre.",
+    "personnes_citees": [
+      {
+        "nom": "Lefèvre Ernest Alphonse",
+        "role": "époux",
+        "age": "25 ans 8 mois 9 jours"
+      },
+      {
+        "nom": "Bouchez Jeanne Albertine",
+        "role": "épouse",
+        "age": "18 ans 10 mois 6 jours"
+      },
+      {
+        "nom": "Lefèvre Pierre Antoine",
+        "role": "père de l'époux",
+        "age": "57"
+      },
+      {
+        "nom": "Cellier Elodie Victorine",
+        "role": "mère de l'époux",
+        "age": "48"
+      },
+      {
+        "nom": "Bouchez Henri Jean Baptiste",
+        "role": "père de l'épouse",
+        "age": "57"
+      },
+      {
+        "nom": "Rappeneau Joséphine Clarisse",
+        "role": "mère de l'épouse",
+        "age": "51"
+      },
+      {
+        "nom": "Lefèvre Jules Pierre Alex[andre?]",
+        "role": "témoin, frère de l'époux",
+        "age": "24"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0022",
+    "tache": "T0017",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques dans ma lecture et dans resultat.json (Pierre Antoine Lefèvre × Elodie Victorine Cellier), confirmés par deux actes en image. Identification solide : le mariage de 1904 cite la naissance du 20 oct. 1878 à Beuvardes et l'épouse Jeanne Albertine Bouchez = mère d'Albertine Yvonne (Fresnes 1912, père Ernest Alphonse Lefèvre 33 ans, cultivateur) ; âges concordants (31→57, 22→48 ; 33 ans en fév. 1912). Écarts mineurs sans effet sur la filiation : l'âge de l'époux est '25 ans 8 mois dix-neuf jours' (je lis 'dix-neuf', et le calcul 20/10/1878→9/7/1904 donne bien 19 jours ; le chercheur a écrit 'neuf jours') ; je lis Duflot Jules 'beau-frère de l'époux' (chercheur : 'de l'épouse'). Les URL ark/…/daogrp/0/234 et /206 s'ouvrent directement dans Chrome (une visionneuse 0/0 au premier chargement de 206, correcte après rechargement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0023": {
+    "type_acte": "naissance",
+    "date": "23 APR 1883",
+    "lieu": "Sainte-Menehould, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "2 E 563/22 (Sainte-Menehould. Naissances 1883-1891)",
+    "vue": "média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)",
+    "url": "https://archives.marne.fr/ark:/86869/lj268b57z4cv/75a30776-ff11-41ed-a8d3-b3b7b9ef45af",
+    "extrait": "N° 34. En marge : Macquart Laure Philomène. « Mariée à Sainte-Menehould le vingt janvier 1900 avec Louis Fernand Dupin. Mention le 25 janvier 1900. Le greffier ». « Décédée à Châlons (Marne) le 29 septembre 1979. PH 31/1/83 ». Texte : « L'an mil huit cent quatre-vingt-trois, le vingt-quatre Avril, à onze [?] heures du matin, [...] a comparu à la Mairie : Jean Baptiste Macquart, âgé de trente neuf ans, employé au chemin de fer de l'Est, domicilié à la Grange-aux-Bois, section de Sainte-Menehould, lequel nous a présenté un enfant du sexe féminin, né hier vingt trois Avril, à quatre heures et demie du matin, en son domicile ci-dessus désigné, de lui déclarant et de Louise Adèle Favre, son épouse, âgée de trente sept ans, garde-barrière [et demeurant avec lui au dit La Grange-aux-Bois]. Et auquel enfant il a déclaré vouloir donner les prénoms de Laure Philomène. Les dites présentation et déclaration faites en présence de Léon Hippolyte [Jaunet ?], âgé de trente quatre ans, mécanicien, et de François Zéphir [Cottez ?], âgé de trente deux ans, employé de Sous-Préfecture, tous deux domiciliés à Sainte-Menehould. Lequel ont ainsi que le père signé […] ». Heure de la déclaration lue [?] (début de ligne peu net).",
+    "personnes_citees": [
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "enfant née le 23 avril 1883",
+        "age": null
+      },
+      {
+        "nom": "Macquart Jean Baptiste",
+        "role": "père, déclarant",
+        "age": "39 ans"
+      },
+      {
+        "nom": "Favre Louise Adèle",
+        "role": "mère",
+        "age": "37 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0023",
+    "tache": "T0022",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Jean Baptiste Macquart et Louise Adèle Favre. Identification solide : la mention marginale de mariage (20/01/1900, Sainte-Menehould, avec Louis Fernand Dupin = P0024) relie l'enfant à la personne de l'arbre, cohérente avec T0021 (mariage de 1900). Dates : naissance 23 APR 1883, décès 29 SEP 1979 à Châlons-sur-Marne (mention marginale) conformes. Écarts mineurs sans effet sur la filiation : heure de la déclaration (je lis « dix » [?], le chercheur « onze [?] »), nom du 2e témoin (je lis Collin [?], le chercheur Cottez [?] ; Cottez est le nom de la mère de l'acte n° 35 voisin), « PM » vs « PH » dans la mention de décès. Naissance exacte à la Grange-aux-Bois, section de Sainte-Menehould.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0024": {
+    "type_acte": "naissance",
+    "date": "4 SEP 1885",
+    "lieu": "Fresnes-en-Tardenois, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "5Mi1435",
+    "vue": "282",
+    "url": "https://archives.aisne.fr/ark:/63271/vta60b610c029bad1fb/daogrp/0/282",
+    "extrait": "Naissance n° 12 (marge : « Bouchez Jeanne Albertine (légitime) », « 3 septembre »). Acte du 4 septembre 1885, à cinq heures du soir, devant Marlier Louis Adolphe, maire de Fresnes. Comparaît Henri Jean Baptiste Bouchez, âgé de trente-trois ans, cultivateur, demeurant à Fresnes, qui présente un enfant du sexe féminin né en cette commune hier trois septembre à onze heures du soir [?], de lui déclarant et de Bappeneau Joséphine Clarisse, âgée de trente-deux ans, son épouse, en la demeure ; prénoms donnés : Jeanne Albertine. Témoins : Dourlans Louis Hippolyte, 33 ans, boulanger, et Bouvry Joseph Nicolas, 38 ans, épicier, tous deux domiciliés à Fresnes, amis du déclarant. Marge (manuscrite, partiellement lisible) : mention […] « Bouchez Jeanne Albertine a contracté mariage avec Lefèvre Ernest Alphonse [?] », mention faite par le greffier du tribunal le 13 juin 1904 ; inscrit à la mairie de Fresnes le 9 juillet 1904 [?].",
+    "personnes_citees": [
+      {
+        "nom": "Bouchez Jeanne Albertine",
+        "role": "enfant",
+        "age": "née le 3 SEP 1885"
+      },
+      {
+        "nom": "Bouchez Henri Jean Baptiste",
+        "role": "père, déclarant",
+        "age": "33"
+      },
+      {
+        "nom": "Bappeneau Joséphine Clarisse",
+        "role": "mère",
+        "age": "32"
+      },
+      {
+        "nom": "Dourlans Louis Hippolyte",
+        "role": "témoin",
+        "age": "33"
+      },
+      {
+        "nom": "Bouvry Joseph Nicolas",
+        "role": "témoin",
+        "age": "38"
+      },
+      {
+        "nom": "Marlier Louis Adolphe",
+        "role": "maire",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0024",
+    "tache": "T0018",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Henri Jean Baptiste Bouchez et Joséphine Clarisse ...appeneau. Identification solide : mention marginale du mariage 1904 avec Lefèvre Ernest Alphonse (père d'Albertine Yvonne, acte 1912 où la mère Bouchez Jeanne Albertine a 26 ans, cohérent avec sept. 1885), même commune. Corrections à l'extrait du chercheur : (1) le père a 38 ans, non 33 (« trente-huit », même graphie que pour le témoin Bouvry) — ce qui concorde avec la piste MyHeritage d'une naissance en 1846 : la divergence notée sur l'âge du père est donc à retirer ; (2) la mention du greffier est datée 13 JUIL 1904 (tampon), non 13 juin. Réserve sur le nom de la mère : l'initiale est douteuse, B (lecture du chercheur, « Bappeneau ») ou R (« Rappeneau ») ; à corroborer par l'acte de mariage des parents ou un autre acte avant de figer l'orthographe. Naissance 3 SEP 1885 confirmée.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
   }
 }

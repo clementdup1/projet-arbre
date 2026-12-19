@@ -525,15 +525,25 @@
     "generation": 4,
     "branche": "Lefèvre",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "20 OCT 1878",
+      "lieu": "Beuvardes, Aisne, France",
+      "preuves": [
+        "PR0021",
+        "PR0022"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
       "cultivateur"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0031",
+    "mere": "P0032",
+    "filiation_preuves": [
+      "PR0021",
+      "PR0022"
+    ],
     "notes": []
   },
   "P0021": {
@@ -545,13 +555,21 @@
     "generation": 4,
     "branche": "Lefèvre",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "3 SEP 1885",
+      "lieu": "Fresnes-en-Tardenois, Aisne, France",
+      "preuves": [
+        "PR0024"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0035",
+    "mere": "P0036",
+    "filiation_preuves": [
+      "PR0024"
+    ],
     "notes": []
   },
   "P0022": {
@@ -613,15 +631,24 @@
     "generation": 4,
     "branche": "Dupin",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "29 MAR 1876",
+      "lieu": "Reims, Marne, France",
+      "preuves": [
+        "PR0019"
+      ]
+    },
     "bapteme": null,
     "deces": null,
     "metiers": [
-      "employé au chemin de fer"
+      "employé au chemin de fer",
+      "boulanger"
     ],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0029",
+    "mere": "P0030",
+    "filiation_preuves": [
+      "PR0019"
+    ],
     "notes": []
   },
   "P0025": {
@@ -633,13 +660,27 @@
     "generation": 4,
     "branche": "Dupin",
     "statut": "prouve",
-    "naissance": null,
+    "naissance": {
+      "date": "23 APR 1883",
+      "lieu": "Sainte-Menehould, Marne, France",
+      "preuves": [
+        "PR0023"
+      ]
+    },
     "bapteme": null,
-    "deces": null,
+    "deces": {
+      "date": "29 SEP 1979",
+      "lieu": "Châlons-sur-Marne, Marne, France",
+      "preuves": [
+        "PR0023"
+      ]
+    },
     "metiers": [],
-    "pere": null,
-    "mere": null,
-    "filiation_preuves": [],
+    "pere": "P0033",
+    "mere": "P0034",
+    "filiation_preuves": [
+      "PR0023"
+    ],
     "notes": []
   },
   "P0026": {
@@ -697,6 +738,163 @@
     "metiers": [
       "horlogère"
     ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0029": {
+    "id": "P0029",
+    "nom": "Dupin",
+    "prenoms": "Paul Émile",
+    "sexe": "M",
+    "sosa": 32,
+    "generation": 5,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": {
+      "date": "7 FEB 1893",
+      "lieu": "Villejuif [?], Seine, France",
+      "preuves": [
+        "PR0019"
+      ]
+    },
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0030": {
+    "id": "P0030",
+    "nom": "Lassaux",
+    "prenoms": "Marie Adeline",
+    "sexe": "F",
+    "sosa": 33,
+    "generation": 5,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0031": {
+    "id": "P0031",
+    "nom": "Lefèvre",
+    "prenoms": "Pierre Antoine",
+    "sexe": "M",
+    "sosa": 36,
+    "generation": 5,
+    "branche": "Lefèvre",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "manouvrier",
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0032": {
+    "id": "P0032",
+    "nom": "Cellier",
+    "prenoms": "Elodie Victorine",
+    "sexe": "F",
+    "sosa": 37,
+    "generation": 5,
+    "branche": "Lefèvre",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0033": {
+    "id": "P0033",
+    "nom": "Macquart",
+    "prenoms": "Jean Baptiste",
+    "sexe": "M",
+    "sosa": 34,
+    "generation": 5,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "employé au chemin de fer de l'Est"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0034": {
+    "id": "P0034",
+    "nom": "Favre",
+    "prenoms": "Louise Adèle",
+    "sexe": "F",
+    "sosa": 35,
+    "generation": 5,
+    "branche": "Dupin",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0035": {
+    "id": "P0035",
+    "nom": "Bouchez",
+    "prenoms": "Henri Jean Baptiste",
+    "sexe": "M",
+    "sosa": 38,
+    "generation": 5,
+    "branche": "Lefèvre",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [
+      "cultivateur"
+    ],
+    "pere": null,
+    "mere": null,
+    "filiation_preuves": [],
+    "notes": []
+  },
+  "P0036": {
+    "id": "P0036",
+    "nom": "Bappeneau",
+    "prenoms": "Joséphine Clarisse",
+    "sexe": "F",
+    "sosa": 39,
+    "generation": 5,
+    "branche": "Lefèvre",
+    "statut": "prouve",
+    "naissance": null,
+    "bapteme": null,
+    "deces": null,
+    "metiers": [],
     "pere": null,
     "mere": null,
     "filiation_preuves": [],

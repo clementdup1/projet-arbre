@@ -1,0 +1,136 @@
+{
+ "tache": "T0021",
+ "statut": "trouve",
+ "personne": "P0024",
+ "parents": {
+  "pere": {
+   "nom": "Dupin",
+   "prenoms": "Paul Émile",
+   "sexe": "M",
+   "naissance": null,
+   "deces": {
+    "date": "7 FEB 1893",
+    "lieu": "Villejuif [?], Seine, France",
+    "preuves": [
+     "r1"
+    ]
+   },
+   "metiers": [],
+   "existant": null,
+   "homonyme_ecarte": false
+  },
+  "mere": {
+   "nom": "Lassaux",
+   "prenoms": "Marie Adeline",
+   "sexe": "F",
+   "naissance": null,
+   "deces": null,
+   "metiers": [],
+   "existant": null,
+   "homonyme_ecarte": false
+  }
+ },
+ "preuves": [
+  {
+   "ref": "r1",
+   "type_acte": "mariage",
+   "date": "20 JAN 1900",
+   "lieu": "Sainte-Menehould, Marne, France",
+   "depot": "Archives départementales de la Marne",
+   "cote": "2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)",
+   "vue": "média 315/343, acte n° 4 (page de gauche)",
+   "url": "https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d",
+   "extrait": "N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fernand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-vingt-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en brevet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il appert des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'acte de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturière ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chemins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.",
+   "personnes_citees": [
+    {
+     "nom": "Dupin Louis Fernand",
+     "role": "époux",
+     "age": "23 ans"
+    },
+    {
+     "nom": "Dupin Paul Émile",
+     "role": "père de l'époux, décédé le 7 février 1893",
+     "age": null
+    },
+    {
+     "nom": "Lassaux Marie Adeline",
+     "role": "mère de l'époux",
+     "age": "59 ans"
+    },
+    {
+     "nom": "Macquart Laure Philomène",
+     "role": "épouse",
+     "age": null
+    },
+    {
+     "nom": "Macquart Jean-Baptiste",
+     "role": "père de l'épouse",
+     "age": "55 ans"
+    }
+   ],
+   "niveau": "A",
+   "consulte_le": "2026-12-19"
+  },
+  {
+   "ref": "r2",
+   "type_acte": "index",
+   "date": "1893-1902",
+   "lieu": "Sainte-Menehould, Marne, France",
+   "depot": "Archives départementales de la Marne",
+   "cote": "125 M 158 (Sainte-Menehould. Table décennale 1893-1902)",
+   "vue": "média 24/50, rubrique mariages, n° 84",
+   "url": "https://archives.marne.fr/ark:/86869/wg2ldqtb67rm/90c9b72b-a99f-476e-b47b-dc1636760129",
+   "extrait": "n° 84 : Dupin Louis Fernand / Macquart Laure Philomène, mariage le 20 janv. 00. Appui pour la date seulement (pas de filiation).",
+   "personnes_citees": [
+    {
+     "nom": "Dupin Louis Fernand",
+     "role": "époux",
+     "age": null
+    },
+    {
+     "nom": "Macquart Laure Philomène",
+     "role": "épouse",
+     "age": null
+    }
+   ],
+   "niveau": "B",
+   "consulte_le": "2026-12-19"
+  }
+ ],
+ "filiation_preuves": [
+  "r1"
+ ],
+ "faits_enfant": {
+  "naissance": {
+   "date": "29 MAR 1876",
+   "lieu": "Reims, Marne, France",
+   "preuves": [
+    "r1"
+   ]
+  },
+  "metiers": [
+   "boulanger"
+  ]
+ },
+ "identification": "L'acte de mariage n° 4 (Sainte-Menehould, 20 janvier 1900) unit Louis Fernand Dupin (23 ans, né à Reims le 29 mars 1876) à Laure Philomène Macquart. L'acte de naissance de Pierre Fernand Dupin (Châlons-sur-Marne, 29 janvier 1910, PR0016, déjà prouvé et vérifié) nomme son père Louis Fernand Dupin, 33 ans, et sa mère Laure Philomène Macquart, 26 ans : même couple (prénoms et noms identiques, âges cohérents avec 1876 et 1883, mariage 10 ans plus tôt). Combinaison prénoms + conjointe qui écarte un homonyme. La table décennale confirme date et numéro. Le père est nommé Paul Émile Dupin (l'acte précise que son acte de décès l'appelle Paul, erreur signalée), la mère Marie Adeline [Lassaux ?] ; l'orthographe exacte du nom de la mère reste à confirmer (Lassaux selon l'arbre MyHeritage, lecture de l'image : Lassaux/Cassaux).",
+ "confiance": "forte",
+ "essais": [
+  "AD51 Sainte-Menehould Mariages 1892-1900 (2 E 563/43) : acte n° 4 trouvé via la table décennale (125 M 158, n° 84, 20 janv. 00), média 315/343, lu sur l'image avec zoom, niveau A",
+  "Naissance 1876 à Reims non cherchée (inutile, le mariage nomme les parents et la date de naissance)"
+ ],
+ "debloquer_par": null,
+ "besoin_outil": null,
+ "apprentissages": [
+  {
+   "source": "ad51",
+   "texte": "Sainte-Menehould : Mariages 1892-1900 = 2 E 563/43, 343 médias, acte n° 4 de 1900 au média 315 (n° 3 au 313-314, n° 10 au 322, n° 12 au 325) ; ~1,5 acte par média. Table décennale 1893-1902 = 125 M 158, 50 médias, la rubrique mariages (classée par époux, avec n° d'ordre et date) est aux médias ~21-30 (Dupin au 24). URL de recherche directe : formUuid=6977c5eb-... avec 0-controlledAccessGeographicName[]=Sainte-Menehould (Marne, France) et 3-date=1900."
+  },
+  {
+   "source": "ad51",
+   "texte": "Visionneuse : après une navigation, le premier clic/saisie est parfois refusé (message demandant de répéter) : répéter l'appel. Cliquer une vignette est plus fiable que taper le numéro de média. Molette vers le haut (5 crans) zoome, puis l'outil zoom de capture lit l'écriture."
+  }
+ ],
+ "divergences": [
+  "MyHeritage donne la naissance à Reims-la-Brûlée ; l'acte de mariage dit Reims (Marne) et la mère Marie Adeline (MyHeritage : Marie Adelaïde) Lassaux ; père Paul Émile Dupin, décédé le 7 février 1893, concordant."
+ ]
+}
