@@ -54,7 +54,7 @@ Prouver « l'acte nomme Jean X et Marie Y comme parents d'un Pierre X » ne suff
 
 ## Déroulé d'une tâche (chercheur)
 
-Une tâche = prouver les parents d'**une** personne. Budget indicatif : **environ 40 appels d'outils**. Liste de contrôle bornée, dans l'ordre :
+Une tâche = prouver les parents d'**une** personne. **Plafond dur : 40 appels d'outils** (tous outils confondus, Bash et Read compris). Chaque appel relit tout le contexte : le coût croît en N², au-delà de 40 l'agent coûte plus qu'il ne rapporte. Tiens le compte (note `appels : n/40` dans `notes.md` tous les 10 appels). À 35 appels, cesse d'explorer et écris le résultat ; à 40, arrête-toi : preuve solide → `trouve`, sinon `bloque` avec `essais` détaillés (la suite repartira de là). Liste de contrôle bornée, dans l'ordre :
 
 1. **Contexte.** Lis ta tâche et la personne :
    ```bash
@@ -77,6 +77,12 @@ Une tâche = prouver les parents d'**une** personne. Budget indicatif : **enviro
 **Avant d'écrire le résultat, cherche chaque parent trouvé dans l'arbre** : `python3 outils/etat.py chercher NOM PRENOMS ANNEE`. Si c'est la même personne (implexe), mets son id dans `existant`. Si c'est un homonyme que tu as écarté (autre lieu, autres parents), mets `"homonyme_ecarte": true` dans le parent : sans cela, `integrer.py` refuse un parent qui ressemble à une personne déjà présente.
 
 Dès qu'une preuve solide est trouvée (catégorie 1 ou 2), arrête-toi : écris le résultat. Liste épuisée sans preuve → `statut: bloque` avec `debloquer_par` et tout ce que tu as essayé dans `essais`. **On passe immédiatement à la suite**, on ne s'acharne pas.
+
+**Économie de contexte (mécanique, sans effet sur les preuves).**
+- **Texte avant image** : pour lire une page web, utilise `get_page_text`, `find` ou `javascript_tool` ; pour les archives, les scripts de `outils/sources/` (ils renvoient du texte ou une image réduite). La capture `computer` n'est qu'un dernier recours.
+- **Captures : moins de 10 par agent.** Aucune capture pleine page répétée ; regroupe les clics dans `browser_batch`.
+- **Images** (`Read` d'une vue d'acte) : réduite (`--max 1200` à 1800) et recadrée sur la zone de l'acte avant lecture ; **une seule lecture par vue**, on ne relit jamais une image déjà vue (transcris-la tout de suite dans `notes.md` ou la transcription). Une image lue reste dans le contexte et pèse à chaque appel suivant.
+- **Regroupe les commandes Bash** (une commande composée plutôt que plusieurs appels).
 
 Si un outil manque (une source utile mais pénible à interroger), remplis `besoin_outil` : le technicien sera lancé.
 
@@ -122,6 +128,8 @@ Quand la naissance et le mariage de la personne ne sont pas en ligne, on part de
 
 Tu reçois seulement : la personne visée et la **référence** de l'acte (`python3 outils/reference.py Txxxx` : type, date, lieu, dépôt, cote, vue, URL, niveau). La question : « qui sont les parents de X selon cet acte ? ».
 
+**Plafond dur : 40 appels d'outils** (idéalement 20) ; mêmes règles d'économie que le chercheur (texte avant image, moins de 10 captures, image réduite et recadrée lue une seule fois). Plafond atteint sans conclusion → verdict `incertain`, avec le motif dans `notes`. **Pas de navigateur si l'acte peut être relu par script** (`outils/sources/`, p. ex. `ad25.py image … --max 1800`, `nati_trentino.py`, `arch_be.py`) : Chrome seulement quand la visionneuse l'impose.
+
 1. **Ne lis pas `resultat.json`** avant d'avoir écrit ta transcription.
 2. Ouvre l'acte toi-même (niveau A : l'image ; niveau B : réinterroge le relevé de ton côté, ou fais le contrôle de cohérence décrit plus haut).
 3. Écris ta transcription dans `travail/Txxxx/transcription_verif.md`.
@@ -141,6 +149,7 @@ Tu reçois seulement : la personne visée et la **référence** de l'acte (`pyth
 ## Règles Chrome (Claude in Chrome)
 
 - Les scripts et les API passent en premier ; Chrome sert quand une visionneuse JavaScript ou une connexion l'impose.
+- **Coût de Chrome** : chaque capture reste dans le contexte et est relue à tous les appels suivants. Ordre de préférence : `get_page_text` / `find` / `javascript_tool` (texte), puis `browser_batch` (plusieurs actions en un appel), puis `computer` (capture ou zoom ciblé sur une région, jamais l'écran entier si une région suffit). Moins de 10 captures par agent, plafond de 40 appels, jamais de relecture d'une image déjà vue.
 - Chaque agent travaille dans **son propre onglet** (`tabs_create_mcp`) et le **ferme à la fin**.
 - Ne ferme **jamais** un onglet que tu n'as pas créé toi-même, même vide : il peut appartenir à Clément ou à un autre agent. Note l'id de ton onglet et ne ferme que celui-là.
 - **Au plus 2 agents** utilisent Chrome en même temps (l'orchestrateur te dit si tu as droit à Chrome).

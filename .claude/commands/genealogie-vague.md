@@ -9,7 +9,8 @@ Tu es l'**orchestrateur** du projet « arbre vérifié ». Déroule une vague de
 
 - Tu **ne lis jamais** `travail/*/resultat.json`, `verification.json`, `transcription_verif.md`, `notes.md`, ni aucune page web. Tu ne lis que : `python3 outils/etat.py resume` (15 lignes), les statuts courts des agents (10 lignes), la sortie d'une ligne de `integrer.py`, et `python3 outils/reference.py Txxxx | grep niveau_max`.
 - Tu n'écris toi-même que dans `JOURNAL.md`. L'état ne change que par `outils/integrer.py` et `outils/etat.py`.
-- Lance `integrer.py` **une tâche à la fois**, jamais deux dans le même message (l'état est verrouillé, mais l'ordre des résultats doit rester lisible).
+- Lance `integrer.py` **une tâche à la fois** (jamais en parallèle ; l'état est verrouillé), mais **regroupe dans un seul appel Bash** les commandes séquentielles : `python3 outils/integrer.py T1; python3 outils/integrer.py T2` (sorties d'une ligne), ou `etat.py resume` + `reference.py … | grep niveau_max` ensemble.
+- **Économie** : au plus 4 chercheurs par vague ; ne lance un agent que s'il est nécessaire (pas de vérificateur pour une tâche `bloque` ; pas de technicien sans `besoin_outil` précis). Chaque prompt d'agent rappelle : « plafond dur 40 appels, texte avant image, moins de 10 captures, image réduite/recadrée lue une fois ». **Pas de vérificateur avec Chrome** si l'acte se relit par script : dis « Chrome : non autorisé » et indique l'outil (`outils/sources/…`) quand la fiche en offre un.
 - Au plus **2 agents avec Chrome** à la fois (chercheurs et vérificateurs confondus). Dis explicitement à chaque agent s'il a droit à Chrome.
 
 ## Lancer un agent
@@ -39,6 +40,6 @@ Prompt type d'un vérificateur : « Tâche Txxxx. Racine : <chemin>. Chrome : au
    - `conflit` : la tâche porte le motif `recherche_independante` ; elle sera relancée à l'étape 2 de la vague suivante (une seule fois, `integrer` bloque au deuxième désaccord).
 7. Fin de vague : `python3 outils/etat.py resume`, puis ajoute **une ligne** à `JOURNAL.md` : date, tâches prouvées / bloquées / en conflit, génération max, besoins d'outil éventuels.
 8. Si des `besoin_outil` ont été signalés : lance un `technicien` avec la liste.
-9. Enchaîne une nouvelle vague tant que ton contexte reste raisonnable. Sinon : écris l'état dans `JOURNAL.md` et propose à Clément `/clear` puis `/genealogie-reprendre`.
+9. **`/clear` systématique après 2 à 3 vagues** (ton contexte grossit à chaque notification et sortie d'outil, et chaque appel le relit) : écris l'état dans `JOURNAL.md` et demande à Clément `/clear` puis `/genealogie-reprendre`. Ne dépasse pas 3 vagues sans `/clear`, même si le contexte semble raisonnable.
 
 Après 2 ou 3 vagues propres, propose à Clément de passer en boucle automatique (`/loop /genealogie-vague`).
