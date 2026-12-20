@@ -1,0 +1,74 @@
+{
+  "sosa": 39,
+  "generation": 5,
+  "nom": "Rappeneau",
+  "prenoms": "Josephine Clarisse",
+  "sexe": "F",
+  "pere": 78,
+  "mere": 79,
+  "naissance": {
+    "date": "ABT 4 MAR 1853",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 38
+  },
+  "deces": {
+    "date": "entre 1850 et 1900",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "type_acte": "deces",
+        "date": "entre 1850 et 1900",
+        "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+        "depot": "Geneanet (relevé)",
+        "cote": "Relevés de décès, Aisne",
+        "vue": null,
+        "url": null,
+        "transcription": "defunt : Joséphine Clarine BAPPENEAU; conjoint : Henry Jean Baptiste BOUCHEZ",
+        "personnes_citees": [
+          {
+            "nom": "Joséphine Clarine BAPPENEAU",
+            "role": "defunt",
+            "age": null
+          },
+          {
+            "nom": "Henry Jean Baptiste BOUCHEZ",
+            "role": "conjoint",
+            "age": null
+          }
+        ],
+        "niveau": "B",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0055"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Josephine Clarisse BAPPENEAU | Naissance : 4 sept 1885 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Mari : Henri Jean Baptiste BOUCHEZ | Père : Henri Jean Baptiste BOUCHEZ | Mère : Josephine Clarisse BAPPENEAU | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : e Number EC02332-1885-N-009244-0000000441",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500275",
+    "ancien_projet": "P0036"
+  },
+  "maj_le": "2026-12-19"
+}

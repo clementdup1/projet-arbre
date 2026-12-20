@@ -1,0 +1,43 @@
+{
+  "sosa": 120,
+  "generation": 6,
+  "nom": "Bisoffi",
+  "prenoms": "Sebastiano Cristiano",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "tirol-at",
+    "lieu_texte": "Tirol, Autriche",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 121
+  },
+  "deces": {
+    "date": null,
+    "lieu": "tirol-at",
+    "lieu_texte": "Tirol, Autriche",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500101"
+  },
+  "maj_le": "2026-12-19"
+}

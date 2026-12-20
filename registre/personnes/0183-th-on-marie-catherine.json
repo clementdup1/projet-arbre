@@ -1,0 +1,38 @@
+{
+  "sosa": 183,
+  "generation": 7,
+  "nom": "Th_on",
+  "prenoms": "Marie Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 182
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500523"
+  },
+  "maj_le": "2026-12-19"
+}

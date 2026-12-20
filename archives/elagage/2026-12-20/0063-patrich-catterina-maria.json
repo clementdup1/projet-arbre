@@ -1,0 +1,46 @@
+{
+  "sosa": 63,
+  "generation": 5,
+  "nom": "Patrich",
+  "prenoms": "Catterina Maria",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1839",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 62
+  },
+  "deces": {
+    "date": "18 JUN 1904",
+    "lieu": "terragnolo-it",
+    "lieu_texte": "Terragnolo, Trento, Trentino-Alto Adige, Italy",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Journaux autrichiens d'OldNews.com™",
+      "type_probable": "presse",
+      "texte": "Innsbrucker Nachrichten - 22 juin 1904 | Lieu de publication : Innsbruck, Tyrol, Austria | Date : 22 juin 1904 | Texte : \"...(Unangenehmes (Tödlicher Sturz vom Dachboden. ) Die 65 Jahre alte Bäuerin Maria Zencher in Terragnolo fiel am 18. d. Mts. von dem schadaften und mangelhaft bedeckten Dachboden...\"",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500056"
+  },
+  "maj_le": "2026-12-19"
+}

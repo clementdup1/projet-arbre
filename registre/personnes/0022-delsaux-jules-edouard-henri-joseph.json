@@ -1,0 +1,68 @@
+{
+  "sosa": 22,
+  "generation": 4,
+  "nom": "Delsaux",
+  "prenoms": "Jules Edouard Henri Joseph",
+  "sexe": "M",
+  "pere": 44,
+  "mere": 45,
+  "naissance": {
+    "date": "25 AUG 1880",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "22 APR 1907",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 23
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "page 976",
+      "url": "https://archivesenligne.pasdecalais.fr/v2/ad62/visualiseur/etat_civil.html?id=381147619",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Jules Edouard Henri Joseph DELSAUX | Naissance : 25 août 1880 - Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France | Source : Archives du Pas-de-Calais | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, mariages civils dans le Nord, 1792-1937",
+      "type_probable": "mariage",
+      "texte": "Jules Edouard Henri Joseph DELSAUX & Juliette Adelaide COPIN | Mariage : 22 avr 1907 | Marié : Jules Edouard Henri Joseph DELSAUX | Naissance : Environ 1881 | Âge : 26 | Père : Joseph DELSAUX | Mère : Catherine CUVELIER | Jeune mariée : Juliette Adelaide COPIN (DELSAUX) | Père : Francois COPIN | Mère : Hortence LEFEBVRE",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500317",
+    "ancien_projet": "P0063"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,43 @@
+{
+  "sosa": 1522,
+  "generation": 10,
+  "nom": "Lecat",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 3044,
+  "mere": 3045,
+  "naissance": {
+    "date": "ABT 1706",
+    "lieu": "graincourt-les-havrincourt-62",
+    "lieu_texte": "Graincourt-lès-Havrincourt, Pas-de-Calais,France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 1523
+  },
+  "deces": {
+    "date": "13 DEC 1782",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500438"
+  },
+  "maj_le": "2026-12-19"
+}

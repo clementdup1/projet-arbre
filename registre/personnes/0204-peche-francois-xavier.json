@@ -1,0 +1,60 @@
+{
+  "sosa": 204,
+  "generation": 7,
+  "nom": "Pêche",
+  "prenoms": "François Xavier",
+  "sexe": "M",
+  "pere": 408,
+  "mere": 409,
+  "naissance": {
+    "date": "4 MAR 1770",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 APR 1807",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 205
+  },
+  "deces": {
+    "date": "21 NOV 1831",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "François Xavier PECHE | Décès : 21 nov 1831 - Plains-et-Grands-Essarts, Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "François Xavier PECHE & Marie Rose FROSSARD | Type de document : Mariage | Époux : Nom :François Xavier PECHENaissance :Environ 1770Résidence :Environ 1807�Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France), Doubs, Bourgogne-Franche-Comté, France Nom :Marie Rose FROSSARDNaissance :Environ 1778Père :François Alexis FROSSARDFather's Death :12 déc 1806 du père :MeunierMère :Marie Anne SIMONIN | famille_temoin : | Nom : Jacques Ignace BRESSE | Naissance : Environ 1773 | famille_temoin : | Nom : Joseph FROSSARD | Naissance : Environ 1776 | famille_temoin : | Nom : Hugues Joseph ROMAIN | Naissance : Environ 1752 | famille_temoin : | Nom : Charles Borromée MAIROT | Naissance : Environ 1772 | Reference Number : 113320039052119107 | Notes : 213 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500337"
+  },
+  "maj_le": "2026-12-19"
+}

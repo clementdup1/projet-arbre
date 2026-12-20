@@ -1,0 +1,115 @@
+{
+  "sosa": 32,
+  "generation": 5,
+  "nom": "Dupin",
+  "prenoms": "Paul Emile",
+  "sexe": "M",
+  "pere": 64,
+  "mere": 65,
+  "naissance": {
+    "date": "10 JUN 1844",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 SEP 1867",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 33
+  },
+  "deces": {
+    "date": "7 FEB 1893",
+    "lieu": "villejuif-75",
+    "lieu_texte": "Villejuif [?], Seine, France",
+    "statut": "a_verifier",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "20 JAN 1900",
+        "lieu_texte": "Sainte-Menehould, Marne, France",
+        "depot": "Archives départementales de la Marne",
+        "cote": "2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)",
+        "vue": "média 315/343, acte n° 4 (page de gauche)",
+        "url": "https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d",
+        "transcription": "N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fernand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-vingt-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en brevet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il appert des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'acte de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturière ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chemins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.",
+        "personnes_citees": [
+          {
+            "nom": "Dupin Louis Fernand",
+            "role": "époux",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Dupin Paul Émile",
+            "role": "père de l'époux, décédé le 7 février 1893",
+            "age": null
+          },
+          {
+            "nom": "Lassaux Marie Adeline",
+            "role": "mère de l'époux",
+            "age": "59 ans"
+          },
+          {
+            "nom": "Macquart Laure Philomène",
+            "role": "épouse",
+            "age": null
+          },
+          {
+            "nom": "Macquart Jean-Baptiste",
+            "role": "père de l'épouse",
+            "age": "55 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0019, vérification : confirme"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Louis Fernand DUPIN & Laure Philomène MACQUART | Type de document : Wedding | Mariage : 20 janv 1900 - Sainte-Menehould, Marne, Grand Est, France | Épouse 1 : Nom :Louis Fernand DUPINNaissance :29 mar 1876: Nom :Laure Philomène MACQUARTNaissance :23 avr 1883 - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adeline LASSAUX | Type de document : Wedding | Mariage : 30 sept 1867 - Reims, Marne, Grand Est, France | Époux : Nom :Paul Emile DUPINNaissance :10 juin 1844 ation supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adéline LASSAUX | Type de document : Wedding | Époux : | Nom : Paul Emile DUPIN | Naissance : Environ 1844 | Père : Joseph Alcindor DUPIN | Mère : Louise Célestine VIGNON | Épouse : | Nom : Marie Adéline LASSAUX | Naissance : Environ 1839 | Père : Quentin LASSAUX | Mère : Jeanne Marie MARANDELLE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Paul Emil DUPIN | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500130",
+    "ancien_projet": "P0029"
+  },
+  "maj_le": "2026-12-19"
+}

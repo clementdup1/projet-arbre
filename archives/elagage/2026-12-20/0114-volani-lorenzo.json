@@ -1,0 +1,65 @@
+{
+  "sosa": 114,
+  "generation": 6,
+  "nom": "Volani",
+  "prenoms": "Lorenzo",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 115
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-20101/italie-trente-diocese-de-trente-baptemes-catholiques?itemId=592388-F&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Lorenzo Volani | Sexe : Femme | Page # : 103",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Lorenzo Volani | Sexe : Femme | Page # : 103",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500204"
+  },
+  "maj_le": "2026-12-19"
+}

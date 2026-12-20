@@ -1,0 +1,38 @@
+{
+  "sosa": 3063,
+  "generation": 11,
+  "nom": "Dovillers",
+  "prenoms": "Claire",
+  "sexe": "F",
+  "pere": 6126,
+  "mere": 6127,
+  "naissance": {
+    "date": "ABT 1650",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3062
+  },
+  "deces": {
+    "date": "27 SEP 1728",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500517"
+  },
+  "maj_le": "2026-12-19"
+}

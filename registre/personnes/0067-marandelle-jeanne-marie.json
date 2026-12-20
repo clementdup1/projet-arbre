@@ -1,0 +1,46 @@
+{
+  "sosa": 67,
+  "generation": 6,
+  "nom": "Marandelle",
+  "prenoms": "Jeanne Marie",
+  "sexe": "F",
+  "pere": 134,
+  "mere": 135,
+  "naissance": {
+    "date": "ABT 1840",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 66
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adéline LASSAUX | Type de document : Wedding | Époux : | Nom : Paul Emile DUPIN | Naissance : Environ 1844 | Père : Joseph Alcindor DUPIN | Mère : Louise Célestine VIGNON | Épouse : | Nom : Marie Adéline LASSAUX | Naissance : Environ 1839 | Père : Quentin LASSAUX | Mère : Jeanne Marie MARANDELLE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500142"
+  },
+  "maj_le": "2026-12-19"
+}

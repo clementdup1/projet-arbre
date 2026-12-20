@@ -1,0 +1,2042 @@
+{
+  "PR0001": {
+    "type_acte": "recensement",
+    "date": "1936",
+    "lieu": "Grand-Charmont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+    "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+    "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+    "extrait": "Ménage lu à la loupe d'écran (manuscrit, image de faible résolution) : Roch, Gaston, né 1895 à Charquemont, chef ; Alice, 1897, épouse ; George, 1924 (Valentigney ?), fils ; Louise ? 1927/1928, fille ; Michel, 1930, fils. Lieu de naissance de Michel non lisible avec certitude. Prénom du chef lu « Gaston » (Georges Gaston Arsène).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Gaston (Georges Gaston Arsène)",
+        "role": "chef de ménage",
+        "age": "né 1895"
+      },
+      {
+        "nom": "Alice",
+        "role": "épouse",
+        "age": "née 1897"
+      },
+      {
+        "nom": "Michel Roch",
+        "role": "fils",
+        "age": "né 1930"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0001",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents selon l'acte : Michel (fils, né 1930, Valentigney par idem) est fils du chef de ménage Gaston Roch ; épouse Alice (née 1897), mère présumée non nommée en filiation. Prénom du chef lu « Gaston » : d'accord avec le chercheur. Identification : Michel 1930 Valentigney = P0006 (12/02/1930 Valentigney). Père = Georges Gaston Arsène Roch (r2) : tient, car j'ai relu moi-même la fiche matricule AD90 1 R 438 n° 2344 (média 493), case « localités successives » : 23-9-1920 Valentigney ; 12-7-1930 Audincourt, rue de Soissons ; 14-12-31 Grand-Charmont, cités Peugeot ; 14-1-37 Grand-Charmont, 29 route de Montbéliard. Le recensement de 1936 tombe dans cette période, et les enfants nés à Valentigney (1921-1930) collent avec le domicile de 1920. CORRECTIONS À FAIRE dans l'extrait r1 : le recensement donne le chef né en **1892** et non en 1895 (comparé au « 5 » de 1895 chez Antonelli et au « 2 » de 1932 sur la même page : c'est bien un 2). Écart de 3 ans avec la matricule (26/06/1895), erreur classique des recensements. La fille se lit « Lucie 1924 » (pas « Louise 1927/1928 »). Le lieu de naissance de Michel est « idem » = Valentigney. Il y a aussi un fils Marcel, né en 1934, en haut de la p. 20. Homonyme examiné : Grand Mémorial donne un Roch Gaston Charles, né le 13/07/1892 « Doubs », recruté à Paris (classe 1912, D4R1 1706, matricule 319). Son année colle avec le recensement, mais rien ne le relie à Valentigney ou Grand-Charmont, alors que la matricule de Georges Gaston Arsène place celui-ci à Grand-Charmont de 1931 à 1937. Homonyme jugé écarté, sans être exclu formellement. Mère : seulement « Alice 1897 », patronyme non prouvé (mere:null correct). Confiance moyenne (recensement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0002": {
+    "type_acte": "matricule",
+    "date": "1915",
+    "lieu": "Belfort (bureau de recrutement), classe 1915",
+    "depot": "AD Territoire de Belfort",
+    "cote": "1 R 438, matricule 2344",
+    "vue": "média 493/765",
+    "url": "https://archives.territoiredebelfort.fr/ark:/12997/vrn2zh50pxcw/9cf21501-b09e-4960-8510-643076bed577",
+    "extrait": "Roch, Georges Gaston Arsène, né le 26 juin 1895 à Charquemont (canton de Maîche, Doubs), polisseur sur métaux, fils de Paul Léon Aimé et de Curtit Marie Valentine Irma, domiciliés à Charquemont. Domiciles successifs en marge : 1920 Valentigney ? (lecture douteuse), 1930 Audincourt/Valentigney ? (douteux), 16-12-1931 Grand-Charmont, 14-1-1937 Grand-Charmont, puis Montbéliard (lectures partielles). Relevé Grand Mémorial retrouvé (Roch Georges Gaston Arsène, 1895, Charquemont, classe 1915, 1_r_438, matricule 2344).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Georges Gaston Arsène",
+        "role": "conscrit",
+        "age": "né 26 juin 1895"
+      },
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0002",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents selon l'acte : Michel (fils, né 1930, Valentigney par idem) est fils du chef de ménage Gaston Roch ; épouse Alice (née 1897), mère présumée non nommée en filiation. Prénom du chef lu « Gaston » : d'accord avec le chercheur. Identification : Michel 1930 Valentigney = P0006 (12/02/1930 Valentigney). Père = Georges Gaston Arsène Roch (r2) : tient, car j'ai relu moi-même la fiche matricule AD90 1 R 438 n° 2344 (média 493), case « localités successives » : 23-9-1920 Valentigney ; 12-7-1930 Audincourt, rue de Soissons ; 14-12-31 Grand-Charmont, cités Peugeot ; 14-1-37 Grand-Charmont, 29 route de Montbéliard. Le recensement de 1936 tombe dans cette période, et les enfants nés à Valentigney (1921-1930) collent avec le domicile de 1920. CORRECTIONS À FAIRE dans l'extrait r1 : le recensement donne le chef né en **1892** et non en 1895 (comparé au « 5 » de 1895 chez Antonelli et au « 2 » de 1932 sur la même page : c'est bien un 2). Écart de 3 ans avec la matricule (26/06/1895), erreur classique des recensements. La fille se lit « Lucie 1924 » (pas « Louise 1927/1928 »). Le lieu de naissance de Michel est « idem » = Valentigney. Il y a aussi un fils Marcel, né en 1934, en haut de la p. 20. Homonyme examiné : Grand Mémorial donne un Roch Gaston Charles, né le 13/07/1892 « Doubs », recruté à Paris (classe 1912, D4R1 1706, matricule 319). Son année colle avec le recensement, mais rien ne le relie à Valentigney ou Grand-Charmont, alors que la matricule de Georges Gaston Arsène place celui-ci à Grand-Charmont de 1931 à 1937. Homonyme jugé écarté, sans être exclu formellement. Mère : seulement « Alice 1897 », patronyme non prouvé (mere:null correct). Confiance moyenne (recensement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0003": {
+    "type_acte": "mariage",
+    "date": "5 JUN 1920",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, M 1913-1922",
+    "vue": "média 63/84, acte n° 14",
+    "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+    "extrait": "N° 14. Mariage. Le cinq juin mil neuf cent vingt, à six heures [du soir ?], devant Nous [Auguste Chatelain, maire] ... ont comparu publiquement en la maison commune : (1) Roch, Georges Gaston Arsène, horloger, né à Charquemont le vingt-[six ?] juin mil huit cent quatre-vingt-quinze, vingt-cinq ans, domicilié aux Écorces (Doubs), fils de (1) Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de (2) Marie Valentine Irma Curtit, son épouse, horlogère, domiciliée à Charquemont, « nous disons : aux Écorces », d'une part ; et (1) Marie Alice Mercier, horlogère, née à Charquemont le trente-un janvier mil huit cent quatre-vingt-dix-sept, vingt-trois ans, domiciliée à Charquemont, fille de (1) Léon Marcellin Mercier, horloger, et de (2) Marie Alice Jeannerret [lecture à confirmer], horlogère, son épouse, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile Spiney/Grivet [?], horloger à Maîche/Mortiers [?]. Signatures : Alice Mercier, Gaston Roch, Marie Roch, Léon Mercier, Roch Paul, Roch Louis [?], Marie Mercier.",
+    "personnes_citees": [
+      {
+        "nom": "Roch Georges Gaston Arsène",
+        "role": "époux",
+        "age": "25 ans"
+      },
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "père de l'époux",
+        "age": null
+      },
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "mère de l'époux",
+        "age": null
+      },
+      {
+        "nom": "Mercier Marie Alice",
+        "role": "épouse",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "père de l'épouse",
+        "age": null
+      },
+      {
+        "nom": "Jeannerret Marie Alice [?]",
+        "role": "mère de l'épouse",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0003",
+    "tache": "T0005",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Paul Léon Aimé [Roch], horloger ; mère Marie Valentine Irma Curtit, horlogère. Date de naissance de l'époux lue sans doute : 26 juin 1895, à Charquemont, 25 ans : concorde avec la matricule PR0002 (mêmes prénoms, même date, mêmes parents nommés) ; identification solide, prénoms triples rares, pas d'homonyme. Le nom du père n'est pas répété après ses prénoms (usage du formulaire) mais il signe « Roch Paul ». Corrections mineures à l'extrait r1 du chercheur, sans effet sur la filiation : heure « dix heures » (non « six ») ; second témoin « Emile Epenoy, horloger à Morteau » (non Spiney/Grivet, Maîche/Mortiers) ; pas de signature « Roch Louis », deux signatures « Roch Paul » ; mère de l'épouse lue « Jeannéret ». Naissance du père (r2, 4 oct. 1864) non relue ici : elle ne sert pas à la filiation P0008 et n'a pas été vérifiée par moi.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0004": {
+    "type_acte": "naissance",
+    "date": "4 OCT 1864",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, N 1833-1864",
+    "vue": "média 318/320, acte n° 54",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+    "extrait": "N° 54. Naissance de Roch, Paul Léon Aimé, 4 octobre 1864 (marge : « 4 8bre 1864 »). Déclaration devant le maire Joseph Alexandre Mongin : Roch, Hippolyte Lucien, âgé de vingt-sept ans, horloger, domicilié au village de Charquemont, présente un enfant de sexe masculin, né le jour même à neuf heures du matin, de lui déclarant et de Poncot [Herminie Honorine], son épouse, âgée de vingt-quatre ans, ... auquel il donne les prénoms de Paul Léon Aimé. Témoins : Marien Vuillemin(?) 50 ans et Pierre Dubois (?) 22 ans [lectures partielles].",
+    "personnes_citees": [
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "père",
+        "age": "27 ans"
+      },
+      {
+        "nom": "Poncot Herminie Honorine",
+        "role": "mère",
+        "age": "24 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0004",
+    "tache": "T0005",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Paul Léon Aimé [Roch], horloger ; mère Marie Valentine Irma Curtit, horlogère. Date de naissance de l'époux lue sans doute : 26 juin 1895, à Charquemont, 25 ans : concorde avec la matricule PR0002 (mêmes prénoms, même date, mêmes parents nommés) ; identification solide, prénoms triples rares, pas d'homonyme. Le nom du père n'est pas répété après ses prénoms (usage du formulaire) mais il signe « Roch Paul ». Corrections mineures à l'extrait r1 du chercheur, sans effet sur la filiation : heure « dix heures » (non « six ») ; second témoin « Emile Epenoy, horloger à Morteau » (non Spiney/Grivet, Maîche/Mortiers) ; pas de signature « Roch Louis », deux signatures « Roch Paul » ; mère de l'épouse lue « Jeannéret ». Naissance du père (r2, 4 oct. 1864) non relue ici : elle ne sert pas à la filiation P0008 et n'a pas été vérifiée par moi.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0005": {
+    "type_acte": "naissance",
+    "date": "4 OCT 1864",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, N 1833-1864",
+    "vue": "média 318/320, acte n° 54",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+    "extrait": "N° 54 (marge : Naissance de Roch, Paul Léon Aimé, 4 8bre 1864). « L'an mil huit cent soixante quatre, le quatre du mois d'octobre à midi, devant nous Mongin Joseph Alexandre, Maire, Officier de l'Etat civil de la commune de Charquemont, canton de Maiche, département du Doubs, a comparu Roch Hippolyte Lucien, âgé de vingt sept ans, horloger domicilié au village de notre commune, lequel nous a présenté un enfant du sexe masculin, né ce jour à neuf heures du matin, de lui déclarant et de Poncot Herminie Honorine son épouse, âgée de vingt-quatre ans, ayant mêmes profession et domicile que son mari, auquel enfant il a donné les prénoms de Paul Léon Aimé. Les dites déclaration et présentation faites en présence de Marion Séverin âgé de cinquante ans, et de Faivre Lucien âgé de vingt deux ans, les deux instituteurs domiciliés au village de notre commune [...] » (lecture de l'image zoomée ; fin de l'acte et signatures non transcrites)",
+    "personnes_citees": [
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "père",
+        "age": "27 ans"
+      },
+      {
+        "nom": "Poncot Herminie Honorine",
+        "role": "mère",
+        "age": "24 ans"
+      },
+      {
+        "nom": "Marion Séverin",
+        "role": "témoin",
+        "age": "50 ans"
+      },
+      {
+        "nom": "Faivre Lucien",
+        "role": "témoin",
+        "age": "22 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0005",
+    "tache": "T0006",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques : père Hippolyte Lucien Roch (27 ans, horloger), mère Herminie Honorine Poncot (24 ans). Seul point de lecture : l'initiale du nom de la mère, que j'avais d'abord lue [J?]oncot ; la haste est identique au P de « Paul » du même acte, panse peu visible : « Poncot » retenu comme lecture la plus probable, cohérent avec la piste (Poncot née 1840 à Dampjoux). À confirmer si possible par le mariage des parents (vers 1863) ou la naissance de la mère. Identification de l'enfant solide : acte de naissance de la personne elle-même, prénoms triples, date et commune identiques à PR0004 (même acte). L'extrait du chercheur est fidèle ; il lit « Mongin » le maire (je lis Mougin), sans effet. Au passage, l'extrait de PR0004 (T0005) donne des témoins erronés (« Marien Vuillemin », « Pierre Dubois ») : l'acte donne Marion Séverin et Faivre Lucien.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0006": {
+    "type_acte": "recensement",
+    "date": "1936",
+    "lieu": "Grand-Charmont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+    "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+    "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+    "extrait": "Relu à fort zoom (image grise, basse résolution) : ménage Roch, 5 lignes consécutives en bas de page : « Roch Gaston [année lue 1892 ou 1895, douteuse], Charquemont, chef » ; « Alice 1897, épouse » ; « George 1921 ou 1924, Valentigney, fils » ; « Louise 1924, fille » ; « Michel 1930, fils ». Lieu de naissance de Michel non renseigné ou illisible. Même page : autres ménages de Grand-Charmont (ouvriers d'usine Peugeot).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Gaston (Georges Gaston Arsène)",
+        "role": "chef de ménage",
+        "age": "né 1892/1895 à Charquemont"
+      },
+      {
+        "nom": "Alice",
+        "role": "épouse",
+        "age": "née 1897"
+      },
+      {
+        "nom": "Michel Roch",
+        "role": "fils",
+        "age": "né 1930"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0006",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère proposée : Marie Alice Mercier — confirmée. Identification de l'épouse « Alice 1897 » du recensement avec la mariée de 1920 : (1) le chef de ménage est Georges Gaston Arsène Roch (prénom d'usage Gaston, signature au mariage ; domiciles de sa matricule Valentigney 1920 puis Grand-Charmont 1931-1937, déjà vérifiés pour PR0001) ; (2) il a épousé le 5/6/1920 Marie Alice Mercier, née à Charquemont le 31/01/1897 ; (3) l'épouse du ménage de 1936 s'appelle Alice (prénom d'usage, elle signe « Alice Mercier »), est née en 1897 et, par le guillemet de la colonne lieu, à Charquemont — trois concordances que le chercheur n'avait pas toutes relevées (lieu) ; (4) les enfants naissent à Valentigney à partir de 1921, après le mariage, au domicile déclaré du père en sept. 1920. Aucune mention de divorce sur l'acte de mariage ; un remariage avec une autre Alice née en 1897 à Charquemont est invraisemblable. Limite : le recensement ne donne pas le patronyme de l'épouse ni le lien mère-enfant explicite (seulement « épouse » du chef et « fils ») ; l'acte de naissance de Michel (1930) n'est pas en ligne. Confiance moyenne, comme pour le père. Lectures : le chercheur lit « Jeanneret » et « Curtit » (je lisais Jeannerot/Cattet sur le mariage ; l'acte de 1897 donne nettement Jeanneret) — sans effet. Deuxième enfant : je lis plutôt « Lucie 1924 » (comme le 1er vérificateur) que « Louise ». Année du chef 1892/1895 douteuse, sans effet sur l'identification. Naissance 31/01/1897 Charquemont (r2, r3) et décès 23/06/1973 Montbéliard (mention r3) vus et conformes.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0007": {
+    "type_acte": "mariage",
+    "date": "5 JUN 1920",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, M 1913-1922, acte n° 14",
+    "vue": "63/84",
+    "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+    "extrait": "Acte n° 14 (page gauche), le cinq juin mil neuf cent vingt, à six heures : Roch Georges Gaston Arsène, horloger, né à Charquemont le 26 juin 1895 (25 ans), domicilié aux Écorces (Doubs), fils de Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de Marie Valentine Irma Curtit, sans profession, horlogère, domiciliée à Charquemont ; et Marie Alice Mercier, horlogère, née à Charquemont le trente un janvier mil huit cent quatre-vingt-dix-sept (23 ans), domiciliée à Charquemont, fille de Léon Marcellin Mercier, horloger, et de Marie Alice Jeanneret, horlogère, sans profession, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile [Gyenot ?], horloger à Morteau. Maire : Auguste Chatelain. Signatures : Alice Mercier, Gaston Roch, Léon Mercier, Marie Roch, Roch Paul…",
+    "personnes_citees": [
+      {
+        "nom": "Roch Georges Gaston Arsène",
+        "role": "époux",
+        "age": "25 ans"
+      },
+      {
+        "nom": "Mercier Marie Alice",
+        "role": "épouse",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "père de l'épouse",
+        "age": null
+      },
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "mère de l'épouse",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0007",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère proposée : Marie Alice Mercier — confirmée. Identification de l'épouse « Alice 1897 » du recensement avec la mariée de 1920 : (1) le chef de ménage est Georges Gaston Arsène Roch (prénom d'usage Gaston, signature au mariage ; domiciles de sa matricule Valentigney 1920 puis Grand-Charmont 1931-1937, déjà vérifiés pour PR0001) ; (2) il a épousé le 5/6/1920 Marie Alice Mercier, née à Charquemont le 31/01/1897 ; (3) l'épouse du ménage de 1936 s'appelle Alice (prénom d'usage, elle signe « Alice Mercier »), est née en 1897 et, par le guillemet de la colonne lieu, à Charquemont — trois concordances que le chercheur n'avait pas toutes relevées (lieu) ; (4) les enfants naissent à Valentigney à partir de 1921, après le mariage, au domicile déclaré du père en sept. 1920. Aucune mention de divorce sur l'acte de mariage ; un remariage avec une autre Alice née en 1897 à Charquemont est invraisemblable. Limite : le recensement ne donne pas le patronyme de l'épouse ni le lien mère-enfant explicite (seulement « épouse » du chef et « fils ») ; l'acte de naissance de Michel (1930) n'est pas en ligne. Confiance moyenne, comme pour le père. Lectures : le chercheur lit « Jeanneret » et « Curtit » (je lisais Jeannerot/Cattet sur le mariage ; l'acte de 1897 donne nettement Jeanneret) — sans effet. Deuxième enfant : je lis plutôt « Lucie 1924 » (comme le 1er vérificateur) que « Louise ». Année du chef 1892/1895 douteuse, sans effet sur l'identification. Naissance 31/01/1897 Charquemont (r2, r3) et décès 23/06/1973 Montbéliard (mention r3) vus et conformes.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0008": {
+    "type_acte": "naissance",
+    "date": "31 JAN 1897",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+    "vue": "55/305",
+    "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+    "extrait": "Acte n° 5 de 1897 (page gauche, en bas) : « Naissance de Jeanneret, Marie Alice », le 31 janvier 1897 à une heure du matin à Charquemont, fille née de la demoiselle Marie Alice Jeanneret, 21 ans, horlogère, domiciliée à Charquemont (enfant déclaré par la sage-femme, prénoms Marie Alice ; témoins Devaux Géphirin 22 ans instituteur et Paul Malfregeot 36 ans buraliste). Mention marginale manuscrite : légitimée par le mariage contracté à Charquemont [date 1897 lue « 1er/7 août », douteuse] entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant ; « DCD à Montbéliard le 23/6/1973 ». Pas de mention du mariage Roch dans les tampons violets lisibles (illisibles pour la plupart, plusieurs concernent les actes voisins).",
+    "personnes_citees": [
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "mère",
+        "age": "21 ans"
+      },
+      {
+        "nom": "Mercier Marie Alice (légitimée)",
+        "role": "enfant née",
+        "age": null
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "père légitimant (mention marginale)",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0008",
+    "tache": "T0003",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère proposée : Marie Alice Mercier — confirmée. Identification de l'épouse « Alice 1897 » du recensement avec la mariée de 1920 : (1) le chef de ménage est Georges Gaston Arsène Roch (prénom d'usage Gaston, signature au mariage ; domiciles de sa matricule Valentigney 1920 puis Grand-Charmont 1931-1937, déjà vérifiés pour PR0001) ; (2) il a épousé le 5/6/1920 Marie Alice Mercier, née à Charquemont le 31/01/1897 ; (3) l'épouse du ménage de 1936 s'appelle Alice (prénom d'usage, elle signe « Alice Mercier »), est née en 1897 et, par le guillemet de la colonne lieu, à Charquemont — trois concordances que le chercheur n'avait pas toutes relevées (lieu) ; (4) les enfants naissent à Valentigney à partir de 1921, après le mariage, au domicile déclaré du père en sept. 1920. Aucune mention de divorce sur l'acte de mariage ; un remariage avec une autre Alice née en 1897 à Charquemont est invraisemblable. Limite : le recensement ne donne pas le patronyme de l'épouse ni le lien mère-enfant explicite (seulement « épouse » du chef et « fils ») ; l'acte de naissance de Michel (1930) n'est pas en ligne. Confiance moyenne, comme pour le père. Lectures : le chercheur lit « Jeanneret » et « Curtit » (je lisais Jeannerot/Cattet sur le mariage ; l'acte de 1897 donne nettement Jeanneret) — sans effet. Deuxième enfant : je lis plutôt « Lucie 1924 » (comme le 1er vérificateur) que « Louise ». Année du chef 1892/1895 douteuse, sans effet sur l'identification. Naissance 31/01/1897 Charquemont (r2, r3) et décès 23/06/1973 Montbéliard (mention r3) vus et conformes.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0009": {
+    "type_acte": "naissance",
+    "date": "18 SEP 1870",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Naissances N 1865-1892, acte n° 57 de 1870",
+    "vue": "87/423",
+    "url": "https://archives.doubs.fr/ark:/25993/17sj3pqcdtxr/87ad224a-47fd-490d-af58-f01aafc83f53",
+    "extrait": "Marge : N°57 Naissance de Curtit Marie Valentine Irma, 16 sept 1870. Corps de l'acte (déclaration du dix-huit septembre 1870 [lu : « dix-huit Septembre »], sept heures du matin [?], devant Petit Michel Napoléon Joseph, maire de Charquemont, canton de Maiche, Doubs) : est comparu Curtit Lucien Pierre Laurent, âgé de vingt-six ans, horloger, domicilié au village de Charquemont, lequel a présenté un enfant du sexe féminin, né en son domicile « le jour d'avant-hier à onze heures du soir » [?], de lui déclarant et de Pêche Reine Elisa son épouse, âgée de vingt-quatre ans, même profession et domicile que son mari ; auquel enfant il a donné les prénoms de Marie Valentine Irma. Témoins : Joubert Constant et Malfroyet Laurent Joseph [graphies ?], les deux âgés de quarante-six ans [?], horlogers, domiciliés au village de Charquemont. Signatures […].",
+    "personnes_citees": [
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "enfant",
+        "age": "née le 16 sept 1870"
+      },
+      {
+        "nom": "Curtit Lucien Pierre Laurent",
+        "role": "père",
+        "age": "26"
+      },
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "mère",
+        "age": "24"
+      },
+      {
+        "nom": "Joubert Constant",
+        "role": "témoin",
+        "age": "46 [?]"
+      },
+      {
+        "nom": "Malfroyet Laurent Joseph",
+        "role": "témoin",
+        "age": "46 [?]"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0009",
+    "tache": "T0007",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Lucien Pierre Laurent Curtit et Reine Elisa Pêche (nom de la mère lu Pêche/Peche dans les deux actes, initiale P sûre). Identification solide : le mariage relie l'épouse de Paul Léon Aimé Roch (né 4 oct 1864 à Charquemont, P0009) à la naissance du 16 sept 1870, mêmes trois prénoms, mêmes parents, même lieu ; âges cohérents (père 26 ans en 1870, 43 en 1887). Dates : naissance 16 SEP 1870 (déclaration 18 SEP), décès de la mère 16 AUG 1884 confirmés. Écarts mineurs sans incidence sur ce lien : âge du père au mariage lu nettement « quarante trois » (le chercheur hésitait 40-43) ; nom de la mère de l'époux lu Jouget/Jonget[?] et non « Poncot » (à revoir pour la tâche de P0009, pas pour celle-ci) ; témoin lu Malfroy[?] (chercheur : Malfroyet). En marge vue 87, tampon « DÉCÉDÉE à Besançon le 1er juin 1951[?] » placé entre les n° 56 et 57 : rattachement incertain, non retenu.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0010": {
+    "type_acte": "mariage",
+    "date": "16 DEC 1887",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Mariages M 1873-1900, acte n° 15 de 1887",
+    "vue": "131/249",
+    "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/a1478e77-4781-43de-9a69-761a697398e1",
+    "extrait": "Marge : N°15 Mariage entre Roch Paul Léon Aimé et Curtit Marie Valentine Irma, le 16 décembre [lu : « 16 xbre »]. Corps de l'acte : « L'an mil huit cent quatre vingt sept, le seize du mois de Décembre, à sept heures du soir » devant Pierre Ernest [?], maire de Charquemont : comparu Roch Paul Léon Aimé, âgé de vingt-trois ans, horloger, domicilié à Charquemont où il est né le quatre octobre mil huit cent soixante-quatre, mineur, fils de feu Roch Hippolyte Lucien, décédé à Charquemont le vingt-six avril dernier, et de Poncot Herminie Honorine, âgée de quarante-huit ans, horlogère [domicile : Charquemont], d'une part ; et Demoiselle Curtit Marie Valentine Irma, âgée de dix-sept ans, horlogère, domiciliée à Charquemont où elle est née le seize septembre mil huit cent soixante-dix, mineure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize août mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]",
+    "personnes_citees": [
+      {
+        "nom": "Roch Paul Léon Aimé",
+        "role": "époux",
+        "age": "23"
+      },
+      {
+        "nom": "Curtit Marie Valentine Irma",
+        "role": "épouse",
+        "age": "17"
+      },
+      {
+        "nom": "Curtit Lucien Pierre Laurent",
+        "role": "père de l'épouse",
+        "age": "40-43 [?]"
+      },
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "mère de l'épouse, décédée",
+        "age": null
+      },
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "père de l'époux, décédé",
+        "age": null
+      },
+      {
+        "nom": "Poncot Herminie Honorine",
+        "role": "mère de l'époux",
+        "age": "48"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0010",
+    "tache": "T0007",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Lucien Pierre Laurent Curtit et Reine Elisa Pêche (nom de la mère lu Pêche/Peche dans les deux actes, initiale P sûre). Identification solide : le mariage relie l'épouse de Paul Léon Aimé Roch (né 4 oct 1864 à Charquemont, P0009) à la naissance du 16 sept 1870, mêmes trois prénoms, mêmes parents, même lieu ; âges cohérents (père 26 ans en 1870, 43 en 1887). Dates : naissance 16 SEP 1870 (déclaration 18 SEP), décès de la mère 16 AUG 1884 confirmés. Écarts mineurs sans incidence sur ce lien : âge du père au mariage lu nettement « quarante trois » (le chercheur hésitait 40-43) ; nom de la mère de l'époux lu Jouget/Jonget[?] et non « Poncot » (à revoir pour la tâche de P0009, pas pour celle-ci) ; témoin lu Malfroy[?] (chercheur : Malfroyet). En marge vue 87, tampon « DÉCÉDÉE à Besançon le 1er juin 1951[?] » placé entre les n° 56 et 57 : rattachement incertain, non retenu.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0011": {
+    "type_acte": "mariage",
+    "date": "7 AUG 1897",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)",
+    "vue": "216/249",
+    "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c",
+    "extrait": "Acte n° 7, marge : « Mariage entre Mercier Léon Marcellin et Jeanneret Marie Alice, le 7 août 1897 ». Texte : l'an 1897, le sept du mois d'août, à huit heures du soir, devant le maire de Charquemont, comparaissent Léon Marcellin Mercier, âgé de trente-trois ans, horloger domicilié à Charquemont, né à Urtière (même canton) le vingt-neuf février 1864 selon son acte de naissance délivré à la mairie d'Urtière, fils majeur de Mercier Joseph Eugène, âgé de soixante-douze ans, horloger domicilié à Charquemont, présent et consentant, et de son épouse feue [Choulet ?] Marie Justine, en son vivant cultivatrice domiciliée à Urtière, décédée le six novembre 1866 ; et demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 selon son acte de naissance, fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, présente et consentante. Pas de contrat de mariage. Fin de l'acte (vue 217, haut de la page gauche) : « Et aussitôt les dits époux ont déclaré qu'il est né d'eux à Charquemont le trente-un janvier dernier un enfant du sexe féminin, inscrit sur les registres de l'état civil de notre commune sous les noms de Marie-Alice, fille de Jeanneret Marie Alice, et qu'ils reconnaissent pour leur fille. » Témoins : Mercier Henri, 23 ans, horloger, neveu de l'époux ; […]. Signatures lisibles : Léon Mercier, Marie Jeanneret, Henri Mercier […].",
+    "personnes_citees": [
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "époux, reconnaît l'enfant",
+        "age": "33 ans"
+      },
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "épouse, mère de l'enfant",
+        "age": "21 ans"
+      },
+      {
+        "nom": "Mercier Joseph Eugène",
+        "role": "père de l'époux",
+        "age": "72 ans"
+      },
+      {
+        "nom": "[Choulet ?] Marie Justine",
+        "role": "mère de l'époux, décédée",
+        "age": null
+      },
+      {
+        "nom": "Jeanneret Cécile Elisa",
+        "role": "mère de l'épouse",
+        "age": "42 ans [?]"
+      },
+      {
+        "nom": "Marie-Alice (enfant née le 31 janvier 1897)",
+        "role": "enfant reconnue",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0011",
+    "tache": "T0010",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Léon Marcellin Mercier (né 29 FEB 1864 à Urtière, horloger), mère Marie Alice Jeanneret (née 17 SEP 1875 à Villeret, Berne, Suisse, horlogère). Identification solide : même date (31 JAN 1897) et commune de naissance que P0013, même acte de naissance que PR0008 (dont la mention de décès à Montbéliard 23/6/1973 correspond au décès retenu pour P0013), reconnaissance explicite dans l'acte de mariage et mention de légitimation concordante (7 août 1897). Écarts mineurs sans effet sur la filiation : nom de la mère de l'époux lu « Pioulet [?] » (chercheur « Choulet ? ») ; témoin lu « Zéphirin » (chercheur « Géphirin »). Date de la légitimation : 7 août 1897, lue sans doute. Confiance forte justifiée (actes 1 et 2 en niveau A).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0012": {
+    "type_acte": "naissance",
+    "date": "31 JAN 1897",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+    "vue": "55/305",
+    "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+    "extrait": "Acte n° 5 (page gauche, milieu), marge : « Naissance de Jeanneret, Marie Alice », 31 janvier 1897. Texte : l'an 1897, le trente-un janvier, comparaît la sage-femme (âgée de vingt-sept ans [?]), qui déclare que ce jour à une heure du matin la demoiselle Marie Alice Jeanneret, âgée de vingt et un ans, horlogère domiciliée à Charquemont, est accouchée dans la maison Laurent Louis d'un enfant du sexe féminin, auquel elle donne les prénoms de Marie Alice. Témoins : Devaux Géphirin, 22 ans, instituteur, et Malfregeot Paul, 36 ans, buraliste, domiciliés à Charquemont. Mention marginale manuscrite : « Légitimée par le mariage contracté à Charquemont le 7 [?] août 1897 entre Mercier Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant. » puis « DCD à Montbéliard le 23/6/1973 ». Le père n'est pas nommé dans le corps de l'acte. Tampons violets voisins illisibles ou relatifs aux actes voisins.",
+    "personnes_citees": [
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "mère",
+        "age": "21 ans"
+      },
+      {
+        "nom": "Jeanneret Marie Alice (enfant, légitimée Mercier)",
+        "role": "enfant née",
+        "age": null
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "père légitimant (mention marginale)",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0012",
+    "tache": "T0010",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Léon Marcellin Mercier (né 29 FEB 1864 à Urtière, horloger), mère Marie Alice Jeanneret (née 17 SEP 1875 à Villeret, Berne, Suisse, horlogère). Identification solide : même date (31 JAN 1897) et commune de naissance que P0013, même acte de naissance que PR0008 (dont la mention de décès à Montbéliard 23/6/1973 correspond au décès retenu pour P0013), reconnaissance explicite dans l'acte de mariage et mention de légitimation concordante (7 août 1897). Écarts mineurs sans effet sur la filiation : nom de la mère de l'époux lu « Pioulet [?] » (chercheur « Choulet ? ») ; témoin lu « Zéphirin » (chercheur « Géphirin »). Date de la légitimation : 7 août 1897, lue sans doute. Confiance forte justifiée (actes 1 et 2 en niveau A).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0013": {
+    "type_acte": "naissance",
+    "date": "20 FEB 1912",
+    "lieu": "Fresnes-en-Tardenois, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "1 E 355/10_7",
+    "vue": "1",
+    "url": "https://archives.aisne.fr/ark:/63271/2283638/daogrp/0/1",
+    "extrait": "Acte n° 1 de 1912, déclaré le 20 février 1912 à 9 h du matin devant Châtelin Antoine Isidore, maire. Comparaît Lefèvre Ernest Alphonse, âgé de trente-trois ans, cultivateur, demeurant à Fresnes, qui présente un enfant du sexe féminin né en cette commune hier, 19 février, à huit heures et demie du soir, de lui déclarant et de Bouchez Jeanne Albertine, dite Georgina [?], âgée de vingt-six ans, sans profession, son épouse, en leur demeure ; prénoms donnés à l'enfant : Albertine Yvonne. Acte rédigé en présence de Bouchez Albert, âgé de trente-neuf ans, cultivateur […]. Marge (écriture manuscrite, partiellement lisible) : mention de mariage à la mairie de [Châlons ?] le 16-4-193[2 ?] avec Dupin Pierre […], « Pour mention », signature [illisible].",
+    "personnes_citees": [
+      {
+        "nom": "Lefèvre Albertine Yvonne",
+        "role": "enfant",
+        "age": "née le 19 FEB 1912"
+      },
+      {
+        "nom": "Lefèvre Ernest Alphonse",
+        "role": "père, déclarant",
+        "age": "33"
+      },
+      {
+        "nom": "Bouchez Jeanne Albertine",
+        "role": "mère",
+        "age": "26"
+      },
+      {
+        "nom": "Bouchez Albert",
+        "role": "témoin",
+        "age": "39"
+      },
+      {
+        "nom": "Châtelin Antoine Isidore",
+        "role": "maire",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0013",
+    "tache": "T0016",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json : père Ernest Alphonse Lefèvre (33 ans, cultivateur), mère Jeanne Albertine Bouchez dite Georgina (26 ans), épouse ; enfant légitime née le 19 FEB 1912 à Fresnes(-en-Tardenois), déclarée le 20 FEB 1912. Identification solide : la mention marginale (mariage le 16-4-1932 avec Dupin Pierre ; année lue 1932 sans grand doute) répond à la mention réciproque portée sur la naissance de Pierre Fernand Dupin (Châlons 1910 : mariage le 16 avril 193[2] avec Lefèvre Albertine Yvonne) ; combinaison prénoms + nom + conjoint qui écarte un homonyme. Petites corrections de l'extrait du chercheur : « en sa demeure » (pas « en leur ») ; commune du mariage en marge : je ne lis pas « Châlons » (lecture incertaine, peut-être Fère-en-Tardenois comme l'indique la mention réciproque) ; en marge, le nom « Bouchez » barré et le renvoi « Nous lisons : Lefèvre » (erreur de plume corrigée, sans effet sur la filiation) ; témoin Lemaire Léon non cité. Aucune divergence sur les parents ni sur les dates.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0014": {
+    "type_acte": "naissance",
+    "date": "5 JUN 1840",
+    "lieu": "Dampjoux, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4",
+    "vue": "75/216",
+    "url": "https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1",
+    "extrait": "Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateur à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier de poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (Honorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.",
+    "personnes_citees": [
+      {
+        "nom": "Boichot Antoine François",
+        "role": "déclarant (aïeul maternel probable, non précisé dans la lecture)",
+        "age": "65"
+      },
+      {
+        "nom": "Boichot Marie",
+        "role": "mère",
+        "age": "33"
+      },
+      {
+        "nom": "Poncot Adolphe",
+        "role": "père, décédé (veuve de)",
+        "age": null
+      },
+      {
+        "nom": "Morel Louis Auguste",
+        "role": "témoin",
+        "age": "25"
+      },
+      {
+        "nom": "Bouvalot Joseph",
+        "role": "témoin",
+        "age": "35"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0014",
+    "tache": "T0009",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère : Marie Boichot, 33 ans, nommée explicitement — concorde. Père : l'acte de naissance ne le nomme pas comme père (seulement « veuve de Adolphe Poncot », sans le mot « légitime ») ; mais son acte de décès (Belleherbe, 6 fév. 1840, vu en image, époux de Marie Boichot) place la naissance 4 mois après le décès : enfant posthume légitime (présomption de paternité du mari), ce qui fonde le lien Adolphe Poncot -> enfant. Conseillé : ajouter ce décès en preuve du père (deces 6 FEB 1840, La Violette, Belleherbe, Doubs ; 26 ans donc né vers 1813-1814 ; sous-brigadier des douanes) et corriger l'extrait r1 qui dit « fille de ... feu Adolphe Poncot » comme si l'acte le disait. Écarts mineurs de lecture avec le chercheur : heure de naissance « six » (moi) vs « dix » ; second prénom « Erm[…] » (moi, début sûr) vs « Her[…] » ; témoin « Bonvalot » (signature) vs « Bouvalot » ; le hameau est « la Violette » (lu clairement dans le décès). Aucune incidence sur la filiation. Identification : non contrôlée sur l'image r2 (hors référence) ; l'argument tient (prénoms rares Honorine + Erminie/Herminie, nom Poncot, âge 24 ans au 4 oct. 1864 exactement compatible avec le 5 juin 1840, Dampjoux à ~30 km de Charquemont) mais repose sur un seul acte du ménage Roch, sans mariage trouvé ni homonyme formellement écarté : la confiance « moyenne » du chercheur est appropriée. Le mariage Roch x Poncot ou le mariage 1887 de Paul (qui doit nommer la mère) renforcerait l'identité.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0015": {
+    "type_acte": "naissance",
+    "date": "4 OCT 1864",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, N 1833-1864, acte n° 54",
+    "vue": "318/320",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+    "extrait": "Marge : Roch Paul Léon Aimé, 4 [oct.] 1864. Acte n° 54 : devant Mougin Joseph Alexandre, maire de Charquemont, comparait Roch Hippolyte Lucien, âgé de vingt-sept ans, horloger, domicilié au village de cette commune, qui présente un enfant de sexe masculin né le jour même [?] à neuf heures du matin, de lui déclarant et de Poncot [initiale P douteuse] Herminie Honorine, son épouse, âgée de vingt-quatre ans, ayant mêmes profession et domicile ; l'enfant reçoit les prénoms de Paul Léon Aimé. Témoins : Marion Séverin, 50 ans, et Faivre Lucien, 22 ans, instituteurs [?], domiciliés au village de cette commune. Écriture serrée, lecture du nom de l'épouse limitée par la résolution de la visionneuse.",
+    "personnes_citees": [
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "père",
+        "age": "27"
+      },
+      {
+        "nom": "Poncot Herminie Honorine",
+        "role": "mère",
+        "age": "24"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0015",
+    "tache": "T0009",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère : Marie Boichot, 33 ans, nommée explicitement — concorde. Père : l'acte de naissance ne le nomme pas comme père (seulement « veuve de Adolphe Poncot », sans le mot « légitime ») ; mais son acte de décès (Belleherbe, 6 fév. 1840, vu en image, époux de Marie Boichot) place la naissance 4 mois après le décès : enfant posthume légitime (présomption de paternité du mari), ce qui fonde le lien Adolphe Poncot -> enfant. Conseillé : ajouter ce décès en preuve du père (deces 6 FEB 1840, La Violette, Belleherbe, Doubs ; 26 ans donc né vers 1813-1814 ; sous-brigadier des douanes) et corriger l'extrait r1 qui dit « fille de ... feu Adolphe Poncot » comme si l'acte le disait. Écarts mineurs de lecture avec le chercheur : heure de naissance « six » (moi) vs « dix » ; second prénom « Erm[…] » (moi, début sûr) vs « Her[…] » ; témoin « Bonvalot » (signature) vs « Bouvalot » ; le hameau est « la Violette » (lu clairement dans le décès). Aucune incidence sur la filiation. Identification : non contrôlée sur l'image r2 (hors référence) ; l'argument tient (prénoms rares Honorine + Erminie/Herminie, nom Poncot, âge 24 ans au 4 oct. 1864 exactement compatible avec le 5 juin 1840, Dampjoux à ~30 km de Charquemont) mais repose sur un seul acte du ménage Roch, sans mariage trouvé ni homonyme formellement écarté : la confiance « moyenne » du chercheur est appropriée. Le mariage Roch x Poncot ou le mariage 1887 de Paul (qui doit nommer la mère) renforcerait l'identité.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0016": {
+    "type_acte": "naissance",
+    "date": "29 JAN 1910",
+    "lieu": "Châlons-sur-Marne, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "2 E 119/478 (Châlons-sur-Marne. Naissances 1910)",
+    "vue": "média 12/168, acte n° 39 (page de gauche, en bas)",
+    "url": "https://archives.marne.fr/ark:/86869/2gd0bhsptcr4/0a5a1159-ee1f-4ee2-b9c1-85134c22bf22",
+    "extrait": "N° 39. En marge : Dupin Pierre Fernand. « Marié à Fère-en-Tardenois le 16 avril 193[2] avec Lefèvre Albertine Yvonne. Mention le 26 mai 193[2]. Le greffier ». Texte : l'an mil neuf cent dix, le vingt-neuf janvier, à deux heures du matin, devant Nous […] Adjoint au Maire de la ville de Châlons-sur-Marne, a comparu le sieur Louis Fernand Dupin, employé au chemin de fer, âgé de trente-trois ans, domicilié à Châlons [rue … illisible], lequel nous a présenté un enfant du sexe masculin qu'il nous a déclaré être né en cette ville aujourd'hui à deux heures du matin, de lui comparant et de dame Laure Philomène Macquart, son épouse, âgée de vingt-six ans, sans profession, domiciliée à Châlons ; auquel enfant il a donné le prénom de Pierre Fernand. Témoins : [Paul ?] [Taillemard ?], employé au chemin de fer, âgé de quarante-deux ans, et Jean-Baptiste [Hinequin ?], [profession illisible], âgé de quarante-sept ans, domiciliés à Châlons.",
+    "personnes_citees": [
+      {
+        "nom": "Dupin Pierre Fernand",
+        "role": "enfant né",
+        "age": null
+      },
+      {
+        "nom": "Dupin Louis Fernand",
+        "role": "père, déclarant",
+        "age": "33 ans"
+      },
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "mère",
+        "age": "26 ans"
+      },
+      {
+        "nom": "Lefèvre Albertine Yvonne",
+        "role": "épouse citée en marge",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0016",
+    "tache": "T0015",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Louis Fernand Dupin (33 ans, employé au chemin de fer), mère Laure Philomène Macquart (26 ans). Identification solide : la mention marginale de mariage à Fère-en-Tardenois le 16/04/1932 avec Albertine Yvonne Lefèvre (sosa 9, liée acquise) rattache l'acte au sosa 8 ; date et lieu de naissance 29/01/1910 Châlons-sur-Marne concordent. Écarts mineurs sans effet sur la filiation : je lis la comparution « à deux heures du soir » (le chercheur : « du matin ») ; domicile rue de Casablanca (illisible chez le chercheur) ; second témoin ferblantier. Année du mariage en marge lue 1932 (le chercheur : 193[2]).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0017": {
+    "type_acte": "naissance",
+    "date": "1 MAR 1864",
+    "lieu": "Urtière, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Urtière, N 1807-1912 (186 vues), registre 1864, 1er acte (déclaration du 1er mars 1864), vue 102",
+    "vue": "102/186",
+    "url": "https://archives.doubs.fr/ark:/25993/hdk38zqlps4j/1d20c627-9c95-4d09-9783-6227637d8176",
+    "extrait": "Registre des actes de naissance, commune d'Urtière, an 1864 (premier feuillet, 1er acte de l'année). « L'an mil huit cent soixante quatre le premier du mois de mars à deux heures du soir par devant nous Marcelin Chardon maire officier de l'état civil de la commune d'Urtière canton de Maîche département du Doubs, est comparu Joseph Eugène Mercier âgé de trente huit ans cultivateur à Urtière dessous, lequel nous a présenté un enfant du sexe masculin né le vingt neuf février à cinq heures du matin de lui déclarant en son domicile à Urtière dessous et de Justine Choul[…] (fin de ligne coupée par la marge) âgée de trente huit ans cultivatrice son épouse et auquel il a déclaré vouloir donner les prénoms de Léon Marcelin. Les dites déclaration et présentation faites en présence de Justin Chardon âgé de trente un ans et de Lucien Chardon âgé de vingt trois ans les deux cultivateurs à Urtière dessous ; et ont les père et témoins signé avec nous […] » Signatures : M. Chardon, J. Chardon, L. Chardon, Eug. Mercier. Prénoms lus « Léon Marcelin » (un seul l) sur l'image.",
+    "personnes_citees": [
+      {
+        "nom": "Mercier Joseph Eugène",
+        "role": "père, déclarant",
+        "age": "38 ans"
+      },
+      {
+        "nom": "Justine Choul[…]",
+        "role": "mère",
+        "age": "38 ans"
+      },
+      {
+        "nom": "Léon Marcelin",
+        "role": "enfant né le 29 février 1864 à 5 h du matin",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0017",
+    "tache": "T0013",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Joseph Eugène Mercier (certain, signature Eug. Mercier), mère Justine Choul… son épouse. Identification de P0016 solide : même date rare (29 février 1864), même commune, même père que l'acte de mariage de 1897 (PR0011) ; âges du père cohérents (38 ans en 1864, 72 ans en 1897). Réserve sur le nom de la mère seulement : sur cet acte la fin du mot touche la reliure, je lis « Choul » + une lettre finale à hampe descendante (z ou t) ; la forme « Choulet » retenue par le chercheur est plausible mais vient aussi du mariage de 1897 et des pistes ; à confirmer par l'acte de décès de la mère (Urtière, 6 nov. 1866) ou le mariage des parents. Écarts mineurs sans effet : domicile des témoins lu « Urtière Dessus » (chercheur : dessous) ; prénom écrit « Marcelin » sur l'acte (P0016 : Marcellin).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0018": {
+    "type_acte": "mariage",
+    "date": "7 AUG 1897",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)",
+    "vue": "216/249",
+    "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c",
+    "extrait": "Acte n° 7 (marge : « Mercier Léon Marcellin et Jeanneret Marie Alice », 7 août 1897). Épouse : « demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 » ; extrait d'acte de naissance délivré à Courtelary (visé à la Chancellerie d'État de Berne) ; « fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, ici présente et consentante ». Aucun père nommé. Relu sur l'image (vue 216, page de droite) le 2026-12-19 : nom, prénoms, qualité de la mère et « fille naturelle » lisibles ; âge de la mère non relu avec certitude.",
+    "personnes_citees": [
+      {
+        "nom": "Jeanneret Marie Alice",
+        "role": "épouse",
+        "age": "21 ans"
+      },
+      {
+        "nom": "Jeanneret Cécile Elisa",
+        "role": "mère de l'épouse, présente et consentante",
+        "age": "42 ans [?]"
+      },
+      {
+        "nom": "Mercier Léon Marcellin",
+        "role": "époux",
+        "age": "33 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0018",
+    "tache": "T0014",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mère : Cécile Elisa Jeanneret, concordant avec resultat.json ; père non nommé (fille naturelle), concordant. Identité : même acte que PR0011 (T0010), mêmes nom, prénoms, date et lieu de naissance (17 sept. 1875, Villeret) que P0017, et l'acte la lie à la reconnaissance de l'enfant Marie Alice (P0013) : identification solide, pas d'homonymie possible. Âge de la mère : ma première lecture « quarante-six » a été revue (après lecture de resultat.json, signalé) en « quarante-deux [?] » : le scribe forme le d comme un S (« soixante-douze » du père de l'époux, « quarante-deux » des témoins) ; incertain, sans effet sur la filiation. Petite divergence : resultat.json dit l'extrait de naissance délivré à Courtelary ; je lis « délivré à St Imier […] homologué à Courtelary par M. le préfet du district ». Sans effet sur la filiation.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0019": {
+    "type_acte": "mariage",
+    "date": "20 JAN 1900",
+    "lieu": "Sainte-Menehould, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)",
+    "vue": "média 315/343, acte n° 4 (page de gauche)",
+    "url": "https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d",
+    "extrait": "N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fernand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-vingt-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en brevet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il appert des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'acte de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturière ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chemins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.",
+    "personnes_citees": [
+      {
+        "nom": "Dupin Louis Fernand",
+        "role": "époux",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Dupin Paul Émile",
+        "role": "père de l'époux, décédé le 7 février 1893",
+        "age": null
+      },
+      {
+        "nom": "Lassaux Marie Adeline",
+        "role": "mère de l'époux",
+        "age": "59 ans"
+      },
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "épouse",
+        "age": null
+      },
+      {
+        "nom": "Macquart Jean-Baptiste",
+        "role": "père de l'épouse",
+        "age": "55 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0019",
+    "tache": "T0021",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Paul Émile Dupin (décédé à Villejuif le 7 FEB 1893 ; je lis Villejuif sans réel doute), mère Marie Adeline Lassaux, 59 ans. Initiale du nom de la mère : L probable (même tracé que « Louis » et que « Librecy », hameau de Signy-l'Abbaye), C non exclu ; orthographe à confirmer par un autre acte, sans effet sur la filiation. Identification solide : l'acte de naissance de Pierre Fernand Dupin (PR0016, vérifié) nomme ses parents Louis Fernand Dupin, 33 ans en janvier 1910, et Laure Philomène Macquart, 26 ans : même couple, âges exactement cohérents avec les naissances du 29/03/1876 et du 23/04/1883 données ici. Pas d'homonyme dans l'arbre (etat.py chercher). Faits de l'enfant concordants : né à Reims (Marne) le 29 MAR 1876, boulanger en 1900. Petits écarts de lecture sans effet : je lis « couturière » (chercheur : bouturière ?), « Librecy » (chercheur : Libercy ?), mère de l'épouse « Parre [?] » (chercheur : Favre ?) ; MyHeritage « Reims-la-Brûlée » contredit par l'acte qui dit Reims (Marne).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0020": {
+    "type_acte": "index",
+    "date": "1893-1902",
+    "lieu": "Sainte-Menehould, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "125 M 158 (Sainte-Menehould. Table décennale 1893-1902)",
+    "vue": "média 24/50, rubrique mariages, n° 84",
+    "url": "https://archives.marne.fr/ark:/86869/wg2ldqtb67rm/90c9b72b-a99f-476e-b47b-dc1636760129",
+    "extrait": "n° 84 : Dupin Louis Fernand / Macquart Laure Philomène, mariage le 20 janv. 00. Appui pour la date seulement (pas de filiation).",
+    "personnes_citees": [
+      {
+        "nom": "Dupin Louis Fernand",
+        "role": "époux",
+        "age": null
+      },
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "épouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0020",
+    "tache": "T0021",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : père Paul Émile Dupin (décédé à Villejuif le 7 FEB 1893 ; je lis Villejuif sans réel doute), mère Marie Adeline Lassaux, 59 ans. Initiale du nom de la mère : L probable (même tracé que « Louis » et que « Librecy », hameau de Signy-l'Abbaye), C non exclu ; orthographe à confirmer par un autre acte, sans effet sur la filiation. Identification solide : l'acte de naissance de Pierre Fernand Dupin (PR0016, vérifié) nomme ses parents Louis Fernand Dupin, 33 ans en janvier 1910, et Laure Philomène Macquart, 26 ans : même couple, âges exactement cohérents avec les naissances du 29/03/1876 et du 23/04/1883 données ici. Pas d'homonyme dans l'arbre (etat.py chercher). Faits de l'enfant concordants : né à Reims (Marne) le 29 MAR 1876, boulanger en 1900. Petits écarts de lecture sans effet : je lis « couturière » (chercheur : bouturière ?), « Librecy » (chercheur : Libercy ?), mère de l'épouse « Parre [?] » (chercheur : Favre ?) ; MyHeritage « Reims-la-Brûlée » contredit par l'acte qui dit Reims (Marne).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0021": {
+    "type_acte": "naissance",
+    "date": "20 OCT 1878",
+    "lieu": "Beuvardes, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "5Mi1161 (état civil, collection des microfilms, Beuvardes 1870-1879)",
+    "vue": "234 (page de droite, acte n° 57)",
+    "url": "https://archives.aisne.fr/ark:/63271/vta251d2ec40abf18f1/daogrp/0/234",
+    "extrait": "Marge : « N° 57. Naissance : Lefèvre Ernest Alphonse, légitime ». Texte : « L'An mil huit cent soixante dix huit, le vingt octobre, à cinq heures du soir, en la Mairie et par devant nous Hubert Cyprien Lourdez, maire et officier de l'Etat civil de la commune de Beuvardes, canton de Fère-en-Tardenois, département de l'Aisne, a comparu Pierre Antoine Lefèvre, manouvrier, âgé de trente et un ans, demeurant à Beuvardes, lequel nous a présenté un enfant du sexe masculin né en son domicile aujourd'hui à dix heures du matin, de lui déclarant et de Elodie Victorine Cellier, son épouse, sans profession, âgée de vingt-deux ans, auquel enfant il a été donné les prénoms de Ernest Alphonse. Le présent acte a été rédigé en présence de Pierre Marie Antoine Lefèvre, âgé de soixante et un ans, et de Jules Lourdez, âgé de trente-deux ans, tous deux cultivateurs domiciliés en cette commune, le premier est aïeul et le second oncle de l'enfant. » Signatures Lefèvre, Lourdez […]. (Le registre est indiqué par le titre de la visionneuse 5Mi1161 ; la vue s'ouvre par la fiche de recherche, voir apprentissages.)",
+    "personnes_citees": [
+      {
+        "nom": "Lefèvre Ernest Alphonse",
+        "role": "enfant",
+        "age": "né le 20 OCT 1878"
+      },
+      {
+        "nom": "Lefèvre Pierre Antoine",
+        "role": "père, déclarant (manouvrier)",
+        "age": "31"
+      },
+      {
+        "nom": "Cellier Elodie Victorine",
+        "role": "mère",
+        "age": "22"
+      },
+      {
+        "nom": "Lefèvre Pierre Marie Antoine",
+        "role": "témoin, aïeul",
+        "age": "61"
+      },
+      {
+        "nom": "Lourdez Jules",
+        "role": "témoin, oncle",
+        "age": "32"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0021",
+    "tache": "T0017",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques dans ma lecture et dans resultat.json (Pierre Antoine Lefèvre × Elodie Victorine Cellier), confirmés par deux actes en image. Identification solide : le mariage de 1904 cite la naissance du 20 oct. 1878 à Beuvardes et l'épouse Jeanne Albertine Bouchez = mère d'Albertine Yvonne (Fresnes 1912, père Ernest Alphonse Lefèvre 33 ans, cultivateur) ; âges concordants (31→57, 22→48 ; 33 ans en fév. 1912). Écarts mineurs sans effet sur la filiation : l'âge de l'époux est '25 ans 8 mois dix-neuf jours' (je lis 'dix-neuf', et le calcul 20/10/1878→9/7/1904 donne bien 19 jours ; le chercheur a écrit 'neuf jours') ; je lis Duflot Jules 'beau-frère de l'époux' (chercheur : 'de l'épouse'). Les URL ark/…/daogrp/0/234 et /206 s'ouvrent directement dans Chrome (une visionneuse 0/0 au premier chargement de 206, correcte après rechargement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0022": {
+    "type_acte": "mariage",
+    "date": "9 JUL 1904",
+    "lieu": "Fresnes-en-Tardenois, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "5Mi1589 (état civil, collection des microfilms, Fresnes-en-Tardenois 1886-1905; original 1 E 382/9-10)",
+    "vue": "206 (acte n° 11, début à gauche, suite et fin en vue 207 à gauche)",
+    "url": "https://archives.aisne.fr/ark:/63271/vtae7f62647af916c8a/daogrp/0/206",
+    "extrait": "Marge : « N° 11. Mariage de Lefèvre Ernest Alphonse, âgé de 25 ans 8 mois, avec Bouchez Jeanne Albertine, âgée de 18 ans 10 mois, célibataires. 9 juillet ». Texte : « L'an mil neuf cent quatre, le neuvième jour du mois de juillet, à onze heures du matin, [en] la Mairie […] devant nous David Jean Baptiste Alphonse, Maire et Officier de l'état civil de la commune de Fresnes, canton de Fère-en-Tardenois […] Ont comparu Ernest Alphonse Lefèvre, cultivateur, âgé de vingt cinq ans huit mois neuf jours, né à Beuvardes, le vingt octobre mil huit cent soixante dix huit, ainsi qu'il résulte de son acte de naissance qu'il nous a représenté, domicilié à Beuvardes, soldat de la classe mil huit cent quatre vingt dix huit, faisant partie de la réserve active, fils majeur de Pierre Antoine Lefèvre, âgé de cinquante sept ans, et de Elodie Victorine Cellier, âgée de quarante huit ans, tous deux cultivateurs et domiciliés à Beuvardes, ici présents et consentants, d'une part, et Jeanne Albertine Bouchez, sans profession, âgée de dix huit ans dix mois six jours, née à Fresnes, le trois septembre mil huit cent quatre vingt cinq […] fille mineure de Henri Jean Baptiste Bouchez, âgé de cinquante sept ans, et de Joséphine Clarisse Rappeneau, âgée de cinquante et un ans […] ». Témoins (vue 207) : Lefèvre Jules Pierre Alex[andre?], 24 ans, cultivateur, Beuvardes, frère de l'époux ; Duflot Jules, 29 ans, beau-frère de l'épouse ; Rappeneau Louis Arsène, 62 ans, oncle maternel de l'épouse ; Bouchez Louis Célestin, 67 ans, oncle paternel de l'épouse. Signatures dont Lefèvre.",
+    "personnes_citees": [
+      {
+        "nom": "Lefèvre Ernest Alphonse",
+        "role": "époux",
+        "age": "25 ans 8 mois 9 jours"
+      },
+      {
+        "nom": "Bouchez Jeanne Albertine",
+        "role": "épouse",
+        "age": "18 ans 10 mois 6 jours"
+      },
+      {
+        "nom": "Lefèvre Pierre Antoine",
+        "role": "père de l'époux",
+        "age": "57"
+      },
+      {
+        "nom": "Cellier Elodie Victorine",
+        "role": "mère de l'époux",
+        "age": "48"
+      },
+      {
+        "nom": "Bouchez Henri Jean Baptiste",
+        "role": "père de l'épouse",
+        "age": "57"
+      },
+      {
+        "nom": "Rappeneau Joséphine Clarisse",
+        "role": "mère de l'épouse",
+        "age": "51"
+      },
+      {
+        "nom": "Lefèvre Jules Pierre Alex[andre?]",
+        "role": "témoin, frère de l'époux",
+        "age": "24"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0022",
+    "tache": "T0017",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques dans ma lecture et dans resultat.json (Pierre Antoine Lefèvre × Elodie Victorine Cellier), confirmés par deux actes en image. Identification solide : le mariage de 1904 cite la naissance du 20 oct. 1878 à Beuvardes et l'épouse Jeanne Albertine Bouchez = mère d'Albertine Yvonne (Fresnes 1912, père Ernest Alphonse Lefèvre 33 ans, cultivateur) ; âges concordants (31→57, 22→48 ; 33 ans en fév. 1912). Écarts mineurs sans effet sur la filiation : l'âge de l'époux est '25 ans 8 mois dix-neuf jours' (je lis 'dix-neuf', et le calcul 20/10/1878→9/7/1904 donne bien 19 jours ; le chercheur a écrit 'neuf jours') ; je lis Duflot Jules 'beau-frère de l'époux' (chercheur : 'de l'épouse'). Les URL ark/…/daogrp/0/234 et /206 s'ouvrent directement dans Chrome (une visionneuse 0/0 au premier chargement de 206, correcte après rechargement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0023": {
+    "type_acte": "naissance",
+    "date": "23 APR 1883",
+    "lieu": "Sainte-Menehould, Marne, France",
+    "depot": "Archives départementales de la Marne",
+    "cote": "2 E 563/22 (Sainte-Menehould. Naissances 1883-1891)",
+    "vue": "média 15/398, acte n° 34 (page de gauche, en bas ; fin de l'acte en haut de la page de droite)",
+    "url": "https://archives.marne.fr/ark:/86869/lj268b57z4cv/75a30776-ff11-41ed-a8d3-b3b7b9ef45af",
+    "extrait": "N° 34. En marge : Macquart Laure Philomène. « Mariée à Sainte-Menehould le vingt janvier 1900 avec Louis Fernand Dupin. Mention le 25 janvier 1900. Le greffier ». « Décédée à Châlons (Marne) le 29 septembre 1979. PH 31/1/83 ». Texte : « L'an mil huit cent quatre-vingt-trois, le vingt-quatre Avril, à onze [?] heures du matin, [...] a comparu à la Mairie : Jean Baptiste Macquart, âgé de trente neuf ans, employé au chemin de fer de l'Est, domicilié à la Grange-aux-Bois, section de Sainte-Menehould, lequel nous a présenté un enfant du sexe féminin, né hier vingt trois Avril, à quatre heures et demie du matin, en son domicile ci-dessus désigné, de lui déclarant et de Louise Adèle Favre, son épouse, âgée de trente sept ans, garde-barrière [et demeurant avec lui au dit La Grange-aux-Bois]. Et auquel enfant il a déclaré vouloir donner les prénoms de Laure Philomène. Les dites présentation et déclaration faites en présence de Léon Hippolyte [Jaunet ?], âgé de trente quatre ans, mécanicien, et de François Zéphir [Cottez ?], âgé de trente deux ans, employé de Sous-Préfecture, tous deux domiciliés à Sainte-Menehould. Lequel ont ainsi que le père signé […] ». Heure de la déclaration lue [?] (début de ligne peu net).",
+    "personnes_citees": [
+      {
+        "nom": "Macquart Laure Philomène",
+        "role": "enfant née le 23 avril 1883",
+        "age": null
+      },
+      {
+        "nom": "Macquart Jean Baptiste",
+        "role": "père, déclarant",
+        "age": "39 ans"
+      },
+      {
+        "nom": "Favre Louise Adèle",
+        "role": "mère",
+        "age": "37 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0023",
+    "tache": "T0022",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Jean Baptiste Macquart et Louise Adèle Favre. Identification solide : la mention marginale de mariage (20/01/1900, Sainte-Menehould, avec Louis Fernand Dupin = P0024) relie l'enfant à la personne de l'arbre, cohérente avec T0021 (mariage de 1900). Dates : naissance 23 APR 1883, décès 29 SEP 1979 à Châlons-sur-Marne (mention marginale) conformes. Écarts mineurs sans effet sur la filiation : heure de la déclaration (je lis « dix » [?], le chercheur « onze [?] »), nom du 2e témoin (je lis Collin [?], le chercheur Cottez [?] ; Cottez est le nom de la mère de l'acte n° 35 voisin), « PM » vs « PH » dans la mention de décès. Naissance exacte à la Grange-aux-Bois, section de Sainte-Menehould.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0024": {
+    "type_acte": "naissance",
+    "date": "4 SEP 1885",
+    "lieu": "Fresnes-en-Tardenois, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "5Mi1435",
+    "vue": "282",
+    "url": "https://archives.aisne.fr/ark:/63271/vta60b610c029bad1fb/daogrp/0/282",
+    "extrait": "Naissance n° 12 (marge : « Bouchez Jeanne Albertine (légitime) », « 3 septembre »). Acte du 4 septembre 1885, à cinq heures du soir, devant Marlier Louis Adolphe, maire de Fresnes. Comparaît Henri Jean Baptiste Bouchez, âgé de trente-trois ans, cultivateur, demeurant à Fresnes, qui présente un enfant du sexe féminin né en cette commune hier trois septembre à onze heures du soir [?], de lui déclarant et de Bappeneau Joséphine Clarisse, âgée de trente-deux ans, son épouse, en la demeure ; prénoms donnés : Jeanne Albertine. Témoins : Dourlans Louis Hippolyte, 33 ans, boulanger, et Bouvry Joseph Nicolas, 38 ans, épicier, tous deux domiciliés à Fresnes, amis du déclarant. Marge (manuscrite, partiellement lisible) : mention […] « Bouchez Jeanne Albertine a contracté mariage avec Lefèvre Ernest Alphonse [?] », mention faite par le greffier du tribunal le 13 juin 1904 ; inscrit à la mairie de Fresnes le 9 juillet 1904 [?].",
+    "personnes_citees": [
+      {
+        "nom": "Bouchez Jeanne Albertine",
+        "role": "enfant",
+        "age": "née le 3 SEP 1885"
+      },
+      {
+        "nom": "Bouchez Henri Jean Baptiste",
+        "role": "père, déclarant",
+        "age": "33"
+      },
+      {
+        "nom": "Bappeneau Joséphine Clarisse",
+        "role": "mère",
+        "age": "32"
+      },
+      {
+        "nom": "Dourlans Louis Hippolyte",
+        "role": "témoin",
+        "age": "33"
+      },
+      {
+        "nom": "Bouvry Joseph Nicolas",
+        "role": "témoin",
+        "age": "38"
+      },
+      {
+        "nom": "Marlier Louis Adolphe",
+        "role": "maire",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0024",
+    "tache": "T0018",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Henri Jean Baptiste Bouchez et Joséphine Clarisse ...appeneau. Identification solide : mention marginale du mariage 1904 avec Lefèvre Ernest Alphonse (père d'Albertine Yvonne, acte 1912 où la mère Bouchez Jeanne Albertine a 26 ans, cohérent avec sept. 1885), même commune. Corrections à l'extrait du chercheur : (1) le père a 38 ans, non 33 (« trente-huit », même graphie que pour le témoin Bouvry) — ce qui concorde avec la piste MyHeritage d'une naissance en 1846 : la divergence notée sur l'âge du père est donc à retirer ; (2) la mention du greffier est datée 13 JUIL 1904 (tampon), non 13 juin. Réserve sur le nom de la mère : l'initiale est douteuse, B (lecture du chercheur, « Bappeneau ») ou R (« Rappeneau ») ; à corroborer par l'acte de mariage des parents ou un autre acte avant de figer l'orthographe. Naissance 3 SEP 1885 confirmée.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0027": {
+    "type_acte": "index",
+    "date": "1889-1899",
+    "lieu": "Rovereto (Sacco) et Folgaria (Serrada), Trentin",
+    "depot": "Nati in Trentino",
+    "cote": "",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/ (Cognome=Filz, Cognome madre=Trojer, Nome madre=Giuseppina)",
+    "extrait": "Fratrie, père Cesare (Basilio), mère Trojer/Troier Giuseppina : Guido (Lino Maria) 26/09/1889 ; Giuseppina Amelia Maria 21/12/1890 ; Olderico (Guerrino) 14/06/1892 ; Luigi 29/09/1894 (Serrada) ; Annibale Emilio Giuseppe et Chiara Rachele Maria 12/04/1898 ; Anna Massimina Maria 10/09/1899. Paroisses Sacco S. Giovanni Battista (Rovereto) et Serrada S. Cristina (Folgaria).",
+    "personnes_citees": [
+      {
+        "nom": "Cesare Basilio Filz",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Giuseppina Trojer",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0027",
+    "tache": "T0034",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Mêmes parents que le chercheur ; variantes de graphie (Basilio/Cesare, Trojer/Troier) = même couple, double enregistrement dans deux paroisses. Un seul Olderico Filz né en 1892, prénom rare : pas d'homonyme. Cohérence (fratrie, dates, lieux) sans contradiction mais un seul index (Archivio Diocesano), image non vue, pas de n° de scheda : confiance moyenne. Réserve : le relevé ne relie pas lui-même cet Olderico à celui de Vieux-Charmont ; l'identité repose sur nom rare, date et lieu concordant avec MyHeritage (dont une fiche de naturalisation 1933 donnant 14 juin 1892 Rovereto) : niveau C, accepté par Clément pour le lien avec Claudine. Pour passer en A : image via adt-trento/FamilySearch.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0029": {
+    "type_acte": "naissance",
+    "date": "23 FEB 1837",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, N 1833-1864 (registre des naissances de 1837)",
+    "vue": "média 32/320, page de droite, premier acte (marge : « Roch, Hypolite Lucien, le 23 février »)",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/b7c3b5bc-3500-4052-90df-ad726d36daf0",
+    "extrait": "« L'an mil huit cent trente sept le vingt trois février à huit heures du matin par devant nous maire officier de l'état civil de la commune de Charquemont canton de Maiche département du Doubs est comparu Claude Léger [Leger] Louis Roch âgé de trente six ans préposé des douanes royales résident à Fournet de cette commune lequel nous a présenté un enfant du sexe masculin né ce présent jour à une heure du matin de lui déclarant en son domicile maison Chatelain et de Marie Julie Bourgeois âgée de trente quatre ans son épouse et auquel il a déclaré vouloir donner les prénoms de Hypolite [sic] Lucien. Les dites déclarations et présentations faites en présence de François Joseph Chatelain âgé de cinquante six ans et François Joseph Lombard âgé de trente cinq ans les deux cultivateurs résident en cette commune, et ont les père et témoins signé avec nous [signatures : Chatelain, Roch, Lombard, Mougin] ». Prénom de l'enfant écrit « Hypolite » dans l'acte (marge : « Hypolite Lucien »).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Roch Claude Léger Louis",
+        "role": "père, déclarant",
+        "age": "36 ans"
+      },
+      {
+        "nom": "Bourgeois Marie Julie",
+        "role": "mère",
+        "age": "34 ans"
+      },
+      {
+        "nom": "Chatelain François Joseph",
+        "role": "témoin",
+        "age": "56 ans"
+      },
+      {
+        "nom": "Lombard François Joseph",
+        "role": "témoin",
+        "age": "35 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0029",
+    "tache": "T0008",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images obtenues par script (API visionneuse /visualizer/api?naan&arkName&uuid, puis /images/<uuid>.jpg avec cookie + Referer), sans Chrome. Les deux actes nomment les mêmes parents : Claude Léger (Légier) Louis Roch, douanier, et Marie Julie (Mélitine) Bourgeois (34 ans en 1837, 56 ans en 1859 : cohérent). Identification solide : le mariage cite la date de naissance du 23 févr. 1837 à Charquemont ; l'époux, horloger, épouse Honorine Erménie Poncot née à Dampjoux, ce qui rejoint l'acte déjà prouvé de Paul Léon Aimé Roch (PR0005 : père Hippolyte Lucien Roch, 27 ans, horloger ; mère Herminie Honorine Poncot). Le mariage écrit nettement « Poncot » avec un P, ce qui lève le doute de lecture noté dans PR0005. Extraits du chercheur fidèles ; écarts mineurs sans effet : 3e prénom de la mère lu « Méli[?]tine » (chercheur : « Métiline [Mélitine] ») ; dans la marge du mariage je lis « Erménie » (chercheur : « Erminie »), le corps de l'acte dit « Erménie » ; le chercheur écrit « Dampricard », l'acte dit « Damprichard ». Signature du maire en 1837 illisible pour moi (chercheur : Mougin). Divergence MyHeritage sur le décès du père (20 mai 1852) non tranchée par ces actes, comme le dit le chercheur.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0030": {
+    "type_acte": "mariage",
+    "date": "25 MAY 1859",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, M 1843-1872, acte n° 6 de 1859",
+    "vue": "média 112/233, page de gauche, bas (acte n° 6, suite sur la page de droite)",
+    "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/2b6f617e-8e77-4515-ad49-fc9f8b002575",
+    "extrait": "Marge : « N° 6. Mariage entre Roch, Hippolyte Lucien et Ponçot, Honorine Erminie, 25 Mai ». « L'an mil huit cent cinquante neuf le vingt cinquième jour du mois de mai, à six heures du matin, par devant nous Petit, Michel Napoléon Joseph, Maire, Officier de l'état civil de la commune de Charquemont […] ont comparu publiquement en la maison commune Roch, Hippolyte Lucien, âgé de vingt deux ans, horloger, né en cette commune, domicilié à la Combe de Dampricard [Damprichard], né en cette commune le vingt trois février mil huit cent trente sept, comme il est constaté par son acte de naissance existant dans le registre des actes de naissances de cette commune, fils majeur de feu Roch, Claude Légier Louis, en son vivant retraité des douanes, domicilié et décédé au Cartot, commune de Luisans, comme il est constaté par son acte de décès délivré par le Greffier du tribunal civil séant à Baume [-les-Dames], homologué par le président du même tribunal le seize avril dernier, et de Bourgeois Marie Julie Métiline [Mélitine], sa veuve, âgée de cinquante six ans sans profession, domiciliée à ladite Combe de Dampricard, ici présente et consentante ; et Dlle Ponçot Honorine Erménie, âgée de dix huit ans, née à Dampjoux, horlogère, domiciliée au village de Charquemont, née à Dampjoux le cinq du mois de juin mil huit cent quarante […] fille mineure de feu Ponçot Adolphe, sous-brigadier des douanes […] et de feue Boichot Marie Joseph Delphine […]. » Témoins et signatures non relus. Signatures visibles dont « veuve Roch née Bourgeois ».",
+    "personnes_citees": [
+      {
+        "nom": "Roch Hippolyte Lucien",
+        "role": "époux",
+        "age": "22 ans"
+      },
+      {
+        "nom": "Roch Claude Légier Louis",
+        "role": "père de l'époux, décédé",
+        "age": null
+      },
+      {
+        "nom": "Bourgeois Marie Julie Mélitine",
+        "role": "mère de l'époux, veuve",
+        "age": "56 ans"
+      },
+      {
+        "nom": "Ponçot Honorine Erminie",
+        "role": "épouse",
+        "age": "18 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0030",
+    "tache": "T0008",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images obtenues par script (API visionneuse /visualizer/api?naan&arkName&uuid, puis /images/<uuid>.jpg avec cookie + Referer), sans Chrome. Les deux actes nomment les mêmes parents : Claude Léger (Légier) Louis Roch, douanier, et Marie Julie (Mélitine) Bourgeois (34 ans en 1837, 56 ans en 1859 : cohérent). Identification solide : le mariage cite la date de naissance du 23 févr. 1837 à Charquemont ; l'époux, horloger, épouse Honorine Erménie Poncot née à Dampjoux, ce qui rejoint l'acte déjà prouvé de Paul Léon Aimé Roch (PR0005 : père Hippolyte Lucien Roch, 27 ans, horloger ; mère Herminie Honorine Poncot). Le mariage écrit nettement « Poncot » avec un P, ce qui lève le doute de lecture noté dans PR0005. Extraits du chercheur fidèles ; écarts mineurs sans effet : 3e prénom de la mère lu « Méli[?]tine » (chercheur : « Métiline [Mélitine] ») ; dans la marge du mariage je lis « Erménie » (chercheur : « Erminie »), le corps de l'acte dit « Erménie » ; le chercheur écrit « Dampricard », l'acte dit « Damprichard ». Signature du maire en 1837 illisible pour moi (chercheur : Mougin). Divergence MyHeritage sur le décès du père (20 mai 1852) non tranchée par ces actes, comme le dit le chercheur.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0032": {
+    "type_acte": "naissance",
+    "date": "14 JUN 1892",
+    "lieu": "Serrada (Folgaria), Trentin, Italie",
+    "depot": "Nati in Trentino, relevé",
+    "cote": "Fiche nascita_1346123 (Serrada - S. Cristina) ; fiche jumelle nascita_2019508 (Sacco - S. Giovanni Battista)",
+    "vue": "",
+    "url": "https://www.natitrentino.mondotrentino.net/openpa/data/nascite (POST JSON, q = cognome filz, 1815-1923)",
+    "extrait": "Relevé (image non vue). Serrada : Filz Olderico, 1892-06-14, père Cesare, mère Troier Giuseppina. Sacco : Filz Olderico Guerrino, 1892-06-14, père Basilio, mère Trojer Giuseppina. Autres enfants de Cesare et Giuseppina à Serrada : Guido 1889-09-26 (nascita_1346122), Luigi 1894-09-29 (nascita_1346124) ; à Sacco, père « Cesare Basilio » : Guido Lino Maria 1889, Giuseppina Amelia Maria 1890, Chiara Rachele Maria et Annibale Emilio Giuseppe 1898, Anna Massimina Maria 1899.",
+    "personnes_citees": [
+      {
+        "nom": "Filz Olderico Guerrino",
+        "role": "enfant",
+        "age": "né 14 juin 1892"
+      },
+      {
+        "nom": "Filz Cesare Basilio",
+        "role": "père",
+        "age": null
+      },
+      {
+        "nom": "Trojer Giuseppina",
+        "role": "mère",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0032",
+    "tache": "T0036",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Même lecture que le chercheur. Contrôle de cohérence : fratrie Angelo/Rachele Filz à Serrada 1853-1865 (6 enfants, Cesare Basilio dernier) ; homonymes écartés (Cesare 1848 fils de Battista ; Cesare père de Cesare Giovanni 1856 et d'une Neonata 23 août 1865, mère Volani Teresa) ; seul Cesare Basilio avant 1892 = celui de 1865 (autres : 1894 fils de Cirillo, 1913 fils de Guido). Les enfants de Giuseppina Trojer à Sacco (père Cesare Basilio, 1889-1899) et à Serrada (père Cesare) : Olderico 1892 père Basilio/Cesare, cohérent ; une fille Chiara Rachele (1898) porte le prénom de la grand-mère Rachele, indice supplémentaire. Réserves : un seul transcripteur (index), image non vue, aucune cote ; cognome_madre Filz = nom de jeune fille ou nom du mari, identique sur les six fiches de la fratrie. Écart MyHeritage (naissance 1856) à écarter comme le chercheur. Confiance moyenne (niveau B).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0035": {
+    "type_acte": "naissance",
+    "date": "10 AUG 1844",
+    "lieu": "Chamesol, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Chamesol, Naissances N 1823-1872, acte n° 10 de 1844",
+    "vue": "124/288",
+    "url": "https://archives.doubs.fr/ark:/25993/tp26xskbgl1m/4fad36ec-83b4-4175-9aa2-43310e6dc4f2",
+    "extrait": "N° 10. « L'an mil huit cent quarante quatre, le dix du mois d'août à neuf heures du matin, pardevant nous Charles Doupeney [?] maire officier de l'état civil de la commune de Chamesol, canton de St Hypolite, département du Doubs, est comparu Pierre Joseph Xavier Curtit âgé de trente neuf ans cultivateur domicilié à Chamesol, lequel nous a présenté un enfant du sexe masculin né le dix dudit mois d'août à une heure après minuit, de lui déclarant en sa maison à Chamesol, et de Jeanne Scholastique Dusauley [?] âgée de trente cinq ans cultivatrice domiciliée à Chamesol son épouse, et auquel il a déclaré vouloir donner les prénoms de Lucien Pierre Laurent. Les dites déclaration et présentation faites en présence de Jacques Joseph Doupeney [?] âgé de quarante quatre ans, et de Pierre Augustin Doupeney âgé de quarante ans les deux cultivateurs domiciliés à Chamesol, et ont les père et témoins signé avec nous le présent acte de naissance après qu'il leur en a été fait lecture. » Signatures : X Curtit [?], Doupeney (maire), etc. Le n° 10 est en haut de la page de gauche de la vue 124 (double page).",
+    "personnes_citees": [
+      {
+        "nom": "Curtit Lucien Pierre Laurent",
+        "role": "enfant",
+        "age": "né le 10 août 1844 à 1 h après minuit"
+      },
+      {
+        "nom": "Curtit Pierre Joseph Xavier",
+        "role": "père",
+        "age": "39"
+      },
+      {
+        "nom": "Dusauley Jeanne Scholastique",
+        "role": "mère",
+        "age": "35"
+      },
+      {
+        "nom": "Doupeney Jacques Joseph",
+        "role": "témoin",
+        "age": "44"
+      },
+      {
+        "nom": "Doupeney Pierre Augustin",
+        "role": "témoin",
+        "age": "40"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0035",
+    "tache": "T0011",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json : Pierre Joseph Xavier Curtit et Jeanne Scholastique, son épouse ; date (10 août 1844, Chamesol), âges et prénoms de l'enfant concordent. Seul écart de lecture : nom de la mère, je lis « Dusaulcy » (le c est net en zoom, même forme que dans « Scholastique ») là où le chercheur lit « Dusauley » ; variante graphique (Dussaulay en 1869, Dussaulcy dans les pistes), à noter « Dusaulcy » plutôt que « Dusauley ». Maire et témoins : Pouppeney / Doupeney, sans incidence. Identification : trois prénoms rares identiques, même commune, âge 26 ans en sept. 1870 et 43 ans en déc. 1887 compatibles ; l'appui du mariage de 1869 (Curtit Lucien, frère de l'époux, 25 ans, fils des mêmes parents) n'a pas été relu par moi mais n'est pas nécessaire au lien ; homonyme très improbable. Aucune mention marginale.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0036": {
+    "type_acte": "mariage",
+    "date": "8 SEP 1869",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Mariages M 1843-1872, acte n° 7 de 1869",
+    "vue": "205/233",
+    "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/057602b4-7d8d-4699-914e-2e081d8bab3a",
+    "extrait": "Marge : « N° 7. Mariage entre Curtis Charles Xavier et Pêche Marie Alvina, le 8 7bre 1869 ». Corps : « L'an mil huit cent soixante neuf, le huit du mois de septembre, à neuf heures du matin, devant nous Petit Michel Napoléon Joseph, maire, officier de l'état civil de la commune de Charquemont, canton de Maîche, Doubs, ont comparu […] Curtis Charles Xavier âgé de vingt deux ans, horloger, domicilié au village de cette commune, né à Chamesol, canton de St Hippolyte, le quatre mars mil huit cent quarante sept […], majeur, fils légitime de feu Curtit Pierre Joseph Xavier, en son vivant cultivateur domicilié et décédé audit Chamesol le vingt et un décembre mil huit cent cinquante sept, comme il est constaté par son acte de décès, [et de] Dussaulay Jeanne Scholastique âgée de cinquante neuf ans sans profession domiciliée en cette commune, ici présente et consentante, d'une part ; et Delle Pêche Marie Alvina […] » Témoins : « 1° Curtit Lucien, frère de l'époux, âgé de vingt cinq ans, 2° de Prenel [?] Charles Auguste, beau-frère de l'époux, âgé de trente sept ans, 3° Jeannoutot Charles 22 ans, 4° Malfregeot Eugène Camille 21 ans, tous horlogers et domiciliés en cette commune. » Le début de la phrase de la mère (« et de ») est à la jonction des deux pages et n'a pas été relu mot à mot.",
+    "personnes_citees": [
+      {
+        "nom": "Curtis Charles Xavier",
+        "role": "époux",
+        "age": "22"
+      },
+      {
+        "nom": "Curtit Pierre Joseph Xavier",
+        "role": "père de l'époux, décédé",
+        "age": null
+      },
+      {
+        "nom": "Dussaulay Jeanne Scholastique",
+        "role": "mère de l'époux",
+        "age": "59"
+      },
+      {
+        "nom": "Pêche Marie Alvina",
+        "role": "épouse",
+        "age": "20"
+      },
+      {
+        "nom": "Curtit Lucien",
+        "role": "témoin, frère de l'époux",
+        "age": "25"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0036",
+    "tache": "T0011",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json : Pierre Joseph Xavier Curtit et Jeanne Scholastique, son épouse ; date (10 août 1844, Chamesol), âges et prénoms de l'enfant concordent. Seul écart de lecture : nom de la mère, je lis « Dusaulcy » (le c est net en zoom, même forme que dans « Scholastique ») là où le chercheur lit « Dusauley » ; variante graphique (Dussaulay en 1869, Dussaulcy dans les pistes), à noter « Dusaulcy » plutôt que « Dusauley ». Maire et témoins : Pouppeney / Doupeney, sans incidence. Identification : trois prénoms rares identiques, même commune, âge 26 ans en sept. 1870 et 43 ans en déc. 1887 compatibles ; l'appui du mariage de 1869 (Curtit Lucien, frère de l'époux, 25 ans, fils des mêmes parents) n'a pas été relu par moi mais n'est pas nécessaire au lien ; homonyme très improbable. Aucune mention marginale.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0037": {
+    "type_acte": "naissance",
+    "date": "3 FEB 1846",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Naissances N 1833-1864, acte n° 4 de 1846",
+    "vue": "116/320",
+    "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/308c45ac-3d9b-4796-9d6d-a41dcb356829",
+    "extrait": "Marge : « Pêche Reine Elisa le 3 février », n° 4. Texte : « L'an mil huit cent quarante six le trois février à dix heures du matin pardevant nous Ignace Joseph Mougin maire officier de l'état civil de la commune de Charquemont, canton de Maîche, département du Doubs, est comparu Fortuné Pêche âgé de trente huit ans, cordonnier résidant [au Mess…? lieu-dit, mot douteux] de cette commune, lequel nous a déclaré que ce présent jour à huit heures du matin il est né un enfant de sexe féminin, qu'il nous a présenté, et auquel il a déclaré vouloir donner les prénoms de Reine Elisa, le reconnaissant pour être le père de cet enfant et l'avoir eu de Marie Victorine Gauthier âgée de trente sept ans, horlogère résidante au même lieu, lequel enfant est né dans la maison Jacquin [?] au [lieu-dit] de cette commune » ; témoins François Xavier Mougin, 22 ans, et Alexandre Lombard, 42 ans, cultivateurs à Charquemont. Signatures : Pêche, Lombard, Mougin.",
+    "personnes_citees": [
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "enfant née",
+        "age": null
+      },
+      {
+        "nom": "Pêche Fortuné",
+        "role": "père (déclarant, reconnaît l'enfant)",
+        "age": "38"
+      },
+      {
+        "nom": "Gauthier Marie Victorine",
+        "role": "mère",
+        "age": "37"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0037",
+    "tache": "T0012",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Fortuné (Fortunat dans le décès) Pêche et Marie Victorine Gauthier. Enfant naturel reconnu par le père dans l'acte de naissance ; la mère est nommée dans l'acte (filiation maternelle par l'acte de naissance) et le décès de 1884 redit les deux parents. Identification solide : le décès relie la naissance du 3 fév. 1846 à l'épouse de Lucien Curtit (P0014, né 1844, 40 ans en 1884 : cohérent), décès déjà prouvé pour P0015 (PR0010). Petits écarts : forme « Fortunat » dans l'acte de 1884 (le chercheur écrit Fortuné partout) ; âge de la mère incohérent (37 ans en 1846, 68 en 1884) ; une surcharge d'une autre encre répète « Fortuné Pêche âgé de trente huit ans » en ligne 4 de l'acte de naissance, sans changer le sens. Lieu-dit de résidence illisible pour moi aussi.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0038": {
+    "type_acte": "deces",
+    "date": "16 AUG 1884",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Archives départementales du Doubs",
+    "cote": "Charquemont, Décès D 1873-1912, acte n° 20 de 1884",
+    "vue": "82/303",
+    "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/ca88b428-f845-41db-85a6-1e0920881c39",
+    "extrait": "Marge : « Décès de Pêche Reine Elisa, le 16 août 1884 », n° 20. Texte : « L'an mil huit cent quatre vingt quatre, le seize du mois d'août, à dix heures du matin […] sont comparus Curtit Lucien, âgé de quarante ans, et Guillerey Aloïde [?], âgé de trente deux ans, les deux horlogers domiciliés à Charquemont, le premier époux et le second voisin de la défunte […] que la nommée Pêche Reine Elisa, âgée de trente huit ans, épouse du premier déclarant, mêmes profession et domicile que son mari, était décédée en son domicile ce présent jour à sept heures du matin ; ajoutant que la défunte était née à Charquemont le trois février mil huit cent quarante six, fille de Pêche Fortuné, âgé de soixante quinze ans, cordonnier domicilié à Trévillers, et de Gauthier Victorine, âgée de soixante huit ans, sans profession domiciliée à Charquemont. »",
+    "personnes_citees": [
+      {
+        "nom": "Pêche Reine Elisa",
+        "role": "défunte",
+        "age": "38"
+      },
+      {
+        "nom": "Curtit Lucien",
+        "role": "déclarant, époux",
+        "age": "40"
+      },
+      {
+        "nom": "Pêche Fortuné",
+        "role": "père de la défunte",
+        "age": "75"
+      },
+      {
+        "nom": "Gauthier Victorine",
+        "role": "mère de la défunte",
+        "age": "68"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0038",
+    "tache": "T0012",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Fortuné (Fortunat dans le décès) Pêche et Marie Victorine Gauthier. Enfant naturel reconnu par le père dans l'acte de naissance ; la mère est nommée dans l'acte (filiation maternelle par l'acte de naissance) et le décès de 1884 redit les deux parents. Identification solide : le décès relie la naissance du 3 fév. 1846 à l'épouse de Lucien Curtit (P0014, né 1844, 40 ans en 1884 : cohérent), décès déjà prouvé pour P0015 (PR0010). Petits écarts : forme « Fortunat » dans l'acte de 1884 (le chercheur écrit Fortuné partout) ; âge de la mère incohérent (37 ans en 1846, 68 en 1884) ; une surcharge d'une autre encre répète « Fortuné Pêche âgé de trente huit ans » en ligne 4 de l'acte de naissance, sans changer le sens. Lieu-dit de résidence illisible pour moi aussi.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0039": {
+    "type_acte": "mariage",
+    "date": "30 MAY 1849",
+    "lieu": "Urtière, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Urtière, M 1793-1912 (166 vues), registre de 1849, acte n° 1 (début vue 77, fin vue 78)",
+    "vue": "77/166",
+    "url": "https://archives.doubs.fr/ark:/25993/l38c91jzvds7/4429dd47-18fd-41c4-a904-9a2cf57fd43f",
+    "extrait": "L'an mil huit cent quarante neuf le trente du mois de Mai à six heures du matin, par devant nous Louis Chardon maire, officier de l'état civil de la commune d'Urtière, canton de Maîche, département du Doubs, sont comparus en la maison commune Jean Joseph Auguste (dit Eugène vulgairement), âgé de vingt quatre ans, né à Montbaron commune de Goumois, horloger domicilié audit Montbaron, majeur, fils de défunt Louis Joseph Mercier en son vivant cultivateur audit Montbaron y étant décédé le vingt cinq novembre mil huit cent trente trois comme il est constaté par l'acte de décès délivré à Goumois le dix avril mil huit cent quarante huit, et de Mélanie Villemin [Willemin ?], âgée de cinquante sept ans, sans profession, domiciliée audit Montbaron, ici présente et consentante ; et demoiselle Marie Justine Choulet, âgée de vingt trois ans, cultivatrice domiciliée à Urtière, née à Maîche, fille majeure de défunt Jean Baptiste Désiré Choulet décédé à Urtière le premier avril mil huit cent quarante sept, et de Reine Joseph[?] Marceline Perriat [...] âgée de soixante six ans, cultivatrice domiciliée à Urtière, ici présente et consentante [...] Que Jean Joseph Auguste Eugène Mercier et Marie Justine Choulet sont unis par le mariage [...] en présence d'Aristide Léger[?], âgé de vingt huit ans, cultivateur domicilié à Urtière, beau-frère par alliance de l'époux, premier témoin, et de Charles Choulet âgé de vingt deux ans, cultivateur, second témoin, d'Auguste Clémence âgé de trente quatre ans horloger, troisième témoin, et d'Alexis Clémence âgé de cinquante et un ans cultivateur, [quatrième témoin] ; [...] Mélanie Villemin mère de l'époux a déclaré ne pouvoir signer. Table annuelle 1849 : « Mercier Jh Jh auguste Eugène à Choulet Marie Justine, 30 mai 1849 » (acte n° 1). Acte de 1851 (vue 81, mariage d'un frère Charles Zéphirin Mercier, né à Montbaron, 24 ans) : fils de défunt Louis Joseph Mercier, décédé à Goumois le 25 nov. 1833, et de défunte Mélanie Willemin, décédée à Montbaron le 11 nov. 1850.",
+    "personnes_citees": [
+      {
+        "nom": "Mercier Jean Joseph Auguste dit Eugène",
+        "role": "époux",
+        "age": "24 ans"
+      },
+      {
+        "nom": "Mercier Louis Joseph",
+        "role": "père de l'époux, décédé le 25 novembre 1833",
+        "age": null
+      },
+      {
+        "nom": "Villemin (Willemin) Mélanie",
+        "role": "mère de l'époux, présente et consentante",
+        "age": "57 ans"
+      },
+      {
+        "nom": "Choulet Marie Justine",
+        "role": "épouse",
+        "age": "23 ans"
+      },
+      {
+        "nom": "Choulet Jean Baptiste Désiré",
+        "role": "père de l'épouse, décédé le 1er avril 1847",
+        "age": null
+      },
+      {
+        "nom": "Perriat Reine Joseph Marceline",
+        "role": "mère de l'épouse",
+        "age": "66 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0039",
+    "tache": "T0023",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur : Louis Joseph Mercier (décédé à Montbaron le 25 nov. 1833, cultivateur) et Mélanie Villemin. Identification : P0026 « Joseph Eugène Mercier », époux de Justine Choulet à Urtière ; l'acte donne bien le prénom d'usage Eugène et l'épouse Marie Justine Choulet ; âge 24 ans en 1849 cohérent avec 38 ans en 1864 (naissance de P0016) ; argument du chercheur recevable (un seul mariage Mercier x Choulet à Urtière 1849-1859, l'autre étant le frère Charles Zéphirin, mêmes parents). Corrections de détail : (1) le lieu s'écrit Goumois (deux fois dans l'acte, commune du canton de Maîche), non « Gournois » : corriger les lieux de naissance de l'enfant et de décès du père en « Montbaron, Goumois, Doubs, France » ; (2) cet acte écrit la mère « Villemin » (deux fois, sans ambiguïté) ; « Willemin » vient de l'acte de 1851, à garder comme variante ; (3) témoin Aristide Ligier (signature « Aristide Ligier »), âge lu « trente huit ans » (le chercheur : 28 ; sans incidence). Naissance de l'époux non vue (âge seulement).",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0041": {
+    "type_acte": "naissance",
+    "date": "7 NOV 1825",
+    "lieu": "Maîche, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Maîche, N 1793-1842 (391 vues), registre 1825, acte n° 20 ; table annuelle 1825 en vue 279",
+    "vue": "278/391",
+    "url": "https://archives.doubs.fr/ark:/25993/p9fl3bhqn6zs/3cd55a2c-3b1b-4517-9aa8-57146acaddc5",
+    "extrait": "Page de droite, acte n° 20 : « L'an mil huit cent vingt cinq le sept novembre à midi devant nous Alexandre Mauvais maire faisant les fonctions d'officier public de l'état civil de la commune de Maîche canton du dit lieu département du Doubs : est comparu Jean Baptiste Désiré Choulet âgé de quarante cinq [?] ans cultivateur en cette commune, lequel nous a représenté un enfant du sexe féminin née ce présent jour à une heure du matin de lui déclarant et de Marie Reine Marcelline Perriot conte [Périot-Comte ?] âgée de quarante [?] ans sa légitime épouse ; à laquelle il a voulu donner les prénoms de Marie Justine ; les dites déclaration et présentation faites en présence des sieurs Charles Victor Méloy âgé de cinquante sept ans et d'Augusta Méloy âgé de vingt quatre ans les deux de Maîche ; et ont les père et témoins signé avec nous le présent acte de naissance après lecture. » Signatures : Méloy, A. Méloy, D. Choulet, Mauvais (maire). Table annuelle 1825 (vue 279) : « Choulet marie justine — 7 novembre ».",
+    "personnes_citees": [
+      {
+        "nom": "Choulet Jean Baptiste Désiré",
+        "role": "père, déclarant",
+        "age": "45 ans [?]"
+      },
+      {
+        "nom": "Perriot-Conte Marie Reine Marcelline",
+        "role": "mère",
+        "age": "40 ans [?]"
+      },
+      {
+        "nom": "Choulet Marie Justine",
+        "role": "enfant née le 7 novembre 1825 à 1 h du matin",
+        "age": null
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0041",
+    "tache": "T0024",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images téléchargées par script (ad25.py), URL identiques à la référence. Parents identiques à resultat.json : Jean Baptiste Désiré Choulet et Marie Reine Marceline Périot-Comte (graphie de la naissance lue Perriot/Serriot conte, initiale douteuse ; la lecture Périot-comte de l'acte de décès est nette). Identification : le décès nomme la même personne (Marie Justine Choulet, née à Maîche en 1825, 40 ans) avec les mêmes parents et l'époux Eugène Mercier d'Urtière, ce qui rattache à la mère de Léon Marcellin Mercier (preuves antérieures du dossier, non relues ici). Seul écart : date de naissance 6 déc (décès) vs 7 nov 1825 (acte de naissance, qui gagne), déjà signalé par le chercheur. Prénom de la mère complété de 'Josephte' dans l'acte de décès seulement.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0042": {
+    "type_acte": "deces",
+    "date": "6 NOV 1866",
+    "lieu": "Urtière, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Urtière, D an II-1912 (168 vues), registre 1866, acte n° 2 (début vue 101, fin en tête de vue 102 avec la table annuelle)",
+    "vue": "101-102/168",
+    "url": "https://archives.doubs.fr/ark:/25993/0qch62bxdptj/ce455e8b-33e0-45ea-8b8b-c8fc5c6f4564",
+    "extrait": "Acte n° 2, « Décès de Choulet Marie Justine » : « L'an mil huit cent soixante six le six du mois de novembre à cinq heure du soir par devant nous Marcelin Chardon maire officier de l'état civil de la commune d'Urtière canton de Maîche département du Doubs sont comparus Eugène Mercier âgé de quarante un ans cultivateur époux de la défunte et Aristide Ligier âgé de cinquante un ans cultivateur beaufrère par alliance de la défunte les deux domiciliés à Urtière lesquels nous ont déclaré que Marie Justine Choulet âgée de quarante ans cultivatrice domiciliée à Urtière était décédée le six de ce mois à cinq heure du matin était née à Maîche le six décembre [sic] mil huit cent vingt[…] » (vue 102, haut) « cinq, fille de Désiré Choulet et de Reine Josephte Marceline Périot-comte, épouse de Eugène Mercier. Après nous être assuré du décès […] ». Signatures : Aristide Ligier, Eug. Mercier, M. Chardon. Table annuelle des décès 1866 : n° 1 Jeannoutot Marie Célina, n° 2 « Choulet Marie Justine, 6 novembre 1866 ».",
+    "personnes_citees": [
+      {
+        "nom": "Choulet Marie Justine",
+        "role": "défunte, épouse de Eugène Mercier",
+        "age": "40 ans"
+      },
+      {
+        "nom": "Choulet Désiré",
+        "role": "père de la défunte",
+        "age": null
+      },
+      {
+        "nom": "Périot-comte Reine Josephte Marceline",
+        "role": "mère de la défunte",
+        "age": null
+      },
+      {
+        "nom": "Mercier Eugène",
+        "role": "époux, déclarant",
+        "age": "41 ans"
+      },
+      {
+        "nom": "Ligier Aristide",
+        "role": "beau-frère par alliance, déclarant",
+        "age": "51 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0042",
+    "tache": "T0024",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Images téléchargées par script (ad25.py), URL identiques à la référence. Parents identiques à resultat.json : Jean Baptiste Désiré Choulet et Marie Reine Marceline Périot-Comte (graphie de la naissance lue Perriot/Serriot conte, initiale douteuse ; la lecture Périot-comte de l'acte de décès est nette). Identification : le décès nomme la même personne (Marie Justine Choulet, née à Maîche en 1825, 40 ans) avec les mêmes parents et l'époux Eugène Mercier d'Urtière, ce qui rattache à la mère de Léon Marcellin Mercier (preuves antérieures du dossier, non relues ici). Seul écart : date de naissance 6 déc (décès) vs 7 nov 1825 (acte de naissance, qui gagne), déjà signalé par le chercheur. Prénom de la mère complété de 'Josephte' dans l'acte de décès seulement.",
+      "modele": "opus",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0043": {
+    "type_acte": "deces",
+    "date": "13 JUN 1909",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Charquemont, D 1873-1912, acte n° 15 de 1909",
+    "vue": "269/303",
+    "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/e905b223-92ac-44ef-8394-626144f555e5",
+    "extrait": "Marge : « Décès de Jeanneret, Cécile Elisa. Le 13 juin 1909 ». Texte : l'an 1909, le quatorze juin, à cinq heures du soir, comparaissent Laurent Henri, 44 ans, facteur rural, et Beaufils Lucien, 52 ans, horloger, domiciliés à Charquemont, ni parent ni voisin de la défunte ; déclarent que Jeanneret Cécile Elisa, âgée de cinquante-cinq ans, horlogère domiciliée à Charquemont, épouse de Roy Victor Emile, âgé de cinquante-sept ans, horloger, est décédée en son domicile, maison Binétruy, le jour d'hier à onze heures et demie du soir ; « fille de feu Jeanneret Jules Albert et de feue Marianne Ilste [?], était née à la Chaux-de-Fonds (Suisse), le dix-neuf juin mil huit cent cinquante-quatre ».",
+    "personnes_citees": [
+      {
+        "nom": "Jeanneret Cécile Elisa",
+        "role": "défunte",
+        "age": "55 ans"
+      },
+      {
+        "nom": "Jeanneret Jules Albert",
+        "role": "père (feu)",
+        "age": null
+      },
+      {
+        "nom": "Ilste [?] Marianne",
+        "role": "mère (feue)",
+        "age": null
+      },
+      {
+        "nom": "Roy Victor Emile",
+        "role": "époux",
+        "age": "57 ans"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0043",
+    "tache": "T0025",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à resultat.json. Nom de la mère (Ilste) douteux à la lecture, à garder avec [?]. Âge déclaré 55 ans alors que 19/06/1854 -> 54 ans (incohérence mineure de l'acte). Ici l'identité repose sur l'acte même (défunte nommée), pas d'homonymie en jeu.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0044": {
+    "type_acte": "naissance",
+    "date": "4 MAY 1920",
+    "lieu": "Bourguignon-sous-Montbavin, Aisne, France",
+    "depot": "Archives départementales de l'Aisne",
+    "cote": "1 E 126/4_10 (acte n° 5)",
+    "vue": "3/5",
+    "url": "https://archives.aisne.fr/ark:/63271/2282760/daogrp/0/3",
+    "extrait": "Le quatre mai mil neuf cent vingt, à quatre heures, est née Fernande Juliette Jeanne Azélie Delsaux, du sexe féminin, de Jules Edouard Henri Joseph Delsaux, âgé de quarante ans, profession de cultivateur, et de Juliette Adelaïde Copin, cultivatrice, âgée de quarante ans, son épouse, domiciliés à Bourguignon-sous-Montbavin. Dressé à douze heures sur déclaration du père, en présence de Humbert Emile Jules Désiré [?] (48 ans, épicier, Bourguignon) et de Hourt Nicolas [?] (59 ans, éclusier, Chavignon). Marge : « De Delsaux ... Décédée à Bourguignon s/Montbavin le 28 sept 1951 ». Acte n° 5.",
+    "personnes_citees": [
+      {
+        "nom": "Fernande Juliette Jeanne Azélie Delsaux",
+        "role": "enfant",
+        "age": "0"
+      },
+      {
+        "nom": "Jules Edouard Henri Joseph Delsaux",
+        "role": "père",
+        "age": "40"
+      },
+      {
+        "nom": "Juliette Adélaïde Copin",
+        "role": "mère",
+        "age": "40"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0044",
+    "tache": "T0057",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents identiques à ceux du chercheur. Seule réserve : nom de la mère lu Cop[in] (dernière lettres un peu serrées). Identification de cette Fernande avec l'épouse De Groote non prouvée par l'acte lui-même, mais cohérente (même commune, décès 1951 un an après la naissance de Marie-Cécile en 1950 ; la parenté Fernande-Marie-Cécile est par ailleurs acquise sur décision de Clément). Parents de Fernande non vérifiés par leurs propres actes (non requis ici).",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0045": {
+    "type_acte": "naissance",
+    "date": "6 NOV 1880",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+    "vue": "487/598",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/c148de0e-a371-4c0d-bcec-35039bf89f8b",
+    "extrait": "Acte n° 18 (page gauche, bas), Naissance, marge : Copin Juliette Adélaïde. « L'an mil huit cent quatre vingt, le six Novembre, à dix heures du matin, par devant nous Henri Herbet, Maire, officier de l'état civil de la commune de Haynecourt, canton de Cambrai Ouest... a comparu François Copin âgé de vingt-six [?] ans, chaumier [?], domicilié en cette commune, lequel nous a présenté un enfant du sexe féminin né aujourd'hui à sept heures du matin, de lui déclarant et de Hortense Lefebvre âgée de vingt-six [?] ans, [profession illisible], son épouse, domiciliée en cette commune, et auquel il a déclaré vouloir donner les prénoms de Juliette Adélaïde. Témoins : François Bouchez [?] âgé de quarante-deux [?] ans... et Charles [illisible] âgé de vingt-huit [?] ans ». Marge : mention de mariage (illisible, mairie de Rumilly, Haute-Savoie ; copie de l'acte). Table annuelle 1880 (vue 488) : Copin Juliette Adélaïde, 6 novembre 1880, n° 18.",
+    "personnes_citees": [
+      {
+        "nom": "Copin Juliette Adélaïde",
+        "role": "enfant",
+        "age": "0"
+      },
+      {
+        "nom": "Copin François",
+        "role": "père",
+        "age": "26 [?]"
+      },
+      {
+        "nom": "Lefebvre Hortense",
+        "role": "mère",
+        "age": "26 [?]"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0045",
+    "tache": "T0061",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents lus indépendamment identiques (François Copin, Hortense Lefebvre). Détails mineurs divergents/illisibles (heure de naissance, profession) sans incidence. Mention marginale non lue. Résolution de l'image moyenne mais noms clairs.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0046": {
+    "type_acte": "index",
+    "date": "6 NOV 1880",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "5 Mi 013 R 013 (TD 1873-1882)",
+    "vue": "60/66",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/2a881fb3-7da2-4f91-aa05-480a1fa4bd43",
+    "extrait": "Table décennale des naissances 1873-1882 : Copin Juliette Adélaïde, 6 9bre 1880.",
+    "personnes_citees": [
+      {
+        "nom": "Copin Juliette Adélaïde",
+        "role": "enfant",
+        "age": ""
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0046",
+    "tache": "T0061",
+    "confiance": "forte",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "Parents lus indépendamment identiques (François Copin, Hortense Lefebvre). Détails mineurs divergents/illisibles (heure de naissance, profession) sans incidence. Mention marginale non lue. Résolution de l'image moyenne mais noms clairs.",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0047": {
+    "type_acte": "mariage",
+    "date": "12 NOV 1879",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+    "vue": "478/598",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/060cff24-113b-462c-98d3-7039a769327c",
+    "extrait": "Acte n° 22, marge : Mariage Copin François / Lefebvre Hortense. « L'an mil huit cent soixante dix neuf, le douze Novembre à dix heures du matin [...] ont comparu François Copin âgé de vingt cinq ans, charron, né à Haynecourt le [illisible] mil huit cent cinquante quatre, domicilié à Haynecourt, fils majeur et légitime de François Copin âgé de soixante cinq [?] ans, charron [?], et de Suzanne Sevez [?] âgée de cinquante cinq ans, ménagère, tous deux domiciliés en cette commune, ici présents et consentants d'une part, et Demoiselle Hortense Lefebvre âgée de vingt cinq ans, lingère, née à Haynecourt le premier mai [?] mil huit cent cinquante quatre, domiciliée à Haynecourt, fille majeure et légitime de Jean Philippe Lefebvre âgé de cinquante cinq ans, cultivateur, domicilié à Haynecourt ici présent et consentant, et de [prénom illisible] Lacroix [?] décédée à Haynecourt le vingt un mars mil huit cent soixante douze [...] ». Contrat de mariage devant notaire à Cambrai [...].",
+    "personnes_citees": [
+      {
+        "nom": "Copin François",
+        "role": "époux",
+        "age": "25"
+      },
+      {
+        "nom": "Copin François",
+        "role": "père de l'époux",
+        "age": "65 [?]"
+      },
+      {
+        "nom": "Sevez Suzanne [?]",
+        "role": "mère de l'époux",
+        "age": "55"
+      },
+      {
+        "nom": "Lefebvre Hortense",
+        "role": "épouse",
+        "age": "25"
+      },
+      {
+        "nom": "Lefebvre Jean Philippe",
+        "role": "père de l'épouse",
+        "age": "55"
+      }
+    ],
+    "niveau": "A",
+    "consulte_le": "2026-12-19",
+    "id": "PR0047",
+    "tache": "T0062",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0048": {
+    "type_acte": "index",
+    "date": "12 NOV 1879",
+    "lieu": "Haynecourt, Nord, France",
+    "depot": "Archives départementales du Nord",
+    "cote": "5 Mi 013 R 013 (TD 1873-1882)",
+    "vue": "63/66",
+    "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/105bef4c-f522-418b-a055-b1069e67c45e",
+    "extrait": "Table décennale des mariages 1873-1882 : Copin François x Lefebvre Hortense, 12 9bre 1879 [date lue sur vignette, un chiffre d'année incertain].",
+    "personnes_citees": [
+      {
+        "nom": "Copin François",
+        "role": "époux",
+        "age": ""
+      },
+      {
+        "nom": "Lefebvre Hortense",
+        "role": "épouse",
+        "age": ""
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0048",
+    "tache": "T0062",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "confirme",
+      "notes": "",
+      "modele": "sonnet",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0049": {
+    "id": "PR0049",
+    "type_acte": "mariage",
+    "date": "1846",
+    "lieu": "Charquemont, Doubs, France",
+    "depot": "Geneanet (relevé)",
+    "cote": "https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890",
+    "vue": null,
+    "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=P%C3%AAche&prenom=Fortun%C3%A9&type_periode=between&from=1786&to=1890",
+    "extrait": "epoux : Fortuné PÊCHE; epouse : Marie Victorine GAUTHIER",
+    "personnes_citees": [
+      {
+        "nom": "Fortuné PÊCHE",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Marie Victorine GAUTHIER",
+        "role": "epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "geneanet",
+    "moteur": "index"
+  },
+  "PR0050": {
+    "id": "PR0050",
+    "type_acte": "naissance",
+    "date": "6 août 1896 (baptême 7 août 1896)",
+    "lieu": "San Mauro Abate, Trambileno, Trento, Italie",
+    "depot": "FamilySearch (index)",
+    "cote": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+    "vue": null,
+    "url": null,
+    "extrait": "enfant : Amelia Ermenegilda Bisoffi; pere : Francesco Bisoffi; mere : Maria Bisoffi",
+    "personnes_citees": [
+      {
+        "nom": "Amelia Ermenegilda Bisoffi",
+        "role": "enfant",
+        "age": null
+      },
+      {
+        "nom": "Francesco Bisoffi",
+        "role": "pere",
+        "age": null
+      },
+      {
+        "nom": "Maria Bisoffi",
+        "role": "mere",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0051": {
+    "id": "PR0051",
+    "type_acte": "mariage",
+    "date": "12 juin 1865",
+    "lieu": "Saulces-Monclin, Ardennes, France",
+    "depot": "FamilySearch (index)",
+    "cote": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+    "vue": null,
+    "url": null,
+    "extrait": "epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Joseph Favre; mere_epouse : Victoire Barbazon",
+    "personnes_citees": [
+      {
+        "nom": "Louise Adèle Favre",
+        "role": "epouse",
+        "age": null
+      },
+      {
+        "nom": "Jean Baptiste MacQuart",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Pierre Joseph Favre",
+        "role": "pere_epouse",
+        "age": null
+      },
+      {
+        "nom": "Victoire Barbazon",
+        "role": "mere_epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0052": {
+    "id": "PR0052",
+    "type_acte": "mariage",
+    "date": "28 mai 1865 (publication des bans)",
+    "lieu": "Saulces-Monclin, Ardennes, France",
+    "depot": "FamilySearch (index)",
+    "cote": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+    "vue": null,
+    "url": null,
+    "extrait": "epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Favre; mere_epouse : Victoire Barbazon",
+    "personnes_citees": [
+      {
+        "nom": "Louise Adèle Favre",
+        "role": "epouse",
+        "age": "naissance 1843"
+      },
+      {
+        "nom": "Jean Baptiste MacQuart",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Pierre Favre",
+        "role": "pere_epouse",
+        "age": null
+      },
+      {
+        "nom": "Victoire Barbazon",
+        "role": "mere_epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0053": {
+    "id": "PR0053",
+    "type_acte": "mariage",
+    "date": "4 juin 1865 (publication des bans)",
+    "lieu": "Saulces-Monclin, Ardennes, France",
+    "depot": "FamilySearch (index)",
+    "cote": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+    "vue": null,
+    "url": null,
+    "extrait": "epouse : Louise Adèle Favre; epoux : Jean Baptiste MacQuart; pere_epouse : Pierre Favre; mere_epouse : Victoire Barbazon",
+    "personnes_citees": [
+      {
+        "nom": "Louise Adèle Favre",
+        "role": "epouse",
+        "age": "naissance 1843"
+      },
+      {
+        "nom": "Jean Baptiste MacQuart",
+        "role": "epoux",
+        "age": null
+      },
+      {
+        "nom": "Pierre Favre",
+        "role": "pere_epouse",
+        "age": null
+      },
+      {
+        "nom": "Victoire Barbazon",
+        "role": "mere_epouse",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "familysearch",
+    "moteur": "index"
+  },
+  "PR0054": {
+    "id": "PR0054",
+    "type_acte": "deces",
+    "date": "26/06/2015",
+    "lieu": "Versailles (78)",
+    "depot": "INSEE, fichier des décès (MatchID)",
+    "cote": "566",
+    "vue": null,
+    "url": "https://deces.matchid.io/id/SR1zkTphvwpK",
+    "extrait": "Pierre Favre, né le 13/04/1927 à Chezard-St-Martin (?), décédé le 26/06/2015 à Versailles (78)",
+    "personnes_citees": [
+      {
+        "nom": "Pierre Favre",
+        "role": "defunt",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "matchid",
+    "moteur": "index"
+  },
+  "PR0055": {
+    "id": "PR0055",
+    "type_acte": "deces",
+    "date": "entre 1850 et 1900",
+    "lieu": "Fresnes-en-Tardenois, Aisne, France",
+    "depot": "Geneanet (relevé)",
+    "cote": "Relevés de décès, Aisne",
+    "vue": null,
+    "url": null,
+    "extrait": "defunt : Joséphine Clarine BAPPENEAU; conjoint : Henry Jean Baptiste BOUCHEZ",
+    "personnes_citees": [
+      {
+        "nom": "Joséphine Clarine BAPPENEAU",
+        "role": "defunt",
+        "age": null
+      },
+      {
+        "nom": "Henry Jean Baptiste BOUCHEZ",
+        "role": "conjoint",
+        "age": null
+      }
+    ],
+    "niveau": "B",
+    "confiance": "moyenne",
+    "consulte_le": "2026-12-19",
+    "source_index": "geneanet",
+    "moteur": "index"
+  },
+  "PR0056": {
+    "type_acte": "index",
+    "date": "30 DEC 1935",
+    "lieu": "Les Écorces, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Tables décennales, Les Écorces 1933-1942 (actes de décès), AE 00146, média 6-7/7",
+    "vue": "média 7/7",
+    "url": "https://archives.doubs.fr/ark:/25993/d3s87wg0tvhc/807bbf9b-0a12-4d1e-908c-9037f5d9c447",
+    "extrait": "Table décennale des décès, Les Écorces 1933-1942 : « ROCH Paul, Aimé, Désiré … 30 Décembre 1935 » (prénoms différents de Paul Léon Aimé ; retenu car domicilié aux Écorces le 5 juin 1920 d'après l'acte de mariage de son fils, absent des tables de Charquemont 1893-1952).",
+    "personnes_citees": [
+      {
+        "nom": "Roch Paul Aimé Désiré",
+        "role": "défunt",
+        "age": ""
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0056",
+    "tache": "manuel",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "à confirmer",
+      "notes": "Table décennale : nom et date seulement. Acte à lire pour confirmer parents, âge, conjoint.",
+      "modele": "claude",
+      "date": "2026-12-19"
+    }
+  },
+  "PR0057": {
+    "type_acte": "index",
+    "date": "21 AUG 1941",
+    "lieu": "Les Écorces, Doubs, France",
+    "depot": "AD Doubs",
+    "cote": "Tables décennales, Les Écorces 1933-1942 (actes de décès), AE 00146, média 6-7/7",
+    "vue": "média 6/7",
+    "url": "https://archives.doubs.fr/ark:/25993/d3s87wg0tvhc/1c9fea76-b9a7-4855-b7e5-93368b30b1a2",
+    "extrait": "Table décennale des décès, Les Écorces 1933-1942 : « CURTIT Marie, Irma, Valentine … 21 Août 1941 ».",
+    "personnes_citees": [
+      {
+        "nom": "Curtit Marie Irma Valentine",
+        "role": "défunt",
+        "age": ""
+      }
+    ],
+    "niveau": "B",
+    "consulte_le": "2026-12-19",
+    "id": "PR0057",
+    "tache": "manuel",
+    "confiance": "moyenne",
+    "verification": {
+      "verdict": "à confirmer",
+      "notes": "Table décennale : nom et date seulement. Acte à lire pour confirmer parents, âge, conjoint.",
+      "modele": "claude",
+      "date": "2026-12-19"
+    }
+  }
+}

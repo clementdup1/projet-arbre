@@ -1,0 +1,46 @@
+{
+  "sosa": 197,
+  "generation": 7,
+  "nom": "Simonnin",
+  "prenoms": "Marie Antoine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1791",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 196
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Adolphe PONCOT & Marie BOICHOT | Type de document : Mariage | Mariage : 27 déc 1836 - Dampjoux (EC), Dampjoux, Doubs, Bourgogne-Franche-Comté, France | Époux : Nom :Adolphe PONCOTNaissance :Environ 1813Résidence :Environ 1836nçois PONCOTFather's Birth :Environ 1782Mère :Marie Antoine SIMONNINMother's Birth :Environ 1792 | Épouse : | Nom : Marie BOICHOT | Naissance : Environ 1808 | Profession : Cultivatrice | Père : Antoine François BOICHOT | Father's Birth : Environ 1774 | Mère : Généreuse SIMONNIN | Mother's Birth : Environ 1774 | Profession de la mère : Cultivatrice | famille_temoin : | Nom : Charles PONCOT | Naissance : Environ 1811 | famille_temoin : | Nom : Antoine François BOICHOT | Naissance : Environ 1774 | famille_temoin : | Nom : Célestin JOBARD | Naissance : Environ 1810 | famille_temoin : Victor JOBIN | Reference Number : 113320042021619107 | Notes : reconnaissance d'un enfant inscrit sur le registre de Dampjoux le 31/07/1831 sous le nom de BOICHOT Marie Félicie qu'ils reconnaissent pour leur fille | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500316"
+  },
+  "maj_le": "2026-12-19"
+}

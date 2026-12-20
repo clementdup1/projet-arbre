@@ -1,0 +1,314 @@
+{
+  "matchid": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "14/12/1971",
+        "annee": 1971,
+        "lieu": "Toutry (21)",
+        "ref": "12",
+        "url": "https://deces.matchid.io/id/dag5GclUhKdY",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Victoire Barbarin, né le 01/05/1902 à Paris / Paris 10e Arrondissement (75), décédé le 14/12/1971 à Toutry (21)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbarin",
+            "prenoms": "Victoire",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "01/05/1902",
+          "lieu": "Paris / Paris 10e Arrondissement (75)"
+        },
+        "_score": 5,
+        "_detail": [
+          "nom proche",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "30/03/1974",
+        "annee": 1974,
+        "lieu": "Hyères (83)",
+        "ref": "167",
+        "url": "https://deces.matchid.io/id/XohXytvac-cM",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Victorine Barbaron, né le 10/12/1910 à Paris / Paris 5e Arrondissement (75), décédé le 30/03/1974 à Hyères (83)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbaron",
+            "prenoms": "Victorine",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "10/12/1910",
+          "lieu": "Paris / Paris 5e Arrondissement (75)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "27/08/1976",
+        "annee": 1976,
+        "lieu": "Villiers-le-Bel (95)",
+        "ref": "536",
+        "url": "https://deces.matchid.io/id/iiU37UXlpban",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Victorine Juliette Barralon, né le 14/02/1893 à Ligny-en-Barrois (55), décédé le 27/08/1976 à Villiers-le-Bel (95)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barralon",
+            "prenoms": "Victorine Juliette",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "14/02/1893",
+          "lieu": "Ligny-en-Barrois (55)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "30/10/1995",
+        "annee": 1995,
+        "lieu": "Paris / Paris 15e Arrondissement (75)",
+        "ref": "2154",
+        "url": "https://deces.matchid.io/id/UdP__CjGQCqy",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Suzanne Victoire Barbanson, né le 05/12/1918 à Meudon (92), décédé le 30/10/1995 à Paris / Paris 15e Arrondissement (75)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbanson",
+            "prenoms": "Suzanne Victoire",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "05/12/1918",
+          "lieu": "Meudon (92)"
+        },
+        "_score": 5,
+        "_detail": [
+          "nom proche",
+          "prénoms 3",
+          "année dans la fenêtre"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "15/09/1975",
+        "annee": 1975,
+        "lieu": "Vénissieux (69)",
+        "ref": "278",
+        "url": "https://deces.matchid.io/id/-PWLseIz6FgC",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Marie Victorine Barralon, né le 04/10/1895 à Nozières (07), décédé le 15/09/1975 à Vénissieux (69)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barralon",
+            "prenoms": "Marie Victorine",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "04/10/1895",
+          "lieu": "Nozières (07)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "22/08/1977",
+        "annee": 1977,
+        "lieu": "Courzieu (69)",
+        "ref": "8",
+        "url": "https://deces.matchid.io/id/IPY6wbSNN9zr",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Jules Victorin Barbarin, né le 08/03/1896 à La Motte-d'Aveillans (38), décédé le 22/08/1977 à Courzieu (69)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbarin",
+            "prenoms": "Jules Victorin",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "08/03/1896",
+          "lieu": "La Motte-d'Aveillans (38)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "16/07/1990",
+        "annee": 1990,
+        "lieu": "Creil (60)",
+        "ref": "357",
+        "url": "https://deces.matchid.io/id/cBFTnr2kuBgz",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Lucie Victorine Barbanton, né le 29/04/1913 à Levis-Saint-Nom / Lévy-Saint-Nom (78), décédé le 16/07/1990 à Creil (60)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbanton",
+            "prenoms": "Lucie Victorine",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "29/04/1913",
+          "lieu": "Levis-Saint-Nom / Lévy-Saint-Nom (78)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "29/04/2006",
+        "annee": 2006,
+        "lieu": "Chauny (02)",
+        "ref": "176",
+        "url": "https://deces.matchid.io/id/QmqVJY7cX8hz",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Ernestine Victorine Barbancon, né le 25/04/1908 à Chauny (02), décédé le 29/04/2006 à Chauny (02)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbancon",
+            "prenoms": "Ernestine Victorine",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "25/04/1908",
+          "lieu": "Chauny (02)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "07/06/2006",
+        "annee": 2006,
+        "lieu": "Saintry-sur-Seine (91)",
+        "ref": "30",
+        "url": "https://deces.matchid.io/id/ajZNCSeI3CIj",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Renee Victorine Barbarin, né le 04/08/1925 à Corbeil Essonnes / Corbeil-Essonnes (91), décédé le 07/06/2006 à Saintry-sur-Seine (91)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barbarin",
+            "prenoms": "Renee Victorine",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "04/08/1925",
+          "lieu": "Corbeil Essonnes / Corbeil-Essonnes (91)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "04/03/2013",
+        "annee": 2013,
+        "lieu": "Firminy (42)",
+        "ref": "128",
+        "url": "https://deces.matchid.io/id/XXtF5ZMMt_hj",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Josette Victorine Anna Barralon, né le 20/01/1929 à Sainte-Sigolène (43), décédé le 04/03/2013 à Firminy (42)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Barralon",
+            "prenoms": "Josette Victorine Anna",
+            "sexe": "F"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "20/01/1929",
+          "lieu": "Sainte-Sigolène (43)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "prénoms différents"
+        ]
+      }
+    ]
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "26 mars 1846",
+        "lieu": "Saulces-Monclin, Ardennes, Champagne-Ardenne, France",
+        "collection": "France, Ardennes, registres paroissiaux et d'état civil, 1558-1893",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6V2K-SY92",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Fâvre",
+            "prenoms": "Louise Adèle"
+          },
+          {
+            "role": "pere",
+            "nom": "Fâvre",
+            "prenoms": "Pierre Joseph"
+          },
+          {
+            "role": "mere",
+            "nom": "Barbazon",
+            "prenoms": "Victoire"
+          }
+        ],
+        "annee": 1846,
+        "ref": "https://www.familysearch.org/ark:/61903/1:1:6V2K-SY92",
+        "depot": "FamilySearch (index)"
+      }
+    ]
+  }
+}

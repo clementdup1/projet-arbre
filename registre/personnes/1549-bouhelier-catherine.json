@@ -1,0 +1,38 @@
+{
+  "sosa": 1549,
+  "generation": 10,
+  "nom": "Bouhelier",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": 3098,
+  "mere": 3099,
+  "naissance": {
+    "date": "23 NOV 1643",
+    "lieu": "fournet-blancheroche-25",
+    "lieu_texte": "Fournet-Blancheroche, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1548
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500547"
+  },
+  "maj_le": "2026-12-19"
+}

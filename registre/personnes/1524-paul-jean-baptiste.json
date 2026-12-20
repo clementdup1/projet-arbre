@@ -1,0 +1,43 @@
+{
+  "sosa": 1524,
+  "generation": 10,
+  "nom": "Paul",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": 3048,
+  "mere": 3049,
+  "naissance": {
+    "date": "ABT 1701",
+    "lieu": "wasnes-au-bac-59",
+    "lieu_texte": "Wasnes-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 JAN 1781",
+    "lieu": "aubencheul-au-bac-59",
+    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 1525
+  },
+  "deces": {
+    "date": "19 MAR 1773",
+    "lieu": "aubencheul-au-bac-59",
+    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500440"
+  },
+  "maj_le": "2026-12-19"
+}

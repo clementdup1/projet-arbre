@@ -1,0 +1,38 @@
+{
+  "sosa": 12197,
+  "generation": 13,
+  "nom": "Leboucq",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 12196
+  },
+  "deces": {
+    "date": "24 JUL 1709",
+    "lieu": "oisy-le-verger-62",
+    "lieu_texte": "Oisy-le-Verger, Pas-de-Calais",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500465"
+  },
+  "maj_le": "2026-12-19"
+}

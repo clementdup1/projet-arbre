@@ -1,0 +1,38 @@
+{
+  "sosa": 441,
+  "generation": 8,
+  "nom": "Sandoz",
+  "prenoms": "Charlotte",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1780",
+    "lieu": "le-locle-ch",
+    "lieu_texte": "Le Locle, Canton de Neuchatel , Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 440
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500409"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,51 @@
+{
+  "sosa": 68,
+  "generation": 6,
+  "nom": "Macquart",
+  "prenoms": "Réol",
+  "sexe": "M",
+  "pere": null,
+  "mere": 137,
+  "naissance": {
+    "date": "ABT 1805",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 69
+  },
+  "deces": {
+    "date": "22 SEP 1869",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Réol MACQUART | Décès : 22 sept 1869 - Saulces-Monclin, Ardennes, Grand Est, France | Source : Archives des Ardennes | Information supplémentaire : eference Number EC08402-1869-D-000224-0000000967",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500387"
+  },
+  "maj_le": "2026-12-19"
+}

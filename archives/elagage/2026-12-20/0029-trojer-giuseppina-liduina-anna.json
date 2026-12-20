@@ -1,0 +1,94 @@
+{
+  "sosa": 29,
+  "generation": 4,
+  "nom": "Trojer",
+  "prenoms": "Giuseppina Liduina Anna",
+  "sexe": "F",
+  "pere": 58,
+  "mere": 59,
+  "naissance": {
+    "date": "14 OCT 1868",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": {
+    "date": "23 SEP 1868",
+    "lieu": "rovereto-it",
+    "lieu_texte": "San Marco Evangelista, Rovereto, Trento, Italy",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "mariage": {
+    "voir": 28
+  },
+  "deces": {
+    "date": "16 JUL 1949",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Trojer | Sexe : Homme | Naissance : 14 juin 1892 | Baptême : 16 juin 1892 - Sacco, Rovereto, Trento, Italia | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Trojer | Sexe : Homme | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Trojer | Sexe : Homme | Page # : 42",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Trojer | Sexe : Femme | Page # : 102",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Trojer | Sexe : Homme | Page # : 42",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Liduina Anna Trojer | Sexe : Femme | Naissance : 1868 | Baptême : 23 sept 1868 - San Marco Evangelista, Rovereto, Trento, Italy | Père : Giuseppe Trojer | Mère : Rosa Giacomozzi | Page # : 74",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppina Trojer | Sexe : Homme | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500014"
+  },
+  "maj_le": "2026-12-19"
+}

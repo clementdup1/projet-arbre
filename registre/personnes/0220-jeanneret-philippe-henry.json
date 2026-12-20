@@ -1,0 +1,43 @@
+{
+  "sosa": 220,
+  "generation": 7,
+  "nom": "Jeanneret",
+  "prenoms": "Philippe Henry",
+  "sexe": "M",
+  "pere": 440,
+  "mere": 441,
+  "naissance": {
+    "date": "23 SEP 1786",
+    "lieu": "le-locle-ch",
+    "lieu_texte": "Le Locle, Canton de Neuchatel , Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 221
+  },
+  "deces": {
+    "date": "8 OCT 1847",
+    "lieu": "2613-ch",
+    "lieu_texte": "Villeret, 2613, Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500403"
+  },
+  "maj_le": "2026-12-19"
+}

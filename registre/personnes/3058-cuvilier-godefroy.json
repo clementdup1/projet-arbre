@@ -1,0 +1,43 @@
+{
+  "sosa": 3058,
+  "generation": 11,
+  "nom": "Cuvilier",
+  "prenoms": "Godefroy",
+  "sexe": "M",
+  "pere": 6116,
+  "mere": 6117,
+  "naissance": {
+    "date": "ABT 1667",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "ABT 1696",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 3059
+  },
+  "deces": {
+    "date": "28 JUL 1742",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500502"
+  },
+  "maj_le": "2026-12-19"
+}

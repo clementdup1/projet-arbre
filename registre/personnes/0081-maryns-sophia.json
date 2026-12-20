@@ -1,0 +1,51 @@
+{
+  "sosa": 81,
+  "generation": 6,
+  "nom": "Maryns",
+  "prenoms": "Sophia",
+  "sexe": "F",
+  "pere": 162,
+  "mere": 163,
+  "naissance": {
+    "date": "1 MAY 1805",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "16 JAN 1844",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "deces",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, état civil, décès 1844, acte n° 2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oj1844.htm#j2",
+        "transcription": "Sophia Maryns, + 16-01-1844, 38 ans, spinster (fileuse), née à Mater, fille de Josephus Maryns et Maria Regina Delbecq, épouse de Martin De Groote | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "spinster (fileuse)"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date et lieu de naissance cités dans son acte de mariage (Dikkelvenne 1836 n° 13) ; acte de naissance non vu (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

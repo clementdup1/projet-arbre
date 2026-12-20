@@ -1,0 +1,43 @@
+{
+  "sosa": 3060,
+  "generation": 11,
+  "nom": "Dhordain",
+  "prenoms": "Guillaume",
+  "sexe": "M",
+  "pere": 6120,
+  "mere": 6121,
+  "naissance": {
+    "date": "24 NOV 1662",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "4 JUN 1728",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 3061
+  },
+  "deces": {
+    "date": "5 OCT 1728",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500508"
+  },
+  "maj_le": "2026-12-19"
+}

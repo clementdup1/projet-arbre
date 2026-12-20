@@ -1,0 +1,38 @@
+{
+  "sosa": 1529,
+  "generation": 10,
+  "nom": "Cuvilier",
+  "prenoms": "Marie Catherine",
+  "sexe": "F",
+  "pere": 3058,
+  "mere": 3059,
+  "naissance": {
+    "date": "ABT 1692",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1528
+  },
+  "deces": {
+    "date": "27 SEP 1768",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500495"
+  },
+  "maj_le": "2026-12-19"
+}

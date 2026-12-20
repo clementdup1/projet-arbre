@@ -1,0 +1,64 @@
+{
+  "sosa": 20,
+  "generation": 4,
+  "nom": "De Groote",
+  "prenoms": "Isidore",
+  "sexe": "M",
+  "pere": 40,
+  "mere": 41,
+  "naissance": {
+    "date": "27 FEB 1880",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "naissance",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, naissances 1880, acte n° 15",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1880.htm#j15",
+        "transcription": "Isidore De Groote, ° 27-02-1880, père Franciscus Xaverius De Groote, mère Philomena Van Huffel | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 FEB 1902",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "mariage",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, état civil, mariages 1902, acte n° 6",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/tj1902.htm#j6",
+        "transcription": "Isidore De Groote × Marie Emma Leyman ; parents du marié Francies Xaverius De Groote et Philomena Van Huffel ; parents de la mariée Augustinus Leyman et Pelagie Verbeken | image : https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q1-722?i=46&cat=1482040",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

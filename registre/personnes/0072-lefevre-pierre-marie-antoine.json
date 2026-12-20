@@ -1,0 +1,58 @@
+{
+  "sosa": 72,
+  "generation": 6,
+  "nom": "Lefèvre",
+  "prenoms": "Pierre Marie Antoine",
+  "sexe": "M",
+  "pere": 144,
+  "mere": 145,
+  "naissance": {
+    "date": "24 FEB 1810",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers Sur Fáere",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 MAR 1843",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, Hauts-De-France, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 73
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Pierre Marie Antoine LÉFEVRE | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847, Hauts-de-France, Francerance, France1873-M-004594-0000000171",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500270"
+  },
+  "maj_le": "2026-12-19"
+}

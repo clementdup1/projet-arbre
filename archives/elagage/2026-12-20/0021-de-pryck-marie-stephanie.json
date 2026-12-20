@@ -1,0 +1,46 @@
+{
+  "sosa": 21,
+  "generation": 4,
+  "nom": "De Pryck",
+  "prenoms": "Marie Stephanie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1885",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 20
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Belgique, Flandre orientale, état civil des naissances",
+      "type_probable": "naissance",
+      "texte": "Marie Stephanie De Pryck | Sexe : Homme | Naissance : 2 août 1910 - Gentbrugge, Oost-Vlaanderen, Belgium | Père : Aloysius Isidorus De Groote | Mère : Marie Stephanie De Pryck | Entrée # : 201",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500146"
+  },
+  "maj_le": "2026-12-19"
+}

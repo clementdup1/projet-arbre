@@ -1,0 +1,38 @@
+{
+  "sosa": 3053,
+  "generation": 11,
+  "nom": "Herbert",
+  "prenoms": "Marie Catherine",
+  "sexe": "F",
+  "pere": 6106,
+  "mere": 6107,
+  "naissance": {
+    "date": "28 FEB 1667",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3052
+  },
+  "deces": {
+    "date": "1735",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500467"
+  },
+  "maj_le": "2026-12-19"
+}

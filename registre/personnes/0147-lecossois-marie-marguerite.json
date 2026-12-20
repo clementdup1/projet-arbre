@@ -1,0 +1,46 @@
+{
+  "sosa": 147,
+  "generation": 7,
+  "nom": "Lecossois",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1793",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fére, Fère-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 146
+  },
+  "deces": {
+    "date": "27 FEB 1837",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, Hauts-De-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Marie Marguerite LECOSSOIS | Naissance : Environ 1793 - Fére, Fère-en-Tardenois, Aisne, Hauts-de-France, France | Décès : 27 févr 1837 - Beuvardes, Aisne, Hauts-de-France, France | Mari : François Antoine COIX | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : -004591-0000000108",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500527"
+  },
+  "maj_le": "2026-12-19"
+}

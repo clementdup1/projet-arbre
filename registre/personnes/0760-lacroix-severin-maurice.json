@@ -1,0 +1,43 @@
+{
+  "sosa": 760,
+  "generation": 9,
+  "nom": "Lacroix",
+  "prenoms": "Séverin Maurice",
+  "sexe": "M",
+  "pere": 1520,
+  "mere": 1521,
+  "naissance": {
+    "date": "ABT 1727",
+    "lieu": "anneux-59",
+    "lieu_texte": "Anneux, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "4 FEB 1755",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 761
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500432"
+  },
+  "maj_le": "2026-12-19"
+}

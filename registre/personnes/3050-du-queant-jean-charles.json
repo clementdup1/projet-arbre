@@ -1,0 +1,43 @@
+{
+  "sosa": 3050,
+  "generation": 11,
+  "nom": "Du Quéant",
+  "prenoms": "Jean Charles",
+  "sexe": "M",
+  "pere": 6100,
+  "mere": 6101,
+  "naissance": {
+    "date": "ABT 1670",
+    "lieu": "dury-62",
+    "lieu_texte": "Dury, Pas-De-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 3051
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500468"
+  },
+  "maj_le": "2026-12-19"
+}

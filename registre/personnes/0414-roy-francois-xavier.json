@@ -1,0 +1,45 @@
+{
+  "sosa": 414,
+  "generation": 8,
+  "nom": "Roy",
+  "prenoms": "François Xavier",
+  "sexe": "M",
+  "pere": 828,
+  "mere": 829,
+  "naissance": {
+    "date": "17 JAN 1743",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JUL 1776",
+    "lieu": "le-barboux-25",
+    "lieu_texte": "Le Barboux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 415
+  },
+  "deces": {
+    "date": "8 FEB 1815",
+    "lieu": "le-barboux-25",
+    "lieu_texte": "Le Barboux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Laboureur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500565"
+  },
+  "maj_le": "2026-12-19"
+}

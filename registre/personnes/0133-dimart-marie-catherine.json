@@ -1,0 +1,47 @@
+{
+  "sosa": 133,
+  "generation": 7,
+  "nom": "Dimart",
+  "prenoms": "Marie Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "1768",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 132
+  },
+  "deces": {
+    "date": "15 FEB 1816",
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "age": "47-48"
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500368"
+  },
+  "maj_le": "2026-12-19"
+}

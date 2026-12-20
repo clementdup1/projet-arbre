@@ -1,0 +1,29 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "geneanet",
+        "type": "mariage",
+        "date": "entre 1825 et 1875",
+        "lieu": "Beuvardes, Aisne, France",
+        "collection": "Relevés de mariages, Aisne",
+        "personnes": [
+          {
+            "role": "epouse",
+            "nom": "Cellier",
+            "prenoms": "Elodie Victorine"
+          },
+          {
+            "role": "epoux",
+            "nom": "Lefèvre",
+            "prenoms": "Pierre Antoine"
+          }
+        ],
+        "annee": 1825,
+        "ref": "Relevés de mariages, Aisne",
+        "depot": "Geneanet (relevé)"
+      }
+    ]
+  }
+}

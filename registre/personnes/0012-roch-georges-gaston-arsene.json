@@ -1,0 +1,301 @@
+{
+  "sosa": 12,
+  "generation": 3,
+  "nom": "Roch",
+  "prenoms": "Georges Gaston Arsène",
+  "sexe": "M",
+  "pere": 24,
+  "mere": 25,
+  "naissance": {
+    "date": "26 JUN 1895",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "matricule",
+        "type_acte": "matricule",
+        "date": "1915",
+        "lieu_texte": "Belfort (bureau de recrutement), classe 1915",
+        "depot": "AD Territoire de Belfort",
+        "cote": "1 R 438, matricule 2344",
+        "vue": "média 493/765",
+        "url": "https://archives.territoiredebelfort.fr/ark:/12997/vrn2zh50pxcw/9cf21501-b09e-4960-8510-643076bed577",
+        "transcription": "Roch, Georges Gaston Arsène, né le 26 juin 1895 à Charquemont (canton de Maîche, Doubs), polisseur sur métaux, fils de Paul Léon Aimé et de Curtit Marie Valentine Irma, domiciliés à Charquemont. Domiciles successifs en marge : 1920 Valentigney ? (lecture douteuse), 1930 Audincourt/Valentigney ? (douteux), 16-12-1931 Grand-Charmont, 14-1-1937 Grand-Charmont, puis Montbéliard (lectures partielles). Relevé Grand Mémorial retrouvé (Roch Georges Gaston Arsène, 1895, Charquemont, classe 1915, 1_r_438, matricule 2344).",
+        "personnes_citees": [
+          {
+            "nom": "Roch Georges Gaston Arsène",
+            "role": "conscrit",
+            "age": "né 26 juin 1895"
+          },
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "père",
+            "age": null
+          },
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "mère",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0002, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "5 JUN 1920",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1913-1922",
+        "vue": "média 63/84, acte n° 14",
+        "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+        "transcription": "N° 14. Mariage. Le cinq juin mil neuf cent vingt, à six heures [du soir ?], devant Nous [Auguste Chatelain, maire] ... ont comparu publiquement en la maison commune : (1) Roch, Georges Gaston Arsène, horloger, né à Charquemont le vingt-[six ?] juin mil huit cent quatre-vingt-quinze, vingt-cinq ans, domicilié aux Écorces (Doubs), fils de (1) Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de (2) Marie Valentine Irma Curtit, son épouse, horlogère, domiciliée à Charquemont, « nous disons : aux Écorces », d'une part ; et (1) Marie Alice Mercier, horlogère, née à Charquemont le trente-un janvier mil huit cent quatre-vingt-dix-sept, vingt-trois ans, domiciliée à Charquemont, fille de (1) Léon Marcellin Mercier, horloger, et de (2) Marie Alice Jeannerret [lecture à confirmer], horlogère, son épouse, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile Spiney/Grivet [?], horloger à Maîche/Mortiers [?]. Signatures : Alice Mercier, Gaston Roch, Marie Roch, Léon Mercier, Roch Paul, Roch Louis [?], Marie Mercier.",
+        "personnes_citees": [
+          {
+            "nom": "Roch Georges Gaston Arsène",
+            "role": "époux",
+            "age": "25 ans"
+          },
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "père de l'époux",
+            "age": null
+          },
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "mère de l'époux",
+            "age": null
+          },
+          {
+            "nom": "Mercier Marie Alice",
+            "role": "épouse",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père de l'épouse",
+            "age": null
+          },
+          {
+            "nom": "Jeannerret Marie Alice [?]",
+            "role": "mère de l'épouse",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0003, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1893-1912, acte n° 22",
+        "vue": "36/305",
+        "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/96eed6db-ef78-4503-8054-23424de7e9b3",
+        "transcription": "L'an 1895, le 27 juin, à 11 h du matin, est comparu Roch Paul-Léon-Aimé, 30 ans, horloger à Charquemont, qui a présenté un enfant masculin né à son domicile le jour d'hier à 10 h du soir, de lui et de son épouse Curtit Marie-Valentine-Irma, 24 ans, même profession et domicile, … prénoms Georges-Gaston-Arsène. Témoins : Emma Schwartzmann, 40 ans, et Emand [?] Corneille, 24 ans, instituteurs à Charquemont.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Léon Aimé Roch",
+            "role": "père",
+            "age": "30 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Marie Valentine Irma Curtit",
+            "role": "mère",
+            "age": "24 ans"
+          },
+          {
+            "nom": "Emma Schwartzmann",
+            "role": "témoin",
+            "age": "40 ans",
+            "metier": "instituteur(trice)"
+          },
+          {
+            "nom": "Emand [?] Corneille",
+            "role": "témoin",
+            "age": "24 ans",
+            "metier": "instituteur"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 JUN 1920",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "5 JUN 1920",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1913-1922, acte n° 14",
+        "vue": "63/84",
+        "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+        "transcription": "Acte n° 14 (page gauche), le cinq juin mil neuf cent vingt, à six heures : Roch Georges Gaston Arsène, horloger, né à Charquemont le 26 juin 1895 (25 ans), domicilié aux Écorces (Doubs), fils de Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de Marie Valentine Irma Curtit, sans profession, horlogère, domiciliée à Charquemont ; et Marie Alice Mercier, horlogère, née à Charquemont le trente un janvier mil huit cent quatre-vingt-dix-sept (23 ans), domiciliée à Charquemont, fille de Léon Marcellin Mercier, horloger, et de Marie Alice Jeanneret, horlogère, sans profession, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile [Gyenot ?], horloger à Morteau. Maire : Auguste Chatelain. Signatures : Alice Mercier, Gaston Roch, Léon Mercier, Marie Roch, Roch Paul…",
+        "personnes_citees": [
+          {
+            "nom": "Roch Georges Gaston Arsène",
+            "role": "époux",
+            "age": "25 ans"
+          },
+          {
+            "nom": "Mercier Marie Alice",
+            "role": "épouse",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père de l'épouse",
+            "age": null
+          },
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "mère de l'épouse",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0007, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "5 JUN 1920",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1913-1922",
+        "vue": "média 63/84, acte n° 14",
+        "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+        "transcription": "N° 14. Mariage. Le cinq juin mil neuf cent vingt, à six heures [du soir ?], devant Nous [Auguste Chatelain, maire] ... ont comparu publiquement en la maison commune : (1) Roch, Georges Gaston Arsène, horloger, né à Charquemont le vingt-[six ?] juin mil huit cent quatre-vingt-quinze, vingt-cinq ans, domicilié aux Écorces (Doubs), fils de (1) Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de (2) Marie Valentine Irma Curtit, son épouse, horlogère, domiciliée à Charquemont, « nous disons : aux Écorces », d'une part ; et (1) Marie Alice Mercier, horlogère, née à Charquemont le trente-un janvier mil huit cent quatre-vingt-dix-sept, vingt-trois ans, domiciliée à Charquemont, fille de (1) Léon Marcellin Mercier, horloger, et de (2) Marie Alice Jeannerret [lecture à confirmer], horlogère, son épouse, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile Spiney/Grivet [?], horloger à Maîche/Mortiers [?]. Signatures : Alice Mercier, Gaston Roch, Marie Roch, Léon Mercier, Roch Paul, Roch Louis [?], Marie Mercier.",
+        "personnes_citees": [
+          {
+            "nom": "Roch Georges Gaston Arsène",
+            "role": "époux",
+            "age": "25 ans"
+          },
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "père de l'époux",
+            "age": null
+          },
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "mère de l'époux",
+            "age": null
+          },
+          {
+            "nom": "Mercier Marie Alice",
+            "role": "épouse",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père de l'épouse",
+            "age": null
+          },
+          {
+            "nom": "Jeannerret Marie Alice [?]",
+            "role": "mère de l'épouse",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0003, vérification : confirme"
+      }
+    ],
+    "conjoint": 13
+  },
+  "deces": {
+    "date": "11 APR 1959",
+    "lieu": "montbeliard-25",
+    "lieu_texte": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "horloger",
+    "polisseur sur métaux"
+  ],
+  "residences": [
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Georges Gaston Arsène ROCH | Naissance : 26 juin 1895 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Georges Gaston Arsène ROCH | Naissance : 26 juin 1895 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index des décès militaires, 1914-1961",
+      "type_probable": "deces",
+      "texte": "Georges Gaston Arsène ROCH | Note concernant le lieu de décès : Hôpital de campagne 421 | Âge au décès : 23 | Note sur le lieu de sépulture : Cimetière communal des \" 3 coins \" | Conflit : 1939-1945 | Rang et régiment : Canonnier - 63e R.A.A. (Afrique)[Artillerie]- R.A.A. (Afrique) Régiment d'Artillerie d'Afrique | Compagnie : 3e groupe | Cause du décès : Mort des suites de blessures | Note sur la famille : Fils de Georges Gaston Arsène et MERCIER Marie Alice | Commentaires : Aucune donnée complémentaire | Référence # : 17617",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Gaston ROCHSexe : HommeNaissance : 1895 - Charquemont, Doubs, Bourgogne-Franche-Comté, FranceRésidence : 1911 - Charquemont, Doubs, Bourgogne-Franche-Comté, FrancePère : Paul ROCHMère : Marie ROCHFrères et sœurs : Paul ROCH, Claire ROCH, Emile ROCH, Juliette ROCHRecensement : HouseholdRelation; Nom; NaissanceHead; Paul ROCH ; 1864Wife; Marie ROCH ; 1870Daughter; Claire ROCH ; 1889Son; Emile ROCH ; 1892Son; Paul ROCH ; 1893Son; Gaston ROCH ; 1895Daughter; Juliette ROCH ; 1902",
+      "url": "https://www.myheritage.fr/research/collection-20330/recensement-francais-de-1911?itemId=15379704-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Gaston ROCH | Sexe : Homme | Naissance : 1895 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1911 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Père : Paul ROCH | Mère : Marie ROCH | Frères et sœurs : Paul ROCH, Claire ROCH, Emile ROCH, Juliette ROCH | Recensement : on; Nom; Naissance | Head; Paul ROCH ; 1864 | Wife; Marie ROCH ; 1870 | Daughter; Claire ROCH ; 1889 | Son; Emile ROCH ; 1892 | Son; Paul ROCH ; 1893 | Son; Gaston ROCH ; 1895 | Daughter; Juliette ROCH ; 1902",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Georges Gaston Arsène ROCHType de document : NaissanceNom : Georges Gaston Arsène ROCHNaissance : 26 juin 1895Père : | Nom : Paul Léon Aimé ROCH | Naissance : Environ 1865 | Profession : HorlogerMère : | Nom : Marie Valentine Irma CURTIT | Naissance : Environ 1871 | Profession : Horlogèrefamille_parrain : | Nom : Ermand CORNEILLE | Naissance : Environ 1871famille_parrain : | Nom : Emma SCHWARTZMANN | Naissance : Environ 1855Reference Number : 113300141071620364Notes : En marge : Mariage à Charquemont le 05/06/1920 MERCIER Marie Alice.+(mort) le 11/04/1959 à MontbéliardSource : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=48033699-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1931",
+      "type_probable": "recensement",
+      "texte": "Gaston Georges ROCH | Sexe : Homme | Naissance : 1895 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1931 - Audincourt, Doubs, Bourgogne-Franche-Comté, France | Femme : Alice Marie ROCH | Enfant : R. ROCH, Georges Alfred ROCH, M. ROCH | Recensement : s;lt;a href=\"https://www.myheritage.fr/research/collection-20396/recensement-francais-de-1931?s=1697284450&itemId=15164781-&groupId=cd83f959e8052e0d34f634a64a84dee7&action=showRecord&recordTitle=Gaston+Georges+ROCH\">Gaston Georges ROCH ; 1895 | Wife; Alice Marie ROCH ; 1897 | Son; Georges Alfred ROCH ; 1921 | Son; R. ROCH ; 1927 | Son; M. ROCH ; 1930",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Né le 26 juin à 22 h, déclaré le 27 juin. Mention marginale : décédé à Montbéliard le 11 avril 1959 (mention seulement, le décès reste à vérifier dans son acte). (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500006",
+    "ancien_projet": "P0008"
+  },
+  "maj_le": "2026-12-20"
+}

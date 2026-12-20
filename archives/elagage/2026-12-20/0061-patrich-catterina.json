@@ -1,0 +1,38 @@
+{
+  "sosa": 61,
+  "generation": 5,
+  "nom": "Patrich",
+  "prenoms": "Catterina",
+  "sexe": "F",
+  "pere": 122,
+  "mere": 123,
+  "naissance": {
+    "date": "1828",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 60
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": "Autriche",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500099"
+  },
+  "maj_le": "2026-12-19"
+}

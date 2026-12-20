@@ -1,0 +1,69 @@
+{
+  "sosa": 106,
+  "generation": 6,
+  "nom": "Choulet",
+  "prenoms": "Jean Baptiste Désiré",
+  "sexe": "M",
+  "pere": 212,
+  "mere": 213,
+  "naissance": {
+    "date": "ABT 20 MAY 1781",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 SEP 1807",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 107
+  },
+  "deces": {
+    "date": "1 APR 1847",
+    "lieu": "urtiere-25",
+    "lieu_texte": "Urtière, 25470, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur",
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Justine CHOULET | Type de document : Décès | Nom : Marie Justine CHOULET | Naissance : 6 déc 1825 | Résidence : Environ 1866 Maiche, Maîche, Doubs, Bourgogne-Franche-Comté, Franceère : Désiré CHOULET | Mère : Reine Josephte Marceline PERRIOT COMTE | Mari : | Nom : Eugène MERCIER | Profession : Cultivateur | Profession : Cultivatrice | famille_temoin : Aristide LIGIER | famille_temoin : Eugène MERCIER | Reference Number : 113310024844920005 | Notes : EC Mairie 3938 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jean Baptiste Désiré CHOULET & Reine Josèphe Marceline PERRIOT COMTE | Type de document : Mariage | Mariage : 9 sept 1807 - Maîche (EC), Maîche, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Jean Baptiste Désiré CHOULETNaissance :20 mai 1781Résidence :Environ 1807ce :9 mar 1787Résidence :Environ 1807eanne Ursule Théodore GUIOT | famille_temoin : | Nom : Félix Modeste DARD | Naissance : Environ 1770 | famille_temoin : | Nom : Louis Maximin CHOULET | Naissance : Environ 1783 | famille_temoin : | Nom : François Joseph CHOULET | Naissance : Environ 1741 | famille_temoin : | Nom : Claude Antoine SIMONIN | Naissance : Environ 1760 | Reference Number : 113320011518419107 | Notes : Mairie ph 3284 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Désiré CHOULET & Marie Joseph Marceline PERRIOT COMTE | Type de document : Wedding | Épouse 1 : Jean Baptiste Désiré CHOULET | Conjoint 2 : Marie Joseph Marceline PERRIOT COMTE | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500296",
+    "ancien_projet": "P0057"
+  },
+  "maj_le": "2026-12-19"
+}

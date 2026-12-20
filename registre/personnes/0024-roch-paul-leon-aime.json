@@ -1,0 +1,215 @@
+{
+  "sosa": 24,
+  "generation": 4,
+  "nom": "Roch",
+  "prenoms": "Paul Léon Aimé",
+  "sexe": "M",
+  "pere": 48,
+  "mere": 49,
+  "naissance": {
+    "date": "4 OCT 1864",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "4 OCT 1864",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1833-1864",
+        "vue": "média 318/320, acte n° 54",
+        "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+        "transcription": "N° 54. Naissance de Roch, Paul Léon Aimé, 4 octobre 1864 (marge : « 4 8bre 1864 »). Déclaration devant le maire Joseph Alexandre Mongin : Roch, Hippolyte Lucien, âgé de vingt-sept ans, horloger, domicilié au village de Charquemont, présente un enfant de sexe masculin, né le jour même à neuf heures du matin, de lui déclarant et de Poncot [Herminie Honorine], son épouse, âgée de vingt-quatre ans, ... auquel il donne les prénoms de Paul Léon Aimé. Témoins : Marien Vuillemin(?) 50 ans et Pierre Dubois (?) 22 ans [lectures partielles].",
+        "personnes_citees": [
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "enfant",
+            "age": null
+          },
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "père",
+            "age": "27 ans"
+          },
+          {
+            "nom": "Poncot Herminie Honorine",
+            "role": "mère",
+            "age": "24 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0004, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "4 OCT 1864",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1833-1864",
+        "vue": "média 318/320, acte n° 54",
+        "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/24fde165-298d-4af1-acdf-0070a2c85966",
+        "transcription": "N° 54 (marge : Naissance de Roch, Paul Léon Aimé, 4 8bre 1864). « L'an mil huit cent soixante quatre, le quatre du mois d'octobre à midi, devant nous Mongin Joseph Alexandre, Maire, Officier de l'Etat civil de la commune de Charquemont, canton de Maiche, département du Doubs, a comparu Roch Hippolyte Lucien, âgé de vingt sept ans, horloger domicilié au village de notre commune, lequel nous a présenté un enfant du sexe masculin, né ce jour à neuf heures du matin, de lui déclarant et de Poncot Herminie Honorine son épouse, âgée de vingt-quatre ans, ayant mêmes profession et domicile que son mari, auquel enfant il a donné les prénoms de Paul Léon Aimé. Les dites déclaration et présentation faites en présence de Marion Séverin âgé de cinquante ans, et de Faivre Lucien âgé de vingt deux ans, les deux instituteurs domiciliés au village de notre commune [...] » (lecture de l'image zoomée ; fin de l'acte et signatures non transcrites)",
+        "personnes_citees": [
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "enfant",
+            "age": null
+          },
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "père",
+            "age": "27 ans"
+          },
+          {
+            "nom": "Poncot Herminie Honorine",
+            "role": "mère",
+            "age": "24 ans"
+          },
+          {
+            "nom": "Marion Séverin",
+            "role": "témoin",
+            "age": "50 ans"
+          },
+          {
+            "nom": "Faivre Lucien",
+            "role": "témoin",
+            "age": "22 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0005, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "16 DEC 1887",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "16 DEC 1887",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Mariages M 1873-1900, acte n° 15 de 1887",
+        "vue": "131/249",
+        "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/a1478e77-4781-43de-9a69-761a697398e1",
+        "transcription": "Marge : N°15 Mariage entre Roch Paul Léon Aimé et Curtit Marie Valentine Irma, le 16 décembre [lu : « 16 xbre »]. Corps de l'acte : « L'an mil huit cent quatre vingt sept, le seize du mois de Décembre, à sept heures du soir » devant Pierre Ernest [?], maire de Charquemont : comparu Roch Paul Léon Aimé, âgé de vingt-trois ans, horloger, domicilié à Charquemont où il est né le quatre octobre mil huit cent soixante-quatre, mineur, fils de feu Roch Hippolyte Lucien, décédé à Charquemont le vingt-six avril dernier, et de Poncot Herminie Honorine, âgée de quarante-huit ans, horlogère [domicile : Charquemont], d'une part ; et Demoiselle Curtit Marie Valentine Irma, âgée de dix-sept ans, horlogère, domiciliée à Charquemont où elle est née le seize septembre mil huit cent soixante-dix, mineure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize août mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]",
+        "personnes_citees": [
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "époux",
+            "age": "23"
+          },
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "épouse",
+            "age": "17"
+          },
+          {
+            "nom": "Curtit Lucien Pierre Laurent",
+            "role": "père de l'épouse",
+            "age": "40-43 [?]"
+          },
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "mère de l'épouse, décédée",
+            "age": null
+          },
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "père de l'époux, décédé",
+            "age": null
+          },
+          {
+            "nom": "Poncot Herminie Honorine",
+            "role": "mère de l'époux",
+            "age": "48"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0010, vérification : confirme"
+      }
+    ],
+    "conjoint": 25
+  },
+  "deces": {
+    "date": "30 DEC 1935",
+    "lieu": "les-ecorces-25",
+    "lieu_texte": "Les Écorces, Doubs, France",
+    "statut": "a_verifier",
+    "sources": [
+      {
+        "type": "autre",
+        "type_acte": "index",
+        "date": "30 DEC 1935",
+        "lieu_texte": "Les Écorces, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Tables décennales, Les Écorces 1933-1942 (actes de décès), AE 00146, média 6-7/7",
+        "vue": "média 7/7",
+        "url": "https://archives.doubs.fr/ark:/25993/d3s87wg0tvhc/807bbf9b-0a12-4d1e-908c-9037f5d9c447",
+        "transcription": "Table décennale des décès, Les Écorces 1933-1942 : « ROCH Paul, Aimé, Désiré … 30 Décembre 1935 » (prénoms différents de Paul Léon Aimé ; retenu car domicilié aux Écorces le 5 juin 1920 d'après l'acte de mariage de son fils, absent des tables de Charquemont 1893-1952).",
+        "personnes_citees": [
+          {
+            "nom": "Roch Paul Aimé Désiré",
+            "role": "défunt",
+            "age": ""
+          }
+        ],
+        "niveau": "B",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0056, vérification : à confirmer"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Horloger",
+    "horloger"
+  ],
+  "residences": [
+    {
+      "date": "BET 1886 AND 1887",
+      "adresse": null
+    },
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Paul Léon Aimé ROCH & Marie Valentine Irma CURTITType de document : MariageMariage : 16 déc 1887 - Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, FranceÉpouse 1 : Nom :Paul Léon Aimé ROCHNaissance :4 oct 1864Résidence :Environ 1887yte Lucien ROCHFather's Death :26 avr 1887orlogèreConjoint 2 : Nom :Marie Valentine Irma CURTITNaissance :16 sept 1870Résidence :Father's Birth :Environ 1844Métier du père :HorlogerMère :Reine Elisa PECHEMother's Death :16 août 1884famille_temoin : | Nom : Jules ROCH | Naissance : Environ 1863famille_temoin : | Nom : Gilibert JEANNOUTOT | Naissance : Environ 1817famille_temoin : | Nom : Gustave PROST | Naissance : Environ 1843famille_temoin : | Nom : Henri BESSOT | Naissance : Environ 1864Reference Number : 113320047492520364Notes : EC ph 6352 n°15;845Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=74516640-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Paul ROCH | Sexe : Homme | Naissance : 1864 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1911 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Femme : Marie ROCH | Enfant : Paul ROCH, Claire ROCH, Emile ROCH, Juliette ROCH, Gaston ROCH | Recensement : rtment Doubs;Head; Paul ROCH ; 1864 | Wife; Marie ROCH ; 1870 | Daughter; Claire ROCH ; 1889 | Son; Emile ROCH ; 1892 | Son; Paul ROCH ; 1893 | Son; Gaston ROCH ; 1895 | Daughter; Juliette ROCH ; 1902",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Décès d'après la table décennale (nom « Paul Aimé Désiré »), acte non lu : à confirmer. Ajouté sur demande de Clément 2026-12-19."
+  ],
+  "origine": {
+    "myheritage": "I500027",
+    "ancien_projet": "P0009"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,47 @@
+{
+  "sosa": 21,
+  "generation": 4,
+  "nom": "Leyman",
+  "prenoms": "Marie Emma",
+  "sexe": "F",
+  "pere": 42,
+  "mere": 43,
+  "naissance": {
+    "date": "26 AUG 1879",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "naissance",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, naissances 1879, acte n° 14",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/gj1879.htm#j14",
+        "transcription": "Marie Emma Leyman, ° 26-08-1879, père Augustinus Leyman, mère Pelagie Verbeken | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

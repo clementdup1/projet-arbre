@@ -1,0 +1,47 @@
+{
+  "sosa": 47,
+  "generation": 5,
+  "nom": "Lefebvre",
+  "prenoms": "Hortense",
+  "sexe": "F",
+  "pere": 94,
+  "mere": 95,
+  "naissance": {
+    "date": "ABT 1 MAY 1854",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 46
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Naissances Nord Civil , 1820-1915",
+      "type_probable": "naissance",
+      "texte": "Hortense LEFEBVRE | Sexe : Homme | Père : | Nom : François COPIN | Âge : 37 | Naissance (implicite) : Environ 1855 | Mère : | Nom : Hortense LEFEBVRE | Âge : 37 | Naissance (implicite) : Environ 1855 | Livre :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500326",
+    "ancien_projet": "P0066"
+  },
+  "maj_le": "2026-12-19"
+}

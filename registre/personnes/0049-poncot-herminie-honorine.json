@@ -1,0 +1,118 @@
+{
+  "sosa": 49,
+  "generation": 5,
+  "nom": "Poncot",
+  "prenoms": "Herminie Honorine",
+  "sexe": "F",
+  "pere": 98,
+  "mere": 99,
+  "naissance": {
+    "date": "5 JUN 1840",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "5 JUN 1840",
+        "lieu_texte": "Dampjoux, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4",
+        "vue": "75/216",
+        "url": "https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1",
+        "transcription": "Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateur à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier de poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (Honorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.",
+        "personnes_citees": [
+          {
+            "nom": "Boichot Antoine François",
+            "role": "déclarant (aïeul maternel probable, non précisé dans la lecture)",
+            "age": "65"
+          },
+          {
+            "nom": "Boichot Marie",
+            "role": "mère",
+            "age": "33"
+          },
+          {
+            "nom": "Poncot Adolphe",
+            "role": "père, décédé (veuve de)",
+            "age": null
+          },
+          {
+            "nom": "Morel Louis Auguste",
+            "role": "témoin",
+            "age": "25"
+          },
+          {
+            "nom": "Bouvalot Joseph",
+            "role": "témoin",
+            "age": "35"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0014, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 48
+  },
+  "deces": {
+    "date": "10 JAN 1927",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Horlogère",
+    "horlogère"
+  ],
+  "residences": [
+    {
+      "date": "BET 1926 AND 1927",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=74516640-M&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Hippolyte Lucien ROCH & Honorine Erminie PONCOT | Type de document : Mariage | Épouse 1 : Nom :Hippolyte Lucien ROCHNaissance :23 févr 1837Résidence :Environ 1859anche-Comté, France40Résidence :é, Francep;lt;br>famille_temoin : | Nom : Séverin Marcel BOURGEOIS | Naissance : Environ 1806 | famille_temoin : | Nom : Charles Joseph CHOFFAT | Naissance : Environ 1816 | Widower : François PONCOT | Reference Number : 113320047468420364 | Notes : Honorine Erminie petite-fille de SIMONIN Marie Antoine 68a couturière présente et consentante dt à Bouverans veuve de PONCOT François douanier décédé à BouveransCM le 14/05/1859 devant Me BOUHELIER notaire dt à Maîche | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Honorine Erménie PONCOT | Type de document : Décès | Nom : Honorine Erménie PONCOT | Naissance : 5 juin 1840 | Résidence : Environ 1927amp;lt;br>Reference Number : 113310086706319107 | Notes : E C 8149 N°1 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Hippolyte Lucien ROCH & Honorine Herminie PONÇOT | Type de document : Wedding | Mariage : 25 mai 1859 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Hippolyte Lucien ROCH | Conjoint 2 : Honorine Herminie PONÇOT | Source : Archives du Doubs | Information supplémentaire : mber TD25127-1859-M-001763-0000000630",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500166",
+    "ancien_projet": "P0012"
+  },
+  "maj_le": "2026-12-19"
+}

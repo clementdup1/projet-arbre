@@ -1,0 +1,79 @@
+{
+  "sosa": 384,
+  "generation": 8,
+  "nom": "Roch",
+  "prenoms": "Pierre Simon",
+  "sexe": "M",
+  "pere": 768,
+  "mere": 769,
+  "naissance": {
+    "date": "ABT 1731",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 FEB 1750",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 385
+  },
+  "deces": {
+    "date": "12 MAR 1811",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=47151812-F&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Pierre Simon ROCH & Jeanne Antoine Justine RACINE | Type de document : Mariage | Époux : | Nom : Pierre Simon ROCH | Naissance : Environ 1731 | Profession : Officier Municipal | Père : Claude François ROCH | Mère : Jeanne Baptiste MONIN | Épouse : Nom :Jeanne Antoine Justine RACINENaissance :Environ 1754Résidence :Environ 1792_temoin : Pierre Claude ROCH | famille_temoin : Claude Philippe ROCH | famille_temoin : Antoine Joseph RACINE | famille_temoin : André Joseph Ferréol RACINE | Widower : Jeanne Barbe VILLERS | Reference Number : 113320047245720256 | Notes : NMD 1791-1845 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Pierre Simon ROCH | Type de document : Décès | Nom : Pierre Simon ROCH | Naissance : Environ 1731 | Décès : 12 mar 1811�re (EC), Provenchère, Doubs, Bourgogne-Franche-Comté, Franceamille_temoin : Honoré François Joseph BECOULET | famille_temoin : Désiré ROCH | Conjoint : Justine RACINE | Reference Number : 113310095943020005 | Notes : AD E 471-2 item 8 234 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Pierre Simon ROCH & Jeanne Barbe VUILLIER | Type de document : Mariage | Époux : Pierre Simon ROCH | Épouse : Jeanne Barbe VUILLIER | famille_temoin : Pierre Ligier ROCH | famille_temoin : Jean Claude ROCH | famille_temoin : Claude Athanase VUILLIER | famille_temoin : Claude François VANNOT | Reference Number : 113320045728319189 | Notes : 222 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Pierre Simon ROCH | Décès : 12 mar 1811 - Provenchère, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500178"
+  },
+  "maj_le": "2026-12-19"
+}

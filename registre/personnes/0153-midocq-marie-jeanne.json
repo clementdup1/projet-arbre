@@ -1,0 +1,46 @@
+{
+  "sosa": 153,
+  "generation": 7,
+  "nom": "Midocq",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "23 SEP 1776",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 152
+  },
+  "deces": {
+    "date": "2 SEP 1827",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Marie Jeanne MIDOCQ | Naissance : 30 mar 1801 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Décès : 4 juin 1884 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Mari : Pierre Antoine BOUCHEZ | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : 244-0000000421",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500533"
+  },
+  "maj_le": "2026-12-19"
+}

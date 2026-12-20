@@ -1,0 +1,95 @@
+{
+  "sosa": 65,
+  "generation": 6,
+  "nom": "Vignon",
+  "prenoms": "Louise Celestine",
+  "sexe": "F",
+  "pere": 130,
+  "mere": 131,
+  "naissance": {
+    "date": "24 AUG 1813",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 64
+  },
+  "deces": {
+    "date": "25 JUL 1897",
+    "lieu": "sainte-menehould-51",
+    "lieu_texte": "Sainte-Menehould, Marne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adeline LASSAUX | Type de document : Wedding | Mariage : 30 sept 1867 - Reims, Marne, Grand Est, France | Époux : Nom :Paul Emile DUPINNaissance :10 juin 1844 ation supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Joseph Alsindor DUPIN & Louise Celestine VIGNON | Type de document : Wedding | Mariage : 9 févr 1840 - Virginy, Marne, Grand Est, France | Époux : | Nom : Joseph Alsindor DUPIN | Naissance : Environ 1810 | Mère : Marie Catherine DUPIN | Épouse : | Nom : Louise Celestine VIGNON | Naissance : Environ 1814 | Père : Sebastien Leandre VIGNON | Mère : Marie Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Joseph-Alcindor DUPIN | Type de document : Décès | Nom : Joseph-Alcindor DUPIN | Naissance : Environ 1810 | Résidence : Environ 1887 Liart, Ardennes, Grand Est, France;Épouse : Louise-Celestine VIGNON | Reference Number : 100310037155220256 | Source : CENTRE GENEALOGIQUE ET HERALDIQUE DE LA MARNE",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Louise Celestine VIGNON | Naissance : 11 août 1842 - Virginy, Marne, Grand Est, France | Mari : Joseph Alsindor DUPIN | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Louise Celestine VIGNON | Naissance : 17 avr 1855 - Virginy, Marne, Grand Est, France | Mari : Joseph Alsindor DUPIN | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Louise Celestine VIGNON | Naissance : 10 juin 1844 - Virginy, Marne, Grand Est, France | Mari : Joseph Alsindor DUPIN | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Louise Celestine VIGNON | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Louise Célestine VIGNONe Marguerite ETIENNE",
+      "url": "https://www.myheritage.fr/research/collection-14003/france-sepultures-et-deces?itemId=48683077&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500134"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,64 @@
+{
+  "sosa": 56,
+  "generation": 5,
+  "nom": "Filz",
+  "prenoms": "Cesare Antonio",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "20 AUG 1829",
+    "lieu": "serrada-it",
+    "lieu_texte": "Serrada, Trentin, Italie",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": {
+    "date": "16 OCT 1829",
+    "lieu": "serrada-it",
+    "lieu_texte": "Serrada, Trentin, Italie",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 57
+  },
+  "deces": {
+    "date": "19 JUL 1877",
+    "lieu": "serrada-it",
+    "lieu_texte": "Serrada, Trentin, Italie",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Filz | Sexe : Homme | Page # : 177",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Filz | Sexe : Homme | Page # : 177",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500015"
+  },
+  "maj_le": "2026-12-19"
+}

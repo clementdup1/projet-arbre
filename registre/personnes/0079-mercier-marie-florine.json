@@ -1,0 +1,46 @@
+{
+  "sosa": 79,
+  "generation": 6,
+  "nom": "Mercier",
+  "prenoms": "Marie Florine",
+  "sexe": "F",
+  "pere": 158,
+  "mere": 159,
+  "naissance": {
+    "date": "ABT 1810",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 78
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean RAPPENEAU & Marie Florinne MERCIER | Type de document : Wedding | Mariage : 28 déc 1831 - Cierges, Aisne, Hauts-de-France, France | Époux : Nom :Jean RAPPENEAUNaissance :Environ 1799 MERCIERNaissance :Environ 1809e | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500396"
+  },
+  "maj_le": "2026-12-19"
+}

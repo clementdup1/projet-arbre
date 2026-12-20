@@ -1,0 +1,100 @@
+{
+  "sosa": 14,
+  "generation": 3,
+  "nom": "Filz",
+  "prenoms": "Olderico Guerrino",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 15
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [
+    {
+      "date": "1931",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "Recensement français de 1931",
+      "type_probable": "recensement",
+      "texte": "Oldérico FILZ | Sexe : Homme | Naissance : 1892 - Italie | Résidence : 1931 - Vieux-Charmont, Doubs, Bourgogne-Franche-Comté, France | Recensement : elation; Nom; Naissance | Wife; Amélia BISOFFI ; 1896 | Daughter; Peppina FILZ ; 1920 | Son; Lino FILZ ; 1922 | Son; C. FILZ ; 1923 | Daughter; A. FILZ ; 1925 | Daughter; A. FILZ ; 1929 | ; Louis PEDRAZZI ; 1878 | Head; Oldérico FILZ ; 1892 | ; Evariste VILLA ; 1906",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1931",
+      "type_probable": "recensement",
+      "texte": "Oldérico FILZ",
+      "url": "https://www.myheritage.fr/research/collection-20396/recensement-francais-de-1931?itemId=14857742&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Olderico Guerrino Filz | Sexe : Homme | Naissance : 14 juin 1892 | Baptême : 16 juin 1892 - Sacco, Rovereto, Trento, Italia | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Olderico Guerrino Filz | Sexe : Homme | Naissance : 1892 | Baptême : 16 juin 1892 - San Giovanni Battista, Sacco, Rovereto, Trento, Italy | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Olderico Guerrino Filz | Sexe : Homme | Naissance : 14 juin 1892 | Baptême : 16 juin 1892 - Sacco, Rovereto, Trento, Italia | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, naturalisations",
+      "type_probable": "autre",
+      "texte": "Olderico FILZ | Naissance : 14 juin 1892 - Rovereto, Province of Trente, Trentin-Haut-Adige, Italie | Naturalisation : 29 août 1933 - France | Notes : A l'origine cette personne était de nationalité étrangère, elle est devenue française en bénéficiant d'un décret de NATURALISATION. Le premier texte concernant les naturalisations d'étrangers en France est un arrêt du Parlement de Paris daté de 1515: \"L'enfant né en France de parents étrangers est Français s'il choisit de se fixer définitivement en France\" | Source : Les naturalisations entre 1900 et 1963 | Information supplémentaire : nts originaux peuvent être consultés sur le site des Journal Officiel",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19",
+    "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre).",
+    "Info de Clément (photo, 2026-12-19) : le père d'Olderico se nommait Cesare Filz, cordonnier, mort du tétanos vers 1909 à 43 ans (naissance vers 1866). Non prouvé, pas de personne créée : à chercher dans l'acte de naissance/baptême d'Olderico.",
+    "MyHeritage (non fiable) donnait naissance : 14 JUN 1892, Rovereto, Trentin-Haut-Adige, Italie",
+    "MyHeritage (non fiable) donnait bapteme : 16 JUN 1892, Sacco, Rovereto, Trento, Italia",
+    "MyHeritage (non fiable) donnait deces : 1964, ?",
+    "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées"
+  ],
+  "origine": {
+    "myheritage": "I500010",
+    "ancien_projet": "P0037"
+  },
+  "maj_le": "2026-12-20"
+}

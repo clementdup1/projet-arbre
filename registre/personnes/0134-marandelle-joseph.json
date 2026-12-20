@@ -1,0 +1,51 @@
+{
+  "sosa": 134,
+  "generation": 7,
+  "nom": "Marandelle",
+  "prenoms": "Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "27 DEC 1763",
+    "lieu": "couvonges-55",
+    "lieu_texte": "Couvonges, Meuse, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 NOV 1787",
+    "lieu": "couvonges-55",
+    "lieu_texte": "Couvonges, Meuse, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 135
+  },
+  "deces": {
+    "date": "17 FEB 1808",
+    "lieu": "couvonges-55",
+    "lieu_texte": "Couvonges, Meuse, Lorraine, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500375"
+  },
+  "maj_le": "2026-12-19"
+}

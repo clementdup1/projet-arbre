@@ -1,0 +1,237 @@
+{
+  "sosa": 13,
+  "generation": 3,
+  "nom": "Mercier",
+  "prenoms": "Marie Alice",
+  "sexe": "F",
+  "pere": 26,
+  "mere": 27,
+  "naissance": {
+    "date": "31 JAN 1897",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "5 JUN 1920",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1913-1922, acte n° 14",
+        "vue": "63/84",
+        "url": "https://archives.doubs.fr/ark:/25993/sb9v1wlz4xgp/ff45b6f9-95e7-4fdc-8744-0f14f55bca91",
+        "transcription": "Acte n° 14 (page gauche), le cinq juin mil neuf cent vingt, à six heures : Roch Georges Gaston Arsène, horloger, né à Charquemont le 26 juin 1895 (25 ans), domicilié aux Écorces (Doubs), fils de Paul Léon Aimé [Roch], horloger, domicilié aux Écorces, et de Marie Valentine Irma Curtit, sans profession, horlogère, domiciliée à Charquemont ; et Marie Alice Mercier, horlogère, née à Charquemont le trente un janvier mil huit cent quatre-vingt-dix-sept (23 ans), domiciliée à Charquemont, fille de Léon Marcellin Mercier, horloger, et de Marie Alice Jeanneret, horlogère, sans profession, domiciliés à Charquemont. Pas de contrat de mariage. Témoins : Paul Roch, horloger aux Écorces, et Émile [Gyenot ?], horloger à Morteau. Maire : Auguste Chatelain. Signatures : Alice Mercier, Gaston Roch, Léon Mercier, Marie Roch, Roch Paul…",
+        "personnes_citees": [
+          {
+            "nom": "Roch Georges Gaston Arsène",
+            "role": "époux",
+            "age": "25 ans"
+          },
+          {
+            "nom": "Mercier Marie Alice",
+            "role": "épouse",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père de l'épouse",
+            "age": null
+          },
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "mère de l'épouse",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0007, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "31 JAN 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+        "vue": "55/305",
+        "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+        "transcription": "Acte n° 5 de 1897 (page gauche, en bas) : « Naissance de Jeanneret, Marie Alice », le 31 janvier 1897 à une heure du matin à Charquemont, fille née de la demoiselle Marie Alice Jeanneret, 21 ans, horlogère, domiciliée à Charquemont (enfant déclaré par la sage-femme, prénoms Marie Alice ; témoins Devaux Géphirin 22 ans instituteur et Paul Malfregeot 36 ans buraliste). Mention marginale manuscrite : légitimée par le mariage contracté à Charquemont [date 1897 lue « 1er/7 août », douteuse] entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant ; « DCD à Montbéliard le 23/6/1973 ». Pas de mention du mariage Roch dans les tampons violets lisibles (illisibles pour la plupart, plusieurs concernent les actes voisins).",
+        "personnes_citees": [
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "mère",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Mercier Marie Alice (légitimée)",
+            "role": "enfant née",
+            "age": null
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père légitimant (mention marginale)",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0008, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "31 JAN 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+        "vue": "55/305",
+        "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+        "transcription": "Acte n° 5 (page gauche, milieu), marge : « Naissance de Jeanneret, Marie Alice », 31 janvier 1897. Texte : l'an 1897, le trente-un janvier, comparaît la sage-femme (âgée de vingt-sept ans [?]), qui déclare que ce jour à une heure du matin la demoiselle Marie Alice Jeanneret, âgée de vingt et un ans, horlogère domiciliée à Charquemont, est accouchée dans la maison Laurent Louis d'un enfant du sexe féminin, auquel elle donne les prénoms de Marie Alice. Témoins : Devaux Géphirin, 22 ans, instituteur, et Malfregeot Paul, 36 ans, buraliste, domiciliés à Charquemont. Mention marginale manuscrite : « Légitimée par le mariage contracté à Charquemont le 7 [?] août 1897 entre Mercier Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant. » puis « DCD à Montbéliard le 23/6/1973 ». Le père n'est pas nommé dans le corps de l'acte. Tampons violets voisins illisibles ou relatifs aux actes voisins.",
+        "personnes_citees": [
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "mère",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Jeanneret Marie Alice (enfant, légitimée Mercier)",
+            "role": "enfant née",
+            "age": null
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père légitimant (mention marginale)",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0012, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 12
+  },
+  "deces": {
+    "date": "23 JUN 1973",
+    "lieu": "montbeliard-25",
+    "lieu_texte": "Montbéliard, Doubs, France",
+    "statut": "a_verifier",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "31 JAN 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+        "vue": "55/305",
+        "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+        "transcription": "Acte n° 5 de 1897 (page gauche, en bas) : « Naissance de Jeanneret, Marie Alice », le 31 janvier 1897 à une heure du matin à Charquemont, fille née de la demoiselle Marie Alice Jeanneret, 21 ans, horlogère, domiciliée à Charquemont (enfant déclaré par la sage-femme, prénoms Marie Alice ; témoins Devaux Géphirin 22 ans instituteur et Paul Malfregeot 36 ans buraliste). Mention marginale manuscrite : légitimée par le mariage contracté à Charquemont [date 1897 lue « 1er/7 août », douteuse] entre Mercier, Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant ; « DCD à Montbéliard le 23/6/1973 ». Pas de mention du mariage Roch dans les tampons violets lisibles (illisibles pour la plupart, plusieurs concernent les actes voisins).",
+        "personnes_citees": [
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "mère",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Mercier Marie Alice (légitimée)",
+            "role": "enfant née",
+            "age": null
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père légitimant (mention marginale)",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0008, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "31 JAN 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1893-1912, acte n° 5 de 1897",
+        "vue": "55/305",
+        "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/fb10f5d0-7b6e-44ed-85ee-d83a2f981f8e",
+        "transcription": "Acte n° 5 (page gauche, milieu), marge : « Naissance de Jeanneret, Marie Alice », 31 janvier 1897. Texte : l'an 1897, le trente-un janvier, comparaît la sage-femme (âgée de vingt-sept ans [?]), qui déclare que ce jour à une heure du matin la demoiselle Marie Alice Jeanneret, âgée de vingt et un ans, horlogère domiciliée à Charquemont, est accouchée dans la maison Laurent Louis d'un enfant du sexe féminin, auquel elle donne les prénoms de Marie Alice. Témoins : Devaux Géphirin, 22 ans, instituteur, et Malfregeot Paul, 36 ans, buraliste, domiciliés à Charquemont. Mention marginale manuscrite : « Légitimée par le mariage contracté à Charquemont le 7 [?] août 1897 entre Mercier Léon Marcellin et Jeanneret Marie Alice, mère dudit enfant. » puis « DCD à Montbéliard le 23/6/1973 ». Le père n'est pas nommé dans le corps de l'acte. Tampons violets voisins illisibles ou relatifs aux actes voisins.",
+        "personnes_citees": [
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "mère",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Jeanneret Marie Alice (enfant, légitimée Mercier)",
+            "role": "enfant née",
+            "age": null
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "père légitimant (mention marginale)",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0012, vérification : confirme"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "horlogère"
+  ],
+  "residences": [
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Index des décès militaires, 1914-1961",
+      "type_probable": "deces",
+      "texte": "Marie Alice ROCH (née MERCIER) | Note concernant le lieu de décès : Hôpital de campagne 421 | Âge au décès : 23 | Note sur le lieu de sépulture : Cimetière communal des \" 3 coins \" | Conflit : 1939-1945 | Rang et régiment : Canonnier - 63e R.A.A. (Afrique)[Artillerie]- R.A.A. (Afrique) Régiment d'Artillerie d'Afrique | Compagnie : 3e groupe | Cause du décès : Mort des suites de blessures | Note sur la famille : Fils de Georges Gaston Arsène et MERCIER Marie Alice | Commentaires : Aucune donnée complémentaire | Référence # : 17617",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1931",
+      "type_probable": "recensement",
+      "texte": "Alice Marie ROCH | Sexe : Femme | Naissance : 1897 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1931 - Audincourt, Doubs, Bourgogne-Franche-Comté, France | Mari : Gaston Georges ROCH | Enfant : R. ROCH, Georges Alfred ROCH, M. ROCH | Recensement : lt;a href=\"https://www.myheritage.fr/research/collection-20396/recensement-francais-de-1931?s=1697284450&itemId=15164781-&groupId=cd83f959e8052e0d34f634a64a84dee7&action=showRecord&recordTitle=Gaston+Georges+ROCH\">Gaston Georges ROCH ; 1895 | Wife; Alice Marie ROCH ; 1897 | Son; Georges Alfred ROCH ; 1921 | Son; R. ROCH ; 1927 | Son; M. ROCH ; 1930",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, décès",
+      "type_probable": "deces",
+      "texte": "Marie Alice MERCIER | Sexe : Femme | Naissance : 31 janv 1897 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Décès : 23 juin 1973 - Montbéliard, Doubs, Bourgogne-Franche-Comté, France | Certificat # : 265",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Alice MERCIER | Sexe : Femme | Naissance : 1897 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1911 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Père : Léon MERCIER | Mère : Marie MERCIER | Frères et sœurs : Jeanne MERCIER, Ulysse MERCIER, Cécile MERCIER | Recensement : ;Relation; Nom; Naissance | Head; Léon MERCIER ; 1864 | Wife; Marie MERCIER ; 1875 | Daughter; Alice MERCIER ; 1897 | Daughter; Cécile MERCIER ; 1902 | Daughter; Jeanne MERCIER ; 1904 | Daughter; Ulysse MERCIER ; 1906",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500007",
+    "ancien_projet": "P0013"
+  },
+  "maj_le": "2026-12-19"
+}

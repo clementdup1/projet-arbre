@@ -1,0 +1,54 @@
+{
+  "sosa": 38,
+  "generation": 5,
+  "nom": "Bouchez",
+  "prenoms": "Henry Jean Baptiste",
+  "sexe": "M",
+  "pere": 76,
+  "mere": 77,
+  "naissance": {
+    "date": "30 OCT 1846",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 NOV 1871",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 39
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Henri Jean Baptiste BOUCHEZ | Naissance : 4 sept 1885 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Femme : Josephine Clarisse BAPPENEAU | Père : Henri Jean Baptiste BOUCHEZ | Mère : Josephine Clarisse BAPPENEAU | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : ce Number EC02332-1885-N-009244-0000000441",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500274",
+    "ancien_projet": "P0035"
+  },
+  "maj_le": "2026-12-19"
+}

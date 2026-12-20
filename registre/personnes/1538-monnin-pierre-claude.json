@@ -1,0 +1,58 @@
+{
+  "sosa": 1538,
+  "generation": 10,
+  "nom": "Monnin",
+  "prenoms": "Pierre Claude",
+  "sexe": "M",
+  "pere": 3076,
+  "mere": 3077,
+  "naissance": {
+    "date": "2 MAR 1663",
+    "lieu": "doubs-84",
+    "lieu_texte": "Vaucluse (RP), Vaucluse, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 1539
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Oudette BESANCON | Type de document : Décès | Nom : Oudette BESANCON | Naissance : Environ 1672 | Résidence : Environ 1742ge, Doubs, Bourgogne-Franche-Comté, FranceMari : Pierre Claude MONNIN | Reference Number : 113310008647220256 | Notes : RP1/Ph 5404 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Pierre Claude MONNIN | Type de document : Naissance | Nom : Pierre Claude MONNIN | Naissance : 2 mar 1663Franche-Comté, Francelle_parrain : Pierre BOILLON | Reference Number : 113300111049720256 | Notes : 83 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500186"
+  },
+  "maj_le": "2026-12-19"
+}

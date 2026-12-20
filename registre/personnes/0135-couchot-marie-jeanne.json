@@ -1,0 +1,46 @@
+{
+  "sosa": 135,
+  "generation": 7,
+  "nom": "Couchot",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "22 MAY 1761",
+    "lieu": "couvonges-55",
+    "lieu_texte": "Couvonges, Meuse, Lorraine, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 134
+  },
+  "deces": {
+    "date": "21 FEB 1840",
+    "lieu": "couvonges-55",
+    "lieu_texte": "Couvonges, Meuse, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500376"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,46 @@
+{
+  "sosa": 387,
+  "generation": 8,
+  "nom": "Huguenot",
+  "prenoms": "Jeanne Antoine Justine",
+  "sexe": "F",
+  "pere": 774,
+  "mere": 775,
+  "naissance": {
+    "date": "11 NOV 1724",
+    "lieu": "les-terre-de-chaux-25",
+    "lieu_texte": "Les Terre-de-Chaux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 386
+  },
+  "deces": {
+    "date": "18 FEB 1782",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Anne Généreuse ROCH | Type de document : Naissance | Nom : Anne Généreuse ROCH | Naissance : 30 oct 1763 Bourgogne-Franche-Comté, Francet;br>famille_parrain : Anne PERROT | Reference Number : 113300135392919189 | Notes : 304 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500343"
+  },
+  "maj_le": "2026-12-19"
+}

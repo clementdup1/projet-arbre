@@ -1,0 +1,56 @@
+{
+  "sosa": 5,
+  "generation": 2,
+  "nom": "De Groote",
+  "prenoms": "Marie-Cécile Juliette Emma",
+  "sexe": "F",
+  "pere": 10,
+  "mere": 11,
+  "naissance": {
+    "date": "30 MAR 1950",
+    "lieu": "bourgignon-sous-montbavin-02",
+    "lieu_texte": "Bourgignon-sous-Montbavin, Aisne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 4
+  },
+  "deces": {
+    "date": "23 SEP 2013",
+    "lieu": "seloncourt-25",
+    "lieu_texte": "Seloncourt, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, décès",
+      "type_probable": "deces",
+      "texte": "Marie Cecile Juliette Emma DE GROOTESexe : FemmeNaissance : 30 mar 1950 - Bourguignon-Sous-Montbavin, Aisne, Hauts-De-France, FranceDécès : 23 sept 2013 - Seloncourt, Doubs, Bourgogne-Franche-Comté, FranceCertificat # : 35",
+      "url": "https://www.myheritage.fr/research/collection-10823/france-deces?itemId=21100470-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index des avis de décès et avis funéraires",
+      "type_probable": "deces",
+      "texte": "Marie Cécile DUPIN (née DE GROOTE) | Naissance : Environ 1950 | Décès : 23 sept 2013 - Sausheim, Haut-Rhin, Grand Est, France | Publications : 27 sept 2013 - Sausheim, Haut-Rhin, Grand Est, France | Reference Number : 3384128 | Source : Le document complet peut être consulté sur le site web de Avis de Deces",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+  ],
+  "origine": {
+    "myheritage": "I500124",
+    "ancien_projet": "P0005"
+  },
+  "maj_le": "2026-12-19"
+}

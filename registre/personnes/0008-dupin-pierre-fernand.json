@@ -1,0 +1,98 @@
+{
+  "sosa": 8,
+  "generation": 3,
+  "nom": "Dupin",
+  "prenoms": "Pierre Fernand",
+  "sexe": "M",
+  "pere": 16,
+  "mere": 17,
+  "naissance": {
+    "date": "29 JAN 1910",
+    "lieu": "chalons-en-champagne-51",
+    "lieu_texte": "Châlons-sur-Marne, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "29 JAN 1910",
+        "lieu_texte": "Châlons-sur-Marne, Marne, France",
+        "depot": "Archives départementales de la Marne",
+        "cote": "2 E 119/478 (Châlons-sur-Marne. Naissances 1910)",
+        "vue": "média 12/168, acte n° 39 (page de gauche, en bas)",
+        "url": "https://archives.marne.fr/ark:/86869/2gd0bhsptcr4/0a5a1159-ee1f-4ee2-b9c1-85134c22bf22",
+        "transcription": "N° 39. En marge : Dupin Pierre Fernand. « Marié à Fère-en-Tardenois le 16 avril 193[2] avec Lefèvre Albertine Yvonne. Mention le 26 mai 193[2]. Le greffier ». Texte : l'an mil neuf cent dix, le vingt-neuf janvier, à deux heures du matin, devant Nous […] Adjoint au Maire de la ville de Châlons-sur-Marne, a comparu le sieur Louis Fernand Dupin, employé au chemin de fer, âgé de trente-trois ans, domicilié à Châlons [rue … illisible], lequel nous a présenté un enfant du sexe masculin qu'il nous a déclaré être né en cette ville aujourd'hui à deux heures du matin, de lui comparant et de dame Laure Philomène Macquart, son épouse, âgée de vingt-six ans, sans profession, domiciliée à Châlons ; auquel enfant il a donné le prénom de Pierre Fernand. Témoins : [Paul ?] [Taillemard ?], employé au chemin de fer, âgé de quarante-deux ans, et Jean-Baptiste [Hinequin ?], [profession illisible], âgé de quarante-sept ans, domiciliés à Châlons.",
+        "personnes_citees": [
+          {
+            "nom": "Dupin Pierre Fernand",
+            "role": "enfant né",
+            "age": null
+          },
+          {
+            "nom": "Dupin Louis Fernand",
+            "role": "père, déclarant",
+            "age": "33 ans"
+          },
+          {
+            "nom": "Macquart Laure Philomène",
+            "role": "mère",
+            "age": "26 ans"
+          },
+          {
+            "nom": "Lefèvre Albertine Yvonne",
+            "role": "épouse citée en marge",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0016, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 9
+  },
+  "deces": {
+    "date": "14 SEP 1999",
+    "lieu": "chalons-en-champagne-51",
+    "lieu_texte": "Châlons-En-Champagne, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, décès",
+      "type_probable": "deces",
+      "texte": "Pierre Fernand DUPINSexe : HommeNaissance : 29 janv 1910 - Châlons-En-Champagne, Marne, Grand Est, FranceDécès : 14 sept 1999 - Châlons-En-Champagne, Marne, Grand Est, FranceCertificat # : 470",
+      "url": "https://www.myheritage.fr/research/collection-10823/france-deces?itemId=13289421-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Pierre Fernand DUPIN | Sexe : Homme | Naissance : 1910 - Châlons-en-Champagne, Marne, Grand Est, France | Résidence : 1911 - Châlons-en-Champagne, Marne, Grand Est, France | Père : Louis Fernand DUPIN | Mère : Laure Philomene DUPIN | Frères et sœurs : André DUPIN, Madeleine Jeanne DUPIN | Recensement : ssance | Head; Louis Fernand DUPIN ; 1876 | Wife; Laure Philomene DUPIN ; 1883 | Son; André DUPIN ; 1902 | Daughter; Madeleine Jeanne DUPIN ; 1906 | Son; Pierre Fernand DUPIN ; 1910",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
+  ],
+  "origine": {
+    "myheritage": "I500125",
+    "ancien_projet": "P0018"
+  },
+  "maj_le": "2026-12-19"
+}

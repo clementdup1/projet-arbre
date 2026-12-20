@@ -1,0 +1,59 @@
+{
+  "sosa": 92,
+  "generation": 6,
+  "nom": "Copin",
+  "prenoms": "François Xavier Joseph",
+  "sexe": "M",
+  "pere": 184,
+  "mere": 185,
+  "naissance": {
+    "date": "6 OCT 1813",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 93
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Recensement de 1872 en France",
+      "type_probable": "recensement",
+      "texte": "François COPIN | Naissance : Environ 1824 - Annequin, Pas-de-Calais, Hauts-de-France, France | Résidence : 1872 - Annequin, Pas-de-Calais, Hauts-de-France, France | Âge : 48 | Femme (implicite) : Augustine BIGOT | Enfant (implicite) : Marie COPIN, Louis COPIN, Juliette COPIN, Constantin COPIN, François COPIN, Adéline COPIN, Zulma COPIN | Mère (implicite) : Augustine BIGOT | Père (implicite) : François COPIN | Recensement : égion Hauts-de-Franceapport avec le chef du foyer; Nom; Âge | Chef du foyer; François COPIN ; 48 | Femme; Augustine BIGOT ; 51 | Fille; Marie COPIN ; 25 | Fils; Louis COPIN ; 22 | Fils; Constantin COPIN ; 20 | Fils; François COPIN ; 17 | Enfant; Adéline COPIN ; 15 | Fille; Juliette COPIN ; 12 | Enfant; Zulma COPIN ; 7",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Naissances Nord Civil , 1820-1915",
+      "type_probable": "naissance",
+      "texte": "François COPIN | Sexe : Homme | Père : | Nom : François COPIN | Âge : 41 | Naissance (implicite) : Environ 1813 | Mère : | Nom : Sézarine SENEZ | Âge : 31 | Naissance (implicite) : Environ 1823 | Livre :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500359",
+    "ancien_projet": "P0067"
+  },
+  "maj_le": "2026-12-19"
+}

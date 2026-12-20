@@ -1,0 +1,105 @@
+{
+  "sosa": 64,
+  "generation": 6,
+  "nom": "Dupin",
+  "prenoms": "Joseph Alsindor",
+  "sexe": "M",
+  "pere": 128,
+  "mere": 129,
+  "naissance": {
+    "date": "11 MAY 1809",
+    "lieu": "liart-08",
+    "lieu_texte": "Liart, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 FEB 1840",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 65
+  },
+  "deces": {
+    "date": "ABT 25 DEC 1887",
+    "lieu": "sermiers-51",
+    "lieu_texte": "Virginy, Sermiers, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [
+    {
+      "date": "BET 1839 AND 1840",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adeline LASSAUX | Type de document : Wedding | Mariage : 30 sept 1867 - Reims, Marne, Grand Est, France | Époux : Nom :Paul Emile DUPINNaissance :10 juin 1844 ation supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Joseph Alsindor DUPIN & Louise Celestine VIGNON | Type de document : Wedding | Époux : | Nom : Joseph Alsindor DUPIN | Naissance : Environ 1810 | Mère : Marie Catherine DUPIN | Épouse : | Nom : Louise Celestine VIGNON | Naissance : Environ 1814 | Père : Sebastien Leandre VIGNON | Mère : Marie Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Joseph-Alcindor DUPIN | Type de document : Décès | Nom : Joseph-Alcindor DUPIN | Naissance : Environ 1810 | Résidence : Environ 1887 Liart, Ardennes, Grand Est, FrancePIN | Épouse : Louise-Celestine VIGNON | Reference Number : 100310037155220256 | Source : CENTRE GENEALOGIQUE ET HERALDIQUE DE LA MARNE",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Joseph-Alsindor DUPIN & Louise-Celestine VIGNONType de document : MariageMariage : 25 févr 1840 - Virginy, Marne, Grand Est, FranceÉpouse 1 : Nom :Joseph-Alsindor DUPINNaissance :Environ 1810Résidence :Environ 1840Conjoint 2 : Nom :Louise-Celestine VIGNONNaissance :Environ 1814Résidence :Environ 1840Reference Number : 100320019022919262Source : CENTRE GENEALOGIQUE ET HERALDIQUE DE LA MARNE",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=21534680-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Joseph Alcinorr DUPINNaissance : Environ 1810 - Liart, Ardennes, Grand Est, FranceDécès : 25 déc 1887 - Virginy, Marne, Grand Est, FranceMère : Marie Catherine DUPINFemme : Louise Célestine VIGNONSource : Etat civil - Archives de la MarneInformation supplémentaire :",
+      "url": "https://www.myheritage.fr/research/collection-14003/france-sepultures-et-deces?itemId=141580431-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Joseph Alsindor DUPIN | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Joseph Alsindor DUPIN | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Joseph Alsindor DUPIN | Naissance : 12 déc 1840 - Virginy, Marne, Grand Est, France | Femme : Louise Celestine VIGNON | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500133"
+  },
+  "maj_le": "2026-12-19"
+}

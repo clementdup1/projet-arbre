@@ -1,0 +1,38 @@
+{
+  "sosa": 6121,
+  "generation": 12,
+  "nom": "Boutrouille",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": 12242,
+  "mere": 12243,
+  "naissance": {
+    "date": "ABT 1635",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 6120
+  },
+  "deces": {
+    "date": "25 JUN 1695",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500511"
+  },
+  "maj_le": "2026-12-19"
+}

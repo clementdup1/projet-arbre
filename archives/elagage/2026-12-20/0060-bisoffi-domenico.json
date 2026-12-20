@@ -1,0 +1,43 @@
+{
+  "sosa": 60,
+  "generation": 5,
+  "nom": "Bisoffi",
+  "prenoms": "Domenico",
+  "sexe": "M",
+  "pere": 120,
+  "mere": 121,
+  "naissance": {
+    "date": "1824",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 61
+  },
+  "deces": {
+    "date": null,
+    "lieu": "italie-autriche-xx",
+    "lieu_texte": "Italie Autriche",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500098"
+  },
+  "maj_le": "2026-12-19"
+}

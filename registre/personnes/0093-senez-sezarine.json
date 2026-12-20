@@ -1,0 +1,54 @@
+{
+  "sosa": 93,
+  "generation": 6,
+  "nom": "Senez",
+  "prenoms": "Sézarine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1823",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 92
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Recensement de 1872 en France",
+      "type_probable": "recensement",
+      "texte": "Augustine BIGOT | Naissance : Environ 1821 - Annequin, Pas-de-Calais, Hauts-de-France, France | Résidence : 1872 - Annequin, Pas-de-Calais, Hauts-de-France, France | Âge : 51 | Mari (implicite) : François COPIN | Enfant (implicite) : Marie COPIN, Louis COPIN, Juliette COPIN, Constantin COPIN, François COPIN, Adéline COPIN, Zulma COPIN | Mère (implicite) : Augustine BIGOT | Père (implicite) : François COPIN | Recensement : �gion Hauts-de-Francepport avec le chef du foyer; Nom; Âge | Chef du foyer; François COPIN ; 48 | Femme; Augustine BIGOT ; 51 | Fille; Marie COPIN ; 25 | Fils; Louis COPIN ; 22 | Fils; Constantin COPIN ; 20 | Fils; François COPIN ; 17 | Enfant; Adéline COPIN ; 15 | Fille; Juliette COPIN ; 12 | Enfant; Zulma COPIN ; 7",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Naissances Nord Civil , 1820-1915",
+      "type_probable": "naissance",
+      "texte": "Sézarine SENEZ | Naissance : 6 août 1854 - Haynecourt | Sexe : Homme | Père : | Nom : François COPIN | Âge : 41 | Naissance (implicite) : Environ 1813 | Mère : | Nom : Sézarine SENEZ | Âge : 31 | Naissance (implicite) : Environ 1823 | Livre :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500360",
+    "ancien_projet": "P0068"
+  },
+  "maj_le": "2026-12-19"
+}

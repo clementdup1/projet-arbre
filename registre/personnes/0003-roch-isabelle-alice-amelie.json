@@ -1,0 +1,41 @@
+{
+  "sosa": 3,
+  "generation": 1,
+  "nom": "Roch",
+  "prenoms": "Isabelle Alice Amélie",
+  "sexe": "F",
+  "pere": 6,
+  "mere": 7,
+  "naissance": {
+    "date": "7 APR 1972",
+    "lieu": "montbeliard-25",
+    "lieu_texte": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 2
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+  ],
+  "origine": {
+    "myheritage": "I500003",
+    "ancien_projet": "P0003"
+  },
+  "maj_le": "2026-12-19"
+}

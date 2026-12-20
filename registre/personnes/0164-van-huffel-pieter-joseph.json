@@ -1,0 +1,38 @@
+{
+  "sosa": 164,
+  "generation": 7,
+  "nom": "Van Huffel",
+  "prenoms": "Pieter Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "10 FEB 1847",
+    "lieu": "sint-maria-horebeke-be",
+    "lieu_texte": "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père de Romanus Van Huffel ; décès cité dans le mariage de son fils (Dikkelvenne 1862 n° 4, Prosapia), acte non vu (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

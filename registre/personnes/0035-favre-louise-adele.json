@@ -1,0 +1,66 @@
+{
+  "sosa": 35,
+  "generation": 5,
+  "nom": "Favre",
+  "prenoms": "Louise Adéle",
+  "sexe": "F",
+  "pere": 70,
+  "mere": 71,
+  "naissance": {
+    "date": "26 MAR 1846",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 34
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Louis Fernand DUPIN & Laure Philomène MACQUART | Type de document : Wedding | Mariage : 7 janv 1900 - Sainte-Menehould, Marne, Grand Est, France | Épouse 1 : | Nom : Louis Fernand DUPIN | Naissance : Environ 1877 | Père : Paul Emile DUPIN | Mère : Marie Adelaïde LASSAUX | Conjoint 2 : | Nom : Laure Philomène MACQUART | Naissance : Environ 1884 | Père : Jean Baptiste MACQUART | Mère : Louise Adéle PAVRO | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Adele Louise MACQUART | Sexe : Femme | Naissance : 1846 - Saulces-Monclin, Ardennes, Grand Est, France | Résidence : 1911 - Sainte-Menehould, Marne, Grand Est, France | Mari : Jean Baptiste MACQUART | Recensement : Marne97284450&itemId=14030545-&groupId=80b8b8761dbedf1bca151cda1738ad3c&action=showRecord&recordTitle=Jean+Baptiste+MACQUART\">Jean Baptiste MACQUART ; 1843 | Wife; Adele Louise MACQUART ; 1846 | Grandson; Jean Baptiste FOUARGE ; 1878 | Grandson; France MACQUART ; 1899",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Louise Adèle FAVRE | Naissance : 26 mar 1846 - Saulces-Monclin, Ardennes, Grand Est, France | Source : Archives des Ardennes | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500265",
+    "ancien_projet": "P0034"
+  },
+  "maj_le": "2026-12-19"
+}

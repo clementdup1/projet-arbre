@@ -1,0 +1,36 @@
+{
+  "sosa": 140,
+  "generation": 7,
+  "nom": "Favre",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "20 JUL 1840",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500398"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,68 @@
+{
+  "sosa": 82,
+  "generation": 6,
+  "nom": "Van Huffel",
+  "prenoms": "Romanus",
+  "sexe": "M",
+  "pere": 164,
+  "mere": 165,
+  "naissance": {
+    "date": "22 NOV 1822",
+    "lieu": "sint-maria-horebeke-be",
+    "lieu_texte": "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 MAY 1862",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "mariage",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, mariages 1862, acte n° 4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1862.htm#j4",
+        "transcription": "Romanus Van Huffel, ° Sint-Maria-Horebeke 22/11/1822, dienstbode, × Theresia Van Lancker, dienstmeid, ° Dikkelvenne 02/03/1819, demeurant à Gand ; père du marié Pieter Josephus Van Huffel + Sint-Maria-Horebeke 10-02-1847 ; mère du marié Josepha Kindt + Sint-Maria-Horebeke 06-12-1856 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14198-1989-29?cc=2138513&wc=STX7-FM9:1068735202,1068770603",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "10 NOV 1876",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "deces",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1876, acte n° 36",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1876.htm#j36",
+        "transcription": "Romanus Van Huffel, + 10-11-1876, 54 ans, landman, époux de Theresia Van Lancker, fils de Pieter Joseph Van Huffel et Josepha Kindt (décédés) | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "landman (cultivateur)"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date et lieu de naissance cités dans son acte de mariage (Dikkelvenne 1862 n° 4) ; acte de naissance non vu (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 383,
+  "generation": 8,
+  "nom": "Leroy Dubois",
+  "prenoms": "Marie Joseph",
+  "sexe": "F",
+  "pere": 766,
+  "mere": 767,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 382
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500491"
+  },
+  "maj_le": "2026-12-19"
+}

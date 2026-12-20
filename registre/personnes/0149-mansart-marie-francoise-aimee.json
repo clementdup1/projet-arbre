@@ -1,0 +1,46 @@
+{
+  "sosa": 149,
+  "generation": 7,
+  "nom": "Mansart",
+  "prenoms": "Marie Françoise Aimée",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 148
+  },
+  "deces": {
+    "date": "13 OCT 1843",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, Hauts-De-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Alexandre CELLIER & Marguerite Euphrasie LOURDEZ | Type de document : Wedding | Époux : Nom :Jean Baptiste Alexandre CELLIERNaissance :13 déc 1820t;Épouse : Nom :Marguerite Euphrasie LOURDEZNaissance :6 mar 1816r>Source : Etat civil - Archives de l'Aisne | Information supplémentaire : his page : | Nom | Louis Jacques CAMUS",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500529"
+  },
+  "maj_le": "2026-12-19"
+}

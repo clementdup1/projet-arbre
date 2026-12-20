@@ -1,0 +1,415 @@
+[
+ {
+  "sosa": 10,
+  "evenement": "naissance",
+  "date": "26 MAY 1910",
+  "lieu": "Nederzwalm-Hermelgem, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "naissance",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Nederzwalm-Hermelgem, état civil, naissances 1910, acte n° 11",
+   "url": "https://www.prosapia.be/Ra_ftxt_Nederzwalm-Hermelgem8/gj1910.htm#j1910-n11",
+   "transcription": "Juliaan Oscar De Groote, ° 26-05-1910, père Isidore De Groote, mère Marie Emma Leijman | image : https://www.familysearch.org/ark:/61903/3:1:3QS7-89Q1-N3D6?i=80&cat=1482052"
+  },
+  "note": "prénom dans l'acte : Juliaan Oscar ; MyHeritage le confondait avec un homonyme né à Gentbrugge le 2 août 1910"
+ },
+ {
+  "sosa": 20,
+  "personne": {
+   "nom": "De Groote",
+   "prenoms": "Isidore",
+   "sexe": "M"
+  },
+  "evenement": "naissance",
+  "date": "27 FEB 1880",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "naissance",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, naissances 1880, acte n° 15",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1880.htm#j15",
+   "transcription": "Isidore De Groote, ° 27-02-1880, père Franciscus Xaverius De Groote, mère Philomena Van Huffel | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 20,
+  "evenement": "mariage",
+  "date": "19 FEB 1902",
+  "lieu": "Meilegem, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "mariage",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Meilegem, état civil, mariages 1902, acte n° 6",
+   "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/tj1902.htm#j6",
+   "transcription": "Isidore De Groote × Marie Emma Leyman ; parents du marié Francies Xaverius De Groote et Philomena Van Huffel ; parents de la mariée Augustinus Leyman et Pelagie Verbeken | image : https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q1-722?i=46&cat=1482040"
+  }
+ },
+ {
+  "sosa": 21,
+  "personne": {
+   "nom": "Leyman",
+   "prenoms": "Marie Emma",
+   "sexe": "F"
+  },
+  "evenement": "naissance",
+  "date": "26 AUG 1879",
+  "lieu": "Baaigem, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "naissance",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Baaigem, état civil, naissances 1879, acte n° 14",
+   "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/gj1879.htm#j14",
+   "transcription": "Marie Emma Leyman, ° 26-08-1879, père Augustinus Leyman, mère Pelagie Verbeken | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 42,
+  "personne": {
+   "nom": "Leyman",
+   "prenoms": "Augustinus",
+   "sexe": "M"
+  },
+  "note": "père de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia)"
+ },
+ {
+  "sosa": 43,
+  "personne": {
+   "nom": "Verbeken",
+   "prenoms": "Pelagie",
+   "sexe": "F"
+  },
+  "note": "mère de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia)"
+ },
+ {
+  "sosa": 40,
+  "personne": {
+   "nom": "De Groote",
+   "prenoms": "Franciscus Xaverius",
+   "sexe": "M"
+  },
+  "evenement": "naissance",
+  "date": "15 DEC 1841",
+  "lieu": "Meilegem, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "naissance",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Meilegem, état civil, naissances 1841, acte n° 16",
+   "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/gj1841.htm#j16",
+   "transcription": "Franciscus Xaverius De Groote, ° 15-12-1841, père Martin De Groote, mère Sophia Maryns | image : Agatha (arch.be), connexion requise"
+  },
+  "metiers": [
+   "landbouwer (cultivateur)"
+  ]
+ },
+ {
+  "sosa": 40,
+  "evenement": "deces",
+  "date": "22 JUL 1901",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "deces",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, décès 1901, acte n° 26",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1901.htm#j26",
+   "transcription": "Franciscus Xaverius De Groote, + 22-07-1901, 59 ans, landbouwer, époux de Philomena Van Huffel, fils de Martinus De Groote et Sophia Maryns (décédés) | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 40,
+  "evenement": "mariage",
+  "date": "13 JAN 1869",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "mariage",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, mariages 1869, acte n° 1",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1869.htm#j1",
+   "transcription": "Franciscus Xaverius De Groote, landbouwer, ° Meilegem 15/12/1841, × Philomena Van Huffel, landbouwer, ° Dikkelvenne 31/08/1843 ; père du marié Martinus De Groote, 65 ans, présent ; mère du marié Sophia Maryns, + Meilegem 16-01-1844 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14198-2505-27?cc=2138513&wc=STX7-FM9:1068735202,1068770603"
+  }
+ },
+ {
+  "sosa": 41,
+  "personne": {
+   "nom": "Van Huffel",
+   "prenoms": "Philomena",
+   "sexe": "F"
+  },
+  "evenement": "naissance",
+  "date": "31 AUG 1843",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "naissance",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, naissances 1843, acte n° 46",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1843.htm#j46",
+   "transcription": "Philomena Van Lancker (sic), ° 31-08-1843, père Romanus Van Huffel, mère Theresia Van Lancker | image : https://www.familysearch.org/ark:/61903/3:1:939F-GPLH-V?i=265&wc=Q82R-415%3A1068735202%2C1068832101%3Fcc%3D2138513&cc=2138513"
+  },
+  "note": "inscrite à la naissance sous le nom de Van Lancker (nom de sa mère) ; ses parents se marient en 1862"
+ },
+ {
+  "sosa": 41,
+  "evenement": "deces",
+  "date": "11 MAR 1900",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "deces",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, décès 1900, acte n° 12",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1900.htm#j12",
+   "transcription": "Philomena Van Huffel, + 11-03-1900, 56 ans, épouse de Franciscus Xaverius De Groote, fille de Romanus Van Huffel et Theresia Van Lancker (décédés) | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 80,
+  "personne": {
+   "nom": "De Groote",
+   "prenoms": "Martin",
+   "sexe": "M"
+  },
+  "evenement": "deces",
+  "date": "2 APR 1871",
+  "lieu": "Meilegem, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "deces",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Meilegem, état civil, décès 1871, acte n° 2",
+   "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oj1871.htm#j2",
+   "transcription": "Martin De Groote, + 02-04-1871, 62 ans, dagloner (journalier), né à Meilegem, fils d'Augustinus De Groote et Agnes Deweduwe, veuf de Coleta Van Daele | image : https://familysearch.org/ark:/61903/3:1:33S7-9PDN-RCQ?i=61&cc=2138513"
+  },
+  "metiers": [
+   "dagloner (journalier)",
+   "landbouwer (cultivateur)"
+  ],
+  "note": "remarié en 1854 avec Coleta Van Daele après la mort de Sophia Maryns"
+ },
+ {
+  "sosa": 80,
+  "evenement": "naissance",
+  "date": "ABT 1808",
+  "lieu": "Meilegem, Flandre-Orientale, Belgique",
+  "note": "naissance vers 1808 à Meilegem d'après son mariage (1836) et son décès (62 ans en 1871) ; acte de naissance non vu"
+ },
+ {
+  "sosa": 80,
+  "evenement": "mariage",
+  "date": "7 DEC 1836",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "mariage",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, mariages 1836, acte n° 13",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1836.htm#j13",
+   "transcription": "Martin De Groote, landbouwer, demeurant à Meilegem, ° Meilegem vers 1808, × Sophia Maryns, dienstmeid, demeurant à Dikkelvenne, ° Mater 01/05/1805 | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 81,
+  "personne": {
+   "nom": "Maryns",
+   "prenoms": "Sophia",
+   "sexe": "F"
+  },
+  "evenement": "deces",
+  "date": "16 JAN 1844",
+  "lieu": "Meilegem, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "deces",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Meilegem, état civil, décès 1844, acte n° 2",
+   "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oj1844.htm#j2",
+   "transcription": "Sophia Maryns, + 16-01-1844, 38 ans, spinster (fileuse), née à Mater, fille de Josephus Maryns et Maria Regina Delbecq, épouse de Martin De Groote | image : Agatha (arch.be), connexion requise"
+  },
+  "metiers": [
+   "spinster (fileuse)"
+  ]
+ },
+ {
+  "sosa": 81,
+  "evenement": "naissance",
+  "date": "1 MAY 1805",
+  "lieu": "Mater, Flandre-Orientale, Belgique",
+  "note": "date et lieu de naissance cités dans son acte de mariage (Dikkelvenne 1836 n° 13) ; acte de naissance non vu"
+ },
+ {
+  "sosa": 82,
+  "personne": {
+   "nom": "Van Huffel",
+   "prenoms": "Romanus",
+   "sexe": "M"
+  },
+  "evenement": "deces",
+  "date": "10 NOV 1876",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "deces",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, décès 1876, acte n° 36",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1876.htm#j36",
+   "transcription": "Romanus Van Huffel, + 10-11-1876, 54 ans, landman, époux de Theresia Van Lancker, fils de Pieter Joseph Van Huffel et Josepha Kindt (décédés) | image : Agatha (arch.be), connexion requise"
+  },
+  "metiers": [
+   "landman (cultivateur)"
+  ]
+ },
+ {
+  "sosa": 82,
+  "evenement": "naissance",
+  "date": "22 NOV 1822",
+  "lieu": "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
+  "note": "date et lieu de naissance cités dans son acte de mariage (Dikkelvenne 1862 n° 4) ; acte de naissance non vu"
+ },
+ {
+  "sosa": 82,
+  "evenement": "mariage",
+  "date": "14 MAY 1862",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "mariage",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, mariages 1862, acte n° 4",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1862.htm#j4",
+   "transcription": "Romanus Van Huffel, ° Sint-Maria-Horebeke 22/11/1822, dienstbode, × Theresia Van Lancker, dienstmeid, ° Dikkelvenne 02/03/1819, demeurant à Gand ; père du marié Pieter Josephus Van Huffel + Sint-Maria-Horebeke 10-02-1847 ; mère du marié Josepha Kindt + Sint-Maria-Horebeke 06-12-1856 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14198-1989-29?cc=2138513&wc=STX7-FM9:1068735202,1068770603"
+  }
+ },
+ {
+  "sosa": 83,
+  "personne": {
+   "nom": "Van Lancker",
+   "prenoms": "Theresia",
+   "sexe": "F"
+  },
+  "evenement": "naissance",
+  "date": "2 MAR 1819",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "naissance",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, naissances 1819, acte n° 8",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1819.htm#j8",
+   "transcription": "Terisia Van Lancker, ° 02-03-1819, père Vitalis Van Lancker, mère Maria Theresia Noterman | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 83,
+  "evenement": "deces",
+  "date": "6 FEB 1883",
+  "lieu": "Dikkelvenne, Flandre-Orientale, Belgique",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "type_acte": "deces",
+   "depot": "Prosapia (relevé des registres de l'état civil belge)",
+   "cote": "Dikkelvenne, état civil, décès 1883, acte n° 4",
+   "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1883.htm#j4",
+   "transcription": "Theresia Van Lancker, + 06-02-1883, 64 ans, épouse de Romanus Van Huffel, fille de Vitalis Van Lancker et Marie Therese Noteman (décédés) | image : Agatha (arch.be), connexion requise"
+  }
+ },
+ {
+  "sosa": 160,
+  "personne": {
+   "nom": "De Groote",
+   "prenoms": "Augustinus",
+   "sexe": "M"
+  },
+  "note": "père de Martin De Groote (acte de décès Meilegem 1871 n° 2, Prosapia)"
+ },
+ {
+  "sosa": 161,
+  "personne": {
+   "nom": "Deweduwe",
+   "prenoms": "Agnes",
+   "sexe": "F"
+  },
+  "note": "mère de Martin De Groote (acte de décès Meilegem 1871 n° 2, Prosapia)"
+ },
+ {
+  "sosa": 162,
+  "personne": {
+   "nom": "Maryns",
+   "prenoms": "Josephus",
+   "sexe": "M"
+  },
+  "note": "père de Sophia Maryns (acte de décès Meilegem 1844 n° 2, Prosapia)"
+ },
+ {
+  "sosa": 163,
+  "personne": {
+   "nom": "Delbecq",
+   "prenoms": "Maria Regina",
+   "sexe": "F"
+  },
+  "note": "mère de Sophia Maryns (acte de décès Meilegem 1844 n° 2, Prosapia)"
+ },
+ {
+  "sosa": 164,
+  "personne": {
+   "nom": "Van Huffel",
+   "prenoms": "Pieter Joseph",
+   "sexe": "M"
+  },
+  "evenement": "deces",
+  "date": "10 FEB 1847",
+  "lieu": "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
+  "note": "père de Romanus Van Huffel ; décès cité dans le mariage de son fils (Dikkelvenne 1862 n° 4, Prosapia), acte non vu"
+ },
+ {
+  "sosa": 165,
+  "personne": {
+   "nom": "Kindt",
+   "prenoms": "Josepha",
+   "sexe": "F"
+  },
+  "evenement": "deces",
+  "date": "6 DEC 1856",
+  "lieu": "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
+  "note": "mère de Romanus Van Huffel ; décès cité dans le mariage de son fils (Dikkelvenne 1862 n° 4, Prosapia), acte non vu"
+ },
+ {
+  "sosa": 166,
+  "personne": {
+   "nom": "Van Lancker",
+   "prenoms": "Vitalis",
+   "sexe": "M"
+  },
+  "note": "père de Theresia Van Lancker (acte de naissance Dikkelvenne 1819 n° 8, Prosapia)"
+ },
+ {
+  "sosa": 167,
+  "personne": {
+   "nom": "Noterman",
+   "prenoms": "Maria Theresia",
+   "sexe": "F"
+  },
+  "note": "mère de Theresia Van Lancker (acte de naissance Dikkelvenne 1819 n° 8, Prosapia)"
+ }
+]

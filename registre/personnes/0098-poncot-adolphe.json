@@ -1,0 +1,105 @@
+{
+  "sosa": 98,
+  "generation": 6,
+  "nom": "Poncot",
+  "prenoms": "Adolphe",
+  "sexe": "M",
+  "pere": 196,
+  "mere": 197,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 99
+  },
+  "deces": {
+    "date": "6 FEB 1840",
+    "lieu": "belleherbe-25",
+    "lieu_texte": "Laviolette, Belleherbe, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Sous-Brigadier de douane",
+    "douanier de poste"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Adolphe PONCOT & Marie BOICHOT | Type de document : Mariage | Époux : Nom :Adolphe PONCOTNaissance :Environ 1813Résidence :Environ 1836urgogne-Franche-Comté, Francegt;Épouse : | Nom : Marie BOICHOT | Naissance : Environ 1808 | Profession : Cultivatrice | Père : Antoine François BOICHOT | Father's Birth : Environ 1774 | Mère : Généreuse SIMONNIN | Mother's Birth : Environ 1774 | Profession de la mère : Cultivatrice | famille_temoin : | Nom : Charles PONCOT | Naissance : Environ 1811 | famille_temoin : | Nom : Antoine François BOICHOT | Naissance : Environ 1774 | famille_temoin : | Nom : Célestin JOBARD | Naissance : Environ 1810 | famille_temoin : Victor JOBIN | Reference Number : 113320042021619107 | Notes : reconnaissance d'un enfant inscrit sur le registre de Dampjoux le 31/07/1831 sous le nom de BOICHOT Marie Félicie qu'ils reconnaissent pour leur fille | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Honorine Erménie PONCOT | Type de document : Décès | Nom : Honorine Erménie PONCOT | Naissance : 5 juin 1840 | Résidence : Environ 1927amp;lt;br>Reference Number : 113310086706319107 | Notes : E C 8149 N°1 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [
+    {
+      "type": "acte",
+      "type_acte": "naissance",
+      "date": "5 JUN 1840",
+      "lieu_texte": "Dampjoux, Doubs, France",
+      "depot": "AD Doubs",
+      "cote": "Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4",
+      "vue": "75/216",
+      "url": "https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1",
+      "transcription": "Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateur à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier de poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (Honorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.",
+      "personnes_citees": [
+        {
+          "nom": "Boichot Antoine François",
+          "role": "déclarant (aïeul maternel probable, non précisé dans la lecture)",
+          "age": "65"
+        },
+        {
+          "nom": "Boichot Marie",
+          "role": "mère",
+          "age": "33"
+        },
+        {
+          "nom": "Poncot Adolphe",
+          "role": "père, décédé (veuve de)",
+          "age": null
+        },
+        {
+          "nom": "Morel Louis Auguste",
+          "role": "témoin",
+          "age": "25"
+        },
+        {
+          "nom": "Bouvalot Joseph",
+          "role": "témoin",
+          "age": "35"
+        }
+      ],
+      "niveau": "A",
+      "consulte_le": "2026-12-19",
+      "origine": "ancien projet PR0014, vérification : confirme",
+      "note": "cite la personne (deces BEF 5 JUN 1840)"
+    }
+  ],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500313",
+    "ancien_projet": "P0022"
+  },
+  "maj_le": "2026-12-19"
+}

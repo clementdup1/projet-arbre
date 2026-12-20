@@ -1,0 +1,67 @@
+{
+  "sosa": 192,
+  "generation": 7,
+  "nom": "Roch",
+  "prenoms": "Désiré",
+  "sexe": "M",
+  "pere": 384,
+  "mere": 385,
+  "naissance": {
+    "date": "10 MAY 1752",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 193
+  },
+  "deces": {
+    "date": "18 FEB 1819",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Douanier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Claude Ligier Louis ROCH | Type de document : Naissance | Nom : Claude Ligier Louis ROCH | Naissance : 15 févr 1801, Doubs, Bourgogne-Franche-Comté, Francereuse ROCH | famille_parrain : | Nom : Ligier Louis JEANNIN | Naissance : Environ 1771 | famille_parrain : | Nom : Marie Thérèse MIGAND | Naissance : Environ 1779 | Reference Number : 113300135415619189 | Notes : NMD 1791-1845 ph 43 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Désiré ROCHType de document : DécèsNom : Désiré ROCHNaissance : Environ 1753Décès : 18 févr 1819Père : Pierre Simon ROCHMère : Jeanne Barbe VUILLIERProfession : Cultivateurfamille_temoin : Pierre Fulgence VUILLIERfamille_temoin : Augustin Marcel ROCHReference Number : 113310095641820005Notes : ADD E 471-2 item 8 ph 259Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=47151812-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Désiré ROCHDécès : 18 févr 1819 - Provenchère, Doubs, Bourgogne-Franche-Comté, FranceSource : Archives du DoubsInformation supplémentaire :",
+      "url": "https://www.myheritage.fr/research/collection-14003/france-sepultures-et-deces?itemId=39153951-&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500174"
+  },
+  "maj_le": "2026-12-19"
+}

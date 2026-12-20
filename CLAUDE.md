@@ -1,44 +1,42 @@
-# Projet arbre vérifié
+# Projet arbre
 
-Arbre **ascendant** de Clément, chaque lien parent → enfant appuyé sur un acte en accès libre.
-Depuis le 2026-12-19, la recherche est faite par un **moteur Python** qui interroge les index
-(conception : `docs/specs/2026-12-19-refonte-index-design.md`). Il n'y a plus d'orchestrateur ni d'agents.
+Arbre **ascendant** de Clément (ascendants directs seulement). Pour chaque ancêtre : dates, lieux et justificatifs
+(actes de naissance, mariage, décès, fiche matricule ; la presse plus tard). Pour l'instant : archives françaises.
 
-## Lancer
+**Le registre (`registre/`) est la référence.** Une fiche JSON par ancêtre, numérotée par sosa. Il a été créé depuis
+l'export MyHeritage du 2026-12-19 (`data/76b6hq_…_A.ged`) et les actes déjà vus par l'ancien projet.
+Claude est un **assistant à la demande** : pas de recherche automatique.
 
-```bash
-python3 outils/chercher.py --etat            # où en est la file
-python3 outils/chercher.py                   # passe gratuite : index par script (MatchID, Nati in Trentino, Agatha)
-python3 outils/chercher.py --chrome          # + FamilySearch/Geneanet via Claude in Chrome (consomme des tokens)
-python3 outils/chercher.py --couts           # ce que les appels à Claude ont coûté
-```
-Options : `--personnes N` (défaut 20), `--budget 2` ($ max par passe), `--seulement P0029`, `--reprendre-pauses`, `--a-blanc`.
-Dans une session Claude Code : `/recherche [options]`.
+## Commandes
 
-Résultat : `rapports/recherche.md` (liens trouvés, pauses, conflits, ce que Clément doit faire), `arbre/arbre_verifie.ged`.
-
-## Règles (Clément, 2026-12-19)
-
-- On fait confiance aux index : un relevé qui nomme les parents, rattaché sans ambiguïté, entre dans l'arbre
-  (niveau B ; confiance `forte` si deux actes distincts concordent). Sans index → la personne passe en pause
-  (`pause_sans_index`) ; la lecture des registres viendra dans une phase 2.
-- Branches belge (De Groote) et italiennes (Filz, Bisoffi) : jamais fondées sur MyHeritage ni l'Excel.
-- Gratuit uniquement. `data/` en lecture seule. Jamais d'identifiants saisis par l'IA.
-- En cas de désaccord, l'acte gagne ; un conflit avec un parent déjà en place n'est jamais écrasé (rapport).
+| | |
+|---|---|
+| `python3 outils/arbre.py stats` | état général |
+| `python3 outils/arbre.py vue --ouvrir` | éventail cliquable (`arbre/arbre.html`, régénéré après chaque modification) : qui chercher et quelle commande lancer |
+| `python3 outils/arbre.py fiche 32` | fiche d'un ancêtre |
+| `python3 outils/arbre.py manques` | actes à trouver, les plus faciles d'abord (`--gen-max`, `--dep`, `--evenement`, `--jusqua`, `--tous-pays`) |
+| `python3 outils/arbre.py maj modif.json` | seule façon de modifier une fiche (format : `registre/REGLES.md`) |
+| `python3 outils/arbre.py lieux --a-revoir` | lieux normalisés et variantes |
+| `python3 outils/arbre.py gedcom` | régénère `arbre/arbre.ged` |
+| `python3 outils/arbre.py elaguer 10 --raison "…"` | coupe une branche (fiches rangées dans `archives/elagage/`, protégée des réimports) |
+| `python3 outils/arbre.py importer X.ged` | réimporte un export MyHeritage sans rien perdre |
+| `/manques`, `/chercher 32 naissance`, `/lire image.jpg 32`, `/ajouter …` | commandes Claude Code |
 
 ## Si tu es Claude dans ce projet
 
-- Ne refais pas la recherche à la main : lance le moteur, lis `rapports/recherche.md`, résume en quelques lignes.
-- Ne lis pas `travail/index/*.json` ni `etat/*.json` en entier (gros fichiers) : utilise `--etat` ou `jq`/`grep`.
-- Pour améliorer le moteur : `outils/moteur/` (noms, index, claude_cli, moteur), tests `python3 -m pytest outils/tests -q -m "not reseau"`.
+- Lis `registre/REGLES.md` avant toute modification ; montre la modification à Clément avant de l'appliquer.
+- N'ouvre jamais plusieurs fiches JSON ni `registre/lieux.json` en entier : utilise `arbre.py fiche` / `manques`.
+- Une tâche = une personne, un acte. Navigateur : texte d'abord, une capture zoomée sur l'acte, plafond 30 actions.
+- Gratuit uniquement, jamais d'identifiants saisis, `data/` en lecture seule. Exception : Clément a Geneanet Premium (connecté dans son Chrome, 2026-12-20) — relevés et index à consulter d'abord pour cibler (voir `registre/REGLES.md`).
 
 ## Carte
 
 | Chemin | Contenu |
 |---|---|
-| `etat/personnes.json`, `preuves.json` | l'arbre et ses sources (vérité) |
-| `etat/recherches.json` | statut de recherche par personne (`a_chercher`, `trouve`, `attente_chrome`, `pause_sans_index`, `pause_homonymes`, `a_reessayer`) |
-| `travail/index/` | réponses des index en cache (jamais réinterrogées) |
-| `etat/couts.jsonl` | coût de chaque appel à Claude |
-| `outils/sources/` | accès aux archives (matchid, nati_trentino, arch_be, ad25, ad59) |
-| `archives/ancien-systeme/` | ancien système : agents, commandes, règles, fiches de sources (utiles pour la phase 2), plan et conception |
+| `registre/personnes/` | fiches des ancêtres (`0032-dupin-paul-emile.json`) |
+| `registre/lieux.json`, `lieux_alias.json` | lieux normalisés ; corrections manuelles des libellés |
+| `registre/archives.json`, `registre/sites/` | site d'archives par département et son mode d'emploi |
+| `registre/a_trancher.md` | écarts MyHeritage / actes à trancher par Clément |
+| `outils/arbre.py`, `outils/registre/` | outil du registre (sans IA) ; tests : `python3 -m pytest outils/tests -q -m "not reseau"` |
+| `outils/sources/` | scripts d'accès à quelques archives (AD25 images, AD59, Agatha, Nati in Trentino) |
+| `archives/ancien-systeme/` | ancien projet (agents, moteur automatique, état et rapports) — ne plus utiliser |

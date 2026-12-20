@@ -1,0 +1,39 @@
+{
+  "sosa": 1,
+  "generation": 0,
+  "nom": "Dupin",
+  "prenoms": "Clément",
+  "sexe": "M",
+  "pere": 2,
+  "mere": 3,
+  "naissance": {
+    "date": "17 APR 2003",
+    "lieu": "montbeliard-25",
+    "lieu_texte": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+  ],
+  "origine": {
+    "myheritage": "I500358",
+    "ancien_projet": "P0001"
+  },
+  "maj_le": "2026-12-19"
+}

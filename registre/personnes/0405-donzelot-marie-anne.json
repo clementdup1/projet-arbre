@@ -1,0 +1,38 @@
+{
+  "sosa": 405,
+  "generation": 8,
+  "nom": "Donzelot",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "10 APR 1737",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 404
+  },
+  "deces": {
+    "date": "7 MAR 1817",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500577"
+  },
+  "maj_le": "2026-12-19"
+}

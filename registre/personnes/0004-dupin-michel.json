@@ -1,0 +1,46 @@
+{
+  "sosa": 4,
+  "generation": 2,
+  "nom": "Dupin",
+  "prenoms": "Michel",
+  "sexe": "M",
+  "pere": 8,
+  "mere": 9,
+  "naissance": {
+    "date": "4 APR 1949",
+    "lieu": "chalons-en-champagne-51",
+    "lieu_texte": "Châlons-sur-Marne, Champagne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 5
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+  ],
+  "origine": {
+    "myheritage": "I500026",
+    "ancien_projet": "P0004"
+  },
+  "maj_le": "2026-12-19"
+}

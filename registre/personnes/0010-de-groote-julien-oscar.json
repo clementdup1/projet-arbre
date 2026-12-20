@@ -1,0 +1,96 @@
+{
+  "sosa": 10,
+  "generation": 3,
+  "nom": "De Groote",
+  "prenoms": "Julien Oscar",
+  "sexe": "M",
+  "pere": 20,
+  "mere": 21,
+  "naissance": {
+    "date": "26 MAY 1910",
+    "lieu": "nederzwalm-hermelgem-be",
+    "lieu_texte": "Nederzwalm-Hermelgem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "naissance",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Nederzwalm-Hermelgem, état civil, naissances 1910, acte n° 11",
+        "url": "https://www.prosapia.be/Ra_ftxt_Nederzwalm-Hermelgem8/gj1910.htm#j1910-n11",
+        "transcription": "Juliaan Oscar De Groote, ° 26-05-1910, père Isidore De Groote, mère Marie Emma Leijman | image : https://www.familysearch.org/ark:/61903/3:1:3QS7-89Q1-N3D6?i=80&cat=1482052",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "autre",
+        "type_acte": "naturalisation",
+        "niveau": "A",
+        "depot": "Gallica (BnF), répertoire des naturalisations",
+        "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1569039p",
+        "vue": "page imprimée 7302",
+        "transcription": "DE GROOTE (Julien), Nderzwalm (Belgique), 26-05-10 - 13713x47-02",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 11
+  },
+  "deces": {
+    "date": "12 SEP 1989",
+    "lieu": "charmes-02",
+    "lieu_texte": "Charmes, Aisne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, naturalisations",
+      "type_probable": "autre",
+      "texte": "Julien DE GROOTE | Naissance : 26 mai 1910 - Nederzwalm, Belgique | Naturalisation : 16 juillet 1948 - France | Notes : A l'origine cette personne était de nationalité étrangère, elle est devenue française en bénéficiant d'un décret de NATURALISATION. Le premier texte concernant les naturalisations d'étrangers en France est un arrêt du Parlement de Paris daté de 1515: \"L'enfant né en France de parents étrangers est Français s'il choisit de se fixer définitivement en France\" | Source : Les naturalisations entre 1900 et 1963 | Information supplémentaire : sultés sur le site des Journal Officiel",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, naturalisations",
+      "type_probable": "autre",
+      "texte": "Julien DE GROOTE | Naissance : 26 mai 1910 - Nederzwalm, Belgique | Naturalisation : 16 juillet 1948 - France | Notes : A l'origine cette personne était de nationalité étrangère, elle est devenue française en bénéficiant d'un décret de NATURALISATION. Le premier texte concernant les naturalisations d'étrangers en France est un arrêt du Parlement de Paris daté de 1515: \"L'enfant né en France de parents étrangers est Français s'il choisit de se fixer définitivement en France\" | Source : Les naturalisations entre 1900 et 1963 | Information supplémentaire : sultés sur le site des Journal Officiel",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Belgique, Flandre orientale, état civil des naissances",
+      "type_probable": "naissance",
+      "texte": "Julien Oscar De Groote | Sexe : Homme | Naissance : 2 août 1910 - Gentbrugge, Oost-Vlaanderen, Belgium | Père : Aloysius Isidorus De Groote | Mère : Marie Stephanie De Pryck | Entrée # : 201",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve, 2026-12-19",
+    "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre).",
+    "MyHeritage (non fiable) donnait naissance : 2 AUG 1910, Gentbrugge, Belgique",
+    "branche au-dessus coupée le 2026-12-20 : ascendance MyHeritage erronée (Clément, 2026-12-20) ; remplacée par Prosapia",
+    "prénom dans l'acte : Juliaan Oscar ; MyHeritage le confondait avec un homonyme né à Gentbrugge le 2 août 1910 (2026-12-20)",
+    "décès 12/09/1989 à Charmes : information familiale confirmée par Clément (2026-12-20)",
+    "naturalisé français : répertoire des naturalisations (Gallica, p. 7302), dossier 13713 X 47 ; le « 02 » final est probablement le département de résidence (Aisne). Date de naturalisation 16 juillet 1948 selon l'index MyHeritage (2026-12-20)",
+    "PISTE : dossier de naturalisation n° 13713 X 47 (répertoire des naturalisations, Gallica https://gallica.bnf.fr/ark:/12148/bpt6k1569039p, p. 7302), en principe conservé aux Archives nationales ; peut contenir son acte de mariage avec Fernande Delsaux et des pièces d'état civil (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500143",
+    "ancien_projet": "P0059"
+  },
+  "maj_le": "2026-12-20"
+}

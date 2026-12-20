@@ -1,0 +1,179 @@
+{
+  "sosa": 52,
+  "generation": 5,
+  "nom": "Mercier",
+  "prenoms": "Eugène Joseph",
+  "sexe": "M",
+  "pere": 104,
+  "mere": 105,
+  "naissance": {
+    "date": "21 JUN 1825",
+    "lieu": "charmauvillers-25",
+    "lieu_texte": "Charmauvillers, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "30 MAY 1849",
+    "lieu": "urtiere-25",
+    "lieu_texte": "Urtière, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "30 MAY 1849",
+        "lieu_texte": "Urtière, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Urtière, M 1793-1912 (166 vues), registre de 1849, acte n° 1 (début vue 77, fin vue 78)",
+        "vue": "77/166",
+        "url": "https://archives.doubs.fr/ark:/25993/l38c91jzvds7/4429dd47-18fd-41c4-a904-9a2cf57fd43f",
+        "transcription": "L'an mil huit cent quarante neuf le trente du mois de Mai à six heures du matin, par devant nous Louis Chardon maire, officier de l'état civil de la commune d'Urtière, canton de Maîche, département du Doubs, sont comparus en la maison commune Jean Joseph Auguste (dit Eugène vulgairement), âgé de vingt quatre ans, né à Montbaron commune de Goumois, horloger domicilié audit Montbaron, majeur, fils de défunt Louis Joseph Mercier en son vivant cultivateur audit Montbaron y étant décédé le vingt cinq novembre mil huit cent trente trois comme il est constaté par l'acte de décès délivré à Goumois le dix avril mil huit cent quarante huit, et de Mélanie Villemin [Willemin ?], âgée de cinquante sept ans, sans profession, domiciliée audit Montbaron, ici présente et consentante ; et demoiselle Marie Justine Choulet, âgée de vingt trois ans, cultivatrice domiciliée à Urtière, née à Maîche, fille majeure de défunt Jean Baptiste Désiré Choulet décédé à Urtière le premier avril mil huit cent quarante sept, et de Reine Joseph[?] Marceline Perriat [...] âgée de soixante six ans, cultivatrice domiciliée à Urtière, ici présente et consentante [...] Que Jean Joseph Auguste Eugène Mercier et Marie Justine Choulet sont unis par le mariage [...] en présence d'Aristide Léger[?], âgé de vingt huit ans, cultivateur domicilié à Urtière, beau-frère par alliance de l'époux, premier témoin, et de Charles Choulet âgé de vingt deux ans, cultivateur, second témoin, d'Auguste Clémence âgé de trente quatre ans horloger, troisième témoin, et d'Alexis Clémence âgé de cinquante et un ans cultivateur, [quatrième témoin] ; [...] Mélanie Villemin mère de l'époux a déclaré ne pouvoir signer. Table annuelle 1849 : « Mercier Jh Jh auguste Eugène à Choulet Marie Justine, 30 mai 1849 » (acte n° 1). Acte de 1851 (vue 81, mariage d'un frère Charles Zéphirin Mercier, né à Montbaron, 24 ans) : fils de défunt Louis Joseph Mercier, décédé à Goumois le 25 nov. 1833, et de défunte Mélanie Willemin, décédée à Montbaron le 11 nov. 1850.",
+        "personnes_citees": [
+          {
+            "nom": "Mercier Jean Joseph Auguste dit Eugène",
+            "role": "époux",
+            "age": "24 ans"
+          },
+          {
+            "nom": "Mercier Louis Joseph",
+            "role": "père de l'époux, décédé le 25 novembre 1833",
+            "age": null
+          },
+          {
+            "nom": "Villemin (Willemin) Mélanie",
+            "role": "mère de l'époux, présente et consentante",
+            "age": "57 ans"
+          },
+          {
+            "nom": "Choulet Marie Justine",
+            "role": "épouse",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Choulet Jean Baptiste Désiré",
+            "role": "père de l'épouse, décédé le 1er avril 1847",
+            "age": null
+          },
+          {
+            "nom": "Perriat Reine Joseph Marceline",
+            "role": "mère de l'épouse",
+            "age": "66 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0039, vérification : confirme"
+      }
+    ],
+    "conjoint": 53
+  },
+  "deces": {
+    "date": "16 APR 1905",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Horloger",
+    "cultivateur",
+    "horloger"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER | Type de document : Décès | Nom : Léon Marcelin MERCIER | Naissance : 29 févr 1864 | Résidence : Environ 1939 | Père : Eugène MERCIER | Mère : Justine CHOULET | Conjoint : Marie Alice JEANNERET | Reference Number : 113310073481920364 | Notes : TRANSCRIPTION de décès du 15/11/1939 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER | Type de document : Naissance | Nom : Léon Marcelin MERCIER | Naissance : 29 févr 1864Comté, Francebr>Nom : Justine CHOULET | Naissance : Environ 1826 | Profession : Cultivatrice | famille_parrain : | Nom : Justin CHARDON | Naissance : Environ 1833 | famille_parrain : | Nom : Lucien CHARDON | Naissance : Environ 1841 | Reference Number : 113300100298419107 | Notes : EC Mairie 3926 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Justine CHOULET | Type de document : Décès | Nom : Marie Justine CHOULET | Naissance : 6 déc 1825 | Résidence : Environ 1866 Maiche, Maîche, Doubs, Bourgogne-Franche-Comté, FranceLET | Mère : Reine Josephte Marceline PERRIOT COMTE | Mari : | Nom : Eugène MERCIER | Profession : Cultivateur | Profession : Cultivatrice | famille_temoin : Aristide LIGIER | famille_temoin : Eugène MERCIER | Reference Number : 113310024844920005 | Notes : EC Mairie 3938 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Joseph Eugène MERCIER & Justine CHOULETType de document : MariageMariage : 31 mai 1849 - Goumois (RP), Goumois, Doubs, Bourgogne-Franche-Comté, FranceÉpoux : | Nom : Joseph Eugène MERCIER | Naissance : Environ 1825 | Profession : Horloger | Père : Louis Joseph MERCIER | Métier du père : Cultivateur | Mère : Mélanie WILLEMINÉpouse : | Nom : Justine CHOULET | Naissance : Environ 1826 | Père : Désiré CHOULET | Mère : Reine PERRIOT CONTEfamille_temoin : Charles CHOULETfamille_temoin : Aristide LIGIERfamille_temoin : Zéphirin WILLEMINReference Number : 113320034310019189Notes : ADBes RP 1904Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=50973483-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Eugène Joseph MERCIER | Type de document : Décès | Nom : Eugène Joseph MERCIER | Naissance : 21 juin 1825 | Résidence : Environ 1905eamp;gt;Conjoint : Nom :Justine CHOULETDécès :14 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [
+    {
+      "type": "acte",
+      "type_acte": "mariage",
+      "date": "30 MAY 1849",
+      "lieu_texte": "Urtière, Doubs, France",
+      "depot": "AD Doubs",
+      "cote": "Urtière, M 1793-1912 (166 vues), registre de 1849, acte n° 1 (début vue 77, fin vue 78)",
+      "vue": "77/166",
+      "url": "https://archives.doubs.fr/ark:/25993/l38c91jzvds7/4429dd47-18fd-41c4-a904-9a2cf57fd43f",
+      "transcription": "L'an mil huit cent quarante neuf le trente du mois de Mai à six heures du matin, par devant nous Louis Chardon maire, officier de l'état civil de la commune d'Urtière, canton de Maîche, département du Doubs, sont comparus en la maison commune Jean Joseph Auguste (dit Eugène vulgairement), âgé de vingt quatre ans, né à Montbaron commune de Goumois, horloger domicilié audit Montbaron, majeur, fils de défunt Louis Joseph Mercier en son vivant cultivateur audit Montbaron y étant décédé le vingt cinq novembre mil huit cent trente trois comme il est constaté par l'acte de décès délivré à Goumois le dix avril mil huit cent quarante huit, et de Mélanie Villemin [Willemin ?], âgée de cinquante sept ans, sans profession, domiciliée audit Montbaron, ici présente et consentante ; et demoiselle Marie Justine Choulet, âgée de vingt trois ans, cultivatrice domiciliée à Urtière, née à Maîche, fille majeure de défunt Jean Baptiste Désiré Choulet décédé à Urtière le premier avril mil huit cent quarante sept, et de Reine Joseph[?] Marceline Perriat [...] âgée de soixante six ans, cultivatrice domiciliée à Urtière, ici présente et consentante [...] Que Jean Joseph Auguste Eugène Mercier et Marie Justine Choulet sont unis par le mariage [...] en présence d'Aristide Léger[?], âgé de vingt huit ans, cultivateur domicilié à Urtière, beau-frère par alliance de l'époux, premier témoin, et de Charles Choulet âgé de vingt deux ans, cultivateur, second témoin, d'Auguste Clémence âgé de trente quatre ans horloger, troisième témoin, et d'Alexis Clémence âgé de cinquante et un ans cultivateur, [quatrième témoin] ; [...] Mélanie Villemin mère de l'époux a déclaré ne pouvoir signer. Table annuelle 1849 : « Mercier Jh Jh auguste Eugène à Choulet Marie Justine, 30 mai 1849 » (acte n° 1). Acte de 1851 (vue 81, mariage d'un frère Charles Zéphirin Mercier, né à Montbaron, 24 ans) : fils de défunt Louis Joseph Mercier, décédé à Goumois le 25 nov. 1833, et de défunte Mélanie Willemin, décédée à Montbaron le 11 nov. 1850.",
+      "personnes_citees": [
+        {
+          "nom": "Mercier Jean Joseph Auguste dit Eugène",
+          "role": "époux",
+          "age": "24 ans"
+        },
+        {
+          "nom": "Mercier Louis Joseph",
+          "role": "père de l'époux, décédé le 25 novembre 1833",
+          "age": null
+        },
+        {
+          "nom": "Villemin (Willemin) Mélanie",
+          "role": "mère de l'époux, présente et consentante",
+          "age": "57 ans"
+        },
+        {
+          "nom": "Choulet Marie Justine",
+          "role": "épouse",
+          "age": "23 ans"
+        },
+        {
+          "nom": "Choulet Jean Baptiste Désiré",
+          "role": "père de l'épouse, décédé le 1er avril 1847",
+          "age": null
+        },
+        {
+          "nom": "Perriat Reine Joseph Marceline",
+          "role": "mère de l'épouse",
+          "age": "66 ans"
+        }
+      ],
+      "niveau": "A",
+      "consulte_le": "2026-12-19",
+      "origine": "ancien projet PR0039, vérification : confirme",
+      "note": "cite la personne (naissance BET 1824 AND 1825)"
+    }
+  ],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500278",
+    "ancien_projet": "P0026"
+  },
+  "maj_le": "2026-12-19"
+}

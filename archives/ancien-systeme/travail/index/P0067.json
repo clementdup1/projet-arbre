@@ -1,0 +1,61 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "6 octobre 1813 (registre : 7 octobre 1813)",
+        "lieu": "Haynecourt, Nord, France",
+        "collection": "France, registres paroissiaux et d'état civil, Nord, 1524-1893",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Copin",
+            "prenoms": "François Xavier Joseph"
+          },
+          {
+            "role": "pere",
+            "nom": "Copin",
+            "prenoms": "Celestin"
+          },
+          {
+            "role": "mere",
+            "nom": "Copin",
+            "prenoms": "Désirée"
+          }
+        ],
+        "annee": 1813,
+        "ref": "France, registres paroissiaux et d'état civil, Nord, 1524-1893",
+        "depot": "FamilySearch (index)"
+      },
+      {
+        "source": "familysearch",
+        "type": "naissance",
+        "date": "17 janvier 1821 (registre : 18 janvier 1821)",
+        "lieu": "Haynecourt, Nord, France",
+        "collection": "France, registres paroissiaux et d'état civil, Nord, 1524-1893",
+        "personnes": [
+          {
+            "role": "enfant",
+            "nom": "Copin",
+            "prenoms": "Jûveune François Joseph"
+          },
+          {
+            "role": "pere",
+            "nom": "Copin",
+            "prenoms": "Célestin"
+          },
+          {
+            "role": "mere",
+            "nom": "Copin",
+            "prenoms": "Désiré"
+          }
+        ],
+        "annee": 1821,
+        "ref": "France, registres paroissiaux et d'état civil, Nord, 1524-1893",
+        "depot": "FamilySearch (index)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 1525,
+  "generation": 10,
+  "nom": "De Quéant",
+  "prenoms": "Marie Philippe",
+  "sexe": "F",
+  "pere": 3050,
+  "mere": 3051,
+  "naissance": {
+    "date": "1704",
+    "lieu": "goeulzin-59",
+    "lieu_texte": "Goeulzin, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1524
+  },
+  "deces": {
+    "date": "3 MAR 1781",
+    "lieu": "aubencheul-au-bac-59",
+    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500441"
+  },
+  "maj_le": "2026-12-19"
+}

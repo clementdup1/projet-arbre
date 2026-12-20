@@ -1,0 +1,45 @@
+{
+  "sosa": 31,
+  "generation": 4,
+  "nom": "Bisoffi",
+  "prenoms": "Maria",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 30
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0050",
+    "MyHeritage (non fiable) donnait naissance : 17 DEC 1865, ?",
+    "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
+    "nom corrigé : « Zenker » → « Bisoffi » (2026-12-20)",
+    "mère d'Amelia, nommée « Maria Bisoffi » dans l'index FamilySearch de son baptême (Trambileno 1896) ; MyHeritage disait Maria Zenker (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500025",
+    "ancien_projet": "P0070"
+  },
+  "maj_le": "2026-12-20"
+}

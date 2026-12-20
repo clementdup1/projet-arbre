@@ -1,0 +1,38 @@
+{
+  "sosa": 139,
+  "generation": 7,
+  "nom": "Taillard",
+  "prenoms": "Jeanne Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 138
+  },
+  "deces": {
+    "date": "16 FEB 1817",
+    "lieu": "guincourt-08",
+    "lieu_texte": "Guincourt, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500401"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,75 @@
+{
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "geneanet",
+        "type": "mariage",
+        "date": "entre 1825 et 1875",
+        "lieu": "Fresnes-en-Tardenois, Aisne, France",
+        "collection": "Relevés de mariages, Aisne",
+        "personnes": [
+          {
+            "role": "epouse",
+            "nom": "BAPPENEAU",
+            "prenoms": "Joséphine Clarice"
+          },
+          {
+            "role": "epoux",
+            "nom": "BOUCHEZ",
+            "prenoms": "Henri Jean Baptiste"
+          }
+        ],
+        "annee": 1825,
+        "ref": "Relevés de mariages, Aisne",
+        "depot": "Geneanet (relevé)"
+      },
+      {
+        "source": "geneanet",
+        "type": "deces",
+        "date": "entre 1850 et 1900",
+        "lieu": "Fresnes-en-Tardenois, Aisne, France",
+        "collection": "Relevés de décès, Aisne",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "BAPPENEAU",
+            "prenoms": "Joséphine Clarine"
+          },
+          {
+            "role": "conjoint",
+            "nom": "BOUCHEZ",
+            "prenoms": "Henry Jean Baptiste"
+          }
+        ],
+        "note": "Relation indiquée : Parent (la personne est mentionnée comme parent dans un acte, probablement le décès d'un enfant, pas son propre décès)",
+        "annee": 1850,
+        "ref": "Relevés de décès, Aisne",
+        "depot": "Geneanet (relevé)"
+      },
+      {
+        "source": "geneanet",
+        "type": "naissance",
+        "date": "entre 1850 et 1900",
+        "lieu": "Fresnes-en-Tardenois, Aisne, France",
+        "collection": "Relevés de naissances, Aisne",
+        "personnes": [
+          {
+            "role": "mere",
+            "nom": "BAPPENEAU",
+            "prenoms": "Joséphine Clarisse"
+          },
+          {
+            "role": "pere",
+            "nom": "BOUCHEZ",
+            "prenoms": "Henry Jean Baptiste"
+          }
+        ],
+        "note": "Relation indiquée : Parent (la personne est mentionnée comme parent dans l'acte de naissance d'un enfant, pas sa propre naissance)",
+        "annee": 1850,
+        "ref": "Relevés de naissances, Aisne",
+        "depot": "Geneanet (relevé)"
+      }
+    ]
+  }
+}

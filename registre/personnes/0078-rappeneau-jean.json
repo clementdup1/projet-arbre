@@ -1,0 +1,51 @@
+{
+  "sosa": 78,
+  "generation": 6,
+  "nom": "Rappeneau",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 156,
+  "mere": 157,
+  "naissance": {
+    "date": "ABT 1799",
+    "lieu": "saint-andree-58",
+    "lieu_texte": "Saint-Andrée, Nièvre, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 DEC 1831",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 79
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean RAPPENEAU & Marie Florinne MERCIER | Type de document : Wedding | Époux : Nom :Jean RAPPENEAUNaissance :Environ 1799rgogne-Franche-Comté, FranceFrance EC02193-1831-M-001098-0000000638",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500395"
+  },
+  "maj_le": "2026-12-19"
+}

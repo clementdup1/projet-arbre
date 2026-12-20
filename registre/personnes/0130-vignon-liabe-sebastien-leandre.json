@@ -1,0 +1,58 @@
+{
+  "sosa": 130,
+  "generation": 7,
+  "nom": "Vignon Liabe",
+  "prenoms": "Sebastien Leandre",
+  "sexe": "M",
+  "pere": 260,
+  "mere": 261,
+  "naissance": {
+    "date": "22 JAN 1780",
+    "lieu": "lenz-autriche-at",
+    "lieu_texte": "Lenz Autriche, Autriche",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 131
+  },
+  "deces": {
+    "date": "29 JUN 1849",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Joseph Alsindor DUPIN & Louise Celestine VIGNON | Type de document : Wedding | Époux : | Nom : Joseph Alsindor DUPIN | Naissance : Environ 1810 | Mère : Marie Catherine DUPIN | Épouse : | Nom : Louise Celestine VIGNON | Naissance : Environ 1814 | Père : Sebastien Leandre VIGNON | Mère : Marie Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Sébastien Léandre VIGNON | Naissance : Environ 1777 - Culb Autriche, Autriche | Décès : 29 juin 1849 - Virginy, Marne, Grand Est, France | Père : Zeabé VIGNON | Mère : Catherine SIGAR | Femme : Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500137"
+  },
+  "maj_le": "2026-12-19"
+}

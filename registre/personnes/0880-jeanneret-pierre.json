@@ -1,0 +1,51 @@
+{
+  "sosa": 880,
+  "generation": 9,
+  "nom": "Jeanneret",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1702",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": {
+    "date": "19 MAR 1702",
+    "lieu": "travers-ch",
+    "lieu_texte": "Travers, Canton de Neuchatel, Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 881
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "2026-12-20 : recherche Neuchâtel non aboutie. Registres paroissiaux de Travers 1615-1875 en ligne dans Flora (floraweb.ne.ch), dossier « ECC Registres paroissiaux et état civil cantonal (1562-1875) ». Accès direct en 403 ; le bouton « Accès aux inventaires » de archivesne.ch ouvre un onglet blob illisible. Aucun registre ouvert. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500405"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+  "sosa": 764,
+  "generation": 9,
+  "nom": "Noël Noé",
+  "prenoms": "Pierre Dit Bellot",
+  "sexe": "M",
+  "pere": 1528,
+  "mere": 1529,
+  "naissance": {
+    "date": "15 APR 1723",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "ABT 1750",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 765
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500492"
+  },
+  "maj_le": "2026-12-19"
+}

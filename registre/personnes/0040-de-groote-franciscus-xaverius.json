@@ -1,0 +1,77 @@
+{
+  "sosa": 40,
+  "generation": 5,
+  "nom": "De Groote",
+  "prenoms": "Franciscus Xaverius",
+  "sexe": "M",
+  "pere": 80,
+  "mere": 81,
+  "naissance": {
+    "date": "15 DEC 1841",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "naissance",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, état civil, naissances 1841, acte n° 16",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/gj1841.htm#j16",
+        "transcription": "Franciscus Xaverius De Groote, ° 15-12-1841, père Martin De Groote, mère Sophia Maryns | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "13 JAN 1869",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "mariage",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, mariages 1869, acte n° 1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1869.htm#j1",
+        "transcription": "Franciscus Xaverius De Groote, landbouwer, ° Meilegem 15/12/1841, × Philomena Van Huffel, landbouwer, ° Dikkelvenne 31/08/1843 ; père du marié Martinus De Groote, 65 ans, présent ; mère du marié Sophia Maryns, + Meilegem 16-01-1844 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14198-2505-27?cc=2138513&wc=STX7-FM9:1068735202,1068770603",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "22 JUL 1901",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "deces",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1901, acte n° 26",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1901.htm#j26",
+        "transcription": "Franciscus Xaverius De Groote, + 22-07-1901, 59 ans, landbouwer, époux de Philomena Van Huffel, fils de Martinus De Groote et Sophia Maryns (décédés) | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "landbouwer (cultivateur)"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+  "sosa": 1520,
+  "generation": 10,
+  "nom": "Lacroix Delacroix",
+  "prenoms": "Jean Joseph",
+  "sexe": "M",
+  "pere": 3040,
+  "mere": 3041,
+  "naissance": {
+    "date": "ABT 1701",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 NOV 1724",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 1521
+  },
+  "deces": {
+    "date": "28 JUN 1765",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500436"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,58 @@
+{
+  "sosa": 66,
+  "generation": 6,
+  "nom": "Lassaux",
+  "prenoms": "Quentin",
+  "sexe": "M",
+  "pere": 132,
+  "mere": 133,
+  "naissance": {
+    "date": "26 JUN 1802",
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 67
+  },
+  "deces": {
+    "date": "26 JAN 1878",
+    "lieu": "signy-l-abbaye-08",
+    "lieu_texte": "Signy-l'Abbaye, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adéline LASSAUX | Type de document : Wedding | Époux : | Nom : Paul Emile DUPIN | Naissance : Environ 1844 | Père : Joseph Alcindor DUPIN | Mère : Louise Célestine VIGNON | Épouse : | Nom : Marie Adéline LASSAUX | Naissance : Environ 1839 | Père : Quentin LASSAUX | Mère : Jeanne Marie MARANDELLE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Quentin LASSAUX | Décès : 26 janv 1878 - Signy-l'Abbaye, Ardennes, Grand Est, France | Source : Archives des Ardennes | Information supplémentaire : eference Number EC08419-1878-D-000896-0000000011",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500141"
+  },
+  "maj_le": "2026-12-19"
+}

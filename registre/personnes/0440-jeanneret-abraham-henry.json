@@ -1,0 +1,43 @@
+{
+  "sosa": 440,
+  "generation": 8,
+  "nom": "Jeanneret",
+  "prenoms": "Abraham Henry",
+  "sexe": "M",
+  "pere": 880,
+  "mere": 881,
+  "naissance": {
+    "date": "ABT 27 NOV 1746",
+    "lieu": "le-locle-ch",
+    "lieu_texte": "Le Locle, Canton de Neuchatel , Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 441
+  },
+  "deces": {
+    "date": "8 SEP 1809",
+    "lieu": "le-locle-ch",
+    "lieu_texte": "Le Locle, Canton de Neuchatel , Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500404"
+  },
+  "maj_le": "2026-12-19"
+}

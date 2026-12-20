@@ -1,0 +1,187 @@
+{
+  "sosa": 6,
+  "generation": 2,
+  "nom": "Roch",
+  "prenoms": "Michel Armand",
+  "sexe": "M",
+  "pere": 12,
+  "mere": 13,
+  "naissance": {
+    "date": "1930",
+    "lieu": "valentigney-25",
+    "lieu_texte": "Valentigney, Doubs,  France",
+    "statut": "a_verifier",
+    "sources": [
+      {
+        "type": "recensement",
+        "type_acte": "recensement",
+        "date": "1936",
+        "lieu_texte": "Grand-Charmont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+        "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+        "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+        "transcription": "Ménage lu à la loupe d'écran (manuscrit, image de faible résolution) : Roch, Gaston, né 1895 à Charquemont, chef ; Alice, 1897, épouse ; George, 1924 (Valentigney ?), fils ; Louise ? 1927/1928, fille ; Michel, 1930, fils. Lieu de naissance de Michel non lisible avec certitude. Prénom du chef lu « Gaston » (Georges Gaston Arsène).",
+        "personnes_citees": [
+          {
+            "nom": "Roch Gaston (Georges Gaston Arsène)",
+            "role": "chef de ménage",
+            "age": "né 1895"
+          },
+          {
+            "nom": "Alice",
+            "role": "épouse",
+            "age": "née 1897"
+          },
+          {
+            "nom": "Michel Roch",
+            "role": "fils",
+            "age": "né 1930"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0001, vérification : confirme"
+      },
+      {
+        "type": "recensement",
+        "type_acte": "recensement",
+        "date": "1936",
+        "lieu_texte": "Grand-Charmont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+        "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+        "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+        "transcription": "Relu à fort zoom (image grise, basse résolution) : ménage Roch, 5 lignes consécutives en bas de page : « Roch Gaston [année lue 1892 ou 1895, douteuse], Charquemont, chef » ; « Alice 1897, épouse » ; « George 1921 ou 1924, Valentigney, fils » ; « Louise 1924, fille » ; « Michel 1930, fils ». Lieu de naissance de Michel non renseigné ou illisible. Même page : autres ménages de Grand-Charmont (ouvriers d'usine Peugeot).",
+        "personnes_citees": [
+          {
+            "nom": "Roch Gaston (Georges Gaston Arsène)",
+            "role": "chef de ménage",
+            "age": "né 1892/1895 à Charquemont"
+          },
+          {
+            "nom": "Alice",
+            "role": "épouse",
+            "age": "née 1897"
+          },
+          {
+            "nom": "Michel Roch",
+            "role": "fils",
+            "age": "né 1930"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0006, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 7
+  },
+  "deces": {
+    "date": "5 NOV 2007",
+    "lieu": "montbeliard-25",
+    "lieu_texte": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": {
+    "date": null,
+    "lieu": "vieux-charmont-25",
+    "lieu_texte": "Vieux-Charmont, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, décès",
+      "type_probable": "deces",
+      "texte": "Michel Armand ROCH | Sexe : Homme | Naissance : 12 févr 1930 - Valentigney, Doubs, Bourgogne-Franche-Comté, France | Décès : 5 nov 2007 - Montbéliard, Doubs, Bourgogne-Franche-Comté, France | Certificat # : 000000806",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [
+    {
+      "type": "recensement",
+      "type_acte": "recensement",
+      "date": "1936",
+      "lieu_texte": "Grand-Charmont, Doubs, France",
+      "depot": "AD Doubs",
+      "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+      "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+      "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+      "transcription": "Ménage lu à la loupe d'écran (manuscrit, image de faible résolution) : Roch, Gaston, né 1895 à Charquemont, chef ; Alice, 1897, épouse ; George, 1924 (Valentigney ?), fils ; Louise ? 1927/1928, fille ; Michel, 1930, fils. Lieu de naissance de Michel non lisible avec certitude. Prénom du chef lu « Gaston » (Georges Gaston Arsène).",
+      "personnes_citees": [
+        {
+          "nom": "Roch Gaston (Georges Gaston Arsène)",
+          "role": "chef de ménage",
+          "age": "né 1895"
+        },
+        {
+          "nom": "Alice",
+          "role": "épouse",
+          "age": "née 1897"
+        },
+        {
+          "nom": "Michel Roch",
+          "role": "fils",
+          "age": "né 1930"
+        }
+      ],
+      "niveau": "A",
+      "consulte_le": "2026-12-19",
+      "origine": "ancien projet PR0001, vérification : confirme"
+    },
+    {
+      "type": "recensement",
+      "type_acte": "recensement",
+      "date": "1936",
+      "lieu_texte": "Grand-Charmont, Doubs, France",
+      "depot": "AD Doubs",
+      "cote": "Recensements de population, Grand-Charmont 1936 (17 médias), ark:/25993/tq41mpsgv97l",
+      "vue": "média 11/17 (pages 19-20 du registre), bas de la page 19 (gauche)",
+      "url": "https://archives.doubs.fr/ark:/25993/tq41mpsgv97l/8e9768ce-9a3d-416b-8081-8bccc3ff43dd",
+      "transcription": "Relu à fort zoom (image grise, basse résolution) : ménage Roch, 5 lignes consécutives en bas de page : « Roch Gaston [année lue 1892 ou 1895, douteuse], Charquemont, chef » ; « Alice 1897, épouse » ; « George 1921 ou 1924, Valentigney, fils » ; « Louise 1924, fille » ; « Michel 1930, fils ». Lieu de naissance de Michel non renseigné ou illisible. Même page : autres ménages de Grand-Charmont (ouvriers d'usine Peugeot).",
+      "personnes_citees": [
+        {
+          "nom": "Roch Gaston (Georges Gaston Arsène)",
+          "role": "chef de ménage",
+          "age": "né 1892/1895 à Charquemont"
+        },
+        {
+          "nom": "Alice",
+          "role": "épouse",
+          "age": "née 1897"
+        },
+        {
+          "nom": "Michel Roch",
+          "role": "fils",
+          "age": "né 1930"
+        }
+      ],
+      "niveau": "A",
+      "consulte_le": "2026-12-19",
+      "origine": "ancien projet PR0006, vérification : confirme"
+    }
+  ],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé",
+    "T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)"
+  ],
+  "origine": {
+    "myheritage": "I500005",
+    "ancien_projet": "P0006"
+  },
+  "maj_le": "2026-12-19"
+}

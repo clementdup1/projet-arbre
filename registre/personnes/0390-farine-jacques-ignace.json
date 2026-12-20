@@ -1,0 +1,43 @@
+{
+  "sosa": 390,
+  "generation": 8,
+  "nom": "Farine",
+  "prenoms": "Jacques Ignace",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 391
+  },
+  "deces": {
+    "date": "15 OCT 1785",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500540"
+  },
+  "maj_le": "2026-12-19"
+}

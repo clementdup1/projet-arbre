@@ -1,0 +1,230 @@
+{
+  "matchid": {
+    "le": "2026-12-19",
+    "actes": [
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "26/06/2015",
+        "annee": 2015,
+        "lieu": "Versailles (78)",
+        "ref": "566",
+        "url": "https://deces.matchid.io/id/SR1zkTphvwpK",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 13/04/1927 à Chezard-St-Martin (?), décédé le 26/06/2015 à Versailles (78)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "13/04/1927",
+          "lieu": "Chezard-St-Martin (?)"
+        },
+        "_score": 11,
+        "_detail": [
+          "nom",
+          "prénoms 3",
+          "année exacte",
+          "lieu"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "07/12/1982",
+        "annee": 1982,
+        "lieu": "Langres (52)",
+        "ref": "290/LAN",
+        "url": "https://deces.matchid.io/id/PGp6NQTZ_Gmj",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 08/05/1910 à Langres (52), décédé le 07/12/1982 à Langres (52)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "08/05/1910",
+          "lieu": "Langres (52)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1910 ≠ 1927"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "08/03/1984",
+        "annee": 1984,
+        "lieu": "Annecy (74)",
+        "ref": "221",
+        "url": "https://deces.matchid.io/id/eEkth1CJnLCE",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 11/06/1950 à Cluses (74), décédé le 08/03/1984 à Annecy (74)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "11/06/1950",
+          "lieu": "Cluses (74)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1950 ≠ 1927"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "17/05/1981",
+        "annee": 1981,
+        "lieu": "Cusset (03)",
+        "ref": "93",
+        "url": "https://deces.matchid.io/id/_ouu8F2ibhuY",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 17/10/1904 à Ferrières-sur-Sichon (03), décédé le 17/05/1981 à Cusset (03)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "17/10/1904",
+          "lieu": "Ferrières-sur-Sichon (03)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1904 ≠ 1927"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "25/02/1998",
+        "annee": 1998,
+        "lieu": "Pellegrue (33)",
+        "ref": "00006",
+        "url": "https://deces.matchid.io/id/Pw24p3XQDReg",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 26/05/1907 à Pellegrue (33), décédé le 25/02/1998 à Pellegrue (33)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "26/05/1907",
+          "lieu": "Pellegrue (33)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1907 ≠ 1927"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "20/08/2009",
+        "annee": 2009,
+        "lieu": "Rauzan (33)",
+        "ref": "24",
+        "url": "https://deces.matchid.io/id/N76qIT26jCgL",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 06/11/1917 à Fenouillet (31), décédé le 20/08/2009 à Rauzan (33)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "06/11/1917",
+          "lieu": "Fenouillet (31)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1917 ≠ 1927"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "27/01/2007",
+        "annee": 2007,
+        "lieu": "Chamberet (19)",
+        "ref": "5",
+        "url": "https://deces.matchid.io/id/fjIBoHytT_8u",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 18/11/1905 à Chamberet (19), décédé le 27/01/2007 à Chamberet (19)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "18/11/1905",
+          "lieu": "Chamberet (19)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1905 ≠ 1927"
+        ]
+      },
+      {
+        "source": "matchid",
+        "type": "deces",
+        "date": "07/12/2009",
+        "annee": 2009,
+        "lieu": "Châtellerault (86)",
+        "ref": "687",
+        "url": "https://deces.matchid.io/id/tWUhcXB4lBB6",
+        "depot": "INSEE, fichier des décès (MatchID)",
+        "extrait": "Pierre Favre, né le 15/04/1936 à Chaunay (86), décédé le 07/12/2009 à Châtellerault (86)",
+        "personnes": [
+          {
+            "role": "defunt",
+            "nom": "Favre",
+            "prenoms": "Pierre",
+            "sexe": "M"
+          }
+        ],
+        "naissance_sujet": {
+          "date": "15/04/1936",
+          "lieu": "Chaunay (86)"
+        },
+        "_score": -1000,
+        "_detail": [
+          "année 1936 ≠ 1927"
+        ]
+      }
+    ]
+  },
+  "eclaireur": {
+    "le": "2026-12-19",
+    "actes": []
+  }
+}

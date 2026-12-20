@@ -1,0 +1,66 @@
+{
+  "sosa": 129,
+  "generation": 7,
+  "nom": "Dupin",
+  "prenoms": "Marie-Catherine",
+  "sexe": "F",
+  "pere": 258,
+  "mere": 259,
+  "naissance": {
+    "date": "1 AUG 1746",
+    "lieu": "liart-08",
+    "lieu_texte": "Liart, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": {
+    "date": "1 AUG 1746",
+    "lieu": "liart-08",
+    "lieu_texte": "Liart, Ardennes, Champagne-Ardenne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "mariage": {
+    "voir": 128
+  },
+  "deces": {
+    "date": "17 FEB 1809",
+    "lieu": "foulzy-08",
+    "lieu_texte": "Foulzy, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Joseph-Alcindor DUPIN | Type de document : Décès | Nom : Joseph-Alcindor DUPIN | Naissance : Environ 1810 | Résidence : Environ 1887 Liart, Ardennes, Grand Est, FrancePIN | Épouse : Louise-Celestine VIGNON | Reference Number : 100310037155220256 | Source : CENTRE GENEALOGIQUE ET HERALDIQUE DE LA MARNE",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Naissances et Baptêmes",
+      "type_probable": "naissance",
+      "texte": "Marie Catherine Dupin | Sexe : Femme | Baptême : 1 août 1746 - Liart, Ardennes, Champagne-Ardenne, France | Père : Jean Dupin | Mère : Nicolle Bonnomet",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Guenard & Marie Catherine DupinMariage : 24 janv 1786 - Liart, Ardennes, Champagne-Ardenne, FranceMarié : | Nom : Jean Guenard | Naissance : Environ 1740 | Âge : 46 | Père : Nicolas Guenard | Mère : Jeanne CareJeune mariée : | Nom : Marie Catherine Dupin | Naissance : Environ 1747 | Âge : 39 | Père : Jean Dupin | Mère : Nicole Bonnomet",
+      "url": "https://www.myheritage.fr/research/collection-20149/france-mariages?itemId=485118-S&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500135"
+  },
+  "maj_le": "2026-12-19"
+}

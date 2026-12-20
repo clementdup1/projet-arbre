@@ -1,0 +1,68 @@
+{
+  "sosa": 37,
+  "generation": 5,
+  "nom": "Cellier",
+  "prenoms": "Elodie Victorine",
+  "sexe": "F",
+  "pere": 74,
+  "mere": 75,
+  "naissance": {
+    "date": "1 DEC 1856",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, Hauts-De-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 36
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Elodie Victorine CELLIER | Naissance : 20 oct 1878 - Beuvardes, Aisne, Hauts-de-France, France | Mari : Pierre Antoine LEFÈVRE | Père : Pierre Antoine LEFÈVRE | Mère : Elodie Victorine CELLIER | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : 594-0000000486",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Elodie Victorine CELLIER | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Mariage : 20 sept 1873 - Beuvardes, Aisne, Hauts-de-France, France | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847odie Victorine CELLIERNaissance :1 déc 1856 | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847, Hauts-de-France, France Aisne, Hauts-de-France, Francece Number EC02083-1873-M-004594-0000000171",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500268",
+    "ancien_projet": "P0032"
+  },
+  "maj_le": "2026-12-19"
+}

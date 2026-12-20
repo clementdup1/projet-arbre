@@ -1,0 +1,62 @@
+{
+  "sosa": 101,
+  "generation": 6,
+  "nom": "Dussaulcy",
+  "prenoms": "Jeanne Scholastique",
+  "sexe": "F",
+  "pere": 202,
+  "mere": 203,
+  "naissance": {
+    "date": "10 FEB 1810",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 100
+  },
+  "deces": {
+    "date": "3 MAY 1886",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": {
+    "date": "10 FEB 1810",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol Doubs, Fr",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "militaire": null,
+  "metiers": [
+    "cultivatrice"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Lucien Pierre Laurent CURTIT & Reine Elisa PECHE | Type de document : Mariage | Mariage : 16 juin 1869 - Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Lucien Pierre Laurent CURTITNaissance :10 août 1844Résidence :Environ 1869fession :HorlogerPère :Pierre Joseph Xavier CURTITFather's Death :21 déc 1857olastique DUSSAULCYMother's Birth :Environ 1810 | Conjoint 2 : Nom :Reine Elisa PECHENaissance :3 févr 1846Résidence :rofession :HorlogèrePère :Fortuna PECHEFather's Birth :Environ 1809Métier du père :CordonnierMère :Victorine GAUTHIERMother's Birth :Environ 1814Profession de la mère :Horlogère | famille_temoin : | Nom : Charles JEANNOUTOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Octave TISSOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Auguste PRENEL | Naissance : Environ 1832 | famille_temoin : | Nom : Charles Xavier CURTIT | Naissance : Environ 1847 | Reference Number : 113320014997320364 | Notes : EC ph 5735 n°3;627 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jeanne Scholastique DU SAULCYe : Jeanne Antoine RIOT",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=93349418&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500305",
+    "ancien_projet": "P0050"
+  },
+  "maj_le": "2026-12-19"
+}

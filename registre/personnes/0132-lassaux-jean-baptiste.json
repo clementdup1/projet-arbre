@@ -1,0 +1,52 @@
+{
+  "sosa": 132,
+  "generation": 7,
+  "nom": "Lassaux",
+  "prenoms": "Jean-Baptiste",
+  "sexe": "M",
+  "pere": 264,
+  "mere": 265,
+  "naissance": {
+    "date": "1767",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 133
+  },
+  "deces": {
+    "date": "2 FEB 1820",
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "age": "52-53"
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500367"
+  },
+  "maj_le": "2026-12-19"
+}

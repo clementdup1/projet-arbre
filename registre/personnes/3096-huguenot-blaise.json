@@ -1,0 +1,43 @@
+{
+  "sosa": 3096,
+  "generation": 11,
+  "nom": "Huguenot",
+  "prenoms": "Blaise",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "7 AUG 1610",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 3097
+  },
+  "deces": {
+    "date": "6 JAN 1696",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500548"
+  },
+  "maj_le": "2026-12-19"
+}

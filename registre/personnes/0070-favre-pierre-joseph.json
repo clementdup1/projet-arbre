@@ -1,0 +1,54 @@
+{
+  "sosa": 70,
+  "generation": 6,
+  "nom": "Favre",
+  "prenoms": "Pierre Joseph",
+  "sexe": "M",
+  "pere": 140,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 16 JUN 1809",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 DEC 1844",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 71
+  },
+  "deces": {
+    "date": "19 JAN 1881",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Joseph FÂVRE & Marie Victoire BARBASON | Type de document : Wedding | Mariage : 3 déc 1844 - Saulces-Monclin, Ardennes, Grand Est, France | Époux : Pierre Joseph FÂVRE | Épouse : Marie Victoire BARBASON | Source : Archives des Ardennes | Information supplémentaire : 4-M-002203-0000000124",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0051"
+  ],
+  "origine": {
+    "myheritage": "I500389",
+    "ancien_projet": "P0071"
+  },
+  "maj_le": "2026-12-19"
+}

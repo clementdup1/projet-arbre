@@ -1,0 +1,60 @@
+{
+  "sosa": 41,
+  "generation": 5,
+  "nom": "Van Huffel",
+  "prenoms": "Philomena",
+  "sexe": "F",
+  "pere": 82,
+  "mere": 83,
+  "naissance": {
+    "date": "31 AUG 1843",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "naissance",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, naissances 1843, acte n° 46",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1843.htm#j46",
+        "transcription": "Philomena Van Lancker (sic), ° 31-08-1843, père Romanus Van Huffel, mère Theresia Van Lancker | image : https://www.familysearch.org/ark:/61903/3:1:939F-GPLH-V?i=265&wc=Q82R-415%3A1068735202%2C1068832101%3Fcc%3D2138513&cc=2138513",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "11 MAR 1900",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "deces",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1900, acte n° 12",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1900.htm#j12",
+        "transcription": "Philomena Van Huffel, + 11-03-1900, 56 ans, épouse de Franciscus Xaverius De Groote, fille de Romanus Van Huffel et Theresia Van Lancker (décédés) | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "inscrite à la naissance sous le nom de Van Lancker (nom de sa mère) ; ses parents se marient en 1862 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

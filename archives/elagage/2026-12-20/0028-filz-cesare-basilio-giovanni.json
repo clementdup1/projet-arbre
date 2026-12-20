@@ -1,0 +1,106 @@
+{
+  "sosa": 28,
+  "generation": 4,
+  "nom": "Filz",
+  "prenoms": "Cesare Basilio (Giovanni)",
+  "sexe": "M",
+  "pere": 56,
+  "mere": 57,
+  "naissance": {
+    "date": "11 JUN 1856",
+    "lieu": "serrada-it",
+    "lieu_texte": "Serrada, Trentin, Italie",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": {
+    "date": "4 NOV 1865",
+    "lieu": "serrada-it",
+    "lieu_texte": "Serrada, Trentin, Italie",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 29
+  },
+  "deces": {
+    "date": "ABT 1909",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Basilio Filz | Sexe : Homme | Naissance : 14 juin 1892 | Baptême : 16 juin 1892 - Sacco, Rovereto, Trento, Italia | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Basilio Filz | Sexe : Homme | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Basilio Filz | Sexe : Homme | Naissance : 1889 | Baptême : 27 sept 1889 - San Giovanni Battista, Sacco, Rovereto, Trento, Italy | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 42",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Basilio Filz | Sexe : Femme | Naissance : 1899 | Baptême : 12 sept 1899 - San Giovanni Battista, Sacco, Rovereto, Trento, Italy | Père : Cesare Basilio Filz | Mère : Giuseppina Trojer | Page # : 102",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Basilio Filz | Sexe : Homme | Page # : 42",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Giovanni Filz | Sexe : Homme | Naissance : 1856 | Baptême : 11 juin 1856 - Purificazione di Maria Vergine, Volano, Trento, Italy | Père : Cesare Filz | Mère : Teresa Volani | Page # : 177",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Basilio Filz | Sexe : Homme | Page # : 59",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Cesare Giovanni Filz | Sexe : Homme | Naissance : 11 juin 1856 | Baptême : 11 juin 1856 - Purificazione di Maria Vergine, Volano, Trento, Italy | Père : Cesare Filz | Mère : Teresa Volani | Page # : 177",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500013"
+  },
+  "maj_le": "2026-12-19"
+}

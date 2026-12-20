@@ -1,0 +1,43 @@
+{
+  "sosa": 382,
+  "generation": 8,
+  "nom": "Noël",
+  "prenoms": "Jean Léonard",
+  "sexe": "M",
+  "pere": 764,
+  "mere": 765,
+  "naissance": {
+    "date": "14 OCT 1759",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "25 OCT 1791",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 383
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500490"
+  },
+  "maj_le": "2026-12-19"
+}

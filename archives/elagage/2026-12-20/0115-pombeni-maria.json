@@ -1,0 +1,60 @@
+{
+  "sosa": 115,
+  "generation": 6,
+  "nom": "Pombeni",
+  "prenoms": "Maria",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 114
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-20101/italie-trente-diocese-de-trente-baptemes-catholiques?itemId=592388-M&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Maria Pombeni | Sexe : Femme | Naissance : 14 déc 1834 | Baptême : 14 déc 1834 - Purificazione di Maria Vergine, Volano, Trento, Italy | Père : Lorenzo Volani | Mère : Maria Pombeni | Page # : 103",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Maria Pombeni | Sexe : Femme | Naissance : 1834 | Baptême : 14 déc 1834 - Purificazione di Maria Vergine, Volano, Trento, Italy | Père : Lorenzo Volani | Mère : Maria Pombeni | Page # : 103",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500205"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,86 @@
+{
+  "sosa": 20,
+  "generation": 4,
+  "nom": "De Groote",
+  "prenoms": "Aloysius Isidorus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1882",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 21
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "zonder beroep"
+  ],
+  "residences": [
+    {
+      "date": null,
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "Belgique, Flandre orientale, état civil des naissances",
+      "type_probable": "naissance",
+      "texte": "Aloysius Isidorus De Groote | Sexe : Homme | Naissance : 2 août 1910 - Gentbrugge, Oost-Vlaanderen, Belgium | Père : Aloysius Isidorus De Groote | Mère : Marie Stephanie De Pryck | Entrée # : 201",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Belgique, Flandre orientale, état civil des naissances",
+      "type_probable": "naissance",
+      "texte": "Aloysius Isidorus De Groote | Sexe : Femme | Naissance : 31 juillet 1906 - Gent, East Flanders, Belgium | Père : Aloysius Isidorus De Groote | Mère : Marie Stephanie De Pryck",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Belgique, Flandre orientale, état civil des naissances",
+      "type_probable": "naissance",
+      "texte": "Aloysius De Groote | Sexe : Homme | Naissance : 29 oct 1849 - Vlierzele, Oost-Vlaanderen, Belgium | Père : Pieter Joannes De Groote | Mère : Catharina De Vos | Entrée # : 56",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Belgique, Flandre orientale, état civil des naissances",
+      "type_probable": "naissance",
+      "texte": "Aloysius De Groote | Sexe : Homme | Naissance : 29 oct 1849 - Vlierzele, Oost-Vlaanderen, Belgium | Père : Pieter Joannes De Groote | Mère : Catharina De Vos",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Belgique, avis de décès, 1796-1917",
+      "type_probable": "deces",
+      "texte": "Aloyisius De Groote | Naissance : Environ 1849 - Vlierzele | Profession : zonder beroep | Décès : 26 févr 1850 - Vlierzele, Belgium | Date de l'Acte : 26 févr 1850 | Âge : 4 mois | Père : Pieter Joannes De Groote | Naissance : Environ 1807 | Âge : < 1 | Mère : Chatharina De Vos | Naissance : Environ 1808 | Âge : < 1 | Déclarant : Pieter Joannes De Groote | Naissance : Environ 1807 | Âge : < 1 | Déclarant : Ferdinand De Backer | Naissance : Environ 1813 | Âge : < 1 | Source : View the original record here visit site. Record matches with this collection are provided by MyHeritage free of charge, as a beneficial service to the genealogy community. The data is provided by Les archives de l'État en Belgique.",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500145"
+  },
+  "maj_le": "2026-12-19"
+}

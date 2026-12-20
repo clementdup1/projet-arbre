@@ -1,0 +1,41 @@
+{
+  "sosa": 7,
+  "generation": 2,
+  "nom": "Filz",
+  "prenoms": "Claudine Pierrette",
+  "sexe": "F",
+  "pere": 14,
+  "mere": 15,
+  "naissance": {
+    "date": "28 JUN 1936",
+    "lieu": "vieux-charmont-25",
+    "lieu_texte": "Vieux-Charmont, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 6
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+  ],
+  "origine": {
+    "myheritage": "I500004",
+    "ancien_projet": "P0007"
+  },
+  "maj_le": "2026-12-19"
+}

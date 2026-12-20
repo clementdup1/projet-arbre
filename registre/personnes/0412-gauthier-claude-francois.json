@@ -1,0 +1,51 @@
+{
+  "sosa": 412,
+  "generation": 8,
+  "nom": "Gauthier",
+  "prenoms": "Claude François",
+  "sexe": "M",
+  "pere": 824,
+  "mere": 825,
+  "naissance": {
+    "date": "ABT 1728",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 MAY 1774",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 413
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Claude François GAUTHIER & Marie Geneviève BAUME | Type de document : Mariage | Mariage : 9 mai 1774 - Grand-Combe-des-Bois (RP), Grand'Combe-des-Bois, Doubs, Bourgogne-Franche-Comté, France | Époux : | Nom : Claude François GAUTHIER | Naissance : Environ 1728 | Profession : Journalier | Père : Pierre GAUTHIER | Mère : Jeanne Claude RENAUD | Épouse : | Nom : Marie Geneviève BAUME | Naissance : Environ 1737 | Profession : Journalière | Père : Nicolas BAUME | Mère : Marie BOURCARD | famille_temoin : Guillaume François MOUGIN | famille_temoin : Etienne François RENAUD | famille_temoin : Claude Joseph RENAUD | famille_temoin : Claude Ignace RENAUD | Reference Number : 113320020771419107 | Notes : RP ADD / ph 375 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500559"
+  },
+  "maj_le": "2026-12-19"
+}

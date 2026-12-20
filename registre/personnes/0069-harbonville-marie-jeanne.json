@@ -1,0 +1,38 @@
+{
+  "sosa": 69,
+  "generation": 6,
+  "nom": "Harbonville",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 138,
+  "mere": 139,
+  "naissance": {
+    "date": "30 JUN 1807",
+    "lieu": "guincourt-08",
+    "lieu_texte": "Guincourt, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 68
+  },
+  "deces": {
+    "date": "15 NOV 1850",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500388"
+  },
+  "maj_le": "2026-12-19"
+}

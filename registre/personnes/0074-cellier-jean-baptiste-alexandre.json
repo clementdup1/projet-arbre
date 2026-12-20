@@ -1,0 +1,65 @@
+{
+  "sosa": 74,
+  "generation": 6,
+  "nom": "Cellier",
+  "prenoms": "Jean Baptiste Alexandre",
+  "sexe": "M",
+  "pere": 148,
+  "mere": 149,
+  "naissance": {
+    "date": "ABT 12 DEC 1820",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "7 NOV 1844",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 75
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847, Hauts-de-France, Francerance, France1873-M-004593-0000000231",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Alexandre CELLIER & Marguerite Euphrasie LOURDEZ | Type de document : Wedding | Mariage : 7 nov 1844 - Beuvardes, Aisne, Hauts-de-France, France | Époux : Nom :Jean Baptiste Alexandre CELLIERNaissance :13 déc 1820 :28 août 1833 | Épouse : Nom :Marguerite Euphrasie LOURDEZNaissance :6 mar 1816iève Eléonore LOUVET | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : ther people appearing on this page : | Nom | Louis Jacques CAMUS",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement de 1872 en France",
+      "type_probable": "recensement",
+      "texte": "Alexandre CELLIER | Naissance : Environ 1821 - Beuvardes, Aisne, Hauts-de-France, France | Résidence : 1872 - Beuvardes, Aisne, Hauts-de-France, France | Âge : 51 | Femme (implicite) : Marie LOURDEZ | Fille (implicite) : Ernestine CELLIER | Recensement : -Franceu foyer; Nom; Âge | Chef du foyer; Alexandre CELLIER ; 51 | Femme; Marie LOURDEZ ; 55 | Fille; Ernestine CELLIER ; 16",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500391"
+  },
+  "maj_le": "2026-12-19"
+}

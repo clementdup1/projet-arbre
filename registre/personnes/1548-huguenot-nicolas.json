@@ -1,0 +1,43 @@
+{
+  "sosa": 1548,
+  "generation": 10,
+  "nom": "Huguenot",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 3096,
+  "mere": 3097,
+  "naissance": {
+    "date": "8 FEB 1641",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 NOV 1677",
+    "lieu": "les-terre-de-chaux-25",
+    "lieu_texte": "Les Terre-de-Chaux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 1549
+  },
+  "deces": {
+    "date": "2 MAY 1701",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500546"
+  },
+  "maj_le": "2026-12-19"
+}

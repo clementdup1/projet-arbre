@@ -1,0 +1,150 @@
+{
+  "sosa": 46,
+  "generation": 5,
+  "nom": "Copin",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": 92,
+  "mere": 93,
+  "naissance": {
+    "date": "1854",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "12 NOV 1879",
+        "lieu_texte": "Haynecourt, Nord, France",
+        "depot": "Archives départementales du Nord",
+        "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+        "vue": "478/598",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/060cff24-113b-462c-98d3-7039a769327c",
+        "transcription": "Acte n° 22, marge : Mariage Copin François / Lefebvre Hortense. « L'an mil huit cent soixante dix neuf, le douze Novembre à dix heures du matin [...] ont comparu François Copin âgé de vingt cinq ans, charron, né à Haynecourt le [illisible] mil huit cent cinquante quatre, domicilié à Haynecourt, fils majeur et légitime de François Copin âgé de soixante cinq [?] ans, charron [?], et de Suzanne Sevez [?] âgée de cinquante cinq ans, ménagère, tous deux domiciliés en cette commune, ici présents et consentants d'une part, et Demoiselle Hortense Lefebvre âgée de vingt cinq ans, lingère, née à Haynecourt le premier mai [?] mil huit cent cinquante quatre, domiciliée à Haynecourt, fille majeure et légitime de Jean Philippe Lefebvre âgé de cinquante cinq ans, cultivateur, domicilié à Haynecourt ici présent et consentant, et de [prénom illisible] Lacroix [?] décédée à Haynecourt le vingt un mars mil huit cent soixante douze [...] ». Contrat de mariage devant notaire à Cambrai [...].",
+        "personnes_citees": [
+          {
+            "nom": "Copin François",
+            "role": "époux",
+            "age": "25"
+          },
+          {
+            "nom": "Copin François",
+            "role": "père de l'époux",
+            "age": "65 [?]"
+          },
+          {
+            "nom": "Sevez Suzanne [?]",
+            "role": "mère de l'époux",
+            "age": "55"
+          },
+          {
+            "nom": "Lefebvre Hortense",
+            "role": "épouse",
+            "age": "25"
+          },
+          {
+            "nom": "Lefebvre Jean Philippe",
+            "role": "père de l'épouse",
+            "age": "55"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0047, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "12 NOV 1879",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "12 NOV 1879",
+        "lieu_texte": "Haynecourt, Nord, France",
+        "depot": "Archives départementales du Nord",
+        "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+        "vue": "478/598",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/060cff24-113b-462c-98d3-7039a769327c",
+        "transcription": "Acte n° 22, marge : Mariage Copin François / Lefebvre Hortense. « L'an mil huit cent soixante dix neuf, le douze Novembre à dix heures du matin [...] ont comparu François Copin âgé de vingt cinq ans, charron, né à Haynecourt le [illisible] mil huit cent cinquante quatre, domicilié à Haynecourt, fils majeur et légitime de François Copin âgé de soixante cinq [?] ans, charron [?], et de Suzanne Sevez [?] âgée de cinquante cinq ans, ménagère, tous deux domiciliés en cette commune, ici présents et consentants d'une part, et Demoiselle Hortense Lefebvre âgée de vingt cinq ans, lingère, née à Haynecourt le premier mai [?] mil huit cent cinquante quatre, domiciliée à Haynecourt, fille majeure et légitime de Jean Philippe Lefebvre âgé de cinquante cinq ans, cultivateur, domicilié à Haynecourt ici présent et consentant, et de [prénom illisible] Lacroix [?] décédée à Haynecourt le vingt un mars mil huit cent soixante douze [...] ». Contrat de mariage devant notaire à Cambrai [...].",
+        "personnes_citees": [
+          {
+            "nom": "Copin François",
+            "role": "époux",
+            "age": "25"
+          },
+          {
+            "nom": "Copin François",
+            "role": "père de l'époux",
+            "age": "65 [?]"
+          },
+          {
+            "nom": "Sevez Suzanne [?]",
+            "role": "mère de l'époux",
+            "age": "55"
+          },
+          {
+            "nom": "Lefebvre Hortense",
+            "role": "épouse",
+            "age": "25"
+          },
+          {
+            "nom": "Lefebvre Jean Philippe",
+            "role": "père de l'épouse",
+            "age": "55"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0047, vérification : confirme"
+      }
+    ],
+    "conjoint": 47
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Naissances Nord Civil , 1820-1915",
+      "type_probable": "naissance",
+      "texte": "François COPIN | Sexe : Homme | Père : | Nom : François COPIN | Âge : 37 | Naissance (implicite) : Environ 1855 | Mère : | Nom : Hortense LEFEBVRE | Âge : 37 | Naissance (implicite) : Environ 1855 | Livre :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Naissances Nord Civil , 1820-1915",
+      "type_probable": "naissance",
+      "texte": "François COPIN | Sexe : Homme | Père : | Nom : François COPIN | Âge : 41 | Naissance (implicite) : Environ 1813 | Mère : | Nom : Sézarine SENEZ | Âge : 31 | Naissance (implicite) : Environ 1823 | Livre :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement de 1872 en France",
+      "type_probable": "recensement",
+      "texte": "François COPIN | Naissance : Environ 1855 - Annequin, Pas-de-Calais, Hauts-de-France, France | Résidence : 1872 - Annequin, Pas-de-Calais, Hauts-de-France, France | Âge : 17 | Père (implicite) : François COPIN | Mère (implicite) : Augustine BIGOT | Frères et sœurs (implicite) : Marie COPIN, Louis COPIN, Juliette COPIN, Constantin COPIN, Adéline COPIN, Zulma COPIN | Recensement : ives départementales du Pas de Calaisef du foyer; François COPIN ; 48 | Femme; Augustine BIGOT ; 51 | Fille; Marie COPIN ; 25 | Fils; Louis COPIN ; 22 | Fils; Constantin COPIN ; 20 | Fils; François COPIN ; 17 | Enfant; Adéline COPIN ; 15 | Fille; Juliette COPIN ; 12 | Enfant; Zulma COPIN ; 7",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500325",
+    "ancien_projet": "P0065"
+  },
+  "maj_le": "2026-12-19"
+}

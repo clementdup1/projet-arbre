@@ -1,0 +1,46 @@
+{
+  "sosa": 59,
+  "generation": 5,
+  "nom": "Giacomozzi",
+  "prenoms": "Rosa",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 58
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Rosa Giacomozzi | Sexe : Femme | Naissance : 1868 | Baptême : 23 sept 1868 - San Marco Evangelista, Rovereto, Trento, Italy | Père : Giuseppe Trojer | Mère : Rosa Giacomozzi | Page # : 74",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500285"
+  },
+  "maj_le": "2026-12-19"
+}

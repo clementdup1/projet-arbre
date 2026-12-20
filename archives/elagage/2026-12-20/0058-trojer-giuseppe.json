@@ -1,0 +1,51 @@
+{
+  "sosa": 58,
+  "generation": 5,
+  "nom": "Trojer",
+  "prenoms": "Giuseppe",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 59
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Italie, Trente, diocèse de Trente, baptêmes catholiques",
+      "type_probable": "bapteme",
+      "texte": "Giuseppe Trojer | Sexe : Femme | Naissance : 1868 | Baptême : 23 sept 1868 - San Marco Evangelista, Rovereto, Trento, Italy | Père : Giuseppe Trojer | Mère : Rosa Giacomozzi | Page # : 74",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500284"
+  },
+  "maj_le": "2026-12-19"
+}

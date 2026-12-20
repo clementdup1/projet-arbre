@@ -1,0 +1,56 @@
+{
+  "sosa": 71,
+  "generation": 6,
+  "nom": "Barbason",
+  "prenoms": "Marie Victoire",
+  "sexe": "F",
+  "pere": 142,
+  "mere": 143,
+  "naissance": {
+    "date": "ABT 15 AUG 1814",
+    "lieu": "province-de-namur-be",
+    "lieu_texte": "Gros-Fays, Province de Namur, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 70
+  },
+  "deces": {
+    "date": "18 NOV 1884",
+    "lieu": "viel-saint-remy-08",
+    "lieu_texte": "Viel-Saint-Remy, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Joseph FÂVRE & Marie Victoire BARBASON | Type de document : Wedding | Époux : Pierre Joseph FÂVRE | Épouse : Marie Victoire BARBASON | Source : Archives des Ardennes | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Victoire BARBASON | Décès : 18 nov 1884 - Viel-Saint-Remy, Ardennes, Grand Est, France | Source : Archives des Ardennes | Information supplémentaire : Reference Number EC08472-1884-D-002219-0000000771",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0051"
+  ],
+  "origine": {
+    "myheritage": "I500390",
+    "ancien_projet": "P0072"
+  },
+  "maj_le": "2026-12-19"
+}

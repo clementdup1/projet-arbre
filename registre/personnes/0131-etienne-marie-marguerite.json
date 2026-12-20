@@ -1,0 +1,53 @@
+{
+  "sosa": 131,
+  "generation": 7,
+  "nom": "Etienne",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": 262,
+  "mere": 263,
+  "naissance": {
+    "date": "5 JAN 1770",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 130
+  },
+  "deces": {
+    "date": "10 SEP 1834",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Joseph Alsindor DUPIN & Louise Celestine VIGNON | Type de document : Wedding | Époux : | Nom : Joseph Alsindor DUPIN | Naissance : Environ 1810 | Mère : Marie Catherine DUPIN | Épouse : | Nom : Louise Celestine VIGNON | Naissance : Environ 1814 | Père : Sebastien Leandre VIGNON | Mère : Marie Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500138"
+  },
+  "maj_le": "2026-12-19"
+}

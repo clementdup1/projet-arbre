@@ -1,0 +1,96 @@
+{
+  "sosa": 99,
+  "generation": 6,
+  "nom": "Boichot",
+  "prenoms": "Marie Joseph Delphine",
+  "sexe": "F",
+  "pere": 198,
+  "mere": 199,
+  "naissance": {
+    "date": "ABT 1807",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "5 JUN 1840",
+        "lieu_texte": "Dampjoux, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4",
+        "vue": "75/216",
+        "url": "https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1",
+        "transcription": "Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateur à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier de poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (Honorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.",
+        "personnes_citees": [
+          {
+            "nom": "Boichot Antoine François",
+            "role": "déclarant (aïeul maternel probable, non précisé dans la lecture)",
+            "age": "65"
+          },
+          {
+            "nom": "Boichot Marie",
+            "role": "mère",
+            "age": "33"
+          },
+          {
+            "nom": "Poncot Adolphe",
+            "role": "père, décédé (veuve de)",
+            "age": null
+          },
+          {
+            "nom": "Morel Louis Auguste",
+            "role": "témoin",
+            "age": "25"
+          },
+          {
+            "nom": "Bouvalot Joseph",
+            "role": "témoin",
+            "age": "35"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0014, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 98
+  },
+  "deces": {
+    "date": "19 MAR 1849",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Joseph Delphine BOICHOTSIMONNIN",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=107392016&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Honorine Erménie PONCOT | Type de document : Décès | Nom : Honorine Erménie PONCOT | Naissance : 5 juin 1840 | Résidence : Environ 1927;Père : Adolphe PONCOT | Mère : Marie Joseph Delphine BOICHOT | famille_temoin : Lucien BOUHELIER | Conjoint : Hippolyte Lucien ROCH | Reference Number : 113310086706319107 | Notes : E C 8149 N°1 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500314",
+    "ancien_projet": "P0023"
+  },
+  "maj_le": "2026-12-19"
+}

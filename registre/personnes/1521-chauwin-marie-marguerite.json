@@ -1,0 +1,38 @@
+{
+  "sosa": 1521,
+  "generation": 10,
+  "nom": "Chauwin",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": 3042,
+  "mere": 3043,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1520
+  },
+  "deces": {
+    "date": "29 JAN 1759",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500437"
+  },
+  "maj_le": "2026-12-19"
+}

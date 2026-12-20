@@ -1,0 +1,144 @@
+{
+  "sosa": 53,
+  "generation": 5,
+  "nom": "Choulet",
+  "prenoms": "Marie Justine",
+  "sexe": "F",
+  "pere": 106,
+  "mere": 107,
+  "naissance": {
+    "date": "7 NOV 1825",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "7 NOV 1825",
+        "lieu_texte": "Maîche, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Maîche, N 1793-1842 (391 vues), registre 1825, acte n° 20 ; table annuelle 1825 en vue 279",
+        "vue": "278/391",
+        "url": "https://archives.doubs.fr/ark:/25993/p9fl3bhqn6zs/3cd55a2c-3b1b-4517-9aa8-57146acaddc5",
+        "transcription": "Page de droite, acte n° 20 : « L'an mil huit cent vingt cinq le sept novembre à midi devant nous Alexandre Mauvais maire faisant les fonctions d'officier public de l'état civil de la commune de Maîche canton du dit lieu département du Doubs : est comparu Jean Baptiste Désiré Choulet âgé de quarante cinq [?] ans cultivateur en cette commune, lequel nous a représenté un enfant du sexe féminin née ce présent jour à une heure du matin de lui déclarant et de Marie Reine Marcelline Perriot conte [Périot-Comte ?] âgée de quarante [?] ans sa légitime épouse ; à laquelle il a voulu donner les prénoms de Marie Justine ; les dites déclaration et présentation faites en présence des sieurs Charles Victor Méloy âgé de cinquante sept ans et d'Augusta Méloy âgé de vingt quatre ans les deux de Maîche ; et ont les père et témoins signé avec nous le présent acte de naissance après lecture. » Signatures : Méloy, A. Méloy, D. Choulet, Mauvais (maire). Table annuelle 1825 (vue 279) : « Choulet marie justine — 7 novembre ».",
+        "personnes_citees": [
+          {
+            "nom": "Choulet Jean Baptiste Désiré",
+            "role": "père, déclarant",
+            "age": "45 ans [?]"
+          },
+          {
+            "nom": "Perriot-Conte Marie Reine Marcelline",
+            "role": "mère",
+            "age": "40 ans [?]"
+          },
+          {
+            "nom": "Choulet Marie Justine",
+            "role": "enfant née le 7 novembre 1825 à 1 h du matin",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0041, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 52
+  },
+  "deces": {
+    "date": "6 NOV 1866",
+    "lieu": "urtiere-25",
+    "lieu_texte": "Urtière, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "deces",
+        "date": "6 NOV 1866",
+        "lieu_texte": "Urtière, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Urtière, D an II-1912 (168 vues), registre 1866, acte n° 2 (début vue 101, fin en tête de vue 102 avec la table annuelle)",
+        "vue": "101-102/168",
+        "url": "https://archives.doubs.fr/ark:/25993/0qch62bxdptj/ce455e8b-33e0-45ea-8b8b-c8fc5c6f4564",
+        "transcription": "Acte n° 2, « Décès de Choulet Marie Justine » : « L'an mil huit cent soixante six le six du mois de novembre à cinq heure du soir par devant nous Marcelin Chardon maire officier de l'état civil de la commune d'Urtière canton de Maîche département du Doubs sont comparus Eugène Mercier âgé de quarante un ans cultivateur époux de la défunte et Aristide Ligier âgé de cinquante un ans cultivateur beaufrère par alliance de la défunte les deux domiciliés à Urtière lesquels nous ont déclaré que Marie Justine Choulet âgée de quarante ans cultivatrice domiciliée à Urtière était décédée le six de ce mois à cinq heure du matin était née à Maîche le six décembre [sic] mil huit cent vingt[…] » (vue 102, haut) « cinq, fille de Désiré Choulet et de Reine Josephte Marceline Périot-comte, épouse de Eugène Mercier. Après nous être assuré du décès […] ». Signatures : Aristide Ligier, Eug. Mercier, M. Chardon. Table annuelle des décès 1866 : n° 1 Jeannoutot Marie Célina, n° 2 « Choulet Marie Justine, 6 novembre 1866 ».",
+        "personnes_citees": [
+          {
+            "nom": "Choulet Marie Justine",
+            "role": "défunte, épouse de Eugène Mercier",
+            "age": "40 ans"
+          },
+          {
+            "nom": "Choulet Désiré",
+            "role": "père de la défunte",
+            "age": null
+          },
+          {
+            "nom": "Périot-comte Reine Josephte Marceline",
+            "role": "mère de la défunte",
+            "age": null
+          },
+          {
+            "nom": "Mercier Eugène",
+            "role": "époux, déclarant",
+            "age": "41 ans"
+          },
+          {
+            "nom": "Ligier Aristide",
+            "role": "beau-frère par alliance, déclarant",
+            "age": "51 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0042, vérification : confirme"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivatrice"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER | Type de document : Décès | Nom : Léon Marcelin MERCIER | Naissance : 29 févr 1864 | Résidence : Environ 1939 | Père : Eugène MERCIER | Mère : Justine CHOULET | Conjoint : Marie Alice JEANNERET | Reference Number : 113310073481920364 | Notes : TRANSCRIPTION de décès du 15/11/1939 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER | Type de document : Naissance | Nom : Léon Marcelin MERCIER | Naissance : 29 févr 1864Comté, FranceCHOULET | Naissance : Environ 1826 | Profession : Cultivatrice | famille_parrain : | Nom : Justin CHARDON | Naissance : Environ 1833 | famille_parrain : | Nom : Lucien CHARDON | Naissance : Environ 1841 | Reference Number : 113300100298419107 | Notes : EC Mairie 3926 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Justine CHOULET | Type de document : Décès | Nom : Marie Justine CHOULET | Naissance : 6 déc 1825 | Résidence : Environ 1866 Maiche, Maîche, Doubs, Bourgogne-Franche-Comté, Franceère : Désiré CHOULET | Mère : Reine Josephte Marceline PERRIOT COMTE | Mari : | Nom : Eugène MERCIER | Profession : Cultivateur | Profession : Cultivatrice | famille_temoin : Aristide LIGIER | famille_temoin : Eugène MERCIER | Reference Number : 113310024844920005 | Notes : EC Mairie 3938 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Marie Justine CHOULET | Décès : 6 nov 1866 - Urtière, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500279",
+    "ancien_projet": "P0027"
+  },
+  "maj_le": "2026-12-19"
+}

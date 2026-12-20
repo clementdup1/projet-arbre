@@ -1,0 +1,58 @@
+{
+  "sosa": 83,
+  "generation": 6,
+  "nom": "Van Lancker",
+  "prenoms": "Theresia",
+  "sexe": "F",
+  "pere": 166,
+  "mere": 167,
+  "naissance": {
+    "date": "2 MAR 1819",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "naissance",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, naissances 1819, acte n° 8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1819.htm#j8",
+        "transcription": "Terisia Van Lancker, ° 02-03-1819, père Vitalis Van Lancker, mère Maria Theresia Noterman | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "6 FEB 1883",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "deces",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1883, acte n° 4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1883.htm#j4",
+        "transcription": "Theresia Van Lancker, + 06-02-1883, 64 ans, épouse de Romanus Van Huffel, fille de Vitalis Van Lancker et Marie Therese Noteman (décédés) | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

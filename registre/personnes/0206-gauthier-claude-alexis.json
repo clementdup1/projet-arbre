@@ -1,0 +1,45 @@
+{
+  "sosa": 206,
+  "generation": 7,
+  "nom": "Gauthier",
+  "prenoms": "Claude Alexis",
+  "sexe": "M",
+  "pere": 412,
+  "mere": 413,
+  "naissance": {
+    "date": "ABT 1778",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 207
+  },
+  "deces": {
+    "date": "28 JUN 1816",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand’Combe-des-Bois, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500339"
+  },
+  "maj_le": "2026-12-19"
+}
