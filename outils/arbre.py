@@ -8,6 +8,7 @@
   python3 outils/arbre.py maj modif.json                applique une modification (format : registre/REGLES.md)
   python3 outils/arbre.py lieux [--a-revoir]            lieux normalisés et leurs variantes
   python3 outils/arbre.py vue --ouvrir                  ouvre l'éventail cliquable (arbre/arbre.html, mis à jour après chaque maj)
+  python3 outils/arbre.py site                          version à partager dans site/, sans données privées (mise en ligne : npx wrangler deploy)
   python3 outils/arbre.py gedcom                        régénère arbre/arbre.ged depuis le registre
   python3 outils/arbre.py elaguer 10 --raison "…" [--sans-myheritage tout|naissance,deces]
                                                         coupe la branche au-dessus d'un ancêtre
@@ -377,6 +378,7 @@ def main(argv=None) -> int:
     a = sp.add_parser("vue", help="régénère arbre/arbre.html (éventail cliquable)"); a.add_argument("--ouvrir", action="store_true")
     a = sp.add_parser("retirer-myheritage", help="retire les données MyHeritage non sourcées d'une fiche (et aux réimports)")
     a.add_argument("sosa", type=int); a.add_argument("--quoi", default="tout")
+    sp.add_parser("site", help="construit site/, la version à partager (vivants masqués)")
     a = sp.add_parser("elaguer", help="coupe la branche au-dessus d'un ancêtre")
     a.add_argument("sosa", type=int); a.add_argument("--raison", required=True)
     a.add_argument("--sans-myheritage", help="« tout » ou liste d'événements (naissance,deces…) à retirer de la fiche")
@@ -428,6 +430,9 @@ def main(argv=None) -> int:
         reg.elagage.setdefault("sans_myheritage", {})[str(x.sosa)] = quoi
         B.ecrire_json(reg.dossier / "elagage.json", reg.elagage)
         regenerer(reg)
+    elif x.cmd == "site":
+        from registre import site
+        print(site.ecrire(reg))
     elif x.cmd == "elaguer":
         print("\n".join(elaguer(reg, x.sosa, x.raison, x.sans_myheritage)))
         regenerer(reg)

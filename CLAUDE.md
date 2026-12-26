@@ -13,6 +13,7 @@ Claude est un **assistant à la demande** : pas de recherche automatique.
 |---|---|
 | `python3 outils/arbre.py stats` | état général |
 | `python3 outils/arbre.py vue --ouvrir` | éventail cliquable (`arbre/arbre.html`, régénéré après chaque modification) : qui chercher et quelle commande lancer |
+| `npx wrangler deploy` | met en ligne la version à partager (Cloudflare, `wrangler.jsonc`) ; reconstruit d'abord `site/` par `arbre.py site` : vivants masqués, sans notes ni commandes ; accès par clé familiale (`outils/site/connexion.mjs`, secret Cloudflare `CLE_FAMILLE`, ne jamais l'afficher) |
 | `python3 outils/arbre.py fiche 32` | fiche d'un ancêtre |
 | `python3 outils/arbre.py manques` | actes à trouver, les plus faciles d'abord (`--gen-max`, `--dep`, `--evenement`, `--jusqua`, `--tous-pays`) |
 | `python3 outils/arbre.py maj modif.json` | seule façon de modifier une fiche (format : `registre/REGLES.md`) |
