@@ -1,0 +1,50 @@
+{
+  "sosa": 140,
+  "generation": 7,
+  "nom": "Favre",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "20 JUL 1840",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Ardennes (acte de mariage Favre×Barbason, 3 DEC 1844, n° 11)",
+        "cote": "2E402 3",
+        "vue": "55",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "fils majeur de défunt François Favre, décédé marchand colporteur audit Saint-Jorioz le vingt juillet mil huit cent quarante, comme il est constaté par l'extrait de son acte de décès délivré audit lieu le vingt huit août 1844 par M. Besson curé recteur …",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "marchand colporteur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500398"
+  },
+  "maj_le": "2026-12-21"
+}

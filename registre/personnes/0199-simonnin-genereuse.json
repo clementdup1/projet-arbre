@@ -4,14 +4,24 @@
   "nom": "Simonnin",
   "prenoms": "Généreuse",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 398,
+  "mere": 399,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 FEB 1774",
+    "lieu": "noirefontaine-25",
+    "lieu_texte": "Noirefontaine, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HX78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -38,9 +48,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivante au mariage de sa fille (Dampjoux, 27 DEC 1836, vue 65), cultivatrice à Dampjoux, âge lu 62 ans [?] (née vers 1774). (2026-12-22)",
+    "Dite décédée dans l'acte de décès de sa fille (Dampjoux, 20 MAR 1849) : morte entre le 27 DEC 1836 et le 19 MAR 1849. Écrite « Simonin ». (2026-12-22)",
+    "Son mariage (Dampjoux, 1802) la dit « de Pozet » (Peseux ? [?]) et née en février 1774 : l'Excel la dit née à Noirefontaine, sans acte. Décès entre 1802 et 1847, absent des tables de Dampjoux 1833-1842 et 1843-1852. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500329"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

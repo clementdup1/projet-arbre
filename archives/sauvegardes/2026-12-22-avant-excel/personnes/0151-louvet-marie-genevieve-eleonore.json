@@ -1,0 +1,41 @@
+{
+  "sosa": 151,
+  "generation": 7,
+  "nom": "Louvet",
+  "prenoms": "Marie Geneviève Eléonore",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1792",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 150
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "prenoms corrigé : « Marie Gennevièvre Eleonore » → « Marie Geneviève Eléonore » (2026-12-21)",
+    "orthographe « Marie Geneviève » de l'acte de naissance de sa fille sosa 75 (1816) ; « Eléonore » n'y figure pas (MyHeritage) (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500531"
+  },
+  "maj_le": "2026-12-21"
+}

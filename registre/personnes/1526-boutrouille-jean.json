@@ -16,18 +16,42 @@
   "bapteme": null,
   "mariage": {
     "date": "29 JUN 1723",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "41",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/3232ea02-8e13-4fc0-a684-7755700547b6",
+        "transcription": "Joannes Boutrouille et Maria Aldegonda Delaporte, mariés le 29 juin 1723. Témoins Theodorus Blouse, Antonius Laurent [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 1527
   },
   "deces": {
     "date": "7 JAN 1768",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "212",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/5fa09a9c-6ced-4fc7-a474-160e5ec5aa0a",
+        "transcription": "Jean Boutrouille, clerc séculier de cette paroisse, 68 ans, époux en secondes noces de Reine Panier, décédé le 7 janvier 1768, inhumé le 8. Présent Lazare Boutrouille, son fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +63,5 @@
   "origine": {
     "myheritage": "I500442"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

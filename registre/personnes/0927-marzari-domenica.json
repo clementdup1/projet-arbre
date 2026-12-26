@@ -1,0 +1,51 @@
+{
+  "sosa": 927,
+  "generation": 9,
+  "nom": "Marzari",
+  "prenoms": "Domenica",
+  "sexe": "F",
+  "pere": 1854,
+  "mere": 1855,
+  "naissance": {
+    "date": "ABT 1717",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRZ9-5YR",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRZ9-5YR",
+        "transcription": "Domenica Marzari : naissance ABT 1717. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 926
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRZ9-5YR), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

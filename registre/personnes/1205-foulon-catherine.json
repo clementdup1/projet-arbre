@@ -1,0 +1,54 @@
+{
+  "sosa": 1205,
+  "generation": 10,
+  "nom": "Foulon",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": 2410,
+  "mere": 2411,
+  "naissance": {
+    "date": "7 OCT 1691",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "109",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/109",
+        "transcription": "Le 8e octobre 1691 a esté baptisée Cathérinne née d'un jour fille de Louïer Foulon et de Margueritte Eulloy sa femme, le parein Jaque Hiraulot [?], la mareine Margueritte Chanet [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1204
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Antoine (Beuvardes, 11 JAN 1745, 5Mi1159 (1722-1753) vue 203). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : vers 1691-1753, fille de Louis Foulon (1659-1694) et de Marguerite Eveloy (levistrejp). (2026-12-25)",
+    "Baptême aperçu le 8 OCT 1691 : Catherine, fille de Louis Foulon et de Marguerite Eulloy (Beuvardes, 5Mi1159 1669-1721 vue 109), à relire au zoom. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,70 @@
+{
+  "sosa": 1128,
+  "generation": 10,
+  "nom": "Berger",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": 2256,
+  "mere": 2257,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "23 FEB 1705",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 36 GG 3 (1704-1734)",
+        "vue": "82",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/a0114839706414R7IzPFRAN/daogrp/0/82",
+        "transcription": "Le vingt trois de fevrier mil sept cent et cinq : Claude fils de feu Louys Berger et de la Jeane Barrucand de cette parroisse, et la Simonde fille de feu Philippe Delean et de la Guillelmine Bellon de la parroisse de la Balme de Thuy. Tesmoins : Claude Terrier [?], Maurice Chappellet [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1129
+  },
+  "deces": {
+    "date": "17 MAR 1737",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 36 GG 4 (1734-1761)",
+        "vue": "59",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/e5fa50d3a630317cecb5a9de7dcfba83/daogrp/0/59",
+        "transcription": "Le 17e Mars 1737 est decedé Claude Berger, âgé d'environ soixante ans. (Femme et enfants non cités.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Étienne (Talloires, 19 NOV 1726, EDEPOT 275 GG 5 vue 19) et à son baptême (Bluffy, 20 SEP 1708, EDEPOT 36 GG 3 vue 16) : de Bluffy. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Bluffy le 23 FEB 1705 (E DEPOT 36/GG 3), mort à Bluffy le 17 MAR 1737, fils de Louis Berger et Jeanne Barrucand (74ancetre, christine492). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

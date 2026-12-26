@@ -1,0 +1,49 @@
+{
+  "sosa": 59244,
+  "generation": 15,
+  "nom": "Perpruner",
+  "prenoms": "Lorenzo",
+  "sexe": "M",
+  "pere": 118488,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1536",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GL7S-YP5",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GL7S-YP5",
+        "transcription": "Lorenzo Perpruner : naissance ABT 1536. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GL7S-YP5), non prouvé, à justifier. Autres graphies : Laurentÿ Perpruner. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

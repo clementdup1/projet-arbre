@@ -1,0 +1,55 @@
+{
+  "sosa": 176,
+  "generation": 7,
+  "nom": "Delsaux",
+  "prenoms": "Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1777",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 177
+  },
+  "deces": {
+    "date": "20 NOV 1839",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Epinoy, Pas-de-Calais, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case IS78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case IS78), naissance : 2 DEC 1775, Epinoy, Pas-de-Calais, France (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500418"
+  },
+  "maj_le": "2026-12-22"
+}

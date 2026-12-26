@@ -1,0 +1,39 @@
+{
+  "sosa": 2435,
+  "generation": 11,
+  "nom": "Louis",
+  "prenoms": "Liesse",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marguerite (Aougny, 24 NOV 1705, 2 E 13/1 média 142) ; nom lu « Louis [?] ». (2026-12-24)",
+    "Nom confirmé : « Liesse Louis » au baptême de sa fille Marguerite (Aougny, 18 NOV 1688, média 66). (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

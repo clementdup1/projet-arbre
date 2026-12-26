@@ -1,0 +1,161 @@
+{
+  "sosa": 36,
+  "generation": 5,
+  "nom": "Lefèvre",
+  "prenoms": "Pierre Antoine",
+  "sexe": "M",
+  "pere": 72,
+  "mere": 73,
+  "naissance": {
+    "date": "16 SEP 1847",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160",
+        "vue": "303",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf8c82d404a65d13f/daogrp/0/303",
+        "transcription": "N°60 Naissance de Lefèvre Pierre Antoine le 16 7bre. L'an 1847 le dix-septième jour du mois de septembre, à 10 heures du matin [?], devant Lourdez Philippe, maire de Beuvardes, a comparu Pierre Marie Antoine Lefèvre, âgé de 30 [?] ans, scieur de long [?], demeurant à Beuvardes, qui a présenté un enfant du sexe masculin né le jour d'hier à neuf heures du soir [?] de lui et de Marie Marguerite Désirée Coix, âgée de 26 ans, son épouse ; prénoms donnés : Pierre Antoine. Témoins : Hubert Sulpice Lalyag[?], 42 ans, maçon, et Frédéric Lepolard [?], 37 ans, domiciliés à Beuvardes, amis du comparant.",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Marie Antoine Lefèvre",
+            "role": "père",
+            "age": "30 ans [?]",
+            "metier": "scieur de long [?]"
+          },
+          {
+            "nom": "Marie Marguerite Désirée Coix",
+            "role": "mère",
+            "age": "26 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 SEP 1873",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1161",
+        "vue": "100",
+        "url": "https://archives.aisne.fr/ark:/63271/vta251d2ec40abf18f1/daogrp/0/100",
+        "transcription": "Acte n°59 : l'an 1873, le 20 septembre à midi, mairie de Beuvardes ; comparu Pierre Antoine Lefèvre, manouvrier, 26 ans, né à Beuvardes le 16 septembre 1847, fils majeur de Pierre Marie Antoine Lefèvre, cultivateur, 56 ans, et de Marie Marguerite Désirée Coix, sans profession, 5? ans ; et Elodie Victorine Cellier, sans profession, 16 ans 9 mois, née à Beuvardes le 1er décembre 1856, fille mineure d'Alexandre Cellier, 53 ans, et de Marie Lourdez, 5? ans, propriétaire. Témoins : Louis Jules Lépolard, manouvrier, 30 ans (Épaux) ; Pierre Hallez [?], propriétaire, 56 ans (Jaulgonne) ; Jules Alphonse Damblemont [?], chef d'institution, 52 ans (Paris) ; Jean-Baptiste Lefèvre, manouvrier, 58 ans (Tilly [?]).",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Marie Antoine Lefèvre",
+            "role": "père de l'époux",
+            "age": "56 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Marguerite Désirée Coix",
+            "role": "mère de l'époux",
+            "age": "5? ans"
+          },
+          {
+            "nom": "Alexandre Cellier",
+            "role": "père de l'épouse",
+            "age": "53 ans"
+          },
+          {
+            "nom": "Marie Lourdez",
+            "role": "mère de l'épouse",
+            "age": "5? ans",
+            "metier": "propriétaire"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 37
+  },
+  "deces": {
+    "date": "9 APR 1931",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "3 Q 17/74 (table des successions et absences, bureau de Fère-en-Tardenois, 1930-1947)",
+        "vue": "115",
+        "url": "https://archives.aisne.fr/ark:/63271/1537822.1538441/daogrp/0/115",
+        "transcription": "n° 42 — Lefèvre Pierre Antoine, s.p., 8[3?] ans, Beuvardes, 9 avril 1931, ép. Élodie Victorine Cellier",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivateur",
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Pierre Antoine LEFÈVRE | Naissance : 20 oct 1878 - Beuvardes, Aisne, Hauts-de-France, France | Femme : Elodie Victorine CELLIER | Père : Pierre Antoine LEFÈVRE | Mère : Elodie Victorine CELLIER | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : 4594-0000000486",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Pierre Antoine LEFÈVRE | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Pierre Antoine LÉFEVRE | Naissance : 17 sept 1847 - Beuvardes, Aisne, Hauts-de-France, France | Père : Pierre Marie Antoine LÉFEVRE | Mère : Marie Marguerite Désirée COIX | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847, Hauts-de-France, France Aisne, Hauts-de-France, Francece Number EC02083-1873-M-004593-0000000231",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Mariage : 20 sept 1873 - Beuvardes, Aisne, Hauts-de-France, France | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847odie Victorine CELLIERNaissance :1 déc 1856 | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Acte lu sur l'image le 2026-12-21 (vue 303 de 5Mi1160, année 1847 = vues 288-310). Concorde avec relevé Geneanet/Ancestry (naissance 16 sept 1847, colgnecac02n/660905). Acte dressé le 17 sept. (2026-12-21)",
+    "Épouse mineure de 16 ans 9 mois ; l'acte écrit « Marie Lourdez » pour la mère (fiche 75 : Marie Marguerite Euphrasie), à comparer. Témoins : Lépolard, Hallez [?], Damblemont [?], Jean-Baptiste Lefèvre. (2026-12-21)",
+    "Décès lu sur la table des successions (image vue) ; acte de décès de Beuvardes 1931 pas encore cherché. (2026-12-21)",
+    "Acte de décès (9 APR 1931) : AD02 1 E 98/15 (Beuvardes 1911-1936, 341 vues) en accès réservé (espace personnel), non ouvert. Table décennale 1931 : aucun résultat en ligne. Voies : demande d'accès réservé AD02, ou copie de l'acte à la mairie de Beuvardes (2026-12-21). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500267",
+    "ancien_projet": "P0031"
+  },
+  "maj_le": "2026-12-21"
+}

@@ -1,0 +1,46 @@
+{
+  "sosa": 773,
+  "generation": 9,
+  "nom": "Huot",
+  "prenoms": "Claude Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1684",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 772
+  },
+  "deces": {
+    "date": "18 DEC 1748",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Antoine François ROCH | Type de document : Naissance | Nom : Antoine François ROCH | Naissance : 22 mar 1724ogne-Franche-Comté, Francetes : p et m : Jean François Pepiot et Antoinette Girardot | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500345"
+  },
+  "maj_le": "2026-12-19"
+}

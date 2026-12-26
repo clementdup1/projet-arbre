@@ -1,0 +1,60 @@
+{
+  "sosa": 2755,
+  "generation": 11,
+  "nom": "Den Haese",
+  "prenoms": "Magdalena",
+  "sexe": "F",
+  "pere": 5510,
+  "mere": 5511,
+  "naissance": {
+    "date": "4 SEP 1686",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p87, b2-p87-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p87.htm#b2-p87-i3",
+        "transcription": "doop-akte, 04/09/1686, Bottelare, p *** ; b2-p87-i3, doopkind, Maria Magdalena Den Haese, filia illegitima ; vader, Jacobus Den Haese ; moeder, Adriana Gummaers, qui 16ta 8bris juncti sunt matrimonio ; getuige, Joannes Gummaers ; getuige, Martina Bovini ; registrator, M. Vanderzee, deservitor in Bottelaer ; Opmerking, klapperlink: dopen p101 lijn 11 dopen p22 lijn 0a dopen p43 lijn 13 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0087",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "14 SEP 1765",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b3-p251, b3-p251-i11",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b3-p251.htm#b3-p251-i11",
+        "transcription": "overlijdensakte, 14/09/1765, Bottelare, p *** ; b3-p251-i11, overledene, Magdalena Den Haese, +14-09-1765 ; tekst, vidua Petri Mattijs in aetate ; Opmerking, klapperlink: overl. p14 lijn 9 | image : https://genealogie.arch.be/514/514_1075_000_01514_000/0_0252",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=55341 : https://www.prosapia.be/codigav2.php?p=55341 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

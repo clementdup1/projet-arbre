@@ -1,0 +1,52 @@
+{
+  "sosa": 4821,
+  "generation": 12,
+  "nom": "Doué",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "24 NOV 1691",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "110",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/110",
+        "transcription": "Le 24e novembre 1691 est decedée marie doué agée de cinquante cinq ans ou environ. Présents : Louis foulon son fils, Toussaint Levasseur. (Conjoint non cité.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de son fils Louis (Beuvardes, 19 FEB 1659, 5Mi1235 vue 209). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : née le 8 SEP 1632, morte le 24 NOV 1691, fille d'Isaac Doué et Françoise Bailleux (dvaudois). (2026-12-25)",
+    "Baptême possible, à trancher : Marie, fille d'Isaac Doué, Beuvardes, septembre 1632 (5Mi1235 vue 94), acte très pâle. JSON : registre/propositions/beuvardes_1632-1659.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 421,
+  "generation": 8,
+  "nom": "Renaud",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au décès de Pierre François Willemin (Goumois, 27 JUN 1828) ; morte à Goumois avant cette date. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

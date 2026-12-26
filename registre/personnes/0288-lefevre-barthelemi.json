@@ -1,0 +1,87 @@
+{
+  "sosa": 288,
+  "generation": 8,
+  "nom": "Lefèvre",
+  "prenoms": "Barthelemi",
+  "sexe": "M",
+  "pere": 576,
+  "mere": 577,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JAN 1770",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "4",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/4",
+        "transcription": "L'an mil sept cens soixante-dix le huit janvier […] Barthelemy Lefebvre manouvrier agé de vingt deux ans fils de Barthelemy Lefebvre manouvrier & de Marie Jeanne Le Vasseur ses père & mère de la paroisse de Fère en Tardenois d'une part, & Marie Margueritte Carouge agée de vingt sept ans fille de François Carouge manouvrier & de Margueritte Aubert [?] ses père & mère de cette paroisse d'autre part. Parents présents et consentants. Témoins : Hubert Rolland, tisserand de Beuvardes, oncle maternel de l'époux ; Antoine Baltazar […], maçon à Villers, cousin germain de l'épouse. Les époux ne signent pas.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 289
+  },
+  "deces": {
+    "date": "27 FEB 1810",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1810-1839)",
+        "vue": "10",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1a65245c5e8c2649/daogrp/0/10",
+        "transcription": "Du vingt sept février 1810, acte de décès de Barthelemi Lefèvre, âgé de [60?] ans, décédé le vingt sept à huit heures du matin ; il était époux de Marie Marguerite Caraige [?], et fils de feu Barthelemi Lefèvre et de feue Marie Jeanne Le Lazeus [?], ses père et mère ; premier témoin Jean Lecaillon [?], second témoin Antoine de Berey, cousin du défunt ; déclaration faite par Jean Barthelemi Lefèvre, fils du défunt. [lecture partielle, à confirmer]",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barthelemi Lefèvre",
+            "role": "fils, déclarant"
+          },
+          {
+            "nom": "Marie Marguerite Caraige [?]",
+            "role": "épouse"
+          },
+          {
+            "nom": "Antoine de Berey",
+            "role": "témoin, cousin"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "né vers 1750 d'après l'âge (lu 60-66 ans, à confirmer) ; fils de Barthelemi Lefèvre et Marie Jeanne Le Lazeus [?] (2026-12-21)",
+    "22 ans à son mariage (JAN 1770), donc né vers 1747-1748, sans doute à Fère-en-Tardenois. Sa mère est Marie Jeanne Le Vasseur (« Le Lazeus [?] » au décès de 1810 était une mauvaise lecture). (2026-12-24)",
+    "Baptême cherché à Fère-en-Tardenois, 5Mi1154 (1745-1750, vta26e29ec8c77ac23f), vues 48-72 (année 1747), survolées sans succès : à relire page par page au zoom, puis 1748 (vues 73-94). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né en 1748 à Fère (mezieresjean). (2026-12-25)",
+    "Baptême non repéré à Fère de janvier à juillet 1748 (5Mi1154 1745-1750, vues 72-83, survol peu lisible) ; vues 84-93 non vues ; 1747 (48-72) à relire au zoom par demi-page. Pas de table en 1748. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

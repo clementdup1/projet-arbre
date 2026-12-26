@@ -1,0 +1,38 @@
+{
+  "sosa": 4945,
+  "generation": 12,
+  "nom": "Vivien",
+  "prenoms": "Magdeleine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de son fils Blaise (Fresnes, 25 JAN 1676, 5Mi1175 vue 64). Piste Geneanet (lourdeaux1) : vers 1657-1693. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

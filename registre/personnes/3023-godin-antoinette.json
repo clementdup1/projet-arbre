@@ -1,0 +1,38 @@
+{
+  "sosa": 3023,
+  "generation": 11,
+  "nom": "Godin [?]",
+  "prenoms": "Antoinette",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de sa fille Anne (Abancourt, 19 JUL 1654, 5 Mi 013 R 001 vue 32) : nom à relire (Godin, Gordin ou Godrin). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

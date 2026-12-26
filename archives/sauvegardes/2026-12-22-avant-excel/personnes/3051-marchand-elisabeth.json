@@ -1,0 +1,38 @@
+{
+  "sosa": 3051,
+  "generation": 11,
+  "nom": "Marchand",
+  "prenoms": "Elisabeth",
+  "sexe": "F",
+  "pere": 6102,
+  "mere": 6103,
+  "naissance": {
+    "date": "ABT 1700",
+    "lieu": "goeulzin-59",
+    "lieu_texte": "Goeulzin, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3050
+  },
+  "deces": {
+    "date": "25 JUL 1753",
+    "lieu": "goeulzin-59",
+    "lieu_texte": "Goeulzin, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500469"
+  },
+  "maj_le": "2026-12-19"
+}

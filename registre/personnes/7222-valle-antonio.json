@@ -1,0 +1,49 @@
+{
+  "sosa": 7222,
+  "generation": 12,
+  "nom": "Valle",
+  "prenoms": "Antonio",
+  "sexe": "M",
+  "pere": 14444,
+  "mere": 14445,
+  "naissance": {
+    "date": "ABT 1550",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LV9H-1CW",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LV9H-1CW",
+        "transcription": "Antonio Valle : naissance ABT 1550. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LV9H-1CW), non prouvé, à justifier. Autres graphies : Antonÿ Valle. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

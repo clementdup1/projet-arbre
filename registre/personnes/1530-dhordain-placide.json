@@ -18,16 +18,38 @@
     "date": "1 JUN 1723",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "41",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/3232ea02-8e13-4fc0-a684-7755700547b6",
+        "transcription": "Placidus Dehordain et Margarita Dubuisson, du village, mariés le 1er juin 1723 après trois bans. Témoins [?] Poulain, Guillelmus Douillers, Theodorus Blouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 1531
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "BEF 1750",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case PD63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +61,5 @@
   "origine": {
     "myheritage": "I500506"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

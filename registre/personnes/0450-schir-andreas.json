@@ -1,0 +1,84 @@
+{
+  "sosa": 450,
+  "generation": 8,
+  "nom": "Schir",
+  "prenoms": "Andreas",
+  "sexe": "M",
+  "pere": 900,
+  "mere": 901,
+  "naissance": {
+    "date": "22 MAY 1704",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G13D-TQG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G13D-TQG",
+        "transcription": "Andreas Schir : naissance 22 MAY 1704. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "22 MAY 1704",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G13D-TQG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G13D-TQG",
+        "transcription": "Andreas Schir : bapteme 22 MAY 1704. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "27 JAN 1734",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G13D-TQG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G13D-TQG",
+        "transcription": "Mariage Andreas Schir x Catharina Laitempergher, 27 JAN 1734. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 451
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G13D-TQG), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

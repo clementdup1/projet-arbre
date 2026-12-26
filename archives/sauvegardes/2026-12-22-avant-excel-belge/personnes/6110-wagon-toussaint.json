@@ -1,0 +1,43 @@
+{
+  "sosa": 6110,
+  "generation": 12,
+  "nom": "Wagon",
+  "prenoms": "Toussaint",
+  "sexe": "M",
+  "pere": 12220,
+  "mere": 12221,
+  "naissance": {
+    "date": "ABT 1635",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 JAN 1701",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 6111
+  },
+  "deces": {
+    "date": "20 SEP 1692",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500486"
+  },
+  "maj_le": "2026-12-19"
+}

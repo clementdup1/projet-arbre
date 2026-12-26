@@ -1,0 +1,84 @@
+{
+  "sosa": 1202,
+  "generation": 10,
+  "nom": "Braale",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 2404,
+  "mere": 2405,
+  "naissance": {
+    "date": "10 SEP 1694",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "128",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/128",
+        "transcription": "Le 13e septembre 1694 a esté baptisé pierre né des trois jours fils de pierre Brasle et de marie Le vasseur sa femme, le parein antoine Le vasseur, la mareine […] de la paroisse de fresnes.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 OCT 1715",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "274",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/274",
+        "transcription": "Le huictiesme octobre 1715 entre Pierre Brale d'une part fils de feu Pierre Brale et de Marie Levasseur et Francoise Phlippon d'autre part fille de Benoist Phlippon et de Francoisse Sellier. Présents : Toussaint Levasseur, Benoist Phlippon, Laurens Lhermitte, Hubert Lefebvre, Jean Fernier [?], Henry Lallemant.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1203
+  },
+  "deces": {
+    "date": "1 NOV 1730",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "63",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/63",
+        "transcription": "Le 1er novembre 1730 est décédé Pierre Braale âgé de trente six ans, inhumé le lendemain. Témoins : Benoît Philippon, Jean [?] Philippon, Jean Mouflet [?], François Brunneteaux [?].",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Lourdez x Braale (Beuvardes, 21 NOV 1741, 5Mi1159 1722-1753 vue 166) : « Pierre Brale », manouvrier, déjà mort. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né le 10 SEP 1694, mariage 8 OCT 1715 (vue 274 [?]), mort le 1 NOV 1730 (1722-1753, vue 63 [?]), fils de Pierre Brasle (1665-1694) et de Marie Levasseur (1675-1750) (levistrejp). (2026-12-25)",
+    "36 ans à son décès, donc né vers 1694 : concorde avec la piste du 10 SEP 1694. (2026-12-25)",
+    "Né après la mort de son père, inhumé le 16 août 1694. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

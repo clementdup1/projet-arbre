@@ -4,23 +4,36 @@
   "nom": "Delbecq",
   "prenoms": "Maria Regina",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 326,
+  "mere": 327,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
+    "date": "ABT 1778",
+    "lieu": "berchem-be",
+    "lieu_texte": "Berchem, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 162
+  },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "3 OCT 1837",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, état civil, décès 1837, acte n° 85",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/oj1837.htm#j1837-n85",
+        "transcription": "overlijdensakte, 04/10/1837, Mater ; j1837-n85, overledene, Regina Delbeque, +03-10-1837 leeftijd:58j beschrijving: zonder-beroep °Berchem wonende-te-Mater ; vader, Franciscus Delbeque ; moeder, Marie Therese Farceur ; echtgenoot, Josephus Maryns, + | image : https://agatha.arch.be/data/images/517/517_9999_999_1217541_000/0_0058",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -29,10 +42,12 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "mère de Sophia Maryns (acte de décès Meilegem 1844 n° 2, Prosapia) (2026-12-20)"
+    "mère de Sophia Maryns (acte de décès Meilegem 1844 n° 2, Prosapia) (2026-12-20)",
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=165416 : https://www.prosapia.be/codigav2.php?p=165416 (2026-12-20)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-24"
 }

@@ -7,9 +7,9 @@
   "pere": 198,
   "mere": 199,
   "naissance": {
-    "date": "ABT 1807",
-    "lieu": null,
-    "lieu_texte": null,
+    "date": "26 JUL 1807",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
     "statut": "verifie",
     "sources": [
       {
@@ -52,6 +52,40 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0014, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, N an XIII-1912 (année 1807)",
+        "vue": "7/216",
+        "url": "https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/cadd2c11-0fe7-498f-980d-8d626a8d1c39",
+        "transcription": "L'an mil huit cent sept le vingt septième jours du mois de juilliet environ les dix heures du matin par devant nous Jean Silvestre Morel maire … de la commune de Danjoux … est comparu Antoine François Boichot, cultivateur domicilié à Danjoux, lequel nous a présenté un enfant du sexe féminin né le vingt six juilliet à dix heures du soir, de lui déclarant et de Généreuse Simonnin son épouse, et auquel il a déclaré vouloir donner les présnoms de Marie Joseph Delphine … en présence de Pierre François Xavier Boichot, âgé de quarante ans, cultivateur domicilié à Bief, et de Joseph Morel, âgé de trente quatre ans, domicilié à Danjoux et cultivateur …",
+        "personnes_citees": [
+          {
+            "nom": "Antoine François Boichot",
+            "role": "père, déclarant",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Généreuse Simonnin",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre François Xavier Boichot",
+            "role": "témoin",
+            "age": "40 ans",
+            "metier": "cultivateur à Bief"
+          },
+          {
+            "nom": "Joseph Morel",
+            "role": "témoin",
+            "age": "34 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
       }
     ]
   },
@@ -63,8 +97,46 @@
     "date": "19 MAR 1849",
     "lieu": "dampjoux-25",
     "lieu_texte": "Dampjoux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, D 1793-1912, acte n° 1 de 1849",
+        "vue": "100/212",
+        "url": "https://archives.doubs.fr/ark:/25993/m72z4gd8xlnr/e4c0b28c-d6fa-4f64-bd8a-7149d4c0d2e9",
+        "transcription": "L'an mil huit cent quarante neuf le vingt du mois de mars à huit heures du matin … sont comparus Louis Auguste Morel, âgé de trente cinq ans, et Jean Joseph Bouvalot, âgé de cinquante ans, les deux cultivateurs domiciliés à Dampjoux et voisins de la défunte, lesquels nous ont déclaré que le dix neuf du mois de mars, à quatre heures du soir, Marie Joseph Delphine [renvoi : Boichot] âgée de quarante un an et huit mois, sans profession, domiciliée à Dampjoux, veuve de Adolphe Ponçot, et fille de feu Antoine François Boichot et de feue Généreuse Simonin, dans leur vivant domiciliés audit Dampjoux, est décédée en son domicile à Dampjoux …",
+        "personnes_citees": [
+          {
+            "nom": "Adolphe Ponçot",
+            "role": "mari, décédé"
+          },
+          {
+            "nom": "Antoine François Boichot",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Généreuse Simonin",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Louis Auguste Morel",
+            "role": "déclarant, voisin",
+            "age": "35 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Jean Joseph Bouvalot",
+            "role": "déclarant, voisin",
+            "age": "50 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -87,10 +159,16 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte de Dampjoux du 6 juin 1840 (n° 4) : Marie Boichot, 33 ans (née ~1807), veuve d'Adolphe Poncot « de son vivant douanier de poste à la Violette, commune de Belleherbe » ; enfant posthume Honorine Ernestine née le 5 juin 1840 à 10 h ; déclarant Antoine François Boichot, 65 ans, cultivateur à Dampjoux (né ~1775, très probablement son père, sosa 198). Sa naissance reste à trouver. (2026-12-21)",
+    "Mariage de 1836 relu en entier (Dampjoux, vues 64-65) : ni date ni lieu de naissance de l'épouse, aucun acte de naissance cité ; « Marie » seulement, 28 ans (née vers 1808), résidant à Dampjoux. Marie Félicie : 31 juillet 1831 est la date d'inscription au registre de Dampjoux. (2026-12-22)",
+    "Décès 1849 : âgée de 41 ans et 8 mois, donc née vers juillet 1807 ; lieu de naissance non indiqué. (2026-12-22)",
+    "naissance : date « ABT 1807 » remplacée par « 26 JUL 1807 » (2026-12-22)",
+    "Naissance 1807 : page de gauche, 2e acte. Sœur probable : Marie Ludivine, née le 4 SEP 1805 à Dampjoux (vue 4). Homonyme à écarter : Marie Delphine Boichot, née le 19 SEP 1805, fille de Jean François et de Marie Geneviève Mauvais (vues 4-5). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500314",
     "ancien_projet": "P0023"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

@@ -1,0 +1,59 @@
+{
+  "sosa": 2408,
+  "generation": 11,
+  "nom": "Turlure",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 NOV 1685",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "68",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/68",
+        "transcription": "Antoine Turlure âgé de vingt-deux ans ou environ, assisté de sa mère, frère et sœur, et Marie Le Gros âgée de vingt ans ou environ, assistée de son beau-père et oncles et autres parents.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2409
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Turlure x Foulon (Beuvardes, 15 FEB 1718, 5Mi1159 1669-1721 vue 292), présent. Piste Geneanet (levistrejp) : 1658-1739. (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : mariage 20 NOV 1685 (68/314). (2026-12-25)",
+    "Garde de bois ; vivant le 2 décembre 1737, puisque l'acte de décès de sa femme ne la dit pas veuve. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

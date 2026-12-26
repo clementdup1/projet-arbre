@@ -10,7 +10,7 @@
     "date": "29 MAR 1876",
     "lieu": "reims-51",
     "lieu_texte": "Reims, Marne, France",
-    "statut": "a_verifier",
+    "statut": "verifie",
     "sources": [
       {
         "type": "acte",
@@ -52,6 +52,30 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0019, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 534/284",
+        "vue": "180",
+        "url": "https://archives.marne.fr/ark:/86869/9zc03mfr6txp/12180ae5-08fa-4f3a-a4b9-6874d8f91869",
+        "transcription": "Acte n° 707, déclaré le 30 mars 1876 par Paul Emile Dupin, 30 [?] ans, menuisier : garçon né le 29 mars à 4 h du soir en sa demeure, de lui et de son épouse Marie Delphine Lassaux [?], 36 [?] ans, sans profession ; prénommé Louis Fernand. Témoins : François Trovin [?], 48 ans, menuisier ; Jean Charles Stéphane Merlival [?], 47 ans, menuisier. Mentions marginales : mariage à Sainte-Menehould le 20 janvier 1900 ; décédé à Châlons-sur-Marne le 12 sept. 1968.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Emile Dupin",
+            "role": "père",
+            "age": "30 ans [?]",
+            "metier": "menuisier"
+          },
+          {
+            "nom": "Marie Delphine Lassaux [?]",
+            "role": "mère",
+            "age": "36 ans [?]"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -114,10 +138,39 @@
     "sources": []
   },
   "inhumation": null,
-  "militaire": null,
+  "militaire": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "matricule",
+        "niveau": "A",
+        "depot": "AD Marne (image vue via Geneanet)",
+        "cote": "1 R 1216, Châlons-sur-Marne, registre matricule 1896, matricule n° 545, classe 1894",
+        "vue": "85/895",
+        "url": "https://www.geneanet.org/registres/view/2263784/85?individu_filter=66470282",
+        "transcription": "Dupin Louis Fernand, né le 29 mars 1876 à Reims, résidant à Suippes, profession ouvrier en lames, fils de feu Paul Émile et de Marie Adeline Lasseaux, domiciliés à Suippes. Engagé volontaire pour quatre ans le 5 janvier 1895 à la mairie de Châlons-sur-Marne ; campagne d'Algérie 1895-1899 ; passé dans la réserve de l'armée active le 5 janvier 1899. Résidence : Châlons, 12 juin 1899. Rappelé en août 1914 (campagne contre l'Allemagne), libéré du service militaire en janvier 1934.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Émile Dupin",
+            "role": "père (dit « feu », donc décédé avant 1896)"
+          },
+          {
+            "nom": "Marie Adeline Lasseaux",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "militaire",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
   "metiers": [
     "boulanger",
-    "employé au chemin de fer"
+    "employé au chemin de fer",
+    "ouvrier en lames"
   ],
   "residences": [
     {
@@ -149,10 +202,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mention marginale de décès (12 sept. 1968, Châlons-sur-Marne) : indice seulement, l'acte de décès reste à voir. (2026-12-20)",
+    "Fiche matricule : père Paul Émile (sosa 32) dit « feu » : décédé avant l'engagement de 1895. Orthographe « Lasseaux » pour sosa 33. Index Geneanet (lefebvrepatrick) : même fiche. Dates de 1914 et 1934 lues sur l'image, à relire. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500126",
     "ancien_projet": "P0024"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

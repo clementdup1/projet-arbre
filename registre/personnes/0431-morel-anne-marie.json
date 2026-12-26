@@ -1,0 +1,64 @@
+{
+  "sosa": 431,
+  "generation": 8,
+  "nom": "Morel",
+  "prenoms": "Anne Marie",
+  "sexe": "F",
+  "pere": 862,
+  "mere": 863,
+  "naissance": {
+    "date": "12 JAN 1727",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "B 1717-1737",
+        "vue": "37",
+        "url": "https://archives.doubs.fr/ark:/25993/2s7njhvz14x3/b4691c9a-27a5-463e-a57c-ad319cd9aeb8",
+        "transcription": "Anna Maria, filia Joannis Baptistae Morel, des Bréseux, et Annae Antoniae Jaquot, conjugum, nata et baptisata est die duodecimo januarii 1727. Parrain Claude François Jaquot, du Friolois ; marraine Anne Étiennette Bouhelier, femme de Jean François Boibessot, de la Lavotte.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 430
+  },
+  "deces": {
+    "date": "13 JAN 1801",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1793-1813 (an IX)",
+        "vue": "79",
+        "url": "https://archives.doubs.fr/ark:/25993/9c1g4rn5ptvh/c2e37f60-92a4-4aec-b3ec-50e005d53415",
+        "transcription": "23 nivôse an IX, Anne Marie Morel, décédée le même jour à huit heures du matin, cultivatrice, soixante-quatorze ans, née aux Bréseux, demeurant aux Bichets de Maîche, fille de feu Jean Baptiste Morel et d'Anne Antoine Jacquot. Déclarant Désiré Guyot, son fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de Jeanne Ursule Théodore Guyot (Maîche, 25 OCT 1780), vivante. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -4,40 +4,182 @@
   "nom": "David",
   "prenoms": "Nicolas",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 308,
+  "mere": 309,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "1 OCT 1777",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "54",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/54",
+        "transcription": "L'an mil sept cent soixante dix sept le deux du mois d'octobre a été baptisé par moi curé soussigné nicolas né d'hier à deux heures après midi du légitime mariage de nicolas david charpentier et de marie louise legros son épouse de cette paroisse. Parrain Joseph Legros le jeune, charbonnier, marraine Marie Thérèse David, fille.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas David",
+            "role": "père",
+            "metier": "charpentier"
+          },
+          {
+            "nom": "Marie Louise Legros",
+            "role": "mère"
+          },
+          {
+            "nom": "Joseph Legros le jeune",
+            "role": "parrain",
+            "metier": "charbonnier"
+          },
+          {
+            "nom": "Marie Thérèse David",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "10 JUN 1805",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DG78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (an V-1809)",
+        "vue": "106",
+        "url": "https://archives.aisne.fr/ark:/63271/vta95faa15babeb1262/daogrp/0/106",
+        "transcription": "21 prairial an XIII, 10 h. Nicolas David âgé de vingt sept ans né en cette commune le deux octobre 1777, charpentier, majeur, fils de Nicolas David, meunier, domicilié en cette commune, présent et consentant, et de défunte Marie Louise le Gros, décédée en cette commune le neuf décembre 1788 ; Marie Françoise Midocq âgée de vingt sept ans, née en cette commune le trente mars 1778, fille majeure de Jean Baptiste Midocq, garde bois, domicilié en cette commune, et de Marie Jeanne Dubois, présents et consentants.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas David",
+            "role": "père de l'époux",
+            "age": "58 ans",
+            "metier": "meunier"
+          },
+          {
+            "nom": "Marie Louise le Gros",
+            "role": "mère de l'époux, décédée"
+          },
+          {
+            "nom": "Jean Baptiste Midocq",
+            "role": "père de l'épouse",
+            "age": "66 ans [?]",
+            "metier": "garde bois"
+          },
+          {
+            "nom": "Marie Jeanne Dubois",
+            "role": "mère de l'épouse"
+          },
+          {
+            "nom": "Médard David",
+            "role": "témoin, frère de l'époux",
+            "age": "24 ans"
+          },
+          {
+            "nom": "Henry Jean Baptiste Midocq",
+            "role": "témoin, frère de l'épouse [?]",
+            "age": "23 ans"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 155
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "2 APR 1853",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DE78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1176 (1841-1859)",
+        "vue": "132",
+        "url": "https://archives.aisne.fr/ark:/63271/vta4d34321e035654c1/daogrp/0/132",
+        "transcription": "[acte n° 8] L'an mil huit cent cinquante trois, le deuxième jour du mois d'avril, à cinq heures du matin […] ont comparu Jean Baptiste Antoine David, âgé de trente neuf ans, profession de charpentier, et Louis Antoine Cheval, âgé de trente huit ans, profession de maçon, tous deux domiciliés à Fresnes ; lesquels nous ont déclaré que Nicolas David, âgé de soixante quinze ans, propriétaire, domicilié en cette commune, né à Fresnes le premier octobre mil sept cent soixante dix sept, fils de défunts Nicolas David et Marie Louise Legros, marié à Marie Madeleine Remiot, âgée de soixante trois ans, sans profession, aussi domiciliée audit Fresnes, est décédé en sa demeure aujourd'hui deux avril, à une heure du matin. […] le premier fils, et le second gendre et voisin du défunt.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas David",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Louise Legros",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Marie Madeleine Remiot",
+            "role": "seconde épouse"
+          },
+          {
+            "nom": "Jean Baptiste Antoine David",
+            "role": "déclarant, fils",
+            "metier": "charpentier"
+          },
+          {
+            "nom": "Louis Antoine Cheval",
+            "role": "déclarant, gendre",
+            "metier": "maçon"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "charpentier"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "vivant et consentant au mariage de sa fille sosa 77 (27 janvier 1830), charpentier à Fresnes (2026-12-21)",
+    "âge (34 ans) cité dans l'acte de naissance de sa fille sosa 77 (21 février 1809), charpentier à Fresnes (2026-12-21)",
+    "Piste Excel (feuille LEFEVRE Albertine, case DE78), naissance : 1 OCT 1777, Fresnes en Tardenois, Aisne, France (2026-12-22)",
+    "naissance : date « ABT 1775 » remplacée par « 2 OCT 1777 » (2026-12-22)",
+    "Naissance du 2 octobre 1777 à Fresnes citée dans son acte de mariage (5Mi1175 vue 106, 21 prairial an XIII) ; la piste Excel dit 1er octobre. Acte de baptême à voir. (2026-12-22)",
+    "Baptême (2 octobre 1777) non encore vu : registre 5Mi1175 (1771-an IV, 218 vues), non chronologique ; vues sondées 58, 78, 100, 112, 150, 190. Relevé Geneanet vu en liste : remariage en 1815 avec Marie Madeleine Remiot. (2026-12-22)",
+    "naissance : date « 2 OCT 1777 » remplacée par « 1 OCT 1777 » (2026-12-22)",
+    "Né le 1er, baptisé le 2 octobre 1777 ; l'acte de mariage de 1805 donne la date du baptême. (2026-12-22)",
+    "Remarié avec Marie Madeleine Remiot, qui lui survit (acte de décès, 5Mi1176 vue 132). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500534"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

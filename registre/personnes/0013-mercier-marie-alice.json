@@ -120,7 +120,7 @@
     "date": "23 JUN 1973",
     "lieu": "montbeliard-25",
     "lieu_texte": "Montbéliard, Doubs, France",
-    "statut": "a_verifier",
+    "statut": "releve",
     "sources": [
       {
         "type": "acte",
@@ -183,6 +183,16 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0012, vérification : confirme"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "MatchID (fichier INSEE des décès 1973)",
+        "cote": "fichier INSEE 1973, acte n° 265",
+        "url": "https://deces.matchid.io/id/NkwAWVsi_4Kv",
+        "transcription": "Mercier Marie Alice, née le 31/01/1897 à Charquemont (25), décédée le 23/06/1973 à Montbéliard (25), 76 ans, acte n° 265.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -228,10 +238,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte non consultable en ligne (état civil du Doubs en ligne jusqu'en 1922 environ) : copie à demander à la mairie de Montbéliard, acte n° 265 de 1973. L'indice MyHeritage « décès militaires 1939-1945 » (hôpital de campagne 421, 23 ans) ne la concerne pas. (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500007",
     "ancien_projet": "P0013"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

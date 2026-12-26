@@ -1,0 +1,51 @@
+{
+  "sosa": 861,
+  "generation": 9,
+  "nom": "Grandjean",
+  "prenoms": "Jeanne Baptiste",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "12 DEC 1753",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1751-1769 (1753, f. 11)",
+        "vue": "40",
+        "url": "https://archives.doubs.fr/ark:/25993/9wmc0rp25f6k/2d4fcb72-e121-4b3c-a8b8-f0273bbdd3ec",
+        "transcription": "Jeanne Baptiste Grandjean, veuve de Jean Nicolas, laboureur, âgée de soixante-six ans, a rendu son âme à Dieu le douzième jour de décembre 1753 ; le surlendemain son corps fut inhumé dans l'église de Maîche.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de Charles Joseph Guyot (Maîche, 26 JAN 1751). (2026-12-24)",
+    "L'acte de décès omet le nom de famille du mari (« veuve de Jean Nicolas, laboureur ») ; elle est dite morte au mariage de sa fille Ludivine (Maîche, 14 JAN 1758, vue 104). Née vers 1687. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

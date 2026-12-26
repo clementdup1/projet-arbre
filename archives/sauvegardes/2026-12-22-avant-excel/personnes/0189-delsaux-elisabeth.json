@@ -1,0 +1,38 @@
+{
+  "sosa": 189,
+  "generation": 7,
+  "nom": "Delsaux",
+  "prenoms": "Elisabeth",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1790",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 188
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500427"
+  },
+  "maj_le": "2026-12-19"
+}

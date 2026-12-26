@@ -1,0 +1,41 @@
+{
+  "sosa": 4822,
+  "generation": 12,
+  "nom": "Eveloy",
+  "prenoms": "Alexandre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de sa fille Marguerite (Beuvardes, 30 JAN 1661, 5Mi1235 vue 216) : « Vueloy ». Piste Geneanet (levistrejp) : né en 1636, mort vers 1679. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : mariage le 27 NOV 1659 (p. 251), né le 8 DEC 1636 (115/303), mort le 24 OCT 1679, fils de Martin Eveloy et Marthe Testar (levistrejp, dvaudois). (2026-12-25)",
+    "À trancher : mariage du 27 NOV 1659 à Beuvardes (5Mi1235 vue 251) de Marguerite Beaufort, de Coulonges, avec « Isaac » Everlois ; le baptême de leur fille en 1661 dit Alexandre. JSON : registre/propositions/beuvardes_1632-1659.json. (2026-12-25)",
+    "Baptême possible, à trancher : Alexandre, fils de Martin Euloy et de Marthe Testar, Beuvardes, 8 DEC 1636 (5Mi1235 vue 115). JSON : registre/propositions/beuvardes_1632-1659.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

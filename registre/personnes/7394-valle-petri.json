@@ -1,0 +1,84 @@
+{
+  "sosa": 7394,
+  "generation": 12,
+  "nom": "Valle",
+  "prenoms": "Petri",
+  "sexe": "M",
+  "pere": 14788,
+  "mere": 14789,
+  "naissance": {
+    "date": "21 AUG 1602",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P4-MKN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P4-MKN",
+        "transcription": "Petri Valle : naissance 21 AUG 1602. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "22 AUG 1602",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P4-MKN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P4-MKN",
+        "transcription": "Petri Valle : bapteme 22 AUG 1602. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "26 FEB 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P4-MKN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P4-MKN",
+        "transcription": "Mariage Petri Valle x Barbara Pras, 26 FEB 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7395
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2P4-MKN), non prouvé, à justifier. Autres graphies : Petrus Valle. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

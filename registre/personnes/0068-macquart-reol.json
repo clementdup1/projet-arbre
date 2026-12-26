@@ -7,11 +7,38 @@
   "pere": null,
   "mere": 137,
   "naissance": {
-    "date": "ABT 1805",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "19 MAY 1806",
+    "lieu": "wagnon-08",
+    "lieu_texte": "Wagnon, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/WAGNON/E 16",
+        "vue": "30-31",
+        "transcription": "… Angélique Corvizy, fille du sieur Corvizy maître chirurgien à Novion, laquelle nous a déclaré que le dix-neuf du présent mois de may, heure de dix heures du matin, la demoiselle Angélique Macquart, profession de fileuse, domiciliée à Wagnon, est accouchée dans la maison de Nicolas [?] audit Wagnon, fille de Réol Macquart, ex-instituteur, et de Marie Jeanne Blanchet demeurant audit Wagnon, d'un enfant du sexe masculin […] prénom de Réole …",
+        "personnes_citees": [
+          {
+            "nom": "Angélique Macquart",
+            "role": "mère",
+            "metier": "fileuse"
+          },
+          {
+            "nom": "Angélique Corvizy",
+            "role": "déclarante"
+          },
+          {
+            "nom": "Réol Macquart",
+            "role": "grand-père maternel",
+            "metier": "ex-instituteur"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -23,15 +50,40 @@
     "conjoint": 69
   },
   "deces": {
-    "date": "22 SEP 1869",
+    "date": "21 SEP 1869",
     "lieu": "saulces-monclin-08",
-    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Saulces-Monclin, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E402 7",
+        "vue": "238",
+        "transcription": "Acte n° 49, déclaré le 22 sept 1869 devant André Drouet, maire : Réol Macquart, 63 ans, né et domicilié à Monclin, journalier, époux de Marie Célestine Garnier, fils des défunts … Angélique Macquart, est décédé à Monclin le 21 sept à 3 h du soir. Déclarants : Jean Pierre [Tricher ?], cultivateur, et Jean Charles [Livier ?], 24 ans, cultivateur, voisins.",
+        "personnes_citees": [
+          {
+            "nom": "Marie Célestine Garnier",
+            "role": "épouse"
+          },
+          {
+            "nom": "Angélique Macquart",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "journalier",
+    "peigneur",
+    "domestique"
+  ],
   "residences": [],
   "indices": [
     {
@@ -43,9 +95,24 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 22 SEP 1869 » remplacée par « 21 SEP 1869 » (2026-12-21)",
+    "Âge 63 ans (né vers 1806), né et mort à Monclin (hameau). Acte du 22 sept, décès le 21. Épouse citée : Marie Célestine Garnier, probablement 2e épouse (la mère de sosa 34, Harbonville, serait morte en 1850 d'après MyHeritage) : à vérifier. (2026-12-21)",
+    "Mariage avec Marie Jeanne Harbonville (sosa 69) non trouvé (2026-12-21) : avant sept 1843 (naissance de sosa 34). Geneanet relevés : rien dans les Ardennes pour Macquart/Harbonville (14 résultats « autres communes » non ouverts). Reste à faire : registres de mariages 2E402 1 (1833-37) et 2E402 2 (1838-42) de Saulces-Monclin, ou Guincourt. 2e mariage (Marie Célestine Garnier) entre 1850 et 1869, à chercher. (2026-12-21)",
+    "Mariage Macquart/Harbonville non trouvé (2026-12-22). AD08 Saulces-Monclin 2E402 2 : tables annuelles des mariages 1838 à 1842 (vues 17, 38, 66, 89, 116), aucun Macquart. Guincourt, table décennale 1833-1842 (2E/VOUZIERS 9, mariages, vues 3-4) : aucun Macquart vu ; Harbonville : seulement Marie Antoinette (1836) et Jeanne Louise (1837). Reste à voir : Saulces-Monclin 2E402 1 (1833-1837), puis avant 1833. (2026-12-22)",
+    "Mariage Macquart/Harbonville toujours non trouvé (2026-12-22). Saulces-Monclin 2E402 1 : tables annuelles des mariages 1833 à 1837 (vues 14, 40, 72, 100, 131), aucun Macquart. Guincourt, table décennale 1823-1832 (mariages, vues 5-6) : aucun Macquart vu ; Harbonville : Nicolas (1825) et Jeanne Adélaïde seulement. La liste AD08 ne montre aucun registre de Saulces-Monclin avant 1833. Piste : l'acte du 2e mariage (avec Marie Célestine Garnier, 1850-1869) devrait donner le lieu de naissance de Réol, ses parents et le décès de Marie Jeanne. (2026-12-22)",
+    "naissance : date « ABT 1805 » remplacée par « 19 MAY 1806 » (2026-12-22)",
+    "Date et lieu cités dans son 2e mariage (acte de naissance à voir à Wagnon). (2026-12-22)",
+    "2e mariage vu : Novy-Chevrières, 2 janvier 1851, acte n° 1, AD08 2E330 3, vues 113-114, avec Marie Célestine Garnier (née 8 mai 1811 à Vaux-Montreuil, veuve de Nicolas Joseph Laurent mort à Novy le 6 août 1849). Réol Macquart, peigneur, domicilié à Monclin, veuf de Marie Jeanne Harbonville morte à Monclin le 15 nov. 1850, fils naturel d'Angélique Macquart morte à Provisy (Novion-Porcien) le 7 mars 1846, petit-fils maternel de Réol Macquart (instituteur, mort à Faux-Lucquy le 10 nov. 1825) et de Marguerite Blanchet (morte à Faux le 2 août 1837). Père inconnu. Témoins non lus. Wagnon mariages 1823-1842 : aucun Macquart pour le 1er mariage. Piste (arbre Geneanet maxpatoureaux, niveau C) : enfant Félix né 1833, donc 1er mariage vers 1832 ou avant ; Réol journalier à Auboncourt-Vauzelles. (2026-12-22)",
+    "Acte de naissance vu : aucun père nommé. (2026-12-22)",
+    "Mariage avec Harbonville toujours non trouvé (2026-12-22, 3e essai). Relevés Geneanet (MACQUART Réol ; HARBONVILLE Marie Jeanne, 1re page) : aucun relevé de ce mariage vu. Relevé de naissance Geneanet (Ancestry, colgnecac08n #1604311) : Félix Macquart né le 11 juin 1833 à Saulces-Monclin, père Réol 27 ans, mère Marie Jeanne Harbonville. AD08 : moteur de recherche resté en chargement, rien consulté. Reste à voir : tables décennales 1823-1832 de Saulces-Monclin puis d'Auboncourt-Vauzelles ; acte de naissance de Félix (Saulces-Monclin 2E402 1, 1833). (2026-12-22)",
+    "Mariage Macquart/Harbonville (2026-12-22, suite) : index FamilySearch (premiers résultats des recherches Réol Macquart + conjoint Harbonville, et mariages Marie Jeanne Harbonville 1825-1843) : aucun acte de mariage vu. Décès de Marie Jeanne indexé (ark:/61903/1:1:6V2K-816W, déjà vu en acte). Arbre FamilySearch PQXL-JWP : aucun mariage renseigné. AD08 : recherche bloquée par un contrôle « JavaScript et cookies requis ». (2026-12-22)",
+    "Auboncourt-Vauzelles, mariages 1823-1832 (2026-12-22) : aucun Macquart. AD08 EDEPOT/AUBONCOURT-VAUZELLES/E 6 : 1828-1832, tables vues 25, 30, 32, 37, 39 ; 1823-1827, tables vues 19, 22, 24, pas d'acte 1826, 1827 = un seul mariage (vues 26-27, Millet). Saulces-Monclin : ni registre avant 1833 ni table décennale 1823-1832 en ligne. Reste à voir : acte de naissance de Félix (Saulces-Monclin 2E402 1, 11 juin 1833), Novion-Porcien (Angélique Macquart morte à Provisy), Faux-Lucquy. (2026-12-22)",
+    "Mariage Macquart/Harbonville (4e essai) : tables décennales de mariages 1823-1832 vues, aucun Macquart : Faux-et-Lucquy (EDEPOT/FAUX/E 1, vues 4-5), Saulces-Champenoises (2E/VOUZIERS 15, vues 7-8), Écordal (2E/VOUZIERS 7, vues 9-10), Tourteron (2E/VOUZIERS 18, vues 6-7). (2026-12-22)",
+    "Acte de naissance de son fils Félix vu (Saulces-Monclin 2E402 1, vue 4, n° 11, 11 juin 1833) : Réol, 27 ans, domestique à Monclin, « Marie Jeanne Harbonville, son épouse » : mariage antérieur, lieu non cité. Novion-Porcien, collection communale 1823-1832 (337 images) : table des mariages 1832 (vue 325), aucun Macquart. Reste à voir : même registre, tables des mariages 1823 à 1831 (fin de chaque année de mariages, avant l'intercalaire D, ~34 vues/an), puis Sorcy-Bauthémont (EDEPOT/SORCY-BAUTHEMONT/E 22) et Amagne (EDEPOT/AMAGNE/E 23). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500387"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

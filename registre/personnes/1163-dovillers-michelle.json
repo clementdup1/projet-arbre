@@ -1,0 +1,50 @@
+{
+  "sosa": 1163,
+  "generation": 10,
+  "nom": "Dovillers",
+  "prenoms": "Michelle",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 APR 1750",
+    "lieu": "epieds-02",
+    "lieu_texte": "Épieds, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1091 (1730-1756)",
+        "vue": "117",
+        "url": "https://archives.aisne.fr/ark:/63271/vta90dac3dedd52808c/daogrp/0/117",
+        "transcription": "Michele Dovilers agée de soixante quinze ans ou environ femme de deffunt philippe Vielet dit belle fleur, est morte le deux et enterrée le trois avril […] en presence de ses fils et gendres. Signent Savoy [?], Joseph petit, Vielet. (Année d'après le titre 1750, vue 115.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage Petit x Vielet (Épieds, 26 JUN 1747, 5Mi1091 vue 92) : nom lu « Douillers » ou « Dovillers ». Piste Geneanet : 1678-1750 (gallet2). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

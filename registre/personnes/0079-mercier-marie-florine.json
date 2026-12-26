@@ -7,11 +7,45 @@
   "pere": 158,
   "mere": 159,
   "naissance": {
-    "date": "ABT 1810",
+    "date": "9 JAN 1810",
     "lieu": "cierges-02",
-    "lieu_texte": "Cierges, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165",
+        "vue": "82",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0f3e7c4f1ce382a5/daogrp/0/82",
+        "transcription": "Naissance de Marie Florine Mercier. L'an mil huit cent dix, le neuvième jour du mois de janvier à cinq heures du soir, pardevant nous Charles Potin, maire et officier de l'état civil de la commune de Cierges, canton de Fère, département de l'Aisne, est comparu Antoine Mercier, âgé de trente deux ans, maçon, domicilié en cette commune, lequel nous a présenté un enfant du sexe féminin, né le susdit jour à trois heures de relevée, de lui déclarant et de Marie Augustine Rosalie Glavier, et auquel il a déclaré vouloir donner les prénoms de Marie Florinne. En présence de Thomas Glavier, domestique, demeurant à Dormans, et de Pierre Claude Mercier, maçon, domicilié en cette commune.",
+        "personnes_citees": [
+          {
+            "nom": "Antoine Mercier",
+            "role": "père",
+            "age": "32 ans",
+            "metier": "maçon"
+          },
+          {
+            "nom": "Marie Augustine Rosalie Glavier",
+            "role": "mère"
+          },
+          {
+            "nom": "Thomas Glavier",
+            "role": "témoin",
+            "metier": "domestique"
+          },
+          {
+            "nom": "Pierre Claude Mercier",
+            "role": "témoin",
+            "metier": "maçon"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -38,9 +72,18 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 1810 » remplacée par « ABT 1809 » (2026-12-21)",
+    "âge (43 ans) cité dans l'acte de naissance de sa fille sosa 39, 4 mars 1853 (2026-12-21)",
+    "âge (22 ans) et naissance à Cierges cités dans son acte de mariage du 28 déc 1831 (2026-12-21)",
+    "naissance : date « ABT 1809 » remplacée par « 9 JAN 1810 » (2026-12-21)",
+    "table annuelle de 1809 (5Mi1165 vue 80) : décès le 6 mars d'une Marie Augustine Florentine Mercier [?], peut-être une sœur aînée (acte non ouvert) (2026-12-21)",
+    "Vivante le 8 MAY 1869 à Fresnes (décès de son mari). Table décennale des décès 1873-1882 de Fresnes (5Mi0009, vue 5) : pas de Mercier à la lettre M. À voir : 1869-1872, puis tables 1883-1892 et 1893-1902. (2026-12-24)",
+    "Aucune Mercier ni Rappeneau dans la table des décès de Fresnes 1873-1882 (5Mi0009, vue 5). Reste 1869-1872 (5Mi1190) et les tables 1883-1902. (2026-12-24)",
+    "Absente des tables des décès de Fresnes 1863-1872 (5Mi0008, vue 6), 1883-1892 (5Mi0009, vue 6) et 1893-1902 (5Mi1571, vue 5) : elle n'est donc pas morte à Fresnes entre 1869 et 1902. Chercher là où vivaient ses enfants. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500396"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -23,11 +23,21 @@
     "conjoint": 361
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 MAR 1827",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Epinoy, Pas-de-Calais, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case JE78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +45,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case JE78), naissance : 1 JUL 1767, Epinoy, Pas-de-Calais, France (2026-12-22)",
+    "Piste Geneanet : marié en 1807 à Épinoy ; né en 1767 ou 1768, mort en 1827 (arbre dmdoyen à ouvrir). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500416"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

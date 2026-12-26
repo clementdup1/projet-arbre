@@ -1,0 +1,38 @@
+{
+  "sosa": 2305,
+  "generation": 11,
+  "nom": "Chenal [?]",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de Barthélemy Lefèvre et Magdeleine Levelon (Fère-en-Tardenois, 14 FEB 1695, 5Mi1153 1693-1700 vues 85-86). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,49 @@
+{
+  "sosa": 5511,
+  "generation": 12,
+  "nom": "Goemaers",
+  "prenoms": "Adriana",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "12 MAR 1711",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p268, b2-p268-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p268.htm#b2-p268-i1",
+        "transcription": "overlijdensakte, 12/03/1711, Bottelare, p *** ; b2-p268-i1, overledene, Adriana Gommaes, +12-03-1711 ; tekst, uxor Jacobi den Haese ; Opmerking, klapperlink: overl. p25 lijn 7 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0269",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=55475 : https://www.prosapia.be/codigav2.php?p=55475 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,198 @@
+{
+  "sosa": 98,
+  "generation": 6,
+  "nom": "Poncot",
+  "prenoms": "Adolphe",
+  "sexe": "M",
+  "pere": 196,
+  "mere": 197,
+  "naissance": {
+    "date": "22 SEP 1813",
+    "lieu": "les-fourgs-25",
+    "lieu_texte": "Les Fourgs, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Fourgs, état civil 1813 (lot n°1)",
+        "vue": "57/244",
+        "url": "https://archives.doubs.fr/ark:/25993/k7cdj45wv8bl/81893e91-22bb-4dc0-85f1-05f19585d02b",
+        "transcription": "L'an 1813 le 22 septembre à 8 h du matin, devant Pierre Antoine Bulle, maire des Fourgs … a comparu le sieur François Poncot, préposé des douanes aux Fourgs, originaire de Gaudoncourt, département des Vosges, âgé de trente [?] ans, lequel nous a présenté un enfant de sexe masculin né le 22 septembre à 6 h du matin de lui déclarant et de Marie Simonnin son épouse, originaire de Besançon, âgée de [?] ans, auquel ils ont déclaré vouloir donner le prénom d'Adolphe Poncot. Témoins : Jean Louis Paillard, originaire de Remoray, 34 ans, préposé des douanes aux Fourgs (parrain), et Hugues Joseph Bulle, 51 ans, propriétaire.",
+        "personnes_citees": [
+          {
+            "nom": "François Poncot",
+            "role": "père",
+            "metier": "préposé des douanes"
+          },
+          {
+            "nom": "Marie Simonnin",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 DEC 1836",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, M 1793-1912 (registre 1836, acte n° 4)",
+        "vue": "64-65/189",
+        "url": "https://archives.doubs.fr/ark:/25993/wdhq7rjtpzgc/622addb7-0176-470e-8f1f-6020cb1e2cdb",
+        "transcription": "L'an mil huit cent trente six le vingt sept du mois de Décembre à l'heure de midi, par devant nous Joseph Jobard maire … de Dampjoux … sont comparus Adolphe Poncot âgé de vingt trois ans, né dans la commune des Fourgs, canton de Pontarlier, préposé aux douanes à Dampjoux, majeur, fils de François Poncot âgé de cinquante quatre ans, préposé aux douanes royales de poste à Bouverans y demeurant, consentant (procuration du 4 juillet 1836, notaire Charles Philippe Chéveau [?] à Pontarlier), et de dame Marie Antoine Simonnin âgée de quarante quatre ans, domiciliée à Bouverans, consentante ; et demoiselle Marie Boichot âgée de vingt huit ans, cultivatrice résidant à Dampjoux, fille majeure de François Antoine Boichot âgé de soixante deux ans, cultivateur résidant à Dampjoux, présent et consentant, et de Généreuse Simonnin … cultivatrice résidant à Dampjoux. Publications à Dampjoux les 2e et 3e dimanches de novembre 1836 et à Bouverans les 20 et 27 novembre [?]. Les époux reconnaissent pour leur fille un enfant né à Dampjoux le 31 juillet 1831 sous le nom de Boichot Marie Félicie. Témoins : Charles Poncot, préposé aux douanes au Russey, 25 ans, frère de l'époux ; Jobin Victor, préposé aux douanes à Dampjoux, 42 ans ; Célestin Jobard, 26 ans, cultivateur ; (+ un 4e témoin cultivateur).",
+        "personnes_citees": [
+          {
+            "nom": "François Poncot",
+            "role": "père de l'époux",
+            "age": "54 ans",
+            "metier": "préposé aux douanes royales"
+          },
+          {
+            "nom": "Marie Antoine Simonnin",
+            "role": "mère de l'époux",
+            "age": "44 ans"
+          },
+          {
+            "nom": "François Antoine Boichot",
+            "role": "père de l'épouse",
+            "age": "62 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Généreuse Simonnin",
+            "role": "mère de l'épouse",
+            "metier": "cultivatrice"
+          },
+          {
+            "nom": "Charles Poncot",
+            "role": "témoin, frère de l'époux",
+            "age": "25 ans",
+            "metier": "préposé aux douanes"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 99
+  },
+  "deces": {
+    "date": "6 FEB 1840",
+    "lieu": "belleherbe-25",
+    "lieu_texte": "Belleherbe, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Belleherbe, D 1813-1862 (registre 1840, acte du 7 février)",
+        "vue": "112/200",
+        "url": "https://archives.doubs.fr/ark:/25993/w98nr3cvhlxk/765d76cf-f74c-4b20-8c38-96e825b7b4bb",
+        "transcription": "L'an 1840 le 7 février à 10 h du matin devant nous Claude François Pépiot, adjoint de la commune de Belleherbe … sont comparus Girard Pierre Constantin, brigadier des douanes, 33 ans, et Simon François Éloi, préposé des douanes, 25 ans, à la résidence de la Violette, voisins du défunt, lesquels ont déclaré que le jour d'hier à 11 h du matin Poncot Adolphe, âgé de vingt-six ans, sous-brigadier des douanes, époux de Marie Boichot, est décédé en sa demeure à la Violette, au domicile du sieur Joseph Girardot.",
+        "personnes_citees": [
+          {
+            "nom": "Adolphe Poncot",
+            "role": "défunt",
+            "age": "26 ans",
+            "metier": "sous-brigadier des douanes"
+          },
+          {
+            "nom": "Marie Boichot",
+            "role": "épouse"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Sous-Brigadier de douane",
+    "douanier de poste"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Adolphe PONCOT & Marie BOICHOT | Type de document : Mariage | Époux : Nom :Adolphe PONCOTNaissance :Environ 1813Résidence :Environ 1836urgogne-Franche-Comté, Francegt;Épouse : | Nom : Marie BOICHOT | Naissance : Environ 1808 | Profession : Cultivatrice | Père : Antoine François BOICHOT | Father's Birth : Environ 1774 | Mère : Généreuse SIMONNIN | Mother's Birth : Environ 1774 | Profession de la mère : Cultivatrice | famille_temoin : | Nom : Charles PONCOT | Naissance : Environ 1811 | famille_temoin : | Nom : Antoine François BOICHOT | Naissance : Environ 1774 | famille_temoin : | Nom : Célestin JOBARD | Naissance : Environ 1810 | famille_temoin : Victor JOBIN | Reference Number : 113320042021619107 | Notes : reconnaissance d'un enfant inscrit sur le registre de Dampjoux le 31/07/1831 sous le nom de BOICHOT Marie Félicie qu'ils reconnaissent pour leur fille | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Honorine Erménie PONCOT | Type de document : Décès | Nom : Honorine Erménie PONCOT | Naissance : 5 juin 1840 | Résidence : Environ 1927amp;lt;br>Reference Number : 113310086706319107 | Notes : E C 8149 N°1 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [
+    {
+      "type": "acte",
+      "type_acte": "naissance",
+      "date": "5 JUN 1840",
+      "lieu_texte": "Dampjoux, Doubs, France",
+      "depot": "AD Doubs",
+      "cote": "Dampjoux, N an XIII-1912 (registre des naissances), année 1840, acte n° 4",
+      "vue": "75/216",
+      "url": "https://archives.doubs.fr/ark:/25993/x6zck5l27gbs/0ceb0b83-a29d-4080-8808-0bf9154838b1",
+      "transcription": "Acte n° 4 (1840), déclaration le 6 juin [?] à huit heures du matin devant Claude François Morel, maire de Dampjoux. Comparait Boichot Antoine François, âgé de soixante-cinq ans, cultivateur à Dampjoux, qui déclare que le cinq juin à dix heures du matin est né un enfant de sexe féminin, en maison sise à Dampjoux, arrondissement de Montbéliard ; il lui donne les prénoms de Honorine Her[…][?] (fin du prénom coupée par la reliure) ; l'enfant est née de Marie Boichot, âgée de trente-trois ans, domiciliée à Dampjoux, veuve de Adolphe Poncot [initiale P douteuse], de son vivant douanier de poste à la [Violette ?], section de la commune de Belleherbe. Témoins : Louis Auguste Morel, 25 ans, cultivateur, et Joseph Bouvalot, 35 ans, instituteur, domiciliés à Dampjoux. Ordre des prénoms (Honorine puis Her[…]) inversé par rapport à l'arbre (Herminie Honorine) ; fin du second prénom non lue.",
+      "personnes_citees": [
+        {
+          "nom": "Boichot Antoine François",
+          "role": "déclarant (aïeul maternel probable, non précisé dans la lecture)",
+          "age": "65"
+        },
+        {
+          "nom": "Boichot Marie",
+          "role": "mère",
+          "age": "33"
+        },
+        {
+          "nom": "Poncot Adolphe",
+          "role": "père, décédé (veuve de)",
+          "age": null
+        },
+        {
+          "nom": "Morel Louis Auguste",
+          "role": "témoin",
+          "age": "25"
+        },
+        {
+          "nom": "Bouvalot Joseph",
+          "role": "témoin",
+          "age": "35"
+        }
+      ],
+      "niveau": "A",
+      "consulte_le": "2026-12-19",
+      "origine": "ancien projet PR0014, vérification : confirme",
+      "note": "cite la personne (deces BEF 5 JUN 1840)"
+    }
+  ],
+  "notes": [
+    "Même registre : lire l'acte à la vue 57 (page de droite, 2e acte). Âge du père dans l'acte à relire (celui de 1821 le dit 48 ans). (2026-12-21)",
+    "Âge 26 ans en 1840, cohérent avec la naissance du 22 sept. 1813 (Les Fourgs). Le fils posthume (fille) Honorine Ernestine est née à Dampjoux le 5 juin 1840. (2026-12-21)",
+    "Acte à cheval sur les vues 64 (début, page de droite, 4e acte de 1836) et 65 (suite, page de gauche). Époux 23 ans (cohérent avec naissance 22 sept 1813), épouse 28 ans (~1808). Reconnaissance de Marie Félicie, née à Dampjoux le 31 juillet 1831 sous le nom Boichot (enfant naturelle des époux). Père de l'époux dit 54 ans (~1782) ici, 48 ans en 1821 (~1773) : écart d'âge à trancher. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500313",
+    "ancien_projet": "P0022"
+  },
+  "maj_le": "2026-12-21"
+}

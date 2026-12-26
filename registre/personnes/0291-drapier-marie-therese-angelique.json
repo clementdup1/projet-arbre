@@ -1,0 +1,67 @@
+{
+  "sosa": 291,
+  "generation": 8,
+  "nom": "Drapier",
+  "prenoms": "Marie Thérèse Angélique",
+  "sexe": "F",
+  "pere": 582,
+  "mere": 583,
+  "naissance": {
+    "date": "23 AUG 1762",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1752-1774)",
+        "vue": "75",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaca801eced3abf60f/daogrp/0/75",
+        "transcription": "Marie Thérèse Angélique, née le jour même, fille d'Augustin Drapier manouvrier et de Marie anne Dodement, de la paroisse. Parrain Pierre Drapier, manouvrier ; marraine Susanne Ferette [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 290
+  },
+  "deces": {
+    "date": "4 JUN 1795",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "326",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/326",
+        "transcription": "16 prairial an III, à une heure du matin : Marie Thereze Drapier agée de trente trois ans veuve de pierre petit manouvrier. Déclarants : Guillaume Joseph Petit, beau-frère de la défunte, et Robert Dodemont [?], maçon, son oncle.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dite défunte au mariage de sa fille sosa 145 (Villers-sur-Fère, 24 juillet 1805, 5Mi1189 vue 153). (2026-12-22)",
+    "23 ans à son mariage (FEB 1786), donc née vers 1762-1763. Piste Geneanet : morte vers 1795. (2026-12-24)",
+    "Pistes Geneanet : née le 23 AUG 1762, morte le 4 JUN 1795 à Villers-sur-Fère. (2026-12-24)",
+    "deces : date « BEF 24 JUL 1805 » remplacée par « 4 JUN 1795 » (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

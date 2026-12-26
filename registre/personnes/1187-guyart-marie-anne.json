@@ -1,0 +1,38 @@
+{
+  "sosa": 1187,
+  "generation": 10,
+  "nom": "Guyart",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Anne Le Bocq (sosa 593), Beuvardes, 1 MAR 1745 (5Mi1159 1722-1753, vue 206) ; vivante et présente. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,60 @@
+{
+  "sosa": 703,
+  "generation": 9,
+  "nom": "Vande Velde",
+  "prenoms": "Maria Magdalena",
+  "sexe": "F",
+  "pere": 1406,
+  "mere": 1407,
+  "naissance": {
+    "date": "23 APR 1747",
+    "lieu": "paulatem-be",
+    "lieu_texte": "Paulatem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Paulatem, registre b1-p26, b1-p26-i7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Paulatem8/b1-p26.htm#b1-p26-i7",
+        "transcription": "",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "11 JUL 1778",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b5-p133, b5-p133-i7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b5-p133.htm#b5-p133-i7",
+        "transcription": "overlijdensakte, 11/07/1778, Gavere, p *** ; b5-p133-i7, overledene, Maria Magdalena Van de Velde, +11-07-1778 ; tekst, sepulta est aetatis suae 31 annorum ; registrator, L. L. Kieckepoost, Pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0133_r",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=103784 : https://www.prosapia.be/codigav2.php?p=103784 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

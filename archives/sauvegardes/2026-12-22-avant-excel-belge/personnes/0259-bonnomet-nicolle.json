@@ -1,0 +1,56 @@
+{
+  "sosa": 259,
+  "generation": 8,
+  "nom": "Bonnomet",
+  "prenoms": "Nicolle",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 258
+  },
+  "deces": {
+    "date": "BEF 1786",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case N68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Naissances et Baptêmes",
+      "type_probable": "naissance",
+      "texte": "Nicolle Bonnomet | Sexe : Femme | Baptême : 1 août 1746 - Liart, Ardennes, Champagne-Ardenne, France | Père : Jean Dupin | Mère : Nicolle Bonnomet",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500193"
+  },
+  "maj_le": "2026-12-22"
+}

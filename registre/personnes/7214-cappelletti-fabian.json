@@ -1,0 +1,66 @@
+{
+  "sosa": 7214,
+  "generation": 12,
+  "nom": "Cappelletti",
+  "prenoms": "Fabian",
+  "sexe": "M",
+  "pere": 14428,
+  "mere": 14429,
+  "naissance": {
+    "date": "31 OCT 1568",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LV9H-TJY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LV9H-TJY",
+        "transcription": "Fabian Cappelletti : naissance 31 OCT 1568. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "31 OCT 1568",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LV9H-TJY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LV9H-TJY",
+        "transcription": "Fabian Cappelletti : bapteme 31 OCT 1568. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LV9H-TJY), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,46 @@
+{
+  "sosa": 261,
+  "generation": 8,
+  "nom": "Sigar Vinciquart",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 260
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Catherine SIGAR | Naissance : Environ 1777 - Culb Autriche, Autriche | Décès : 29 juin 1849 - Virginy, Marne, Grand Est, France | Mari : Zeabé VIGNON | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500364"
+  },
+  "maj_le": "2026-12-19"
+}

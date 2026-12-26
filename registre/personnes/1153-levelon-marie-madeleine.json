@@ -1,0 +1,54 @@
+{
+  "sosa": 1153,
+  "generation": 10,
+  "nom": "Levelon",
+  "prenoms": "Marie Madeleine",
+  "sexe": "F",
+  "pere": 2306,
+  "mere": 2307,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1152
+  },
+  "deces": {
+    "date": "27 FEB 1728",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "44",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/44",
+        "transcription": "Le 27 fevrier 1728 est decedée Madeleine Le Velon agée d'environ cinquante cinq ans. Présents : Jean Ponsart [?], François Ferand, Gilles Brunneteaux, Jean Mouflet.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Barthélemy Lefèvre (Fère-en-Tardenois, 19 FEB 1737, 5Mi1154 (1735-1740, vta15dff9095ba5c492) vue 68, premier mariage avec Marie Anne Morlet) : « Marie Magdeleine Le Velon », de Beuvardes. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Beuvardes le 27 FEB 1728, née en 1673, fille de Pierre Levelon et de Marie Lemaire (mezieresjean). (2026-12-25)",
+    "L'acte de décès ne nomme pas son mari ; identité par le nom rare, la paroisse et l'âge. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

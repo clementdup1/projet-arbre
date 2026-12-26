@@ -1,0 +1,63 @@
+{
+  "sosa": 616,
+  "generation": 9,
+  "nom": "David",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 1232,
+  "mere": 1233,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 NOV 1747",
+    "lieu": "saint-gilles-51",
+    "lieu_texte": "Saint-Gilles, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 573/1",
+        "vue": "140",
+        "url": "https://archives.marne.fr/ark:/86869/vw10kqzs86m4/083efb75-e075-4689-93fe-22098f0d119d",
+        "transcription": "[…] entre Nicolas David fils de Nicolas David charpentier et de Françoise Louvain ses pere et mere de la paroisse de Cohan diocese de Soisson d'une part, et Marguerite Marcoin fille de feu François Marcoin et de deffunte Marguerite Leroux ses pere et mere de cette paroisse d'autre part. Témoins : Nicolas David pere, Jean Messire [?] amy, François Leroux oncle […] (suite de l'acte non vue).",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 617
+  },
+  "deces": {
+    "date": "BEF 5 NOV 1771",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "charpentier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dit défunt au mariage de son fils sosa 308 (Fresnes-en-Tardenois, 5 novembre 1771, 5Mi1175 vue 78) ; famille de Saint-Gilles (Marne). (2026-12-22)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage en 1747 à Saint-Gilles, Marne (relevé) ; vers 1723-1769, fils de Nicolas David et de Françoise Louvain (dlhermitte1). (2026-12-25)",
+    "Baptême (vers 1723) non vu à Saint-Gilles au printemps-été 1723 (E dépôt 19556 vues 15-17) ; famille de Cohan (Aisne) : 5Mi1172 1714-1789 a des lacunes en 1720-1721 et 1723-1724. (2026-12-25)",
+    "Vivant le 23 avril 1765 (décès de sa femme, Saint-Gilles, 2 E 573/2 vue 28) ; décès à chercher vers 1769, vues 44-52 du même registre. (2026-12-25)",
+    "Décès cherché à Saint-Gilles (2 E 573/2, wk4ntf865lm7), 1768 à 1770, vues 43-46 et 48-56 : non repéré (lecture à la double page). Restent 1765-1767 (29-42) et 1771 (57-62), ou Cohan. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

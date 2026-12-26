@@ -1,0 +1,38 @@
+{
+  "sosa": 1278,
+  "generation": 10,
+  "nom": "Prot",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Anne (Trélou-sur-Marne, 5Mi1147 (1730-1759) vue 393, 3 FEB 1750), nom écrit « Prat », présent. Tonnelier à Trélou, parrain de sa petite-fille en 1750 [?]. Frère Jean. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

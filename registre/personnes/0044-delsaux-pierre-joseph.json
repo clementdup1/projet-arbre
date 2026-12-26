@@ -9,17 +9,39 @@
   "naissance": {
     "date": "10 OCT 1849",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34100?nom=&prenom=Delsaux&only_individu_principal=0&page=13",
+        "transcription": "11/10/49. Delsaux Pierre Joseph, fils de Delsaux Édouard et de Laurent Marie Josèphe. Témoins : Delsaux François, Mailliez Louis.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "21 JAN 1874",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/3, p. 134",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/33277/609",
+        "transcription": "Pierre Joseph Delsaux, cultivateur, fils d'Édouard et de Marie Joseph Laurent, et Catherine Cuvillier, couturière, fille d'Henri et d'Albertine Lecomte.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 45
   },
   "deces": {
@@ -50,9 +72,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case TB91), naissance : 11 OCT 1849, Epinoy, Pas-de-Calais, France (2026-12-22)",
+    "Naissance : le relevé Geneanet et l'Excel donnent le 11 OCT 1849 (sans doute la date de l'acte), MyHeritage le 10. À départager sur l'image. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500319"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

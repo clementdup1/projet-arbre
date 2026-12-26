@@ -1,0 +1,49 @@
+{
+  "sosa": 57680,
+  "generation": 15,
+  "nom": "Schönsberg",
+  "prenoms": "Joannes Caroli",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1465",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5PJ-L1N",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5PJ-L1N",
+        "transcription": "Joannes Caroli Schönsberg : naissance ABT 1465. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G5PJ-L1N), non prouvé, à justifier. Autres graphies : Giovanni Carlo Scensbergher. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

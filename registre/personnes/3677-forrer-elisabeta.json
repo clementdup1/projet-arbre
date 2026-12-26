@@ -1,0 +1,68 @@
+{
+  "sosa": 3677,
+  "generation": 11,
+  "nom": "Forrer",
+  "prenoms": "Elisabeta",
+  "sexe": "F",
+  "pere": 7354,
+  "mere": 7355,
+  "naissance": {
+    "date": "22 JAN 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMP",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMP",
+        "transcription": "Elisabeta Forrer : naissance 22 JAN 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "22 JAN 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMP",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMP",
+        "transcription": "Elisabeta Forrer : bapteme 22 JAN 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 3676
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche KN16-VMP), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

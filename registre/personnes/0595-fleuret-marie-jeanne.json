@@ -1,0 +1,71 @@
+{
+  "sosa": 595,
+  "generation": 9,
+  "nom": "Fleuret",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 1190,
+  "mere": 1191,
+  "naissance": {
+    "date": "24 JUN 1719",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "298",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/298",
+        "transcription": "Le 26 [?] juin 1719 a esté baptisée marie jeanne née de deux jours fille de pierre fleuret et de catherinne guerin sa femme, le parein Jean phlippon, la mareine marie fleuret.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 594
+  },
+  "deces": {
+    "date": "31 DEC 1772",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1771-1787)",
+        "vue": "43",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa6836dee9e28678b/daogrp/0/43",
+        "transcription": "L'an mil sept cent soixante treize, le dernier [?] jour du mois de décembre dernier est morte âgée d'environ cinquante six [surchargé] ans Marie Jeanne Fleuret femme de Joseph Ferrand manouvrier et le lendemain son corps a été inhumé en présence de Joseph, françois et jean baptiste ferrand ses enfants.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême (Beuvardes, 26 JUL 1753) et au mariage (8 JUN 1773, déjà morte) de sa fille Marie Madeleine Ferrand (sosa 297). Un frère, Antoine Fleuret, manouvrier. (2026-12-24)",
+    "21 ans à son mariage (FEB 1740), donc née vers 1719. Piste Geneanet : morte en 1772 (Beuvardes 1771-1787, sépultures dès la vue 28). (2026-12-24)",
+    "Sépulture de 1772 (arbre Geneanet) : les sépultures de cette année tiennent aux vues 26-30 de 5Mi1159 (1771-1787, vtaa6836dee9e28678b) ; non vue, mais seule la vue 30 droite a été lue au zoom. (2026-12-25)",
+    "Absente des sépultures de Beuvardes de 1772 (vues 27-30 lues au zoom) et de 1771 (vues 4-7) : la date 1772 de l'arbre est sans doute fausse. Restent la vue 3 (droite) et 1773 (dès la vue 31). (2026-12-25)",
+    "Absente aussi des sépultures de janvier-février 1771 (vue 3). Reste 1773 et après. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte en 1773 d'après cbellec1 et mmpleurs. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : née le 24 JUN 1719 (Beuvardes 1669-1721, vue 298), morte le 2 ou le 12 DEC 1773 (1771-1787, vue 43) (cbellec1, mmpleurs). (2026-12-25)",
+    "Décès : premier acte du registre de 1773, « décembre dernier », inhumée le lendemain : mort le 31 décembre 1772 (quantième surchargé, lu « dernier »). Les arbres disent décembre 1773 par erreur. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

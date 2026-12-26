@@ -4,30 +4,66 @@
   "nom": "Choulet",
   "prenoms": "Jean Baptiste",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 424,
+  "mere": 425,
   "naissance": {
-    "date": "ABT 1738",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "11 OCT 1737",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1750 (1737, f. 9)",
+        "vue": "9",
+        "url": "https://archives.doubs.fr/ark:/25993/27k63cdtbwv1/14137910-0c11-4915-bf71-0343400f30a9",
+        "transcription": "Jean Baptiste, fils de Claude François Choulet, du canton de Fribourg, et de Anne Françoise Monnin, est né en légitime mariage et a été baptisé le onze octobre 1737. Parrain Jean Baptiste Monnin, de Maîche ; marraine Anne Marie Choulet, du canton de Fribourg.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "31 AUG 1773",
+    "lieu": "noel-cerneux-25",
+    "lieu_texte": "Noël-Cerneux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1790 (1773, f. 2)",
+        "vue": "143",
+        "url": "https://archives.doubs.fr/ark:/25993/lp4nvzrx09qs/8d3c4da3-9770-4d97-aa08-f936a4e2fbef",
+        "transcription": "L'an 1773, le trente et un août, Jean Baptiste, fils de Claude François Choulet et de feue Anne Françoise Monnin, de Maîche, âgé de trente-cinq ans, et Marie Antoine, fille de Jean Claude Tournier et de Claude Pierrette Pertuisier, du Noël-Cerneux, âgée de vingt-quatre ans, ont contracté mariage. Témoins Jean Claude Tournier, 57 ans, Pierre Joseph Tournier, 28 ans, du Noël-Cerneux, Pierre François Cartier, de Rombeau (Maîche), François Joseph Choulet, de Maîche, 32 ans. Signatures J. B. Choulet, M. A. Tournier.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 213
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "12 NOV 1814",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1813-1867 (1814)",
+        "vue": "15",
+        "url": "https://archives.doubs.fr/ark:/25993/3w4d91nfs72c/31f893ed-3e07-43f0-9192-3027624abd3c",
+        "transcription": "Ce présent jour à une heure après midi est décédé dans sa maison à Maîche Jean Baptiste Choulet, âgé de soixante-dix-sept ans, fils de feu Claude François Choulet, mari de Marie Tournier et père du premier déclarant. Déclarants Louis Maximin Choulet, 32 ans, cultivateur, et Charles Victor Méloy, 47 ans, percepteur.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -45,9 +81,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Laboureur aux Combes de Maîche en 1779. Mariage avec Marie Antoine Tournier avant septembre 1779 (naissance de Marie Mélanie, Maîche, 5 SEP 1779, vue 142) ; absent de Maîche en 1778-1781. (2026-12-24)",
+    "naissance : date « ABT 1738 » remplacée par « 11 OCT 1737 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500350"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

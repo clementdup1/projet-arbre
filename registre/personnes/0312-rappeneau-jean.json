@@ -1,0 +1,73 @@
+{
+  "sosa": 312,
+  "generation": 8,
+  "nom": "Rappeneau",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 624,
+  "mere": 625,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 JAN 1760",
+    "lieu": "quarre-les-tombes-89",
+    "lieu_texte": "Quarré-les-Tombes, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 318/E 5 (1753-1762)",
+        "vue": "76",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346599df2788/daogrp/0/76",
+        "transcription": "Jean Rapineau, fils majeur d'Antoine Rapineau manouvrier demeurant à Serée et de Marie Rosier d'une part, et Marie Bussy, fille de feu Léonard Bussy en son vivant manouvrier à Nuncrois [?] et de Gabrielle Bourdillat d'autre part. Témoins : Clément Rappeneau, cousin de l'époux ; Jean Soliveau [?] des Granges, beau-père de l'épouse ; François Soliveau, oncle.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 313
+  },
+  "deces": {
+    "date": "6 APR 1770",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 229/3 (1759-1777)",
+        "vue": "99",
+        "url": "https://archives.nievre.fr/ark:/60877/8nstwgp0fv27/70436c9c-f1f6-46e7-9c95-9258771077ef",
+        "transcription": "Jean Rappeneau manouvrier à Serée, âgé d'environ 39 ans, […] mary de Marie Bussy, en présence de sa femme, de [?] Manceau son neveu, de Claude Bussy son beau-frère. (Acte de sépulture.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manœuvre"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dit défunt au baptême de son fils posthume sosa 156 (17 septembre 1770, 4 E 229/3 vue 100), manœuvre à Sérée ; lieu du décès supposé. À chercher juste avant dans le même registre. (2026-12-22)",
+    "deces : date « BEF 17 SEP 1770 » remplacée par « 6 APR 1770 » (2026-12-24)",
+    "Environ 39 ans à son décès (APR 1770), donc né vers 1731. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

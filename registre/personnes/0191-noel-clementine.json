@@ -10,19 +10,43 @@
     "date": "2 MAR 1795",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1793-1806)",
+        "vue": "12",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/5gd2t8fnhr7m/9dedc3fd-64c9-4659-bc3e-8f42b6bb72c4",
+        "transcription": "Acte du 12 ventôse an III : Clémentine Noël, née à deux heures dans la maison familiale, fille de Léonard Noël et de Marie Josèphe Leroi. Déclarante Jeanne Boutrouille, sage-femme, 65 ans ; témoins Claude Lalotte, instituteur, et Marguerite Théron, fermière.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 190
   },
   "deces": {
-    "date": "23 MAY 1869",
+    "date": "22 MAY 1869",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001 (Haynecourt, NMD 1838-1890)",
+        "vue": "374",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/a07bf7bd-491d-4ba0-8ba7-e19527bfb30e",
+        "transcription": "Acte n° 6 du 23 mai 1869 : Noël Clémentine, soixante-quinze ans, journalière, née et domiciliée à Haynecourt, veuve de Lacroix François, fille des feus Léonard Noël et Marguerite Joseph [sic] Leroy, morte la veille à huit heures du soir rue de Sauchy-Lestrée. Déclarant Lefebvre Jean Philippe, beau-fils, 46 ans, journalier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Dite défunte au décès de sa fille Adélaïde (Haynecourt, 21 MAR 1872). (2026-12-24)",
+    "deces : date « 23 MAY 1869 » remplacée par « 22 MAY 1869 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500429"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

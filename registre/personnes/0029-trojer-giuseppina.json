@@ -1,0 +1,62 @@
+{
+  "sosa": 29,
+  "generation": 4,
+  "nom": "Trojer",
+  "prenoms": "Giuseppina",
+  "sexe": "F",
+  "pere": 58,
+  "mere": 59,
+  "naissance": {
+    "date": "22 SEP 1868",
+    "lieu": "rovereto-it",
+    "lieu_texte": "Rovereto, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "arbre FamilySearch consulté par Clément (2026-12-21)",
+        "transcription": "Nom de la mère d'Olderico Filz : Giuseppina Trojer (graphies Troier / Trair). Non prouvé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHVF-RVB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHVF-RVB",
+        "transcription": "Giuseppina Trojer : naissance 22 SEP 1868. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 28
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère présumée de sosa 14 (arbre tiers, niveau C). Graphies Trojer / Troier / Trair. (2026-12-21)",
+    "Candidate : Giuseppina Liduina Anna Trojer, née le 22 SEP 1868 à Rovereto (S. Marco), fille de Giuseppe et de Rosa Giacomozzi (Nati in Trentino, nascita_1968025) : seule Giuseppina Trojer née entre 1855 et 1873 dans la base, à prouver par le mariage Filz x Trojer (vers 1888). Une sœur Celeste Gioseffa, 29 MAR 1872. (2026-12-24)",
+    "Arbre FamilySearch (fiche PHVF-RVB), non prouvé, à justifier. Autres graphies : Giuseppina Liduina Anna Trojer. Même personne que la candidate Nati in Trentino nascita_1968025. Mariage FamilySearch du 4 MAY 1889 à Rovereto. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

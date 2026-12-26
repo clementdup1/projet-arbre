@@ -1,0 +1,82 @@
+{
+  "sosa": 636,
+  "generation": 9,
+  "nom": "Glavier",
+  "prenoms": "Jean François",
+  "sexe": "M",
+  "pere": 1272,
+  "mere": 1273,
+  "naissance": {
+    "date": "5 MAY 1721",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "122",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/122",
+        "transcription": "[Lun]di cinquiesme de may est né et baptisé mil sept cent vingt un Jean François fils de Claude Glavié tisserand et de Jeanne Camus mariez ensemble, le parein Jean Braux [?] couvreur, la mareine Marguerite Camus.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "23 NOV 1751",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "231",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/231",
+        "transcription": "Jean francois glavier meunier agé de trente ans fils de claude [g]lavier tisserand [?] et de d[éfun]te Jeanne Le Camus de la p[aroi]sse de Cierge d'une part, et Jeanne Legros agée de vingt trois ans fille de feu nicolas Legros labour[eur] et de Jeanne Eutrope Brasles de cette p[aroi]sse ; présents Jean Sauvage lab. beaupere de l'épouse, Charles et Pierre Legros ses frères, le père de l'époux, Louis, Nicolas et Antoine Glavier ses frères.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 637
+  },
+  "deces": {
+    "date": "4 AUG 1786",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1776-an III)",
+        "vue": "113",
+        "url": "https://archives.aisne.fr/ark:/63271/vtae223bc02566f3635/daogrp/0/113",
+        "transcription": "Inhumé le 5 août 1786, mort la veille : Jean François Glavier laboureur, vivant époux de Jeanne Le Gros, 66 ans. Présents : Jean Glavier, meunier à Brugny [?], et Michel Glavier, laboureur à Sergy, ses enfans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Jean Baptiste (Cierges, 5Mi1165 (1753-1779) vues 132-133, 10 JAN 1774), laboureur à Sergy, vivant ; 30 ans à son mariage, donc né vers 1721. Meunier au moulin de Caranda (paroisse de Cierges) en 1751-1752. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Cierges le 5 MAY 1721 (122/258), mort à Sergy le 4 AUG 1786 (5Mi1182 1776-an III, vue 113/196) (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

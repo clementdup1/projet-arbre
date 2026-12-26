@@ -18,11 +18,32 @@
     "voir": 104
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "11 NOV 1850",
+    "lieu": "goumois-25",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case PM84",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Goumois, D 1822-1912",
+        "vue": "65",
+        "url": "https://archives.doubs.fr/ark:/25993/c0j2fnq3tzlw/7702814d-d4bd-4e11-bd63-8befab01380d",
+        "transcription": "N° 6, 12 novembre 1850. Édouard Willemin, 29 ans, et Marcel Willemin, 24 ans, cultivateurs à Montbaron, voisins, déclarent que le onze novembre à dix heures du soir Mélanie Willemin, veuve de Louis Joseph Mercier, âgée de 58 ans, sans profession, domiciliée à Montbaron, est décédée en sa maison.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -45,10 +66,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte de mariage 1814 : née à Goumois le 30/03/1792, 22 ans (conforme). Âgée de 57 ans en 1849 (mariage de son fils, Urtière) : écart de 3 ans avec 1792. (2026-12-20)",
+    "Piste Excel (feuille ROCH - FILZ, case PM84), naissance : 1792, lieu ? (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500312",
     "ancien_projet": "P0054"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

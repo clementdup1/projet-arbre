@@ -26,8 +26,20 @@
     "date": "17 JUL 1691",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "45",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/7195822b-a825-450e-a088-306b33202774",
+        "transcription": "Le 17 juillet est mort Jacques Boutrouille clerc de cette paroisse (« L'an 1691 »).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +51,5 @@
   "origine": {
     "myheritage": "I500474"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

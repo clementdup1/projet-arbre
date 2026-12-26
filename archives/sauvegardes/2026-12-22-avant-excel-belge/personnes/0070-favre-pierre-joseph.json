@@ -1,0 +1,155 @@
+{
+  "sosa": 70,
+  "generation": 6,
+  "nom": "Favre",
+  "prenoms": "Pierre Joseph",
+  "sexe": "M",
+  "pere": 140,
+  "mere": 141,
+  "naissance": {
+    "date": "16 JUN 1809",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Ardennes (acte de mariage Favre×Barbason, 3 DEC 1844, n° 11)",
+        "cote": "2E402 3",
+        "vue": "55",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Pierre Joseph Favre, domestique, âgé de trente cinq ans … né à Saint-Jorioz, province du Genevois, diocèse d'Annecy, duché de Savoie, états sardes, le seize juin mil huit cent neuf comme il est constaté par l'extrait de son acte de naissance délivré à Saint-Jorioz par M. Besson curé recteur en date du cinq août dernier, et légalisé à Annecy …",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 DEC 1844",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E402 3",
+        "vue": "55",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "N° 11. L'an mil huit cent quarante quatre le trois du mois de décembre à cinq heures du soir … sont comparus … Pierre Joseph Favre, domestique, âgé de trente cinq ans, demeurant à Saulces-Monclin, né à Saint Jorioz, province du Genevois, diocèse d'Annecy, Duché de Savoie, États Sardes, le [seize ?] juin mil huit cent neuf (acte de naissance délivré à Saint Jorioz par le curé recteur, légalisé à Annecy), fils majeur de défunt François Favre, marchand colporteur, décédé au dit Saint Jorioz [le 20 juillet 18?? — à relire], et de dame Guillermine Berger, son épouse, cultivatrice domiciliée au dit Saint Jorioz, survivante et consentante (procuration passée à Annecy le 17 août 1844 devant Me Jean-Baptiste Fontaine, notaire) ; et Marie Victoire Barbason, domestique, âgée de trente ans, demeurant à Saulces-Monclin, née à Gros-Fays, province de Namur (Belgique), le [?] août mil huit cent quatorze, fille majeure de défunt [prénom illisible] Barbason, cultivateur, décédé au dit Gros-Fays le vingt quatre mai [18?? — à relire], et de Jeanne Jacob, son épouse, âgée de soixante deux ans, demeurant au dit Gros-Fays, consentante (procuration passée à Saulces-Monclin le 7 septembre 1844 devant Me Moreau, notaire). Publications faites à Saulces-Monclin les dimanches 18 et 25 [?] avril… Témoins : Albert Stevenin, cultivateur, 30 ans ; Jean Baptiste Courtois, instituteur, 40 ans ; Nicolas Herbair, clerc de notaire, 27 ans ; Jean Nicolas Ferdinand Portier, propriétaire, 29 ans [?]. Le futur époux déclare ne savoir signer ; la future épouse signe « Marie Victoire Barbason ».",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Joseph Favre",
+            "role": "époux",
+            "age": "35 ans",
+            "metier": "domestique"
+          },
+          {
+            "nom": "Marie Victoire Barbason",
+            "role": "épouse",
+            "age": "30 ans",
+            "metier": "domestique"
+          },
+          {
+            "nom": "François Favre",
+            "role": "père de l'époux (défunt)",
+            "metier": "marchand colporteur"
+          },
+          {
+            "nom": "Guillermine Berger",
+            "role": "mère de l'époux",
+            "metier": "cultivatrice"
+          },
+          {
+            "nom": "Jeanne Jacob",
+            "role": "mère de l'épouse",
+            "age": "62 ans"
+          },
+          {
+            "nom": "Albert Stevenin",
+            "role": "témoin",
+            "age": "30 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Jean Baptiste Courtois",
+            "role": "témoin",
+            "age": "40 ans",
+            "metier": "instituteur"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 71
+  },
+  "deces": {
+    "date": "19 JAN 1881",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E402 9",
+        "vue": "88",
+        "transcription": "N° 4. Décès de Pierre Joseph Favre du 19 janvier. L'an 1881, le 20 janvier à 8 h du matin, devant Jean Pierre Rivart, maire, ont comparu Jean Pierre Maillard, 63 ans, et Pierre Joseph Philbert [?], 43 ans, tonnelier, tous deux domiciliés à Saulces-Monclin, le premier cousin, le second voisin du défunt ; lesquels ont déclaré que Pierre Joseph Favre, 71 ans, domestique, domicilié à Saulces-Monclin, né à Saint-Jorioz (Savoie), époux de Marie Victoire Barbaban [sic], 66 ans, journalière, fils de défunt François Favre, marchand colporteur, décédé domicilié audit Saint-Jorioz, et de Guillermine Berger, sans autres renseignements, est décédé à Saulces-Monclin le 19 du présent mois à 4 h du soir, dans son domicile.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Pierre Maillard",
+            "role": "déclarant, cousin",
+            "age": "63 ans"
+          },
+          {
+            "nom": "Pierre Joseph Philbert [?]",
+            "role": "déclarant, voisin",
+            "age": "43 ans",
+            "metier": "tonnelier"
+          },
+          {
+            "nom": "Marie Victoire Barbaban",
+            "role": "épouse",
+            "age": "66 ans",
+            "metier": "journalière"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "domestique"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Joseph FÂVRE & Marie Victoire BARBASON | Type de document : Wedding | Mariage : 3 déc 1844 - Saulces-Monclin, Ardennes, Grand Est, France | Époux : Pierre Joseph FÂVRE | Épouse : Marie Victoire BARBASON | Source : Archives des Ardennes | Information supplémentaire : 4-M-002203-0000000124",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0051",
+    "Né à Saint-Jorioz (Savoie) d'après l'acte. Épouse écrite « Barbaban » dans l'acte (à comparer, cf. a_trancher.md). (2026-12-21)",
+    "Acte n° 11 (3 déc. 1844 à 17 h). Épouse écrite « Barbason » (marge, acte et signature) : « Barbaban » du décès de 1881 est une erreur de lecture/écriture. Époux né à Saint-Jorioz (Savoie), épouse née à Gros-Fays (Namur, Belgique) ; père de l'épouse décédé avant 1844 (prénom à relire, cf. a_trancher sosa 142). (2026-12-21)",
+    "Naissance 1809 cherchée (2026-12-21) : AD74 n'a pas en ligne les naissances de Saint-Jorioz 1803-1812 (4 E 1529 saute de 1802 à 1813) ni de table décennale ; 5 MI 824 (1793-1814) sans images. FamilySearch (index) : 0 résultat ; Geneanet : arbres seulement. (2026-12-21)",
+    "naissance : date « ABT 16 JUN 1809 » remplacée par « 16 JUN 1809 » (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500389",
+    "ancien_projet": "P0071"
+  },
+  "maj_le": "2026-12-21"
+}

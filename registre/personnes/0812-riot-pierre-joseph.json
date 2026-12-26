@@ -1,0 +1,52 @@
+{
+  "sosa": 812,
+  "generation": 9,
+  "nom": "Riot",
+  "prenoms": "Pierre Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "31 JAN 1782",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "270",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/d45a70ce-f931-48ca-bcce-147f94eafaa4",
+        "transcription": "Pierre Joseph Riot, veuf de Claude Françoise Bonnot, laboureur de Chamesol, âgé de [septante ?] seize ans, est mort le trente un janvier 1782 et a été enterré le lendemain, en présence de Jean Baptiste Saunier et de Claude Joseph Riot son neveu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême (1734, « Josephi Ruot »), au mariage (1774) et au décès (1808) de son fils Jean Joseph (sosa 406). Laboureur ; vivant le 26 APR 1774. (2026-12-24)",
+    "Mariage avec Claude Françoise Bonnot absent de Chamesol (M 1646-1736). Enfants baptisés à Chamesol dès le 12 NOV 1733 (Jeanne Antoine, B 1713-1736, vue 29). (2026-12-24)",
+    "Né vers 1706 si l'âge au décès se lit septante-seize ans [?]. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

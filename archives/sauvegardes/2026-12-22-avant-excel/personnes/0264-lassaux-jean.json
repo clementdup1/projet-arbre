@@ -1,0 +1,53 @@
+{
+  "sosa": 264,
+  "generation": 8,
+  "nom": "Lassaux",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "1721",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 265
+  },
+  "deces": {
+    "date": null,
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500377"
+  },
+  "maj_le": "2026-12-19"
+}

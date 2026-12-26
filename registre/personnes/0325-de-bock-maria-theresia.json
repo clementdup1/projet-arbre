@@ -1,0 +1,50 @@
+{
+  "sosa": 325,
+  "generation": 8,
+  "nom": "De Bock",
+  "prenoms": "Maria Theresia",
+  "sexe": "F",
+  "pere": 650,
+  "mere": 651,
+  "naissance": {
+    "date": "30 DEC 1751",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre b1-p499a, b1-p499a-i15",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/b1-p499a.htm#b1-p499a-i15",
+        "transcription": "doop-akte, 30/12/1751, Mater, p *** ; b1-p499a-i15, doopkind, Maria Theresia De Bock ; vader, Joannes De Bock ; moeder, Catharina Van der Donckt ; getuige, Philippus Blommaert ; getuige, Joanna Van der Donckt, Mater parochie-registers b1-p499a | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0500",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=486606 : https://www.prosapia.be/codigav2.php?p=486606 (2026-12-20)",
+    "Morte à Mater avant le 19 JUN 1800 (mariage de son fils Josephus à Berchem, relevé Prosapia). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

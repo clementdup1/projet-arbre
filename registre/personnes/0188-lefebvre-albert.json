@@ -4,30 +4,84 @@
   "nom": "Lefebvre",
   "prenoms": "Albert",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 376,
+  "mere": 377,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "29 JAN 1776",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case OR78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "260",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/d7a51cef-8b8d-4e7b-bbc1-236587ccd837",
+        "transcription": "Baptême du 29 janvier 1776, né le même jour : « Charle Léopol » Lefebvre, « albert » [lecture probable] ajouté en interligne, fils légitime d'Henri, tonnelier de son état, et de Marie Florence Bleuze. Parrain Nicolas Joseph Verez, fermier ; marraine Jeanne Joseph Laurent.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "25 SEP 1811",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case OP78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "55-56",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/bf22194e-b471-4855-8878-5b515d727edf",
+        "transcription": "Albert Lefebvre, 34 ans, cultivateur à Haynecourt, fils de feu Henry Lefebvre et de Marie Florence Bleuze, cultivatrice, présente et consentante ; Elisabeth Delseau, 20 ans, domiciliée à Haynecourt, fille de Pierre Delseau et de Béatrice Hoguet, présents et consentants. Ils reconnaissent Elisabeth Delseau, inscrite à l'état civil de Raillencourt le 1er avril 1811. Témoins : François Lefebvre, 31 ans, frère de l'époux ; François Norbert [?], 30 ans, beau-frère de l'époux ; Claude Lalotte, cousin de l'épouse ; Albert Bleuze [?], ami.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 189
   },
   "deces": {
     "date": "15 JAN 1838",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "419",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/fe4bc822-4093-4131-b216-8cd7dfb64e85",
+        "transcription": "Acte n° 3 : Lefebvre Albert, âgé de soixante et un ans, valet de charrue, né et domicilié à Haynecourt, époux d'Élisabeth Delsaux, journalière, fils de Henri Lefebvre et de Marie Florence Bleuze, décédés, tous deux cultivateurs audit Haynecourt, mort le 15 janvier 1838 à une heure en sa maison rue de la Croix. Déclarants : son fils [François ?] Lefebvre, 25 ans, journalier, et Auguste Lalotte, cultivateur, 56 ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +93,5 @@
   "origine": {
     "myheritage": "I500426"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

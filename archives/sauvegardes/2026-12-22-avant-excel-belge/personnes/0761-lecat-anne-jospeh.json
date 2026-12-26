@@ -1,0 +1,38 @@
+{
+  "sosa": 761,
+  "generation": 9,
+  "nom": "Lecat",
+  "prenoms": "Anne Jospeh",
+  "sexe": "F",
+  "pere": 1522,
+  "mere": 1523,
+  "naissance": {
+    "date": "ABT 1734",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 760
+  },
+  "deces": {
+    "date": "17 MAR 1792",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500433"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,78 @@
+{
+  "sosa": 305,
+  "generation": 8,
+  "nom": "Cheval",
+  "prenoms": "Marie Charlotte",
+  "sexe": "F",
+  "pere": 610,
+  "mere": 611,
+  "naissance": {
+    "date": "4 FEB 1752",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BQ73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1747-1770)",
+        "vue": "26",
+        "url": "https://archives.aisne.fr/ark:/63271/vta79c768cdd72b0858/daogrp/0/26",
+        "transcription": "L'an mil sept cens cinquante deux le quatrième jour [du] mois de feuvrier est née et le mesme jour a été baptisée Marie Charlotte fille de Jean Baptiste Cheval manouvr[ier] et de Marie Jeanne Dehue ses père et mère, le parein Charles Barbin garson, la mareine Marie Charlotte Cheval fille tous deux de cette parroisse.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 304
+  },
+  "deces": {
+    "date": "5 NOV 1830",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1825-1840)",
+        "vue": "70",
+        "url": "https://archives.aisne.fr/ark:/63271/vta6baa142facedaa15/daogrp/0/70",
+        "transcription": "Acte du 6 novembre 1830 : Marie Charlotte Cheval, agée de soixante dix huit ans et neuf mois, mariée à Charles Antoine Bouchez, née a Fresnes le quatre fevrier mil sept cent cinquante deux, fille de defunt Jean Baptiste Cheval manouvrier et de defunte Marie Jeanne Dehue, décédée le jour d'hier à dix heures du soir. Déclarants : Pierre Antoine Bouchez, 50 ans, et Louis Joseph Bouchez, 46 ans, scieurs de long, ses fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « CHEVAL Marie Charlotte » (2026-12-22)",
+    "Morte avant le 18 JAN 1831 (son mari est dit veuf). (2026-12-24)",
+    "28 ans à son mariage (DEC 1779), donc née vers 1751, sans doute à Fresnes (5Mi1175, 1747-1770). (2026-12-24) (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Goussancourt le 5 NOV 1830 (bouchez02). (2026-12-25)",
+    "Date de décès prouvée par une mention : le remariage de son fils (Goussancourt, vers 1831, 5Mi1176 1823-1842 `vtaa6ddd7d9023ac9d5`, vue 116) cite « son acte de décès le cinq novembre 1830 ». Pas d'acte à Goussancourt : table de 1830 lue (vue 111). Commune à lire vue 115 du même registre. (2026-12-25)",
+    "À chercher à Fresnes, où son mari meurt le 18 JAN 1831 : 5Mi1175 (1825-1840) `vta6baa142facedaa15`, vues 73-74. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

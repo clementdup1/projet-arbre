@@ -1,0 +1,54 @@
+{
+  "sosa": 424,
+  "generation": 8,
+  "nom": "Choulet",
+  "prenoms": "Claude François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "25 JUN 1783",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1770-1790",
+        "vue": "189",
+        "url": "https://archives.doubs.fr/ark:/25993/xv186gkzwr52/034b38ea-af3e-4a75-be6c-5bdc0366a064",
+        "transcription": "Claude François Choulet, âgé d'environ soixante-quatorze ans, muni de tous les sacrements, est décédé le vingt-cinq et a été le vingt-six juin inhumé dans le cavot de l'église paroissiale, en présence de Mr Pourcelot, vicaire à Maîche, et d'Étienne Louis Richard, recteur d'école (acte entre juin et juillet 1783).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de Jean Baptiste Choulet (Maîche, 12 NOV 1814), mort avant cette date. (2026-12-24)",
+    "Vivant au mariage de son fils (Noël-Cerneux, 31 AUG 1773) ; demeure à Maîche. (2026-12-24)",
+    "Originaire du canton de Fribourg (Suisse) d'après les baptêmes de ses fils Jean Baptiste (11 OCT 1737) et François Joseph (19 NOV 1739) à Maîche. Mariage avec Anne Françoise Monnin avant octobre 1737. (2026-12-24)",
+    "Parrain [probable : ses nom, prénoms et état, « laboureur »] de Claude François Choulet, fils de Jean Baptiste (212) et de Marie Antoine Tournier, Maîche, 10 JUL 1775 ; il signe « C F Choulet » (BMS 1770-1790, xv186gkzwr52, vue 76). Marraine : Claude Pierrette Pertusier, du Noël-Cerneux. Sépultures lues d'août 1773 à février 1779 (vues 42-137) : pas la sienne. (2026-12-24)",
+    "Décès du 25 JUN 1783 : ni épouse ni enfants cités ; identité retenue parce qu'aucun autre Claude François Choulet adulte n'est apparu à Maîche entre 1773 et 1783. Âge : né vers 1709. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

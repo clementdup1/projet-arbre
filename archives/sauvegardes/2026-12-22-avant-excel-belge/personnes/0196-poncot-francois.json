@@ -1,0 +1,55 @@
+{
+  "sosa": 196,
+  "generation": 7,
+  "nom": "Poncot",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1773",
+    "lieu": "gaudoncourt-88",
+    "lieu_texte": "Gaudoncourt, Vosges, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 197
+  },
+  "deces": {
+    "date": null,
+    "lieu": "bouverans-25",
+    "lieu_texte": "Bouvérans, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Douanier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Adolphe PONCOT & Marie BOICHOT | Type de document : Mariage | Époux : Nom :Adolphe PONCOTNaissance :Environ 1813Résidence :Environ 1836urgogne-Franche-Comté, France 1792 | Épouse : | Nom : Marie BOICHOT | Naissance : Environ 1808 | Profession : Cultivatrice | Père : Antoine François BOICHOT | Father's Birth : Environ 1774 | Mère : Généreuse SIMONNIN | Mother's Birth : Environ 1774 | Profession de la mère : Cultivatrice | famille_temoin : | Nom : Charles PONCOT | Naissance : Environ 1811 | famille_temoin : | Nom : Antoine François BOICHOT | Naissance : Environ 1774 | famille_temoin : | Nom : Célestin JOBARD | Naissance : Environ 1810 | famille_temoin : Victor JOBIN | Reference Number : 113320042021619107 | Notes : reconnaissance d'un enfant inscrit sur le registre de Dampjoux le 31/07/1831 sous le nom de BOICHOT Marie Félicie qu'ils reconnaissent pour leur fille | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Pas d'acte de naissance : déduit de l'acte de naissance de sa fille Jeannette (Bouverans, 18 oct. 1821, NMD 1821-1840, acte n° 8, vue 3/252, https://archives.doubs.fr/ark:/25993/krfnxz7tqpjl/bc8769f2-3e57-4ef0-b22c-9778c2cf08c0) : « François Poncot, 48 ans, préposé des douanes royales de poste à Bouverans, originaire de Gaudoncourt, département des Vosges », époux de Marie Simonnin. Même origine à la naissance d'Adolphe aux Fourgs en 1813 (âge lu ~31 ans, à relire). Lieu = origine déclarée, non vérifié. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500315"
+  },
+  "maj_le": "2026-12-21"
+}

@@ -1,0 +1,39 @@
+{
+  "sosa": 1160,
+  "generation": 10,
+  "nom": "Petit",
+  "prenoms": "Louis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Petit x Vielet (Épieds, 26 JUN 1747, 5Mi1091 vue 92) : laboureur à Villers-sur-Fère, vivant, absent pour maladie. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : marié en 1703 à Ohain (Nord), né en 1677 à Momignies ou Beauwelz (Hainaut), mort en 1748 (mezieresjean, chpa) ; sa veuve serait morte à Villers-sur-Fère en 1762. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

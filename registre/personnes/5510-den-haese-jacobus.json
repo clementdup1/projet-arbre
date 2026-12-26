@@ -1,0 +1,66 @@
+{
+  "sosa": 5510,
+  "generation": 12,
+  "nom": "Den Haese",
+  "prenoms": "Jacobus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "16 OCT 1686",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p212, b2-p212-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p212.htm#b2-p212-i5",
+        "transcription": "trouw-akte, 16/10/1686, Bottelare, p *** ; b2-p212-i5, bruidegom, Jacobus Den Haese ; bruid, Adriana Gommaers ; getuige, Livinus Danniels ; getuige, Adrianus Vandebroucken ; registrator, M. Vanderzee, vpast. ; Opmerking, klapperlink: huw. p12 lijn 1 huw. p21 lijn 6 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0213",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "12 OCT 1733",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p285, b2-p285-i19",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p285.htm#b2-p285-i19",
+        "transcription": "overlijdensakte, 12/10/1733, Bottelare, p *** ; b2-p285-i19, overledene, Jacobus Den Hase, +12-10-1733 ; tekst, maritus Elisabet Corijns ; Opmerking, klapperlink: overl. p14 lijn 10 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0285",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=55410 : https://www.prosapia.be/codigav2.php?p=55410 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

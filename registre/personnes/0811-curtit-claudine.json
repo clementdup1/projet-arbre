@@ -1,0 +1,54 @@
+{
+  "sosa": 811,
+  "generation": 9,
+  "nom": "Curtit",
+  "prenoms": "Claudine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 810
+  },
+  "deces": {
+    "date": "DEC 1784",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "299",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/23e5bd38-f58e-4528-a222-7b2ecf02ddf2",
+        "transcription": "Claudine Curtil, épouse en seconde noce de Pierre [?] Joseph Donzelot, laboureur de Chamesol, âgée de quatre vingt deux ans, est morte le vingt [six ou sept ?] decembre 1784 et a été enterrée le lendemain, en présence dudit Donzelot son mari et de Jean Baptiste Bertin, huissier royal audit lieu. Signé Joseph Donzelot.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême (1737, « Curtil ») et au décès (1817) de sa fille Marie Anne Donzelot (sosa 405). (2026-12-24)",
+    "Morte le 26 ou le 27 DEC 1784 (jour pris dans la reliure). Née vers 1702 d'après son âge (82 ans). Déjà veuve d'un premier mari quand elle épouse Pierre Joseph Donzelot en 1728 (« épouse en seconde noce »). (2026-12-24)",
+    "Les baptêmes de Chamesol manquent de 1693 à 1712 : naissance (vers 1702) introuvable sur place. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

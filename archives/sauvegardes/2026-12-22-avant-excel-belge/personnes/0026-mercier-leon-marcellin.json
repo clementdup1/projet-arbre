@@ -1,0 +1,300 @@
+{
+  "sosa": 26,
+  "generation": 4,
+  "nom": "Mercier",
+  "prenoms": "Léon Marcellin",
+  "sexe": "M",
+  "pere": 52,
+  "mere": 53,
+  "naissance": {
+    "date": "29 FEB 1864",
+    "lieu": "urtiere-25",
+    "lieu_texte": "Urtière, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "7 AUG 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)",
+        "vue": "216/249",
+        "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c",
+        "transcription": "Acte n° 7, marge : « Mariage entre Mercier Léon Marcellin et Jeanneret Marie Alice, le 7 août 1897 ». Texte : l'an 1897, le sept du mois d'août, à huit heures du soir, devant le maire de Charquemont, comparaissent Léon Marcellin Mercier, âgé de trente-trois ans, horloger domicilié à Charquemont, né à Urtière (même canton) le vingt-neuf février 1864 selon son acte de naissance délivré à la mairie d'Urtière, fils majeur de Mercier Joseph Eugène, âgé de soixante-douze ans, horloger domicilié à Charquemont, présent et consentant, et de son épouse feue [Choulet ?] Marie Justine, en son vivant cultivatrice domiciliée à Urtière, décédée le six novembre 1866 ; et demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 selon son acte de naissance, fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, présente et consentante. Pas de contrat de mariage. Fin de l'acte (vue 217, haut de la page gauche) : « Et aussitôt les dits époux ont déclaré qu'il est né d'eux à Charquemont le trente-un janvier dernier un enfant du sexe féminin, inscrit sur les registres de l'état civil de notre commune sous les noms de Marie-Alice, fille de Jeanneret Marie Alice, et qu'ils reconnaissent pour leur fille. » Témoins : Mercier Henri, 23 ans, horloger, neveu de l'époux ; […]. Signatures lisibles : Léon Mercier, Marie Jeanneret, Henri Mercier […].",
+        "personnes_citees": [
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "époux, reconnaît l'enfant",
+            "age": "33 ans"
+          },
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "épouse, mère de l'enfant",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Mercier Joseph Eugène",
+            "role": "père de l'époux",
+            "age": "72 ans"
+          },
+          {
+            "nom": "[Choulet ?] Marie Justine",
+            "role": "mère de l'époux, décédée",
+            "age": null
+          },
+          {
+            "nom": "Jeanneret Cécile Elisa",
+            "role": "mère de l'épouse",
+            "age": "42 ans [?]"
+          },
+          {
+            "nom": "Marie-Alice (enfant née le 31 janvier 1897)",
+            "role": "enfant reconnue",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0011, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "1 MAR 1864",
+        "lieu_texte": "Urtière, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Urtière, N 1807-1912 (186 vues), registre 1864, 1er acte (déclaration du 1er mars 1864), vue 102",
+        "vue": "102/186",
+        "url": "https://archives.doubs.fr/ark:/25993/hdk38zqlps4j/1d20c627-9c95-4d09-9783-6227637d8176",
+        "transcription": "Registre des actes de naissance, commune d'Urtière, an 1864 (premier feuillet, 1er acte de l'année). « L'an mil huit cent soixante quatre le premier du mois de mars à deux heures du soir par devant nous Marcelin Chardon maire officier de l'état civil de la commune d'Urtière canton de Maîche département du Doubs, est comparu Joseph Eugène Mercier âgé de trente huit ans cultivateur à Urtière dessous, lequel nous a présenté un enfant du sexe masculin né le vingt neuf février à cinq heures du matin de lui déclarant en son domicile à Urtière dessous et de Justine Choul[…] (fin de ligne coupée par la marge) âgée de trente huit ans cultivatrice son épouse et auquel il a déclaré vouloir donner les prénoms de Léon Marcelin. Les dites déclaration et présentation faites en présence de Justin Chardon âgé de trente un ans et de Lucien Chardon âgé de vingt trois ans les deux cultivateurs à Urtière dessous ; et ont les père et témoins signé avec nous […] » Signatures : M. Chardon, J. Chardon, L. Chardon, Eug. Mercier. Prénoms lus « Léon Marcelin » (un seul l) sur l'image.",
+        "personnes_citees": [
+          {
+            "nom": "Mercier Joseph Eugène",
+            "role": "père, déclarant",
+            "age": "38 ans"
+          },
+          {
+            "nom": "Justine Choul[…]",
+            "role": "mère",
+            "age": "38 ans"
+          },
+          {
+            "nom": "Léon Marcelin",
+            "role": "enfant né le 29 février 1864 à 5 h du matin",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0017, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "7 AUG 1897",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "7 AUG 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)",
+        "vue": "216/249",
+        "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c",
+        "transcription": "Acte n° 7, marge : « Mariage entre Mercier Léon Marcellin et Jeanneret Marie Alice, le 7 août 1897 ». Texte : l'an 1897, le sept du mois d'août, à huit heures du soir, devant le maire de Charquemont, comparaissent Léon Marcellin Mercier, âgé de trente-trois ans, horloger domicilié à Charquemont, né à Urtière (même canton) le vingt-neuf février 1864 selon son acte de naissance délivré à la mairie d'Urtière, fils majeur de Mercier Joseph Eugène, âgé de soixante-douze ans, horloger domicilié à Charquemont, présent et consentant, et de son épouse feue [Choulet ?] Marie Justine, en son vivant cultivatrice domiciliée à Urtière, décédée le six novembre 1866 ; et demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 selon son acte de naissance, fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, présente et consentante. Pas de contrat de mariage. Fin de l'acte (vue 217, haut de la page gauche) : « Et aussitôt les dits époux ont déclaré qu'il est né d'eux à Charquemont le trente-un janvier dernier un enfant du sexe féminin, inscrit sur les registres de l'état civil de notre commune sous les noms de Marie-Alice, fille de Jeanneret Marie Alice, et qu'ils reconnaissent pour leur fille. » Témoins : Mercier Henri, 23 ans, horloger, neveu de l'époux ; […]. Signatures lisibles : Léon Mercier, Marie Jeanneret, Henri Mercier […].",
+        "personnes_citees": [
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "époux, reconnaît l'enfant",
+            "age": "33 ans"
+          },
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "épouse, mère de l'enfant",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Mercier Joseph Eugène",
+            "role": "père de l'époux",
+            "age": "72 ans"
+          },
+          {
+            "nom": "[Choulet ?] Marie Justine",
+            "role": "mère de l'époux, décédée",
+            "age": null
+          },
+          {
+            "nom": "Jeanneret Cécile Elisa",
+            "role": "mère de l'épouse",
+            "age": "42 ans [?]"
+          },
+          {
+            "nom": "Marie-Alice (enfant née le 31 janvier 1897)",
+            "role": "enfant reconnue",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0011, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "7 AUG 1897",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1873-1900, acte n° 7 de 1897 (début vue 216, fin en tête de vue 217)",
+        "vue": "216/249",
+        "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/6e1e7bb6-2eb4-4cb3-ab30-0884080b226c",
+        "transcription": "Acte n° 7 (marge : « Mercier Léon Marcellin et Jeanneret Marie Alice », 7 août 1897). Épouse : « demoiselle Jeanneret Marie Alice, âgée de vingt et un ans, horlogère domiciliée à Charquemont, née à Villeret, district de Courtelary, canton de Berne (Suisse), le dix-sept septembre 1875 » ; extrait d'acte de naissance délivré à Courtelary (visé à la Chancellerie d'État de Berne) ; « fille naturelle de Jeanneret Cécile Elisa, âgée de quarante-[deux ?] ans, horlogère domiciliée à Charquemont, ici présente et consentante ». Aucun père nommé. Relu sur l'image (vue 216, page de droite) le 2026-12-19 : nom, prénoms, qualité de la mère et « fille naturelle » lisibles ; âge de la mère non relu avec certitude.",
+        "personnes_citees": [
+          {
+            "nom": "Jeanneret Marie Alice",
+            "role": "épouse",
+            "age": "21 ans"
+          },
+          {
+            "nom": "Jeanneret Cécile Elisa",
+            "role": "mère de l'épouse, présente et consentante",
+            "age": "42 ans [?]"
+          },
+          {
+            "nom": "Mercier Léon Marcellin",
+            "role": "époux",
+            "age": "33 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0018, vérification : confirme"
+      }
+    ],
+    "conjoint": 27
+  },
+  "deces": {
+    "date": "13 OCT 1939",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, Tables décennales 6ETD 1933-1942, rubrique Décès, vue 21/23",
+        "vue": "21",
+        "url": "https://archives.doubs.fr/ark:/25993/26m3zd1gjr78/283141c2-c268-4ddc-823f-a32cfac33ad5",
+        "transcription": "Mercier — Léon, Marcellin, (Transcript.) — 15 nov. 1939",
+        "personnes_citees": [
+          {
+            "nom": "Léon Marcellin Mercier",
+            "role": "défunt"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet / CEGFC",
+        "cote": "Ph 8253 — Actes de décès relevés par le CEGFC, Charquemont (transcription du 15/11/1939)",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/120307",
+        "transcription": "MERCIER Léon Marcelin, né 29/02/1864 Urtière, dt à Charquemont † à Besançon (Place St Jacques) ; conjoint Jeanneret Marie Alice ; père Eugène Mercier †, mère Justine Choulet † ; TRANSCRIPTION de décès du 15/11/1939",
+        "personnes_citees": [
+          {
+            "nom": "Léon Marcelin Mercier",
+            "role": "défunt"
+          },
+          {
+            "nom": "Eugène Mercier",
+            "role": "père"
+          },
+          {
+            "nom": "Justine Choulet",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "horloger"
+  ],
+  "residences": [
+    {
+      "date": "ABT 1939",
+      "adresse": null
+    },
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Léon Marcelin MERCIERNaissance : 29 févr 1864 - Urtière, Doubs, Bourgogne-Franche-Comté, FranceSource : Archives du DoubsInformation supplémentaire :",
+      "url": "https://www.myheritage.fr/research/collection-14001/france-baptemes-et-naissances?itemId=179174482-&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER | Type de document : Décès | Nom : Léon Marcelin MERCIER | Naissance : 29 févr 1864 | Résidence : Environ 1939 | Père : Eugène MERCIER | Mère : Justine CHOULET | Conjoint : Marie Alice JEANNERET | Reference Number : 113310073481920364 | Notes : TRANSCRIPTION de décès du 15/11/1939 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER & Marie Alice JEANNERET | Type de document : Mariage | Époux : Nom :Léon Marcelin MERCIERNaissance :29 févr 1864Résidence :Environ 1897#039;s Death :6 nov 186617 sept 1875Résidence :t;br>Nom : Paul PARENT | Naissance : Environ 1855 | famille_temoin : | Nom : Emma SCHWARTZMANN | Naissance : Environ 1855 | famille_temoin : | Nom : Louis STORTZ | Naissance : Environ 1860 | famille_temoin : | Nom : Henri MERCIER | Naissance : Environ 1874 | Reference Number : 113320035650320364 | Notes : Les époux déclarent un enfant né d'eux le 31/01/1897 à Charquemont sous le nom de JEANNERET Marie Alice | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Léon Marcelin MERCIER | Type de document : Naissance | Nom : Léon Marcelin MERCIER | Naissance : 29 févr 1864Comté, Francet;br>Mère : | Nom : Justine CHOULET | Naissance : Environ 1826 | Profession : Cultivatrice | famille_parrain : | Nom : Justin CHARDON | Naissance : Environ 1833 | famille_parrain : | Nom : Lucien CHARDON | Naissance : Environ 1841 | Reference Number : 113300100298419107 | Notes : EC Mairie 3926 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Léon MERCIER | Sexe : Homme | Naissance : 1864 - Urtière, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1911 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Femme : Marie MERCIER | Enfant : Jeanne MERCIER, Ulysse MERCIER, Cécile MERCIER, Alice MERCIER | Recensement : Department Doubsp;gt;Head; Léon MERCIER ; 1864 | Wife; Marie MERCIER ; 1875 | Daughter; Alice MERCIER ; 1897 | Daughter; Cécile MERCIER ; 1902 | Daughter; Jeanne MERCIER ; 1904 | Daughter; Ulysse MERCIER ; 1906",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Leon Marcellin MERCIER & Marie Alice JEANNERET | Type de document : Wedding | Époux : Leon Marcellin MERCIER | Épouse : Marie Alice JEANNERET | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Recherche en ligne le 2026-12-20 : AD Doubs, Charquemont, dernier registre de décès numérisé = D 1913-1922 (90 vues) ; le décès du 13/10/1939 (MyHeritage) n'y figure donc pas. matchID couvre seulement 1970+. Pistes restantes : table décennale 1933-1942 si en ligne, ou copie en mairie de Charquemont. (2026-12-20)",
+    "Décès TRANSCRIT à Charquemont le 15 nov. 1939 (mention « Transcript. ») : l'acte original a été dressé dans une autre commune, à identifier. Date du décès 13 OCT 1939 retenue par Clément (cohérente avec la transcription du 15 nov.). LIEU DU DÉCÈS INCONNU : « Charquemont » (MyHeritage) n'est pas confirmé, ne pas s'y fier. Pistes : Geneanet, mairie de Charquemont (transcription de nov. 1939). (2026-12-20)",
+    "Lieu du décès = Besançon (Place St Jacques, probablement un établissement de soins) d'après le relevé CEGFC ; domicile Charquemont. Acte original à Besançon (Mémoire vive / archives municipales, 1939 probablement non en ligne) : à demander à la mairie de Besançon si on veut l'acte de niveau A. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500276",
+    "ancien_projet": "P0016"
+  },
+  "maj_le": "2026-12-20"
+}

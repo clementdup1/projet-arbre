@@ -1,0 +1,87 @@
+{
+  "sosa": 290,
+  "generation": 8,
+  "nom": "Petit",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 580,
+  "mere": 581,
+  "naissance": {
+    "date": "8 FEB 1757",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1752-1774)",
+        "vue": "34-35",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaca801eced3abf60f/daogrp/0/34",
+        "transcription": "L'an mil sept cent cinquante sept le neuf[vième ?] jour de février a été baptisé […] Pierre né le jour d'hier environ quatre heures après midi du légitime mariage d'Antoine Joseph Petit maréchal et de Marie Thérèse Vielet [Violet ?] de cette paroisse. Parrain Pierre Paquier ; marraine Marie Angélique Dubourg.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 FEB 1786",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "118-119",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/118",
+        "transcription": "Pierre Petit, manouvrier, 28 ans, fils mineur de [Antoine] Joseph Petit maréchal et de défunte Marie Thérèse Vielet [?] ses père et mère de cette paroisse, et Marie Thérèse Angélique Drapier, 23 ans, fille mineure de défunt Augustin Drapier vivant manouvrier et de Marie Anne Dodeman. Témoins : Louis Petit, cabaretier à Fère, et Guillaume Joseph Petit, maréchal, frères de l'époux ; Pierre Drapier, oncle paternel de l'épouse ; Jean Antoine Champi [?], manouvrier, ami.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 291
+  },
+  "deces": {
+    "date": "19 AUG 1794",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "320",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/320",
+        "transcription": "2 fructidor an II (19 août 1794) : est décédé à neuf heures du soir Pierre Pety manouvrier âgé de trente neuf ans de cette commune. Déclarants : Guillaume Joseph Pety et Louis Pety, tous deux frères dudit défunt, voituriers.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dit défunt au mariage de sa fille sosa 145 (Villers-sur-Fère, 24 juillet 1805, 5Mi1189 vue 153). Frère probable : Guillaume Joseph Petit, tuteur de l'épouse. (2026-12-22)",
+    "Manouvrier à Villers-sur-Fère au baptême de sa fille sosa 145 (31 janvier 1787, 5Mi1189 vue 130). (2026-12-22)",
+    "deces : date « BEF 24 JUL 1805 » remplacée par « 19 AUG 1794 » (2026-12-24)",
+    "L'acte de décès ne nomme pas sa femme ; identité par ses deux frères Guillaume Joseph et Louis, témoins de son mariage. 28 ans en 1786, 39 en 1794 : né vers 1755-1758. Piste Geneanet : né le 9 JAN 1757. (2026-12-24)",
+    "Baptisé le 9 février 1757, né la veille (quantième à confirmer) ; l'arbre Geneanet dit le 9 janvier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

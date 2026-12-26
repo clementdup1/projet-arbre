@@ -1,0 +1,53 @@
+{
+  "sosa": 167,
+  "generation": 7,
+  "nom": "Noterman",
+  "prenoms": "Maria Theresia",
+  "sexe": "F",
+  "pere": 334,
+  "mere": 335,
+  "naissance": {
+    "date": "ABT 1779",
+    "lieu": "volkegem-be",
+    "lieu_texte": "Volkegem, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 166
+  },
+  "deces": {
+    "date": "2 APR 1853",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1853, acte n° 17",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1853.htm#j17",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère de Theresia Van Lancker (acte de naissance Dikkelvenne 1819 n° 8, Prosapia) (2026-12-20)",
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=91717 : https://www.prosapia.be/codigav2.php?p=91717 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

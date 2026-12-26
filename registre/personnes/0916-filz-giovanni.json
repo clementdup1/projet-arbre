@@ -1,0 +1,84 @@
+{
+  "sosa": 916,
+  "generation": 9,
+  "nom": "Filz",
+  "prenoms": "Giovanni",
+  "sexe": "M",
+  "pere": 1832,
+  "mere": 1833,
+  "naissance": {
+    "date": "3 FEB 1667",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKJQ-D7W",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKJQ-D7W",
+        "transcription": "Giovanni Filz : naissance 3 FEB 1667. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "3 FEB 1667",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKJQ-D7W",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKJQ-D7W",
+        "transcription": "Giovanni Filz : bapteme 3 FEB 1667. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "25 AUG 1692",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKJQ-D7W",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKJQ-D7W",
+        "transcription": "Mariage Giovanni Filz x Maria Cuel, 25 AUG 1692. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 917
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LKJQ-D7W), non prouvé, à justifier. Autres graphies : Joannis Filz, Joanes Filz. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

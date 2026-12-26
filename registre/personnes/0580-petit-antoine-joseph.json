@@ -1,0 +1,62 @@
+{
+  "sosa": 580,
+  "generation": 9,
+  "nom": "Petit",
+  "prenoms": "Antoine Joseph",
+  "sexe": "M",
+  "pere": 1160,
+  "mere": 1161,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 JUN 1747",
+    "lieu": "epieds-02",
+    "lieu_texte": "Épieds, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1091 (1730-1756)",
+        "vue": "92",
+        "url": "https://archives.aisne.fr/ark:/63271/vta90dac3dedd52808c/daogrp/0/92",
+        "transcription": "Antoine Joseph Petit majeur de vingt huit ans ou environ marechal fils de Louis Petit laboureur et de Marie Anne Basselart ses pere et mere de la paroisse de Villers sur Fere d'une part et Marie Therese Vielet majeure de trente ans ou environ fille de Philippe Vielet et Michelle Douillers [Dovillers] ses pere et mere de cette paroisse d'autre part. Présents : Guillaume et Philippe Petit, laboureurs à Villers, frères de l'époux ; Philippe Vielet, père, Philippe et Henry Vielet, frères, Médard Savoy, beau-frère, Henry Vielet, oncle paternel de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 581
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "maréchal"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Parrain et aïeul paternel de sosa 145 (Villers-sur-Fère, 31 janvier 1787, 5Mi1189 1770-an VII, vue 130) ; de cette paroisse, signe. (2026-12-22)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Épieds le 23 ou 26 juin 1747 (mlakjaa, gallet2) ; Antoine Joseph né vers 1718, fils de Louis Petit et de Marie Anne Basselart. (2026-12-25)",
+    "Vivant en mai 1779 : maréchal et laboureur. (2026-12-25)",
+    "Vivant au printemps 1787 : témoin d'un mariage à Villers (5Mi1189 1770-an VII, vue 131). Décès à chercher dès la vue 132. Baptême cherché dans 5Mi1188 1669-1727 (vta1760219aff26066a, 331 vues), vues 258-268 (1718-1719) : non repéré, seules 262-263 lues agrandies. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

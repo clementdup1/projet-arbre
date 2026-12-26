@@ -7,11 +7,23 @@
   "pere": 370,
   "mere": 371,
   "naissance": {
-    "date": "ABT 1780",
+    "date": "30 JAN 1783",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "16",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/a427b576-1310-483a-91a5-b96dc7fdc223",
+        "transcription": "L'an 1783 le jeudy trente janvier a été baptisée Marie Désirée Copin, née le même jour du légitime mariage de Cornil Copin, charpentier [?] de son stil, et de Catherine Noël. Parrain Liévin Gralpanche [?], journalier ; marraine Geneviève Wagon, jeune fille, les deux de cette paroisse. Le père absent.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,20 @@
     "date": "28 MAY 1854",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001 (Haynecourt, NMD 1838-1890)",
+        "vue": "189",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/eb58b79f-4d72-4083-a93e-39e364d8b373",
+        "transcription": "Acte n° 21 : Copin Désirée, âgée de soixante-quatorze ans, journalière, née et domiciliée en cette commune, veuve de Copin Célestin, décédé en cette commune, fille de Copin Cornil et de Catherine Noël, décédés en cette commune, morte le 28 mai 1854 à deux heures de relevée en sa maison rue de Bourlon.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 1780 » remplacée par « 30 JAN 1783 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500421"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

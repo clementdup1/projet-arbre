@@ -9,17 +9,37 @@
   "naissance": {
     "date": "4 APR 1949",
     "lieu": "chalons-en-champagne-51",
-    "lieu_texte": "Châlons-sur-Marne, Champagne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Châlons-en-Champagne, Marne, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "21 NOV 1970",
+    "lieu": "bourg-et-comin-02",
+    "lieu_texte": "Bourg-et-Comin, Aisne, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 5
   },
   "deces": {
@@ -42,5 +62,5 @@
     "myheritage": "I500026",
     "ancien_projet": "P0004"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

@@ -1,0 +1,53 @@
+{
+  "sosa": 212,
+  "generation": 7,
+  "nom": "Choulet",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1738",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 213
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jean Baptiste Désiré CHOULET & Reine Josèphe Marceline PERRIOT COMTE | Type de document : Mariage | Mariage : 9 sept 1807 - Maîche (EC), Maîche, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Jean Baptiste Désiré CHOULETNaissance :20 mai 1781Résidence :Environ 1807ce :9 mar 1787Résidence :Environ 1807eanne Ursule Théodore GUIOT | famille_temoin : | Nom : Félix Modeste DARD | Naissance : Environ 1770 | famille_temoin : | Nom : Louis Maximin CHOULET | Naissance : Environ 1783 | famille_temoin : | Nom : François Joseph CHOULET | Naissance : Environ 1741 | famille_temoin : | Nom : Claude Antoine SIMONIN | Naissance : Environ 1760 | Reference Number : 113320011518419107 | Notes : Mairie ph 3284 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500350"
+  },
+  "maj_le": "2026-12-19"
+}

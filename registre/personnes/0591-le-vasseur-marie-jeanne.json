@@ -1,0 +1,40 @@
+{
+  "sosa": 591,
+  "generation": 9,
+  "nom": "Le Vasseur",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 590
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Jeanne Lefèvre (Fère-en-Tardenois, 19 NOV 1782, 5Mi1155 (1775-1789) vue 233). Très probablement la même personne que sosa 577 (implexe). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

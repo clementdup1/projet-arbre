@@ -1,0 +1,40 @@
+{
+  "sosa": 1265,
+  "generation": 10,
+  "nom": "Rousseaux",
+  "prenoms": "Marie Magdelaine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Pierre (Cierges, 5Mi1165 (1676-1752) vues 214-215, 15 JAN 1744). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : vers 1683-1763 (dlhermitte1). (2026-12-25)",
+    "Décès non trouvé à Sergy en 1763 (1754-1775, vues 71-73) ; restent 1762 et 1764. Mariage avec Pierre Mercier non repéré à Sergy en 1709, 1712 et 1713 (1675-1753, vues 64-68, survol). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

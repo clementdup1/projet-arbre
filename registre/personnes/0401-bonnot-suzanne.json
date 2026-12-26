@@ -1,0 +1,54 @@
+{
+  "sosa": 401,
+  "generation": 8,
+  "nom": "Bonnot",
+  "prenoms": "Suzanne",
+  "sexe": "F",
+  "pere": 802,
+  "mere": 803,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 400
+  },
+  "deces": {
+    "date": "23 JAN 1808",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1793-1852",
+        "vue": "79",
+        "url": "https://archives.doubs.fr/ark:/25993/z82thfwdr5cx/2ef9a42b-0076-424a-91e7-ba06d1c4e958",
+        "transcription": "Claude Joseph Curtit, fils de la défunte, déclare que Suzanne Bonnot, 84 ans, fille de Hugues Bonnot et de Claudine Parisot [?], est décédée le 23 janvier 1808.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de son fils Claude Joseph Curtit (sosa 200), Chamesol, 24 OCT 1765, vue 157. (2026-12-24)",
+    "De Blamont (Doubs) d'après son mariage (Chamesol, 21 FEB 1757). (2026-12-24)",
+    "Âge au décès : 84 ans, donc née vers 1724 à Blamont. Registres catholiques de Blamont en lacune de 1723 à 1740 (BMS 1684-1723 vwn4mg0b6z2j, puis BMS 1740-1790) ; le registre B 1670-1743 est protestant. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,60 @@
+{
+  "sosa": 1149,
+  "generation": 10,
+  "nom": "Barbason",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "8 MAR 1687",
+    "lieu": "oizy-be",
+    "lieu_texte": "Oizy, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case MU63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1148
+  },
+  "deces": {
+    "date": "18 NOV 1752",
+    "lieu": "bellefontaine-be",
+    "lieu_texte": "Bellefontaine, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case MU63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BARBASON Jeanne » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

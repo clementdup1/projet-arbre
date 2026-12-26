@@ -7,11 +7,23 @@
   "pere": 1538,
   "mere": 1539,
   "naissance": {
-    "date": "11 SEP 1700",
-    "lieu": "la-grange-25",
-    "lieu_texte": "La Grange, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "21 SEP 1700",
+    "lieu": "vaucluse-25",
+    "lieu_texte": "Vaucluse, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1631-1737 (1700, p. 214)",
+        "vue": "108",
+        "url": "https://archives.doubs.fr/ark:/25993/0ldj2m4zhrkv/00acda03-e6ab-4fb4-86a2-7c29b9cd2ba5",
+        "transcription": "Joanna Baptista filia Petri Claudii Monnin et Oudettae Besançon conjugum de la Grange, nata et baptizata est die vigesima prima septembris anni millesimi septingentesimi ; ejus susceptores fuerunt Joannes Baptista Delagrange et Jaquelina Mounin ambo ex pago de la Grange.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +32,21 @@
   "deces": {
     "date": "22 SEP 1767",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1760-1790",
+        "vue": "42",
+        "url": "https://archives.doubs.fr/ark:/25993/dtf8k0n2lwhs/3588e0c0-35a4-4e5d-94d6-fd72eda8063b",
+        "transcription": "Joanna Baptista Monnin vidua defuncti Claudii Francisci Roch ex Provenchere, annum agens circiter sexagesimum quintum, obiit die vigesima secunda septembris 1767, die sequenti sepulta est.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -52,9 +76,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Naissance (piste 11 SEP 1700, La Grange) : pas à Sancey-le-Long (B 1680-1742, vues 63-66, 1700 entier) ni à Cour-Saint-Maurice (vues 28-29). (2026-12-24)",
+    "naissance : date « 11 SEP 1700 » remplacée par « 21 SEP 1700 » (2026-12-24)",
+    "La piste MyHeritage disait 11 SEP 1700 ; l'acte dit le 21 septembre (texte et marge). La Grange est un village de la paroisse de Vaucluse. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500183"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

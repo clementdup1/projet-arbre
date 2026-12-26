@@ -23,11 +23,23 @@
     "conjoint": 763
   },
   "deces": {
-    "date": "5 JAN 1812",
+    "date": "4 JAN 1812",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "64",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/4e78e6bb-bb75-4fde-bc94-21d81298aaaf",
+        "transcription": "Acte du 5 janvier 1812 : Nicolas Paul, journalier, 81 ans, veuf de Constance Boutrouille, mort la veille vers onze heures du soir en sa maison à Haynecourt. Déclarants Louis Paul, vitrier, 43 ans, son fils, et Aimé Rousseau, cultivateur, 47 ans, voisin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +47,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 5 JAN 1812 » remplacée par « 4 JAN 1812 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500434"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

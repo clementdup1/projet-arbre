@@ -1,0 +1,84 @@
+{
+  "sosa": 3608,
+  "generation": 11,
+  "nom": "Laiterpergher",
+  "prenoms": "Antonio",
+  "sexe": "M",
+  "pere": 7216,
+  "mere": 7217,
+  "naissance": {
+    "date": "1 NOV 1579",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2X4-B17",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2X4-B17",
+        "transcription": "Antonio Laiterpergher : naissance 1 NOV 1579. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "1 NOV 1579",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2X4-B17",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2X4-B17",
+        "transcription": "Antonio Laiterpergher : bapteme 1 NOV 1579. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "25 JAN 1609",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2X4-B17",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2X4-B17",
+        "transcription": "Mariage Antonio Laiterpergher x Magdalena Gaiger, 25 JAN 1609. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3609
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2X4-B17), non prouvé, à justifier. Autres graphies : Anthony Laitterpergheri dicti Eckher. FamilySearch cite : Folgaria, baptêmes vol. I (1566-1580), p. 182, n° 1 : Antonio, de Nicolo et Catharina. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

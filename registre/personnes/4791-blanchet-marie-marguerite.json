@@ -1,0 +1,41 @@
+{
+  "sosa": 4791,
+  "generation": 12,
+  "nom": "Blanchet",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": 9583,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 4790
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Louise (Beuvardes, 21 FEB 1702, 5Mi1159 1669-1721 vue 152). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : née le 24 APR 1660, fille d'Antoine Blanchet et Marie Fressard (dvaudois). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

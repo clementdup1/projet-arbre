@@ -1,0 +1,43 @@
+{
+  "sosa": 1530,
+  "generation": 10,
+  "nom": "Dhordain",
+  "prenoms": "Placide",
+  "sexe": "M",
+  "pere": 3060,
+  "mere": 3061,
+  "naissance": {
+    "date": "5 OCT 1687",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 JUN 1723",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 1531
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500506"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 391,
+  "generation": 8,
+  "nom": "Parent",
+  "prenoms": "Marie Agnès",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1741",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 390
+  },
+  "deces": {
+    "date": "3 MAY 1829",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500541"
+  },
+  "maj_le": "2026-12-19"
+}

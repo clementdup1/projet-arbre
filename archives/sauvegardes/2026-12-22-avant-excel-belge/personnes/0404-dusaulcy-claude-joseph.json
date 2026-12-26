@@ -1,0 +1,43 @@
+{
+  "sosa": 404,
+  "generation": 8,
+  "nom": "Dusaulcy",
+  "prenoms": "Claude Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1745",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 JAN 1771",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 405
+  },
+  "deces": {
+    "date": "20 OCT 1828",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500576"
+  },
+  "maj_le": "2026-12-19"
+}

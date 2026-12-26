@@ -1,0 +1,55 @@
+{
+  "sosa": 737,
+  "generation": 9,
+  "nom": "Goubé",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 736
+  },
+  "deces": {
+    "date": "11 AUG 1757",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "153",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/99a888dc-b94b-477c-92d9-e0fa4ad89b87",
+        "transcription": "Le onze d'aoust […] Marie Madelene Boubay Épouse de Jean Noel Copin, inhumée, accompagnée de son mari et de ses enfants.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au décès de Juvénal Copin (Haynecourt, 8 APR 1818), morte à Haynecourt avant cette date. Nom lu « Goubé » ou « Goubet » [?]. (2026-12-24)",
+    "Nommée « Marie Madeleine Boubaix », défunte, au mariage de son fils Juvénal (24 OCT 1780) : même femme que sosa 741. Le nom « Marguerite Goubé » ne vient que du décès de Juvénal (1818). (2026-12-24) (2026-12-24)",
+    "Le baptême de Juvénal (1750) et celui de Cornil (1747) la nomment Madeleine Boubay. Date de décès : celle de l'inhumation. (2026-12-24)",
+    "« Maria Magdalena Boubay » à son mariage (12 NOV 1737) : confirme Boubaix, et non Goubé. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

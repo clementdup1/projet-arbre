@@ -1,0 +1,48 @@
+{
+  "sosa": 159,
+  "generation": 7,
+  "nom": "Glavier",
+  "prenoms": "Marie Augustine Rosalie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 158
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean RAPPENEAU & Marie Florinne MERCIER | Type de document : Wedding | Époux : Nom :Jean RAPPENEAUNaissance :Environ 1799rgogne-Franche-Comté, FranceFrance EC02193-1831-M-001098-0000000638",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "décédée avant le 28 déc 1831 ; acte de mariage de sa fille sosa 79 (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500539"
+  },
+  "maj_le": "2026-12-21"
+}

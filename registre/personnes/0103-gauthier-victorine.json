@@ -7,11 +7,47 @@
   "pere": 206,
   "mere": 207,
   "naissance": {
-    "date": "3 NOV 1810",
+    "date": "1 NOV 1810",
     "lieu": "grand-combe-des-bois-25",
-    "lieu_texte": "Grand’Combe-des-Bois, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Grand'Combe-des-Bois, NMD 1793-1839, naissance n° 8 de 1810",
+        "vue": "71/175",
+        "url": "https://archives.doubs.fr/ark:/25993/7rlmnd8149k6/4486d668-26e6-4f50-bbe2-cae4bed8ffbd",
+        "transcription": "L'an dix huit cent dix le trois novembre à neuf heure du matin pardevant nous Alexice Barnabé Joly maire … de la commune de la Grand Combe des Bois … est comparu Claude Alexice Gauttie, âgé de trente trois ans, laboureur demeurant à ce lieu, lequel nous a présenté un enfant du sexe féminin né le premie de ce présent mois à quatre heure du soir, de lui déclarant et de Thérèse Généreuse Roy son épouse, et auquel il a déclaré vouloir donner le prénom de Marie Victorine … en présence de Jean Baptiste Athanase Isabey, âgé de quarante trois ans, médecin, et Antoine Joseph Gentil, prêtre, âgé de trente quatre ans, les deux résidant à ladite Grand Combe …",
+        "personnes_citees": [
+          {
+            "nom": "Claude Alexis Gauthier (écrit Gauttie)",
+            "role": "père, déclarant",
+            "age": "33 ans",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Thérèse Généreuse Roy",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Baptiste Athanase Isabey",
+            "role": "témoin",
+            "age": "43 ans",
+            "metier": "médecin"
+          },
+          {
+            "nom": "Antoine Joseph Gentil",
+            "role": "témoin",
+            "age": "34 ans",
+            "metier": "prêtre"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +56,49 @@
   "deces": {
     "date": "26 JAN 1885",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1873-1912, acte n° 8 de 1885",
+        "vue": "87-88/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/57eda0cf-9d13-4a68-b1e5-81cd08329722",
+        "transcription": "L'an mil huit cent quatre vingt-cinq le vingt-sept du mois de janvier, à huit heures du matin, par devant nous Pierre Ernest, maire … de Charquemont … sont comparus Curtit Lucien, âgé de quarante un ans, et Curtit Charles, âgé de trente-sept ans, les deux horlogers domiciliés à Charquemont et gendres de la défunte, lesquels nous ont déclaré que la nommée Gauthier Marie Victorine, âgée de soixante-quatorze ans, sans profession, domiciliée à Charquemont, épouse de Pêche Fortunat, âgé de soixante quinze ans, cordonnier, domicilié à Trévillers, était décédée en son domicile le jour d'hier à sept heures du soir ; ajoutant que la défunte était née à Grand'Combe-des-Bois le trois novembre mil huit cent dix, fille de feu Gauthier Claude Alexis et de feue Roy Thérèse Généreuse, les deux époux décédés …",
+        "personnes_citees": [
+          {
+            "nom": "Lucien Curtit",
+            "role": "déclarant, gendre",
+            "age": "41 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Charles Curtit",
+            "role": "déclarant, gendre",
+            "age": "37 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Fortunat Pêche",
+            "role": "mari",
+            "age": "75 ans",
+            "metier": "cordonnier à Trévillers"
+          },
+          {
+            "nom": "Claude Alexis Gauthier",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Thérèse Généreuse Roy",
+            "role": "mère, décédée"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -41,10 +117,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte de mariage (Charquemont, 13 APR 1846, n° 5, vues 24-25) : « Marie Victorine Gauthier », née à Grand'Combe-des-Bois le 3 novembre 1810 (extrait de naissance cité). Acte de naissance à voir. (2026-12-22)",
+    "naissance : date « 3 NOV 1810 » remplacée par « 1 NOV 1810 » (2026-12-22)",
+    "Naissance 1810 : née le 1er novembre à 4 h du soir (texte et table annuelle, vue 72) ; le 3 novembre, repris au mariage de 1846, est la date de l'acte. (2026-12-22)",
+    "Décès 1885 : acte du 27 janvier ; il répète la naissance au 3 novembre 1810, date de l'acte de naissance (née le 1er). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500307",
     "ancien_projet": "P0052"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

@@ -1,0 +1,163 @@
+{
+  "sosa": 50,
+  "generation": 5,
+  "nom": "Curtit",
+  "prenoms": "Lucien Pierre Laurent",
+  "sexe": "M",
+  "pere": 100,
+  "mere": 101,
+  "naissance": {
+    "date": "10 AUG 1844",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "10 AUG 1844",
+        "lieu_texte": "Chamesol, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Chamesol, Naissances N 1823-1872, acte n° 10 de 1844",
+        "vue": "124/288",
+        "url": "https://archives.doubs.fr/ark:/25993/tp26xskbgl1m/4fad36ec-83b4-4175-9aa2-43310e6dc4f2",
+        "transcription": "N° 10. « L'an mil huit cent quarante quatre, le dix du mois d'août à neuf heures du matin, pardevant nous Charles Doupeney [?] maire officier de l'état civil de la commune de Chamesol, canton de St Hypolite, département du Doubs, est comparu Pierre Joseph Xavier Curtit âgé de trente neuf ans cultivateur domicilié à Chamesol, lequel nous a présenté un enfant du sexe masculin né le dix dudit mois d'août à une heure après minuit, de lui déclarant en sa maison à Chamesol, et de Jeanne Scholastique Dusauley [?] âgée de trente cinq ans cultivatrice domiciliée à Chamesol son épouse, et auquel il a déclaré vouloir donner les prénoms de Lucien Pierre Laurent. Les dites déclaration et présentation faites en présence de Jacques Joseph Doupeney [?] âgé de quarante quatre ans, et de Pierre Augustin Doupeney âgé de quarante ans les deux cultivateurs domiciliés à Chamesol, et ont les père et témoins signé avec nous le présent acte de naissance après qu'il leur en a été fait lecture. » Signatures : X Curtit [?], Doupeney (maire), etc. Le n° 10 est en haut de la page de gauche de la vue 124 (double page).",
+        "personnes_citees": [
+          {
+            "nom": "Curtit Lucien Pierre Laurent",
+            "role": "enfant",
+            "age": "né le 10 août 1844 à 1 h après minuit"
+          },
+          {
+            "nom": "Curtit Pierre Joseph Xavier",
+            "role": "père",
+            "age": "39"
+          },
+          {
+            "nom": "Dusauley Jeanne Scholastique",
+            "role": "mère",
+            "age": "35"
+          },
+          {
+            "nom": "Doupeney Jacques Joseph",
+            "role": "témoin",
+            "age": "44"
+          },
+          {
+            "nom": "Doupeney Pierre Augustin",
+            "role": "témoin",
+            "age": "40"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0035, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "16 JUN 1869",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1843-1872, acte n° 3 de 1869",
+        "vue": "203/233",
+        "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/d47f0b07-d6dc-4a04-8479-7695d9c8d213",
+        "transcription": "L'an 1869 le 16 juin à 7 h du matin … Curtis Lucien Pierre Laurent, 24 ans, horloger, né à Chamesol le 10 août 1844, fils légitime de feu Curtit Pierre Joseph Xavier, en son vivant cultivateur, décédé à Chamesol le 21 décembre 1857, et de Dussaulcy Jeanne Scholastique, 59 ans, sans profession, présente et consentante ; et Pêche Reine Elisa, 23 ans, horlogère, née à Charquemont le 3 février 1846, fille majeure et légitime de Pêche Fortuné, cordonnier, et de Gauthier Victorine, 55 ans, horlogère, présents et consentants. Témoins : Curtit Charles Xavier, frère de l'époux, 22 ans ; Prenet [?] Charles Auguste, beau-frère de l'époux, 37 ans ; Jeannotot Charles, 22 ans ; Petit [?] Charles Octave, 22 ans, tous horlogers à Charquemont.",
+        "personnes_citees": [
+          {
+            "nom": "Lucien Pierre Laurent Curtit",
+            "role": "époux",
+            "age": "24 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Reine Elisa Pêche",
+            "role": "épouse",
+            "age": "23 ans",
+            "metier": "horlogère"
+          },
+          {
+            "nom": "Jeanne Scholastique Dussaulcy",
+            "role": "mère de l'époux",
+            "age": "59 ans"
+          },
+          {
+            "nom": "Victorine Gauthier",
+            "role": "mère de l'épouse",
+            "age": "55 ans",
+            "metier": "horlogère"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 51
+  },
+  "deces": {
+    "date": "22 APR 1921",
+    "lieu": "les-ecorces-25",
+    "lieu_texte": "Les Écorces, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Doubs",
+        "cote": "6ETD Tables décennales, Écorces (Les) 1913-1922",
+        "vue": "5/7",
+        "url": "https://archives.doubs.fr/ark:/25993/gr9nt6xh3fv7/8a7f6180-9823-4b4a-9d51-94dca1a2722c",
+        "transcription": "Décès : Curtit, Lucien Pierre Laurent, 22 Avril 1921",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Horloger",
+    "horloger"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Lucien Pierre Laurent CURTIT & Reine Elisa PECHE | Type de document : Mariage | Mariage : 16 juin 1869 - Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Lucien Pierre Laurent CURTITNaissance :10 août 1844Résidence :Environ 1869fession :HorlogerPère :Pierre Joseph Xavier CURTITFather's Death :21 déc 1857olastique DUSSAULCYMother's Birth :Environ 1810 | Conjoint 2 : Nom :Reine Elisa PECHENaissance :3 févr 1846Résidence :rofession :HorlogèrePère :Fortuna PECHEFather's Birth :Environ 1809Métier du père :CordonnierMère :Victorine GAUTHIERMother's Birth :Environ 1814Profession de la mère :Horlogère | famille_temoin : | Nom : Charles JEANNOUTOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Octave TISSOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Auguste PRENEL | Naissance : Environ 1832 | famille_temoin : | Nom : Charles Xavier CURTIT | Naissance : Environ 1847 | Reference Number : 113320014997320364 | Notes : EC ph 5735 n°3;627 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Lucien Pierre Laurent CURTIT | Naissance : 10 août 1844 - Chamesol, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Lucien Pierre Laurent CURTIT | Décès : 22 avr 1921 - Ecorces, Les Écorces, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Acte n° 3 (et non n° 7, qui est le mariage Curtis x Pêche du 8 sept. cité à tort dans une autre source : à revoir). Père de l'époux (sosa 100) décédé à Chamesol le 21 déc. 1857, mère âgée de 59 ans (née ~1810, sosa 101) ; mère de l'épouse (sosa 103) âgée de 55 ans (née ~1814). Fortuné Pêche cordonnier. (2026-12-21)",
+    "Acte de 1921 non en ligne (registres D en ligne jusqu'en 1912) : copie à demander à la mairie des Écorces si besoin du n° d'acte, de l'âge et des déclarants. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500167",
+    "ancien_projet": "P0014"
+  },
+  "maj_le": "2026-12-21"
+}

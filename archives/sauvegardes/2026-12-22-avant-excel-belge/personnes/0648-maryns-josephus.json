@@ -1,0 +1,66 @@
+{
+  "sosa": 648,
+  "generation": 9,
+  "nom": "Maryns",
+  "prenoms": "Josephus",
+  "sexe": "M",
+  "pere": 1296,
+  "mere": 1297,
+  "naissance": {
+    "date": "23 DEC 1729",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre b1-p427a, b1-p427a-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/b1-p427a.htm#b1-p427a-i5",
+        "transcription": "",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "16 DEC 1753",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre b1-p622a, b1-p622a-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/b1-p622a.htm#b1-p622a-i4",
+        "transcription": "trouw-akte, 16/12/1753, Mater, p *** ; b1-p622a-i4, bruidegom, Joseph Marens, oriundus ex Maetere ; bruid, Maria Francisca De Merlier, oriunda ex Melden ; tekst, praevia dispensatione in bannis matrimonium contraxerunt ; getuige, Joannes De Merlier ; getuige, Anna Ludovica Marens ; registrator, P. F. Herben, quod attestor pastor in Maetere | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0623_r",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=483359 : https://www.prosapia.be/codigav2.php?p=483359 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

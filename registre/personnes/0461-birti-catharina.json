@@ -1,0 +1,66 @@
+{
+  "sosa": 461,
+  "generation": 8,
+  "nom": "Birti",
+  "prenoms": "Catharina",
+  "sexe": "F",
+  "pere": 922,
+  "mere": 923,
+  "naissance": {
+    "date": "9 JAN 1717",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche P7TG-RPS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/P7TG-RPS",
+        "transcription": "Catharina Birti : naissance 9 JAN 1717. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "9 JAN 1717",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche P7TG-RPS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/P7TG-RPS",
+        "transcription": "Catharina Birti : bapteme 9 JAN 1717. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche P7TG-RPS), non prouvé, à justifier. Autres graphies : Catharina Birti dicti Ceresa, Catharina Wirti. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

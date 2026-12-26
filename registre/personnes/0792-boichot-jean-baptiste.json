@@ -1,0 +1,99 @@
+{
+  "sosa": 792,
+  "generation": 9,
+  "nom": "Boichot",
+  "prenoms": "Jean-Baptiste",
+  "sexe": "M",
+  "pere": 1584,
+  "mere": 1585,
+  "naissance": {
+    "date": "23 MAY 1701",
+    "lieu": "bief-25",
+    "lieu_texte": "Bief, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case JJ68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BS 1680-1726 (f. 40)",
+        "vue": "34",
+        "url": "https://archives.doubs.fr/ark:/25993/hfrpc52qm7bg/720cf06c-5eab-4e4a-a1a1-d1b8a92d1f94",
+        "transcription": "Joannes Baptista filius Georgii Boichot et Franciscae Rebillot eius uxoris de Bye natus et baptizatus fuit die vigesima tertia mensis maii anno Domini 1701 ; susceptores Joannes Baptista Maire de Feule et Anna Claudina filia Lucae Antonii Gurney de Bye. N. Phelepin, curé de Dampjoux.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 SEP 1728",
+    "lieu": "bief-25",
+    "lieu_texte": "Bief, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case IF68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, M 1680-1730",
+        "vue": "38",
+        "url": "https://archives.doubs.fr/ark:/25993/nj4lh18xtmwq/1c088480-3a51-45f7-8a1c-26972434e682",
+        "transcription": "In capella de Bye, die vigesima septima mensis septembris 1728, coram me parocho de Danjour celebratum est matrimonium inter Joannem Baptistam Boichot de Bye et Joannam Mariam Perret de Montandon ; témoins Claude Louis Fallot, Pierre Claude Perret, Jean Claude Tournoux, Claude Faivre de Villars-sous-Écot. J. C. Taillard, curé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 793
+  },
+  "deces": {
+    "date": "14 DEC 1770",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case JJ68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOICHOT Jean-Baptiste » (2026-12-22)",
+    "Mariage (piste 27 SEP 1728) : pas à Trévillers (M 1673-1781, vues 18-19 lues, 1725-1731). (2026-12-24)",
+    "Décès (piste 14 DEC 1770) : dans le BMS 1758-1790 de Dampjoux (pcnsg1q5wzk0), en panne sur le site. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

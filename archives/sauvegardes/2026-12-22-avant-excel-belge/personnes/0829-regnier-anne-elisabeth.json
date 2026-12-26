@@ -1,0 +1,38 @@
+{
+  "sosa": 829,
+  "generation": 9,
+  "nom": "Regnier",
+  "prenoms": "Anne Elisabeth",
+  "sexe": "F",
+  "pere": 1658,
+  "mere": 1659,
+  "naissance": {
+    "date": "ABT 1714",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 828
+  },
+  "deces": {
+    "date": "22 FEB 1748",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500569"
+  },
+  "maj_le": "2026-12-22"
+}

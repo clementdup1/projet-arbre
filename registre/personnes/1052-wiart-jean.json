@@ -1,0 +1,39 @@
+{
+  "sosa": 1052,
+  "generation": 10,
+  "nom": "Wiart",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Julien (Montcornet, 7 JAN 1749, EDEPOT/MONTCORNET/E 3 vue 26), mort avant cette date. Piste Geneanet (grabuge) : vers 1687-1737. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : tailleur d'habits, mort à Montcornet le 12 DEC 1737 (registre 1737, p. 25) (grabuge). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

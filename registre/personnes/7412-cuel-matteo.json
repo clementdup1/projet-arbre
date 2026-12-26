@@ -1,0 +1,84 @@
+{
+  "sosa": 7412,
+  "generation": 12,
+  "nom": "Cuel",
+  "prenoms": "Matteo",
+  "sexe": "M",
+  "pere": 14824,
+  "mere": 14825,
+  "naissance": {
+    "date": "4 NOV 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2LM-7PM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2LM-7PM",
+        "transcription": "Matteo Cuel : naissance 4 NOV 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "4 NOV 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2LM-7PM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2LM-7PM",
+        "transcription": "Matteo Cuel : bapteme 4 NOV 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "24 MAY 1646",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2LM-7PM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2LM-7PM",
+        "transcription": "Mariage Matteo Cuel x Christina Pergher, 24 MAY 1646. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7413
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2LM-7PM), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

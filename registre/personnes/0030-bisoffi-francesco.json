@@ -4,14 +4,25 @@
   "nom": "Bisoffi",
   "prenoms": "Francesco",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 60,
+  "mere": 61,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "27 APR 1861",
+    "lieu": "trambileno-it",
+    "lieu_texte": "Vanza, Trambileno, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVY5-DFS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVY5-DFS",
+        "transcription": "Francesco Giuseppe Bisoffi : naissance 27 APR 1861. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -24,10 +35,21 @@
   },
   "deces": {
     "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "lieu": "trambileno-it",
+    "lieu_texte": "Vanza, Trambileno, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVY5-DFS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVY5-DFS",
+        "transcription": "Francesco Giuseppe Bisoffi : deces sans date. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -40,11 +62,13 @@
     "MyHeritage (non fiable) donnait naissance : 1862, ?",
     "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
     "prenoms corrigé : « Francesco Giovanni » → « Francesco » (2026-12-20)",
-    "père d'Amelia d'après l'index FamilySearch de son baptême (Trambileno 1896) ; seule donnée confirmée par le projet (2026-12-20)"
+    "père d'Amelia d'après l'index FamilySearch de son baptême (Trambileno 1896) ; seule donnée confirmée par le projet (2026-12-20)",
+    "Plusieurs Francesco Bisoffi naissent à Trambileno entre 1861 et 1865 (27 APR 1861, 27 JUL 1863, 19 DEC 1863, 24 OCT 1864, 18 NOV 1865 ; Nati in Trentino) : le mariage avec Maria Bisoffi (avant FEB 1889) est nécessaire pour choisir. Enfants relevés : Santa 1889, Elvira Paolina 1890, Atilio Rodolfo 1892, Amalia 1896, Eugenio 1898, Emilia Rosalia 1900. (2026-12-24)",
+    "Arbre FamilySearch (fiche LVY5-DFS), non prouvé, à justifier. FamilySearch retient le Francesco (Giuseppe) né le 27 APR 1861 ; plusieurs homonymes existent à Trambileno. (2026-12-25)"
   ],
   "origine": {
     "myheritage": "I500024",
     "ancien_projet": "P0069"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-25"
 }

@@ -1,0 +1,65 @@
+{
+  "sosa": 1189,
+  "generation": 10,
+  "nom": "Richard",
+  "prenoms": "Marie Madeleine",
+  "sexe": "F",
+  "pere": 2378,
+  "mere": 2379,
+  "naissance": {
+    "date": "28 OCT 1682",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "51",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/51",
+        "transcription": "Magdelaine fille de Antoine Richart et de Catherine Louvet sa femme, baptisée le vingt huit[ième] jour dudit mois. Parrain Jacque Paulé [?], marraine Magdelaine Hermin. (Date de baptême ; mois déduit de l'acte précédent.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1188
+  },
+  "deces": {
+    "date": "4 DEC 1720",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "308",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/308",
+        "transcription": "Le jour et an que dessus est décédée Magdeleine Richart, aagée environ de trente sept ans. Présents : Pierre Le Vasseur, Philippe Guiart et François Ferand son mary. Le même jour, son fils Antoine est ondoyé à la naissance.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Joseph (Beuvardes, 23 FEB 1740, 5Mi1159 (1722-1753) vues 145-146) : morte avant cette date. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Beuvardes le 28 OCT 1682 (p. 51), morte à Beuvardes le 4 DEC 1720, fille d'Antoine Richard et Catherine Louvet (cbellec1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

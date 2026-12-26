@@ -1,0 +1,60 @@
+{
+  "sosa": 4788,
+  "generation": 12,
+  "nom": "Bouché",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 FEB 1663",
+    "lieu": "coulonges-cohan-02",
+    "lieu_texte": "Coulonges-Cohan, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1170 (1588-1718)",
+        "vue": "117",
+        "url": "https://archives.aisne.fr/ark:/63271/vta71e76300bbf9a924/daogrp/0/117",
+        "transcription": "Le cinquiesme du mois de febvrier 1663 ont esté marié à Cousonge Nicolas Boulcher [?] et Marie Thibaust. (Récapitulatif des mariages depuis 1660 ; parents non nommés.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 4789
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Antoine (Beuvardes, 21 FEB 1702, 5Mi1159 1669-1721 vue 152) : marchand, de Coulonges, consentant. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : mariage à Coulonges le 5 FEB 1663, né à Coulonges le 22 MAY 1633, fils de Léonard Boucher et Antoinette Beaufort (rcaejl). (2026-12-25)",
+    "Mariage donné au 5 FEB 1663 à Coulonges : à chercher dans 5Mi1170 (vta71e76300bbf9a924), à partir de la vue 117. (2026-12-25)",
+    "Baptême probable, à trancher : Nicolas, fils de Léonard Boucher et d'Antoinette Beaufort, Coulonges, 22 MAY 1633 (5Mi1170 vue 37). Un frère, Antoine, y est baptisé le 22 FEB 1636 (vue 44) ; un Antoine Boucher est parrain du fils de Nicolas en 1667. JSON : registre/propositions/sosa_4788_naissance.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

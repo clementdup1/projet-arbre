@@ -1,0 +1,55 @@
+{
+  "sosa": 146,
+  "generation": 7,
+  "nom": "Coix",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 147
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "François Antoine COIX | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "métier : manouvrier (acte de naissance de sa fille sosa 73, 1821) (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500526"
+  },
+  "maj_le": "2026-12-21"
+}

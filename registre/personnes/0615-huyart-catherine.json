@@ -1,0 +1,39 @@
+{
+  "sosa": 615,
+  "generation": 9,
+  "nom": "Huyart",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Jeanne (Fresnes-en-Tardenois, 13 JUN 1774, 5Mi1175 (1771-an IV) vues 30-31) : morte avant cette date ; nom lu « Huyart [?] ». (2026-12-24)",
+    "« Marie Catherine Huiart » au baptême de sa fille Marie Jeanne (Fresnes, 17 OCT 1750, 5Mi1175 vue 20). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

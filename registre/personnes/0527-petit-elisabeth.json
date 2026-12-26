@@ -1,0 +1,55 @@
+{
+  "sosa": 527,
+  "generation": 9,
+  "nom": "Petit",
+  "prenoms": "Élisabeth",
+  "sexe": "F",
+  "pere": 1054,
+  "mere": 1055,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 526
+  },
+  "deces": {
+    "date": "22 JUN 1766",
+    "lieu": "montcornet-08",
+    "lieu_texte": "Montcornet, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/MONTCORNET/E 3",
+        "vue": "109",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "L'an mil sept cent soixante six le vingt deuxieme jour de juin est decedée Elizabeth petit en son vivant femme de julien Wiart tailleur d'habits agée de cinquante ans environ, inhumée le lendemain en presence de julien Wiart son mary, de nicolas francois et joseph petit ses freres.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Magdelaine Wiart (Virginy, 27 JAN 1777, 2 E 767/1 vue 315) : morte avant cette date. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : 1716-1766, fille de Jean Baptiste Petit et Jeanne Lalleman (grabuge). (2026-12-25)",
+    "Morte avant le 25 JUN 1767 (décès de son mari) ; 1766 selon Geneanet : Montcornet E 3, vues 105-111. (2026-12-25)",
+    "Environ 50 ans en juin 1766, donc née vers 1716 ; frères Nicolas, François et Joseph Petit. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

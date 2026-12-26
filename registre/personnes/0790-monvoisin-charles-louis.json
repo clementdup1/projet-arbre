@@ -1,0 +1,61 @@
+{
+  "sosa": 790,
+  "generation": 9,
+  "nom": "Monvoisin",
+  "prenoms": "Charles Louis",
+  "sexe": "M",
+  "pere": 1580,
+  "mere": 1581,
+  "naissance": {
+    "date": "ABT 1734",
+    "lieu": "arras-62",
+    "lieu_texte": "Arras, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 JAN 1768",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine",
+        "cote": "1041 JPG",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcm/21382",
+        "transcription": "MONVOISIN Charles Louis, 32 ans, d'Arras, soldat, demeurant sur cette paroisse, illettré, fils de † Hubert et de TALAR Marie Jeanne ; NICOLE Marie, 31 ans, de Besançon Ste-Madeleine, illettrée, fille de Claude François, maître tailleur, et de † LAUDE Jeanne Louise. Témoins : NICOLE Claude François, père ; LANDRY Pierre, son beau-frère ; JEANMEURRE François, fripier ; ROSET Jean Jacques, vigneron. Congé absolu donné par le commandant du régiment Conty.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 791
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "propriétaire",
+    "soldat",
+    "marchand"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "75 ans, demeurant à Besançon, aïeul maternel de l'épouse et témoin : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). (2026-12-25)",
+    "Originaire d'Arras, 32 ans (vers 1736) : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine) ; 75 ans en 1809 (vers 1734). Baptême à chercher à Arras (AD Pas-de-Calais). Piste Geneanet (niveau C, non vérifiée) : né en 1735, paroisse de La Chapelette, mort à Besançon en 1810 (arbre de micheljacquespierre5). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

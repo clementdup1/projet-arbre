@@ -1,0 +1,65 @@
+{
+  "sosa": 816,
+  "generation": 9,
+  "nom": "Pêche",
+  "prenoms": "Barthélémy",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1689",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NM68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 817
+  },
+  "deces": {
+    "date": "30 AUG 1724",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NM68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « PÊCHE Barthélémy » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

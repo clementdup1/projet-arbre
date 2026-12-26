@@ -1,0 +1,112 @@
+{
+  "sosa": 68,
+  "generation": 6,
+  "nom": "Macquart",
+  "prenoms": "Réol",
+  "sexe": "M",
+  "pere": null,
+  "mere": 137,
+  "naissance": {
+    "date": "19 MAY 1806",
+    "lieu": "wagnon-08",
+    "lieu_texte": "Wagnon, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/WAGNON/E 16",
+        "vue": "30-31",
+        "transcription": "… Angélique Corvizy, fille du sieur Corvizy maître chirurgien à Novion, laquelle nous a déclaré que le dix-neuf du présent mois de may, heure de dix heures du matin, la demoiselle Angélique Macquart, profession de fileuse, domiciliée à Wagnon, est accouchée dans la maison de Nicolas [?] audit Wagnon, fille de Réol Macquart, ex-instituteur, et de Marie Jeanne Blanchet demeurant audit Wagnon, d'un enfant du sexe masculin […] prénom de Réole …",
+        "personnes_citees": [
+          {
+            "nom": "Angélique Macquart",
+            "role": "mère",
+            "metier": "fileuse"
+          },
+          {
+            "nom": "Angélique Corvizy",
+            "role": "déclarante"
+          },
+          {
+            "nom": "Réol Macquart",
+            "role": "grand-père maternel",
+            "metier": "ex-instituteur"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 69
+  },
+  "deces": {
+    "date": "21 SEP 1869",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E402 7",
+        "vue": "238",
+        "transcription": "Acte n° 49, déclaré le 22 sept 1869 devant André Drouet, maire : Réol Macquart, 63 ans, né et domicilié à Monclin, journalier, époux de Marie Célestine Garnier, fils des défunts … Angélique Macquart, est décédé à Monclin le 21 sept à 3 h du soir. Déclarants : Jean Pierre [Tricher ?], cultivateur, et Jean Charles [Livier ?], 24 ans, cultivateur, voisins.",
+        "personnes_citees": [
+          {
+            "nom": "Marie Célestine Garnier",
+            "role": "épouse"
+          },
+          {
+            "nom": "Angélique Macquart",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "journalier",
+    "peigneur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Réol MACQUART | Décès : 22 sept 1869 - Saulces-Monclin, Ardennes, Grand Est, France | Source : Archives des Ardennes | Information supplémentaire : eference Number EC08402-1869-D-000224-0000000967",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "deces : date « 22 SEP 1869 » remplacée par « 21 SEP 1869 » (2026-12-21)",
+    "Âge 63 ans (né vers 1806), né et mort à Monclin (hameau). Acte du 22 sept, décès le 21. Épouse citée : Marie Célestine Garnier, probablement 2e épouse (la mère de sosa 34, Harbonville, serait morte en 1850 d'après MyHeritage) : à vérifier. (2026-12-21)",
+    "Mariage avec Marie Jeanne Harbonville (sosa 69) non trouvé (2026-12-21) : avant sept 1843 (naissance de sosa 34). Geneanet relevés : rien dans les Ardennes pour Macquart/Harbonville (14 résultats « autres communes » non ouverts). Reste à faire : registres de mariages 2E402 1 (1833-37) et 2E402 2 (1838-42) de Saulces-Monclin, ou Guincourt. 2e mariage (Marie Célestine Garnier) entre 1850 et 1869, à chercher. (2026-12-21)",
+    "Mariage Macquart/Harbonville non trouvé (2026-12-22). AD08 Saulces-Monclin 2E402 2 : tables annuelles des mariages 1838 à 1842 (vues 17, 38, 66, 89, 116), aucun Macquart. Guincourt, table décennale 1833-1842 (2E/VOUZIERS 9, mariages, vues 3-4) : aucun Macquart vu ; Harbonville : seulement Marie Antoinette (1836) et Jeanne Louise (1837). Reste à voir : Saulces-Monclin 2E402 1 (1833-1837), puis avant 1833. (2026-12-22)",
+    "Mariage Macquart/Harbonville toujours non trouvé (2026-12-22). Saulces-Monclin 2E402 1 : tables annuelles des mariages 1833 à 1837 (vues 14, 40, 72, 100, 131), aucun Macquart. Guincourt, table décennale 1823-1832 (mariages, vues 5-6) : aucun Macquart vu ; Harbonville : Nicolas (1825) et Jeanne Adélaïde seulement. La liste AD08 ne montre aucun registre de Saulces-Monclin avant 1833. Piste : l'acte du 2e mariage (avec Marie Célestine Garnier, 1850-1869) devrait donner le lieu de naissance de Réol, ses parents et le décès de Marie Jeanne. (2026-12-22)",
+    "naissance : date « ABT 1805 » remplacée par « 19 MAY 1806 » (2026-12-22)",
+    "Date et lieu cités dans son 2e mariage (acte de naissance à voir à Wagnon). (2026-12-22)",
+    "2e mariage vu : Novy-Chevrières, 2 janvier 1851, acte n° 1, AD08 2E330 3, vues 113-114, avec Marie Célestine Garnier (née 8 mai 1811 à Vaux-Montreuil, veuve de Nicolas Joseph Laurent mort à Novy le 6 août 1849). Réol Macquart, peigneur, domicilié à Monclin, veuf de Marie Jeanne Harbonville morte à Monclin le 15 nov. 1850, fils naturel d'Angélique Macquart morte à Provisy (Novion-Porcien) le 7 mars 1846, petit-fils maternel de Réol Macquart (instituteur, mort à Faux-Lucquy le 10 nov. 1825) et de Marguerite Blanchet (morte à Faux le 2 août 1837). Père inconnu. Témoins non lus. Wagnon mariages 1823-1842 : aucun Macquart pour le 1er mariage. Piste (arbre Geneanet maxpatoureaux, niveau C) : enfant Félix né 1833, donc 1er mariage vers 1832 ou avant ; Réol journalier à Auboncourt-Vauzelles. (2026-12-22)",
+    "Acte de naissance vu : aucun père nommé. (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500387"
+  },
+  "maj_le": "2026-12-22"
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "sosa": 4788,
+  "evenement": "naissance",
+  "date": "22 MAY 1633",
+  "lieu": "Coulonges-Cohan, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1170 (1588-1718)",
+   "vue": "37",
+   "url": "https://archives.aisne.fr/ark:/63271/vta71e76300bbf9a924/daogrp/0/37",
+   "transcription": "Le vingt deuxiesme jour de may mil six cens trente trois fut baptizé Nicolas filz de Léonard Boucher et de Anthoinette Beaufort. Le parin Nicolas Beaufort et la marinne Marie Ragot."
+  }
+ }
+]

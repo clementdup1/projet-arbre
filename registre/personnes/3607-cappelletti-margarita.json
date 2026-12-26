@@ -1,0 +1,51 @@
+{
+  "sosa": 3607,
+  "generation": 11,
+  "nom": "Cappelletti",
+  "prenoms": "Margarita",
+  "sexe": "F",
+  "pere": 7214,
+  "mere": 7215,
+  "naissance": {
+    "date": "ABT 1592",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LV9H-TNZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LV9H-TNZ",
+        "transcription": "Margarita Cappelletti : naissance ABT 1592. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3606
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LV9H-TNZ), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

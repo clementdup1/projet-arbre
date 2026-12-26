@@ -1,0 +1,38 @@
+{
+  "sosa": 3175,
+  "generation": 11,
+  "nom": "Saulnier",
+  "prenoms": "Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de sa fille Jeanne Catherine Tissot (sosa 1587), Trévillers, 21 JUN 1673, B 1672-1751, vue 2 (début du nom abîmé, « …ulnier » ; « Saulnier » en 1680, vue 5). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

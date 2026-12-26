@@ -1,0 +1,46 @@
+{
+  "sosa": 2396,
+  "generation": 11,
+  "nom": "Levasseur",
+  "prenoms": "Toussaint",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Levasseur x Louvet (Beuvardes, 24 OCT 1719, 5Mi1159 1669-1721 vue 299), présent. Piste Geneanet (elonex2) : 1646-1716, ce que l'acte de 1719 contredit si c'est lui qui signe. (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : né vers 1646, maître d'école pendant 47 ans, mort le 11 MAY 1716 (281/314) ; veuf de Nicolle Piroux. Serait aussi le père de Marie Levasseur (2405). (2026-12-25)",
+    "À trancher : un Toussaint Levasseur, maître d'école pendant 47 ans, meurt à Beuvardes le 11 JUN 1716 à environ 70 ans (5Mi1159 1669-1721, vue 281). Mais le mariage de Pierre (24 OCT 1719) ne dit pas son père mort et un Toussaint Levasseur y signe : le mari d'Antoinette Blanzy est peut-être un fils du maître d'école. (2026-12-25)",
+    "Mariage Levasseur x Blanzy non vu à Beuvardes en 1694 et 1696 (survol) ; 1695 absent du registre, 1693 et avant à voir (vues 124 et moins). (2026-12-25)",
+    "Même homme que sosa 2420 : Pierre (1198) et Jacques (1210) sont ses fils. (2026-12-25)",
+    "Dit feu au mariage de son fils Jacques (Beuvardes, 28 APR 1722, vue 6) : mort peut-être entre octobre 1719 et avril 1722. (2026-12-25)",
+    "Un fils Toussaint, né en 1700 et mort en 1771 selon les arbres, peut être le Toussaint Levasseur qui signe en 1719 : le maître d'école mort le 11 JUN 1716 est donc très probablement le bon. (2026-12-25)",
+    "Décès du maître d'école relu : 11 JUN 1716, environ 70 ans, Grégoire Blanzy présent ; femme et enfants non nommés. Un autre Toussaint Levasseur est témoin en février 1721 (vue 310). (2026-12-25)",
+    "Trois Levasseur, Pierre, Jacques et Toussaint, assistent à la sépulture d'Antoinette Blanzy (12 NOV 1732) : probablement ses fils. Le Toussaint témoin en 1719 et 1721 serait donc le fils. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

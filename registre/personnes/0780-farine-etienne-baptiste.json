@@ -1,0 +1,101 @@
+{
+  "sosa": 780,
+  "generation": 9,
+  "nom": "Farine",
+  "prenoms": "Etienne Baptiste",
+  "sexe": "M",
+  "pere": 1560,
+  "mere": 1561,
+  "naissance": {
+    "date": "ABT 1686",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HI68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "12 OCT 1723",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HK68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, BMS 1703-1737",
+        "vue": "58",
+        "url": "https://archives.doubs.fr/ark:/25993/hp6qcz741tdg/019f4a79-9b05-4f0a-bfeb-0478ec36cf8e",
+        "transcription": "Mariage célébré entre Étienne Baptiste Farine et Jeanne Antoine Choulet, tous deux de Damprichard, le 12 octobre 1723, présents Pierre Choulet et François Farine ; B. Mairot, vicaire (acte en latin).",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 781
+  },
+  "deces": {
+    "date": "27 SEP 1756",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HI68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, BMS 1737-1757",
+        "vue": "158",
+        "url": "https://archives.doubs.fr/ark:/25993/zslv7g8fpq0x/978bc78f-9550-44db-8034-5899977a45f3",
+        "transcription": "Stephanus Baptista Farinne du Creu de Damrichard, annos habens circiter septuaginta, sacris Ecclesiae munitus, obiit die vigesima septima septembris 1756.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur au Creux de Damprichard"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « FARINE Etienne Baptiste » (2026-12-22)",
+    "Naissance : pas à Damprichard en 1686 (BMS 1685-1706, vues 8-11, année entière). (2026-12-24)",
+    "Naissance : pas à Damprichard de janvier 1685 à mai 1692 (BMS 1685-1706, vues 2-47). Une sœur : Jeanne Antoine, fille d'Emer Farine et de Françoise Faivre, 31 DEC 1684 ou 1685 (vue 3), morte le 12 JAN 1688 (vue 19). Environ 70 ans en 1756 : né sans doute avant 1685, registres antérieurs non conservés. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,79 @@
+{
+  "sosa": 162,
+  "generation": 7,
+  "nom": "Maryns",
+  "prenoms": "Josephus",
+  "sexe": "M",
+  "pere": 324,
+  "mere": 325,
+  "naissance": {
+    "date": "16 DEC 1778",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre b1-p719a, b1-p719a-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/b1-p719a.htm#b1-p719a-i1",
+        "transcription": "doop-akte, 16/12/1778, Mater, p *** ; b1-p719a-i1, doopkind, Josephus Marijns, quadrante ante 12 nocturnam natus ; vader, Philippus Antonius Marijns ; moeder, Maria Theresia De Bock, conjuges hic habitantes ; getuige, Petrus Roman, habitans in S. Cornelii Hoorebeke ; getuige, Maria Francisca De Merlier, hic habitans ; registrator, P. A. Callebaut, quod attestor vicep. in Maetere | image : https://agatha.arch.be/data/images/517/517_0900_000_00267_000/0_0720_r",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 JUN 1800",
+    "lieu": "berchem-be",
+    "lieu_texte": "Berchem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "rest, registre s11577, d231543",
+        "url": "https://www.prosapia.be/Ra_ftxt_rest8/s11577.htm#d231543",
+        "transcription": "trouw-akte, 19/06/1800, Berchem, v, bruidegom, Joseph Maryns, 22j domicilie-te-Berchem werkman ; bruid, Marie Régine Delbeke, 22j spinster domicilie-te-Berchem ; vader-man, Philippe Ant. Maryns, +Mater ; moeder-man, Marie Therese De Bock, +Mater ; vader-vrouw, Francois Delbeke, domicilie-te-Berchem ; moeder-vrouw, Marie Therese Jasseur, +Berchem",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 163
+  },
+  "deces": {
+    "date": "12 JUL 1822",
+    "lieu": "vlierzele-be",
+    "lieu_texte": "Vlierzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Vlierzele, état civil, décès 1822, acte n° 13",
+        "url": "https://www.prosapia.be/Ra_ftxt_Vlierzele8/oj1822.htm#j1822-n13",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père de Sophia Maryns (acte de décès Meilegem 1844 n° 2, Prosapia) (2026-12-20)",
+    "Prosapia p=165415 : https://www.prosapia.be/codigav2.php?p=165415 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

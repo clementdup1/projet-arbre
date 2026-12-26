@@ -1,0 +1,38 @@
+{
+  "sosa": 588,
+  "generation": 9,
+  "nom": "Lecossois",
+  "prenoms": "Rémi",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Nicolas (Fère-en-Tardenois, 19 NOV 1782, 5Mi1155 (1775-1789) vue 233) : manouvrier à Maast (Maast-et-Violaine), vivant. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

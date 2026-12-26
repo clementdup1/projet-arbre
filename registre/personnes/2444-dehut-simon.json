@@ -1,0 +1,39 @@
+{
+  "sosa": 2444,
+  "generation": 11,
+  "nom": "Dehut",
+  "prenoms": "Simon",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Louis (Fresnes, 27 NOV 1714, 5Mi1175 vue 156) : manouvrier, mort avant cette date ; laboureur à Fresnes en 1677. (2026-12-25)",
+    "Sépulture à examiner : Simon de Hu, maréchal, environ 52 ans, 19 MAR 1679, Fresnes (5Mi1175 vue 73) ; notre Simon est dit laboureur en 1677 et manouvrier en 1714. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

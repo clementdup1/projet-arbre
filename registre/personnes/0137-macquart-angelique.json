@@ -4,23 +4,48 @@
   "nom": "Macquart",
   "prenoms": "Angélique",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 274,
+  "mere": 275,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
+    "date": "DEC 1782",
+    "lieu": "gruyeres-08",
+    "lieu_texte": "Gruyères, Ardennes, France",
+    "statut": "a_verifier",
     "sources": []
   },
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "7 MAR 1846",
+    "lieu": "novion-porcien-08",
+    "lieu_texte": "Novion-Porcien, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E329 4",
+        "vue": "148",
+        "transcription": "Acte n° 4, 8 mars 1846 : Félix Isidor Patoureaux, 32 ans, tisseur, et André Patoureaux, 28 ans, tisseur, à Provisy, ont déclaré que le sept mars, à onze heures du soir, Angélique Maquart, leur mère, âgée de soixante-dix ans, sans profession, née à Wagnon et demeurant à Provisy, veuve en premières noces de Jean Pierre Patoureaux, fille de feu Réol Maquart, en son vivant instituteur à Faux-Lucquy, et de défunte Marguerite Blanchet, est décédée.",
+        "personnes_citees": [
+          {
+            "nom": "Félix Isidor Patoureaux",
+            "role": "fils",
+            "age": "32 ans",
+            "metier": "tisseur"
+          },
+          {
+            "nom": "André Patoureaux",
+            "role": "fils",
+            "age": "28 ans",
+            "metier": "tisseur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -28,9 +53,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décès à Provisy, commune de Novion-Porcien, cité dans le 2e mariage de son fils sosa 68 (Novy-Chevrières, 2 janv. 1851, 2E330 3, vue 113) ; acte de décès à voir. Fille de Réol Macquart et Marguerite Blanchet d'après le même acte. (2026-12-22)",
+    "Âge (70 ans) et lieu cités dans son acte de décès (Novion-Porcien, 2E329 4, vue 148). Épouse ensuite (après la naissance de sosa 68) Jean Pierre Patoureaux. (2026-12-22)",
+    "naissance : date « ABT 1776 » remplacée par « DEC 1782 » (2026-12-22)",
+    "Naissance en décembre 1782 (jour douteux : 1er ou 9) à Gruyères, d'après son mariage avec Jean Pierre Patoureaux, Corny-la-Ville, début février 1815 (AD Ardennes, EDEPOT/CORNY-MACHEROMENIL/E 7, vues 84-85, acte vu) : « fille majeure de Réol Maquart instituteur et de Marguerite Blanchet », demeurant à Faux. Son acte de décès (70 ans en 1846) donnait ~1776 à Wagnon. Baptême hors ligne : Gruyères ne commence qu'en 1792 sur AD08. Son fils Réol (sosa 68) n'est pas cité dans l'acte de 1815. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500397"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

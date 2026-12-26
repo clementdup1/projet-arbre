@@ -7,11 +7,46 @@
   "pere": 194,
   "mere": 195,
   "naissance": {
-    "date": "20 JUN 1804",
+    "date": "22 JUN 1804",
     "lieu": "damprichard-25",
     "lieu_texte": "Damprichard, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, N 1791-1822 (an XII)",
+        "vue": "140/312",
+        "url": "https://archives.doubs.fr/ark:/25993/v75qsh892jkw/80f4dac2-a56c-4874-855d-675cb2341b92",
+        "transcription": "Du trois messidor an douze. Acte de naissance de Marie Julie Mélitine Bourgeois, né le présent jour à cinq heures du matin, fille de Jacque François Bourgeois et de Marie Thérèse Farine, cultivateur demeurant à la Combe, hameaux de Damprichard, département du Doubs, mariés, présenté par ledit Bourgeois père ; le sexe de l'enfant a été reconnu être une fille. Premier témoin Joseph Victor Péquignot, cultivateur, âgé de vingt cinq ans, second témoin François Xavier Rième, recteur d'école, âgé de trente neuf ans, les deux de Damprichard … Constaté par moi [Maximin ?] Jeanheuriot, adjoint du maire de Damprichard …",
+        "personnes_citees": [
+          {
+            "nom": "Jacques François Bourgeois",
+            "role": "père, déclarant",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Thérèse Farine",
+            "role": "mère"
+          },
+          {
+            "nom": "Joseph Victor Péquignot",
+            "role": "témoin",
+            "age": "25 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "François Xavier Rième",
+            "role": "témoin",
+            "age": "39 ans",
+            "metier": "recteur d'école"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +56,46 @@
     "date": "19 JUN 1859",
     "lieu": "damprichard-25",
     "lieu_texte": "Damprichard, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, D an XII-1862, acte n° 10 de 1859",
+        "vue": "278/293",
+        "url": "https://archives.doubs.fr/ark:/25993/vc2hwlpgd17x/9a7bc6b3-9d17-44da-93b3-86b2fb7ccdfa",
+        "transcription": "L'an mil huit cent cinquante-neuf, le vingt-un juin, à neuf heures du matin, devant nous Charles Joseph Gabet, maire … de Damprichard … sont comparus Bourgeois Séverin Marcel, âgé de cinquante-trois ans, et Guigon Marcellin Joseph, âgé de cinquante trois ans, le premier frère de la défunte et le deuxième proche voisin, les deux cultivateurs et propriétaires à Damprichard, lesquels nous ont déclaré que Bourgeois Marie Julie Mélitine, âgée de cinquante-cinq ans, cultivatrice domiciliée à Damprichard, était décédée le dix-neuf juin, à dix heures du matin, ajoutant que la défunte était née à Damprichard, le vingt-deux juin mil huit cent quatre, fille de Bourgeois Jacques François et de Farine Marie Thérèse, veuve de Roch Claude Ligier …",
+        "personnes_citees": [
+          {
+            "nom": "Séverin Marcel Bourgeois",
+            "role": "déclarant, frère",
+            "age": "53 ans",
+            "metier": "cultivateur et propriétaire"
+          },
+          {
+            "nom": "Marcellin Joseph Guigon",
+            "role": "déclarant, voisin",
+            "age": "53 ans",
+            "metier": "cultivateur et propriétaire"
+          },
+          {
+            "nom": "Jacques François Bourgeois",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Thérèse Farine",
+            "role": "mère"
+          },
+          {
+            "nom": "Claude Ligier Roch",
+            "role": "mari, décédé"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -141,10 +214,16 @@
       "note": "cite la personne (naissance ABT 1803)"
     }
   ],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case HA84), naissance : 22 JUN 1804, Damprichard, Doubs, France (2026-12-22)",
+    "naissance : date « 20 JUN 1804 » remplacée par « 22 JUN 1804 » (2026-12-22)",
+    "Acte de mariage (Charquemont, 11 JAN 1837, M 1793-1842, vue 223) : née à Damprichard le 3 messidor an XII (22 juin 1804). Acte de naissance à voir. (2026-12-22)",
+    "Naissance 1804 : 3 messidor an XII = 22 juin 1804, à la Combe, hameau de Damprichard ; acte du même jour, page de droite, 1er acte. Le père signe. (2026-12-22)",
+    "Décès 1859 : acte du 21 juin, à cheval sur les deux pages de la vue 278 ; dite veuve de Claude Ligier Roch, née à Damprichard le 22 juin 1804. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500169",
     "ancien_projet": "P0044"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

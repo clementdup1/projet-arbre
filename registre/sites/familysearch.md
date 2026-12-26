@@ -31,3 +31,10 @@ Une fois Clément connecté (à confirmer dans Chrome) :
 **Non vérifié** (connexion requise, Chrome non autorisé). Constaté : métadonnées de la collection 1430983 publiques. À tester : Olderico Filz, baptême 16 JUN 1892, Sacco (piste niveau C, rien à conclure).
 
 ## Retours terrain
+- 2026-12-21 : session connectée, recherche directe `…/search/record/results?q.givenName=…&q.surname=…&f.collectionId=1430983`. L'image d'un baptême de Sacco 1920 n'est visible qu'en centre FamilySearch / bibliothèque affiliée.
+- 2026-12-21 : Belgique (Namur) : images de l'état civil consultables connecté, via `…/records/images/search-results?place=<id>` (Gros-Fays = 6730979). Gros-Fays 1797-1850 : groupe 004933832, partie 3 (naissances 1814 : vues 134-136). Changer de vue par le champ « Image ».
+- 2026-12-22 (sosa 104) : Saignelégier, registres paroissiaux au catalogue `…/search/catalog/koha:582644` ; baptêmes 1645-1852 = DGS 8095329 (`…/search/film/008095329`), images verrouillées à distance.
+- 2026-12-22 (/chercher 142 mariage) : Gros-Fays, groupe 004933832 (991 images, n° global) : par année naissances, mariages, décès : 530 = 1811, 536 = 1812 (mariage), 538 = décès 1812, 541 = couverture AE Namur n° 698, 545 = table 1813-1822, 565 = naissances 1814. Champ « Image », puis « + » deux fois.
+- 2026-12-22 (/chercher 142 décès) : Gros-Fays 004933832 : 860 = fin des années 1830, 875 = mariages 1841, 879-880 = décès 1841, 895 = table 1843. Autres groupes : 004933833 (1851-1870, 307 images) ; **registres paroissiaux 008189077 (1600-1796, 498 images)**.
+- 2026-12-22 (/chercher 142-143 naissance) : Gros-Fays paroissial 008189077 (en français, ~2 images par an) : 387 = bapt. 1781-82, 390 = 1782-83, 400 = fin 1788-1789, 407 = 1792 ; 360 = sép. 1761, 420 = mariages années 1780, 440 = sép. 1783-84.
+- 2026-12-25 (arbre, sosa 14) : ascendance lue sur `…/fr/tree/person/details/<ID>` (naissance, baptême, décès, parents et mariage des parents sur une seule page) ; `…/tree/pedigree/fanchart/<ID>` montre 7 générations. Ouvrir un onglet neuf toutes les 60 fiches environ, sinon il se fige.

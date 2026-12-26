@@ -1,0 +1,61 @@
+{
+  "sosa": 275,
+  "generation": 8,
+  "nom": "Blanchet",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": 550,
+  "mere": 551,
+  "naissance": {
+    "date": "1751",
+    "lieu": "gruyeres-08",
+    "lieu_texte": "Gruyères, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case DI73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 AUG 1837",
+    "lieu": "faux-lucquy-08",
+    "lieu_texte": "Faux-Lucquy, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/FAUX/E 24 (1833-1842)",
+        "vue": "16",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte du 3 août 1837, décès le 2 à huit heures du soir : Marguerite Blanchet âgée de quatre vingt six ans, sans profession, demeurant à Faux, veuve de Réol [?] Macquart en son vivant instituteur demeurant à Faux, et fille de défunt Jean Baptiste Blanchet et de défunte Nanon Rousseau en leur vivant demeurant à Gruyères. Déclarants : Félix [?] Macquart, 39 ans, peigneur de laine à Faux, fils ; Jean Baptiste Petitfils [?], 45 ans, manouvrier à Faux, gendre.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Grand-mère maternelle de sosa 68, citée dans son 2e mariage (Novy-Chevrières, 2 janv. 1851, 2E330 3, vues 113-114) ; acte de décès à voir. (2026-12-22)",
+    "Présente au mariage de sa fille sosa 137 (Corny-la-Ville, février 1815, EDEPOT/CORNY-MACHEROMENIL/E 7, vue 84), demeurant à Faux, « Marguerite Blanchet ». (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

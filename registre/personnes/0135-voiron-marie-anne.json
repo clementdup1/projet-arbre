@@ -1,0 +1,56 @@
+{
+  "sosa": 135,
+  "generation": 7,
+  "nom": "Voiron",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1767",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 134
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "MyHeritage (non fiable) donnait naissance : 22 MAY 1761, Couvonges, Meuse, Lorraine, France",
+    "MyHeritage (non fiable) donnait deces : 21 FEB 1840, Couvonges, Meuse, Grand Est, France",
+    "nom corrigé : « Couchot » → « Voiron » (2026-12-22)",
+    "prenoms corrigé : « Marie Jeanne » → « Marie Anne » (2026-12-22)",
+    "Mère de Jeanne Marie (sosa 67). Prénoms certains (actes de 1804, 1826, 1895) ; nom « Voiron » [lecture de l'acte de 1895, à confirmer ; lu aussi Voisin ou Noison]. Naissance estimée d'après l'âge au mariage de sa fille (59 ans en 1826). Décédée à Librecy avant 1895. Remplace « Marie Jeanne Couchot » de MyHeritage. (2026-12-22)",
+    "Décès cherché, non trouvé. Tables décennales de Signy-l'Abbaye (2E/CHARLEVILLE 18), décès à la lettre V : 1823-1832 (vues 30-31), 1833-1842 (vue 32), 1843-1852 (vues 35-36) : aucun Voiron ni Voisin. Geneanet : rien à Signy. Reste à voir : lettre N (si « Noison ») dans ces tables, puis 1853-1862 (elle aurait eu 86 ans ou plus), ou une autre commune. (2026-12-22)",
+    "Suite de la recherche du décès : lettre N des tables décennales de Signy (1823-1832 vue 28, 1833-1842 vue 29, 1843-1852 vue 33) : aucun « Noison ». Lettre M 1843-1852 (vue 32) : pas de veuve Marandelle. Hypothèse à tester : le nom pourrait être « Loison » (famille présente à Signy) : voir la lettre L et relire les actes de 1804 et 1826. Lettre M de 1823-1842 non vue. (2026-12-22)",
+    "Décès cherché sous « Loison » (tables décennales de Signy, 2E/CHARLEVILLE 18, lettre L) : 1823-1832 (vues 26-27) et 1833-1842 (vue 28) : aucune femme Loison ; 1843-1852 (vue 31) : « Loison Marie Jeanne [?] », acte du 17 février 1849, à ouvrir (prénom différent). Lettre M 1823-1842 (vues 27 et 28) : aucune Marie Anne. Geneanet : aucune Marie Anne Loison à Signy. Pour fixer le nom : naissance de son fils Michel Marandel, Signy, 15 ventôse an VI (5 mars 1798), relevé colgnecac08n/853259. (2026-12-22)",
+    "Nom confirmé « Voiron » : naissance de son fils Michel, Signy-l'Abbaye, 15 ventôse an VI (5 mars 1798), AD Ardennes EDEPOT/SIGNY-L'ABBAYE/E 8, vue 181 (image vue), « Marie Anne Voiron sa femme en légitime mariage ». Hypothèse « Loison » abandonnée. Décès toujours non trouvé (2e essai) ; reste : table décennale 1853-1862 (38 images), communes voisines, et par acquit l'acte Loison du 17 février 1849 (2E419 8). (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500376"
+  },
+  "maj_le": "2026-12-22"
+}

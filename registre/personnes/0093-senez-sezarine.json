@@ -4,10 +4,10 @@
   "nom": "Senez",
   "prenoms": "Sézarine",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 186,
+  "mere": 187,
   "naissance": {
-    "date": "ABT 1823",
+    "date": "ABT 1824",
     "lieu": null,
     "lieu_texte": null,
     "statut": "a_verifier",
@@ -18,11 +18,23 @@
     "voir": 92
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "28 JAN 1902",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "3 E 6784 (NMD 1891-1914)",
+        "vue": "92",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/mh947knpgjbx/5b4ef62c-b350-44a8-ba7a-cf664e1f2f00",
+        "transcription": "Acte n° 5 : aujourd'hui à huit heures du matin, Césarine Aimée Scholastique Senez, âgée de soixante dix huit ans, sans profession, née à Sauchy-Lestrées (Pas-de-Calais), domiciliée en cette commune, fille des feu Joseph Senez et Catherine Caurette [?], veuve de François Xavier Joseph Copin, est décédée en sa demeure rue de la Croix. Déclarants : François Copin, 47 ans, cultivateur, fils ; Zéphirin [?] Boutrouille, 51 ans, cultivateur, voisin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -45,10 +57,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 1823 » remplacée par « ABT 1824 » (2026-12-20)",
+    "âge (30 ans) cité dans l'acte de naissance de son fils sosa 46 (6 août 1854) (2026-12-20)",
+    "Prénoms complets au relevé de son mariage (Sauchy-Lestrée, 3 OCT 1849) : « Césarine Aimée Scolastique Senez ». Aucun décès Senez dans les tables de Haynecourt 1853-1884 (5 Mi 013 R 013, vues 52, 59, 65) : décès après 1884 ou ailleurs. (2026-12-24)",
+    "Vivante le 21 JUL 1893 à Haynecourt, 70 ans, journalière (décès de son mari, 3 E 6784, vue 19) : son décès est à chercher après, dans 3 E 6784 (1891-1914). Aucun décès Senez dans la table annuelle 1893. (2026-12-24)",
+    "Décès absent des tables annuelles de Haynecourt 1894-1898 (3 E 6784, vues 28, 37, 43, 54, 64). Reprendre à 1899, vers la vue 73. (2026-12-24)",
+    "Née à Sauchy-Lestrée (Pas-de-Calais) d'après son acte de décès, vers 1823-1824. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500360",
     "ancien_projet": "P0068"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,72 @@
+{
+  "sosa": 793,
+  "generation": 9,
+  "nom": "Perret",
+  "prenoms": "Jeanne-Marie",
+  "sexe": "F",
+  "pere": 1586,
+  "mere": 1587,
+  "naissance": {
+    "date": "ABT 1707",
+    "lieu": "montandon-25",
+    "lieu_texte": "Montandon, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case IF68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 792
+  },
+  "deces": {
+    "date": "24 DEC 1739",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case IF68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1737-1757",
+        "vue": "26",
+        "url": "https://archives.doubs.fr/ark:/25993/07nr2fhpd8k5/f3d33c08-a389-4075-a507-5ecdc41fe4c4",
+        "transcription": "Jeanne Marie Perret, femme de Jean Baptiste Boichot, de Bye [Bief], laboureur, âgée d'environ trente ans, est morte le vingt-quatre décembre 1739 et a été enterrée le jour suivant au cimetière de Dampjoux, en présence de Nicolas Rebillot et de Jean Claude Choffot, maître d'école.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « PERRET Jeanne-Marie » (2026-12-22)",
+    "Demeurait à Bief, paroisse de Dampjoux. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

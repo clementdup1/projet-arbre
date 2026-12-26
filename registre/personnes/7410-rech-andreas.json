@@ -1,0 +1,84 @@
+{
+  "sosa": 7410,
+  "generation": 12,
+  "nom": "Rech",
+  "prenoms": "Andreas",
+  "sexe": "M",
+  "pere": 14820,
+  "mere": 14821,
+  "naissance": {
+    "date": "2 NOV 1604",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GV6W-FDY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GV6W-FDY",
+        "transcription": "Andreas Rech : naissance 2 NOV 1604. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "3 NOV 1604",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GV6W-FDY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GV6W-FDY",
+        "transcription": "Andreas Rech : bapteme 3 NOV 1604. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "1645",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GV6W-FDY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GV6W-FDY",
+        "transcription": "Mariage Andreas Rech x Anna [?], 1645. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7411
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GV6W-FDY), non prouvé, à justifier. Autres graphies : Rech am Eck, Andrea dal Dosso. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

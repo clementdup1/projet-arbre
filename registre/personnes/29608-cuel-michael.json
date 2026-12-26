@@ -1,0 +1,49 @@
+{
+  "sosa": 29608,
+  "generation": 14,
+  "nom": "Cuel",
+  "prenoms": "Michael",
+  "sexe": "M",
+  "pere": 59216,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1550",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche P997-NTV",
+        "url": "https://www.familysearch.org/fr/tree/person/details/P997-NTV",
+        "transcription": "Michael Cuel : naissance ABT 1550. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche P997-NTV), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

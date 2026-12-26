@@ -1,0 +1,40 @@
+{
+  "sosa": 809,
+  "generation": 9,
+  "nom": "Saulnier",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 808
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême (1745) et au décès (1828) de son fils Claude Joseph Dusaulcy (sosa 404). Une Marie Anne Saulnier d'environ 54 ans meurt à Chamesol le 26 SEP 1761 (BMS, vue 139) : possible, non prouvé. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

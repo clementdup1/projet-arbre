@@ -1,0 +1,64 @@
+{
+  "sosa": 288,
+  "generation": 8,
+  "nom": "Lefèvre",
+  "prenoms": "Barthelemi",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "27 FEB 1810",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1810-1839)",
+        "vue": "10",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1a65245c5e8c2649/daogrp/0/10",
+        "transcription": "Du vingt sept février 1810, acte de décès de Barthelemi Lefèvre, âgé de [60?] ans, décédé le vingt sept à huit heures du matin ; il était époux de Marie Marguerite Caraige [?], et fils de feu Barthelemi Lefèvre et de feue Marie Jeanne Le Lazeus [?], ses père et mère ; premier témoin Jean Lecaillon [?], second témoin Antoine de Berey, cousin du défunt ; déclaration faite par Jean Barthelemi Lefèvre, fils du défunt. [lecture partielle, à confirmer]",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barthelemi Lefèvre",
+            "role": "fils, déclarant"
+          },
+          {
+            "nom": "Marie Marguerite Caraige [?]",
+            "role": "épouse"
+          },
+          {
+            "nom": "Antoine de Berey",
+            "role": "témoin, cousin"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "né vers 1750 d'après l'âge (lu 60-66 ans, à confirmer) ; fils de Barthelemi Lefèvre et Marie Jeanne Le Lazeus [?] (2026-12-21)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-21"
+}

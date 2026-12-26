@@ -1,0 +1,79 @@
+{
+  "sosa": 1584,
+  "generation": 10,
+  "nom": "Boichot",
+  "prenoms": "Georges",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case JK63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 MAY 1691",
+    "lieu": "tournans-25",
+    "lieu_texte": "Tournans, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case JN63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, M 1680-1730 (f. 6-7)",
+        "vue": "6-7",
+        "url": "https://archives.doubs.fr/ark:/25993/nj4lh18xtmwq/8517ce6e-0572-4e50-bb2f-8a058a4393b0",
+        "transcription": "Die decima quinta mensis maii 1691, obtenta super quarto consanguinitatis gradu dispensatione, in ecclesia de Tornans, coram domino Petro Boichot presbytero curato de Tornans, celebratum est matrimonium inter Georgium Boichot et Annam Franciscam Rebillot de Bye, parochianos de Danioux ; témoins Nicolas Maire de Feule, Denis Millerin de Tornans, Pierre Glouin de Villers-sous-Dampjoux, Jean Claude Rebillot de Bye.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 1585
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOICHOT Georges » (2026-12-22)",
+    "Mariage du 15 MAY 1691 : absent de Tournans (M 1633-1729, vue 11 : février et avril 1691, puis novembre 1692). (2026-12-24)",
+    "Dispense de consanguinité au 4e degré avec Anne Françoise Rebillot. Mariage célébré à Tournans par Pierre Boichot, curé du lieu (parent probable), et recopié au registre de Dampjoux. (2026-12-24)",
+    "Enfants baptisés à Dampjoux : Marie Antoine (24 MAR 1692, vue 13), Élisabeth (3 JAN 1694, vue 17), Jeanne Antoine (AUG 1696, vue 20), Jean Baptiste (23 MAY 1701, vue 34). Pas de sépulture au registre 1680-1712 (29tx3sjnv6ql, vues 11-26) ; les sépultures 1713-1736 manquent. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

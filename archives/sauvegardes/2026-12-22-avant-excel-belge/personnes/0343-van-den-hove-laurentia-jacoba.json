@@ -1,0 +1,60 @@
+{
+  "sosa": 343,
+  "generation": 8,
+  "nom": "Van den Hove",
+  "prenoms": "Laurentia Jacoba",
+  "sexe": "F",
+  "pere": 686,
+  "mere": 687,
+  "naissance": {
+    "date": "10 AUG 1716",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1-p474, b1-p474-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1-p474.htm#b1-p474-i3",
+        "transcription": "",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "23 AUG 1782",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b5-p139, b5-p139-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b5-p139.htm#b5-p139-i1",
+        "transcription": "overlijdensakte, 24/08/1782, Gavere, p *** ; b5-p139-i1, overledene, Laurentia Van den Hove, +23-08-1782 ; tekst, sepulta est ex Dickelvinne uxor in 1is nuptiis Michaelis De Clerck in 2dis Petri Wijmaere mortua heri hora 4ta matutina aetatis circiter sexaginta sex annorum ; registrator, P. J. De Smet, pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0139_r",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=187141 : https://www.prosapia.be/codigav2.php?p=187141 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

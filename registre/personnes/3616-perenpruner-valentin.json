@@ -1,0 +1,84 @@
+{
+  "sosa": 3616,
+  "generation": 11,
+  "nom": "Perenpruner",
+  "prenoms": "Valentin",
+  "sexe": "M",
+  "pere": 7232,
+  "mere": 7233,
+  "naissance": {
+    "date": "31 JAN 1613",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2DX-M7P",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2DX-M7P",
+        "transcription": "Valentin Perenpruner : naissance 31 JAN 1613. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "31 JAN 1613",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2DX-M7P",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2DX-M7P",
+        "transcription": "Valentin Perenpruner : bapteme 31 JAN 1613. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "1635",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2DX-M7P",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2DX-M7P",
+        "transcription": "Mariage Valentin Perenpruner x Maddalena [?], 1635. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3617
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2DX-M7P), non prouvé, à justifier. Autres graphies : Valentin Pernenproner, Valentini Pernpruner. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

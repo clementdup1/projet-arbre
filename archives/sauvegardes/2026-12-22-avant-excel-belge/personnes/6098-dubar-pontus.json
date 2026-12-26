@@ -1,0 +1,43 @@
+{
+  "sosa": 6098,
+  "generation": 12,
+  "nom": "Dubar",
+  "prenoms": "Pontus",
+  "sexe": "M",
+  "pere": 12196,
+  "mere": 12197,
+  "naissance": {
+    "date": "ABT 1650",
+    "lieu": "oisy-le-verger-62",
+    "lieu_texte": "Oisy-le-Verger, Pas-de-Calais",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 6099
+  },
+  "deces": {
+    "date": null,
+    "lieu": "aubencheul-au-bac-59",
+    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500462"
+  },
+  "maj_le": "2026-12-19"
+}

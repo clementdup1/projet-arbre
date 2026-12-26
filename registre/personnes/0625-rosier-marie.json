@@ -1,0 +1,52 @@
+{
+  "sosa": 625,
+  "generation": 9,
+  "nom": "Rosier",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "7 DEC 1772",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 229/3",
+        "vue": "116",
+        "url": "https://archives.nievre.fr/ark:/60877/8nstwgp0fv27/39a9a0f3-d53a-4657-aef3-a1d03e712021",
+        "transcription": "Le sept décembre mil sept cent soixante et douze a été inhumée Marie Rosier âgée d'environ 84 ans, femme de défunt Antoine Rappeneau manouvrier a Seré [?], en présence de Françoise Rappeneau sa fille, de Jeanne Rappeneau. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean (Quarré-les-Tombes, 29 JAN 1760, 4 E 318/E 5 vue 76). (2026-12-24)",
+    "Piste Geneanet (joffroyp) : « Marie Royé », 1700 [?]-1794, fille de Germain Royé et Marie Friquet. (2026-12-24)",
+    "Vivante le 26 JUL 1767 (inhumation de son mari). Piste Geneanet (jpmeuleau) : 1687-1772. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

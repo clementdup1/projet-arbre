@@ -4,8 +4,8 @@
   "nom": "Delsaux",
   "prenoms": "Joseph",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 352,
+  "mere": 353,
   "naissance": {
     "date": "ABT 1777",
     "lieu": null,
@@ -15,19 +15,50 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "14 FEB 1811",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2, p. 1216",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/33277/107",
+        "transcription": "Pierre Joseph Delsaux, 34 ans, cultivateur, fils de Pierre François et de Marie Marguerite Théry, et Marie Amélie Delsaux, 22 ans, fille de Pierre Louis et de Marie Élisabeth Defontaine.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 177
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "4 SEP 1851",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case IS78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Delsaux&prenom=Pierre+Joseph&only_individu_principal=1&page=3",
+        "transcription": "04/09/1851. Delsaux Pierre Joseph, 75 ans, cultivateur, conjointe Delsaux Marie Amélie Josèphe, fils de Delsaux Pierre François et de Théry Marguerite Joseph. Témoins : Delsaux Pierre Joseph, Delsaux Édouard.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +66,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case IS78), naissance : 2 DEC 1775, Epinoy, Pas-de-Calais, France (2026-12-22)",
+    "deces : date « 20 NOV 1839 » remplacée par « 4 SEP 1851 » (2026-12-24)",
+    "Le décès du 20 NOV 1839 donné par l'Excel est celui de sa sœur Julie Joseph Delsaux, 64 ans, épouse Lamandin (relevé Geneanet). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500418"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

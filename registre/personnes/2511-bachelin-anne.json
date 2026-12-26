@@ -1,0 +1,42 @@
+{
+  "sosa": 2511,
+  "generation": 11,
+  "nom": "Bachelin",
+  "prenoms": "Anne",
+  "sexe": "F",
+  "pere": 5022,
+  "mere": 5023,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 2510
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de sa fille Marguerite (Marigny-l'Église, 24 DEC 1679, 4 E 157/1 vue 140). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Quarré-les-Tombes le 1 APR 1728 (5 Mi 693/6, 90/232) (dlhermitte1). (2026-12-25)",
+    "25 ans en juillet 1678, donc née vers 1653. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

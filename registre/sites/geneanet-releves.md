@@ -43,3 +43,4 @@ Piste (niveau C, rien à conclure) : Paul Léon Aimé Roch, né le 4 octobre 186
 Clément est abonné Premium et connecté dans son Chrome : les relevés collaboratifs, les index et les registres
 numérisés réservés aux abonnés sont accessibles. Recherche : https://www.geneanet.org/fonds/individus/ (filtrer sur
 « Relevés », « Registres », « Archives » ; ignorer « Arbres »). Ne jamais saisir d'identifiant.
+- Astuce : ajouter `&with_variantes_nom=1&with_variantes_nom_conjoint=1` à l'URL de recherche fait sortir les variantes (« Chatelain » pour « Chatelin ») (2026-12-22).

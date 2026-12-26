@@ -1,0 +1,49 @@
+{
+  "sosa": 14792,
+  "generation": 13,
+  "nom": "Larcher",
+  "prenoms": "Joannis",
+  "sexe": "M",
+  "pere": 29584,
+  "mere": 29585,
+  "naissance": {
+    "date": "ABT 1551",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2DB-1J9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2DB-1J9",
+        "transcription": "Joannis Larcher : naissance ABT 1551. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2DB-1J9), non prouvé, à justifier. Autres graphies : Zuan Larcher. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

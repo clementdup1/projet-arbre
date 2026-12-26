@@ -1,0 +1,60 @@
+{
+  "sosa": 781,
+  "generation": 9,
+  "nom": "Choulet",
+  "prenoms": "Jeanne Antoine",
+  "sexe": "F",
+  "pere": 1562,
+  "mere": null,
+  "naissance": {
+    "date": "18 MAR 1697",
+    "lieu": "trevillers-25",
+    "lieu_texte": "Trévillers, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HK68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 780
+  },
+  "deces": {
+    "date": "4 APR 1779",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HK68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « CHOULET Jeanne Antoine » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

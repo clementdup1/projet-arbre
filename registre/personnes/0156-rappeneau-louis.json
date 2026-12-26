@@ -4,40 +4,155 @@
   "nom": "Rappeneau",
   "prenoms": "Louis",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 312,
+  "mere": 313,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "17 SEP 1770",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DR78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 229/3 (1759-1777)",
+        "vue": "100",
+        "url": "https://archives.nievre.fr/ark:/60877/8nstwgp0fv27/99710173-8989-4e2a-aac7-727eb3c1c76c",
+        "transcription": "Le dix sept septembre mil sept cent soixante et dix a été baptisé Louis, né de ce jour, fils légitime et posthume de deffunt Jean Rappeneau, manœuvre à Serée, et de Marie Bussy ; le parrain Louis Moneau [?] son cousin, la marraine Claudine Rappeneau, qui ont déclaré ne savoir signer.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Rappeneau",
+            "role": "père, décédé",
+            "metier": "manœuvre"
+          },
+          {
+            "nom": "Marie Bussy",
+            "role": "mère"
+          },
+          {
+            "nom": "Louis Moneau [?]",
+            "role": "parrain, cousin"
+          },
+          {
+            "nom": "Claudine Rappeneau",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "17 SEP 1792",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 203/E 8 (BM 1768-1792)",
+        "vue": "92",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53466859a0572/daogrp/0/92",
+        "transcription": "[en marge, en travers ; fins de lignes non lues] Le dix-sept septembre mil sept cent quatre vingt douze, après trois publications de bans […] dans l'église d'Island et de St André en Morvand […] la bénédiction nuptiale a été donnée à Louis Rappeneau, fils mineur de [défunt] Jean Rappeneau, manouvrier à Sérée [?] de son vivant, et de Marie Bussy sa mère […] et à Marguerite Chatelain, fille mineure de Nicolas Chatelain, laboureur à […] [?] duquel elle procède, et de défunte Marie [Courcelle ?] […] en présence de Jean Rappeneau, manouvrier à Sérée [?], son frère, de Louis Monot [?] […], de Jean Chatelain, son frère, et de […] Rousseau, chantre à Island.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Rappeneau",
+            "role": "père de l'époux, décédé",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Bussy",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Nicolas Chatelain",
+            "role": "père de l'épouse",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Marie [Courcelle ?]",
+            "role": "mère de l'épouse, décédée"
+          },
+          {
+            "nom": "Jean Rappeneau",
+            "role": "témoin, frère de l'époux",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Jean Chatelain",
+            "role": "témoin, frère de l'épouse"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 157
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "17 JAN 1848",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "5Mi17 813 (1842-1865)",
+        "vue": "334",
+        "url": "https://archives.nievre.fr/ark:/60877/lnq9c7wpkzb8/9ed5c7a1-fc6d-4db9-a8a3-6c31a7fd141a",
+        "transcription": "Acte n° 6, 17 janvier 1848. Rappeneau Jean-Baptiste, cinquante et un ans, manœuvre à Island (Yonne), fils du défunt, et Moineau [?] George, soixante-six ans, domicilié à Sérée, cousin du décédé. Louis Rappeneau, âgé de soixante-dix-neuf ans, marié à Marie Cottenot, est décédé aujourd'hui à deux heures [?] du soir dans sa maison à Sérée.",
+        "personnes_citees": [
+          {
+            "nom": "Marie Cottenot",
+            "role": "seconde épouse"
+          },
+          {
+            "nom": "Jean-Baptiste Rappeneau",
+            "role": "fils, déclarant",
+            "age": "51 ans",
+            "metier": "manœuvre"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "manœuvre"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "vivant le 2 oct 1831 (consentement notarié au mariage de son fils Jean), propriétaire, domicilié à Sérée, commune de Saint-André (Nièvre) ; acte de mariage de sosa 78, AD Aisne 5Mi1165 vue 352 (2026-12-21)",
+    "PISTE (arbre Geneanet joffroyp, niveau C, à vérifier) : mariage à Island (Yonne) le 7 septembre 1792 (AD89 4E203, BM 1768-1792, p. 93-94) ; Louis né à Sérée le 17 septembre 1770 (AD58 4E229 art. 3, p. 100/155), mort à Sérée le 17 janvier 1848 (5Mi17 813, p. 334/1078), fils de Jean Rappeneau (v. 1731-1770) et Marie Bussy (1739-1806). Relevés Geneanet : aucun relevé du mariage. (2026-12-22)",
+    "Âge (48 ans, soit ~1771) et métier (manœuvre à Sérée) cités dans l'acte de décès de sa femme sosa 157 (7 septembre 1819, 5Mi17 812 vue 549) ; frère : Jean Rappeneau, 58 ans [?]. (2026-12-22)",
+    "Remarié avec Marie Cottenot après 1819 ; elle meurt à Sérée le 24 janvier 1848, 72 ans (acte n° 7, même vue), Jean-Baptiste Rappeneau y est dit beau-fils. (2026-12-22)",
+    "naissance : date « ABT 1770 » remplacée par « 17 SEP 1770 » (2026-12-22)",
+    "Identité du décès de 1848 : le déclarant, Jean-Baptiste Rappeneau (51 ans), est né à Sérée le 5 pluviôse an IV (25 janvier 1796), fils de Louis et de Marguerite Chatelain (5Mi17 811, vue 31, n° 22, acte vu). Baptême de 1770 rattaché d'après le hameau, l'âge de 1819 (48 ans exacts) et le frère Jean. (2026-12-22)",
+    "Mariage vu : 17 septembre 1792, et non le 7 (arbre Geneanet) ; dispense de bans datée du 15. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500536"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

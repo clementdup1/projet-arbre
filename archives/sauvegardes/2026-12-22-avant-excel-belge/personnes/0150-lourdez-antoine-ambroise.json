@@ -1,0 +1,47 @@
+{
+  "sosa": 150,
+  "generation": 7,
+  "nom": "Lourdez",
+  "prenoms": "Antoine Ambroise",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1790",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 151
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "manouvrier à Beuvardes, signe « A. Lourdez » : acte de naissance de sa fille sosa 75, 6 mars 1816 (AD Aisne 5Mi1160 vue 99) (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500530"
+  },
+  "maj_le": "2026-12-21"
+}

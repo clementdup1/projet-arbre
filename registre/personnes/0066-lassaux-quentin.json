@@ -9,29 +9,137 @@
   "naissance": {
     "date": "26 JUN 1802",
     "lieu": "thin-le-moutier-08",
-    "lieu_texte": "Thin-le-Moutier, Ardennes, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/THIN-LE-MOUTIER/E 2",
+        "vue": "98",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Du huitième messidor an dix : acte de naissance de Quentin Lassaux, né le septième messidor (= 26 juin 1802) à deux heures après midi, fils de Jean Baptiste Lassaux et de Catherine Dimart son épouse en légitime mariage, demeurant en cette commune ; sexe masculin reconnu ; premier témoin Pierre Petron [?], charron, 46 ans ; second témoin Michel Martel, faiseur d'huile, 47 ans ; déclaration faite par Jean Baptiste Lassaux, père de l'enfant, qui a signé.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Lassaux",
+            "role": "père"
+          },
+          {
+            "nom": "Catherine Dimart",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre Petron",
+            "role": "témoin",
+            "age": "46 ans",
+            "metier": "charron"
+          },
+          {
+            "nom": "Michel Martel",
+            "role": "témoin",
+            "age": "47 ans",
+            "metier": "faiseur d'huile"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "12 DEC 1826",
+    "lieu": "signy-l-abbaye-08",
+    "lieu_texte": "Signy-l'Abbaye, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé de mariages, Ardennes)",
+        "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Marandelle&prenom=Jeanne+Marie&type_periode=between&from=1820&to=1830",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E419 5",
+        "vue": "29",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 19 de 1826 : L'an mil huit cent vingt six, le douze du mois de décembre, devant [Pierre Joseph Lorne ?], maire de Signy-l'Abbaye, comparaissent Quentin Lassaux, [profession ?], 24 ans, né à Librecy (dépendance de Signy-l'Abbaye), y demeurant, fils de Jean Baptiste Lassaux et de [Marie Dimart ?], et Jeanne Marie Marandel, 22 ans, née à Librecy, y demeurant, fille de [défunt ?] Jean François Marandel et de [Marie Anne ?] [Voison ?], 59 ans. Publications les dimanches 26 novembre et 3 décembre 1826. Témoin cité : Michel Marandel, 28 ans, frère germain de la future [?].",
+        "personnes_citees": [
+          {
+            "nom": "Quentin Lassaux",
+            "role": "époux",
+            "age": "24 ans"
+          },
+          {
+            "nom": "Jeanne Marie Marandel",
+            "role": "épouse",
+            "age": "22 ans"
+          },
+          {
+            "nom": "Jean François Marandel",
+            "role": "père de l'épouse"
+          },
+          {
+            "nom": "Michel Marandel",
+            "role": "témoin",
+            "age": "28 ans"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 67
   },
   "deces": {
-    "date": "26 JAN 1878",
+    "date": "25 JAN 1878",
     "lieu": "signy-l-abbaye-08",
-    "lieu_texte": "Signy-l'Abbaye, Ardennes, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Signy-l'Abbaye, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E419 12",
+        "vue": "341",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 10. L'an 1878 le 26 janvier à dix heures du matin… ont comparu Michel Marandelle, 79 ans, manouvrier, Jean Baptiste Théodore Duval, 54 ans, manouvrier, domiciliés à Librecy… que Quentin Lassaux, 75 ans, cordonnier, domicilié audit Librecy, né à Thin-le-Moutier, époux de Jeanne Marie Marandelle, 73 ans, sans profession, fils de défunt Jean Baptiste Lassaux, cordonnier, et de défunte Catherine Dimart, sans profession, tous deux domiciliés et décédés à Thin-le-Moutier, est décédé en cette commune hier 25 janvier à dix heures et demie du soir dans son domicile. [renvoi] le premier beau-frère et le second gendre du décédé.",
+        "personnes_citees": [
+          {
+            "nom": "Michel Marandelle",
+            "role": "déclarant, beau-frère",
+            "age": "79 ans",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Jean Baptiste Théodore Duval",
+            "role": "déclarant, gendre",
+            "age": "54 ans",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Jeanne Marie Marandelle",
+            "role": "épouse",
+            "age": "73 ans"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "cordonnier"
+  ],
   "residences": [],
   "indices": [
     {
@@ -50,9 +158,23 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « 26 JUN 1802 » remplacée par « ABT 1803 » (2026-12-20)",
+    "âge (36 ans) cité dans l'acte de naissance de sa fille sosa 33 (1839). MyHeritage : 1802. (2026-12-20)",
+    "Quentin Lassaux (« Quantin », « Passaux » selon la transcription) × Jeanne Marie Marandelle, née vers 1804 à Signy-l'Abbaye. Acte à ouvrir. (2026-12-20)",
+    "mariage : date « 1826 » remplacée par « 12 DEC 1826 » (2026-12-20)",
+    "Table du registre 2E419 5 (vue 30) : « Lassaux (Quentin) marié à Marandel (Jeanne Marie), 12 xbre, pages 12 et 13 ». Acte n° 19 (vue 29, page de gauche). Lecture partielle : noms des parents des époux à revérifier. (2026-12-20)",
+    "naissance : date « ABT 1803 » remplacée par « ABT 1802 » (2026-12-20)",
+    "Acte de mariage 1826 : 24 ans, né à Librecy (dépendance de Signy-l'Abbaye). MyHeritage : Thin-le-Moutier (à revoir). Acte de naissance 1802 à chercher (EDEPOT/SIGNY-L'ABBAYE/E 9, an IX-1810, ou registre de Librecy). (2026-12-20)",
+    "CORRECTION après relecture de l'acte de mariage 1826 (vue 29) : Quentin est né à Thin-le-Moutier [lecture], domicilié à Librecy (dépendance de Signy-l'Abbaye) ; père Jean Baptiste Lassaux et mère Marie Catherine Dimart tous deux décédés à Thin-le-Moutier [lecture] ; assisté de son oncle paternel et tuteur Quentin Lassaux, 65 ans, manouvrier, demeurant à Thin-le-Moutier [lecture]. Profession : [cordonnier ?]. Acte de naissance à chercher à Thin-le-Moutier (EDEPOT/THIN-LE-MOUTIER/E 2, 1793-1809). (2026-12-20)",
+    "Relecture (acte n° 19) : père et mère de l'époux décédés ; oncle paternel Quentin Lassaux (65 ans) consentant ; épouse fille majeure de défunt Jean François Marandel (décédé à Librecy) et de Marie Anne [Noison/Voison ?], 59 ans, présente ; témoin Michel Marandel, 28 ans, frère germain de l'épouse. Maire : [Pierre Joseph Lorne ?]. (2026-12-20)",
+    "naissance : date « ABT 1802 » remplacée par « 26 JUN 1802 » (2026-12-20)",
+    "Acte lu en bas de la page de droite, vue 98 (registre E 2, 1793-1809). Date calculée : 7 messidor an X = 26 juin 1802. Confirme le mariage 1826 : né à Thin-le-Moutier, père Jean Baptiste Lassaux, mère Catherine (Marie Catherine) Dimart. (2026-12-20)",
+    "deces : date « 26 JAN 1878 » remplacée par « 25 JAN 1878 » (2026-12-21)",
+    "MyHeritage donne le 26 janv. 1878 : c'est la date de l'acte ; décès le 25 à 22 h 30. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500141"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

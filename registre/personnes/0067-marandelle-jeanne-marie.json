@@ -7,22 +7,88 @@
   "pere": 134,
   "mere": 135,
   "naissance": {
-    "date": "ABT 1840",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "5 JUN 1804",
+    "lieu": "librecy-08",
+    "lieu_texte": "Librecy, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/SIGNY-L'ABBAYE/E 9",
+        "vue": "76",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Du seize prairial an douze (= 5 juin 1804) : acte de naissance de Jeanne Marie Marandelle, née ce jour à cinq heures du matin, fille de Jean François Marandelle, [tisserand ?], et de Marie Anne [Voisin ?], son épouse en légitime mariage, demeurant au hameau de Librecy dépendant de Signy-le-Grand ; sexe féminin ; premier témoin Antoine Marandelle, [tisserand ?], 45 ans ; second témoin Jean Nicolas Grimon [?] ; déclaration faite par le père Jean François Marandelle, qui a signé.",
+        "personnes_citees": [
+          {
+            "nom": "Jean François Marandelle",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Anne [Voisin ?]",
+            "role": "mère"
+          },
+          {
+            "nom": "Antoine Marandelle",
+            "role": "témoin",
+            "age": "45 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 66
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "27 AUG 1895",
+    "lieu": "signy-l-abbaye-08",
+    "lieu_texte": "Signy-l'Abbaye, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E419 15",
+        "vue": "265",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "N° 102. L'an mil huit cent quatre vingt quinze, le vingt huit du mois d'août, à neuf heures du matin […] ont comparu Jules Alcide Duval, âgé de trente cinq ans, sabotier, Isidore André Ancelet, âgé de soixante deux ans, garde champêtre, tous deux domiciliés à Librecy […] le premier petit-fils maternel et le second neveu par alliance du côté maternel de la décédée, lesquels nous ont déclaré que Jeanne Marie Marandel, âgée de quatre vingt onze ans, sans profession, domiciliée à Librecy […] où elle est née, veuve de Quentin Lassaux, en son vivant cordonnier, décédé audit Librecy […] fille de Jean François Marandel, en son vivant manouvrier, et de Marie Anne Voiron [?], en son vivant sans profession, tous deux décédés aussi audit Librecy ; est décédée en cette commune hier vingt sept du présent mois d'août, à dix heures du soir, dans son domicile.",
+        "personnes_citees": [
+          {
+            "nom": "Jules Alcide Duval",
+            "role": "déclarant, petit-fils",
+            "age": "35 ans",
+            "metier": "sabotier"
+          },
+          {
+            "nom": "Isidore André Ancelet",
+            "role": "déclarant, neveu par alliance",
+            "age": "62 ans",
+            "metier": "garde champêtre"
+          },
+          {
+            "nom": "Quentin Lassaux",
+            "role": "époux défunt"
+          },
+          {
+            "nom": "Jean François Marandel",
+            "role": "père défunt",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Anne Voiron [?]",
+            "role": "mère défunte"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +104,18 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 1840 » remplacée par « ABT 1804 » (2026-12-20)",
+    "Acte de mariage 1826 : 22 ans, née à Librecy. MyHeritage : ABT 1840 (erreur). Acte de naissance à chercher (EDEPOT/SIGNY-L'ABBAYE/E 9, an IX-1810). (2026-12-20)",
+    "naissance : date « ABT 1804 » remplacée par « 5 JUN 1804 » (2026-12-20)",
+    "Registre E 9 (an IX-1810), vue 76, page de droite, acte 4x de prairial an XII ; trouvée par la table annuelle an XI-1812 (2E/CHARLEVILLE 9, vue 5 : « Marandelle, Jeanne Marie, 16 prairial an 12 »). Parents nommés Jean François et Marie Anne, comme dans l'acte de mariage 1826 : écart avec la fiche (voir a_trancher). (2026-12-20)",
+    "vivante au décès de son mari (25 janv. 1878) : 73 ans, sans profession, à Librecy (acte n° 10, 2E419 12, vue 341). (2026-12-21)",
+    "Décès cherché, non trouvé. AD08 Signy-l'Abbaye, tables décennales décès 1873-1882 (2E/CHARLEVILLE 21, vue 25) et 1883-1892 (2E/CHARLEVILLE 23, vue 31) : pas elle sous Marandelle. ATTENTION homonyme : « Jeanne Marie Marandelle » morte à Librecy le 7 août 1880 (2E419 13, vue 40, acte n° 80) a 62 ans, épouse Thomas Célestin Moreaux, fille de Pierre François et Jeanne Marie Lelièvre (acte vu) : ce n'est pas elle. Pistes : autre commune (dont Reims, chez sa fille sosa 33, ou communes voisines), ou Signy après 1892. (2026-12-22)",
+    "Vivante le 22 juillet 1889 (acte vu) : acte de décès de sa fille Marie Sylvie Lasseaux, épouse Duval (Signy-l'Abbaye, AD08 2E419 14, vue 201, acte n° 71) : « fille de Quentin Lasseaux, en son vivant cordonnier […] et de Marie Jeanne Marandelle âgée de quatre vingt cinq ans, sans profession, domiciliée aussi à Librecy ». PISTE à vérifier : table décennale 1893-1902 (2E/CHARLEVILLE 25, vue 27) « Marandel Jeanne Marie », acte du 28 août 1895 ; acte non ouvert (2E419 15, 1891-1896), identité non confirmée. (2026-12-22)",
+    "Décès à Librecy (hameau de Signy-l'Abbaye) le 27 août 1895 à 22 h ; la table décennale porte la date de l'acte (28). Nom écrit « Marandel ». (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500142"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

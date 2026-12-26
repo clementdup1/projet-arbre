@@ -7,21 +7,45 @@
   "pere": 78,
   "mere": 79,
   "naissance": {
-    "date": "ABT 4 MAR 1853",
+    "date": "4 MAR 1853",
     "lieu": "fresnes-en-tardenois-02",
-    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1176",
+        "vue": "129-130",
+        "transcription": "Acte n°6 de 1853, 4 mars, 5 h du soir : comparaît Jean Rappeneau, 52 ans, manouvrier, domicilié à Fresnes, qui présente une fille née aujourd'hui à 1 h après-midi de lui et de Mercier Marie Florine, 43 ans, sa femme ; prénoms Joséphine Clarisse ; témoins Pierre Philippe Exlot [?] 56 ans marchand de bois, Charles Joseph Minette [?] 39 ans cultivateur ; le père déclare ne savoir signer.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Rappeneau",
+            "role": "père",
+            "age": "52 ans",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Florine Mercier",
+            "role": "mère",
+            "age": "43 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 38
   },
   "deces": {
-    "date": "entre 1850 et 1900",
+    "date": "16 JUL 1915",
     "lieu": "fresnes-en-tardenois-02",
     "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -48,12 +72,57 @@
         "niveau": "B",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0055"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "1 E 355/10_10",
+        "vue": "3",
+        "url": "https://archives.aisne.fr/ark:/63271/2283641/daogrp/0/3",
+        "transcription": "N° 9. Décès de Joséphine Clarisse Rappeneau, 61 ans [sic, marge], veuve. Du 16 juillet. — Le seize juillet mil neuf cent quinze, onze heures et demie du matin, Joséphine Clarisse Rappeneau, née à Fresnes le quatre mars mil huit cent cinquante-trois, sans profession, fille de Jean Rappeneau et de Marie Florine Mercier, décédés, veuve de Henri Jean Baptiste Bouchez, est décédée en son domicile, rue Jeannet. Dressé le seize juillet mil neuf cent quinze, six heures du soir, sur la déclaration de Paul Bouchez, trente-neuf ans, cultivateur, domicilié en cette commune, neveu de la défunte, et de Pierre Antoine Lefèvre, soixante-sept ans, cultivateur, domicilié à Beuvardes (Aisne), ami de la défunte. Maire : Antoine Isidore Chatelin.",
+        "personnes_citees": [
+          {
+            "nom": "Joséphine Clarisse Rappeneau",
+            "role": "défunte",
+            "age": "62 ans (née le 4 mars 1853)",
+            "metier": "sans profession"
+          },
+          {
+            "nom": "Jean Rappeneau",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Florine Mercier",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Henri Jean Baptiste Bouchez",
+            "role": "époux, décédé avant 1915"
+          },
+          {
+            "nom": "Paul Bouchez",
+            "role": "déclarant, neveu",
+            "age": "39 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Pierre Antoine Lefèvre",
+            "role": "déclarant, ami",
+            "age": "67 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "sans profession"
+  ],
   "residences": [],
   "indices": [
     {
@@ -65,10 +134,16 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 4 MAR 1853 » remplacée par « 4 MAR 1853 » (2026-12-21)",
+    "orthographe Rappeneau confirmée par l'acte ; l'indice MyHeritage (4 sept 1885) concerne un autre acte (2026-12-21)",
+    "orthographe de l'acte de naissance 1853 (2026-12-21)",
+    "deces : date « entre 1850 et 1900 » remplacée par « 16 JUL 1915 » (2026-12-21)",
+    "décès : acte n° 9 de 1915 (table alphabétique en vue 5). Marge : « 61 ans » alors que l'acte donne la naissance au 4 mars 1853 (donc 62 ans). Acte : veuve de Henri Jean Baptiste Bouchez (sosa 38) → il est mort avant le 16 juillet 1915. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500275",
     "ancien_projet": "P0036"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

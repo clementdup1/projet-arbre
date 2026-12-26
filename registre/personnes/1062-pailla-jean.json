@@ -1,0 +1,111 @@
+{
+  "sosa": 1062,
+  "generation": 10,
+  "nom": "Pailla",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 2124,
+  "mere": 2125,
+  "naissance": {
+    "date": "8 FEB 1665",
+    "lieu": "blombay-08",
+    "lieu_texte": "Blombay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IA63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/BLOMBAY/E 1 (1630-1712)",
+        "vue": "9",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 41 : Le huitiesme jour du mois de febvrier a esté baptizé Jean Pailla fils de Jacques Pailla et de Jeanne Charlier sa mere [sic] de Blombay, ses parin et marine Jean Boucher [?] et Poncette Pailla demeurant à Blombay.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 AUG 1702",
+    "lieu": "blombay-08",
+    "lieu_texte": "Blombay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case HY63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/BLOMBAY/E 1 (1630-1712)",
+        "vue": "198",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Jean Pailla veuf de Marie Pailla, laboureur de Blombay, et Marie Oudart fille de Jean Oudart et de Marie Damizeau [?] ses père et mère de Marby ; dispense de Reims du 3e degré d'affinité. Signatures : Pailla, Jacques Pailla, Jean Oudart (croix), Louis Picquet [?], Pierre Somme ; Noiron, curé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 1063
+  },
+  "deces": {
+    "date": "28 DEC 1706",
+    "lieu": "blombay-08",
+    "lieu_texte": "Blombay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IA63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/BLOMBAY/E 1 (1630-1712)",
+        "vue": "220",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Jean Pailla âgé de 41 ans qui était marié à Marie Oudart, inhumé au cimetière de Blombay.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « PAILLA Jean » (2026-12-22)",
+    "Veuf de Marie Pailla au mariage de 1702 ; laboureur. Parents possibles, non prouvés : Jacques Pailla, inhumé à Blombay le 21 FEB 1703 à 57 ans, et Jeanne Charlier [?], inhumée le 11 MAR 1703 à 64 ans (E 1, vue 202). Baptême vers 1664 à chercher (E 1, 1661-1668). (2026-12-24) (2026-12-24)",
+    "naissance : date « 6 FEB 1664 » remplacée par « 8 FEB 1665 » (2026-12-24)",
+    "Baptisé le 8 FEB 1665, et non le 6 FEB 1664 comme dans l'arbre Excel ; l'âge au décès (41 ans fin 1706) confirme 1665. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

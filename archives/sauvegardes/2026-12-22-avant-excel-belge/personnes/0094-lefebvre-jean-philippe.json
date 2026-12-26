@@ -1,0 +1,53 @@
+{
+  "sosa": 94,
+  "generation": 6,
+  "nom": "Lefebvre",
+  "prenoms": "Jean Philippe",
+  "sexe": "M",
+  "pere": 188,
+  "mere": 189,
+  "naissance": {
+    "date": "24 JUL 1823",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 FEB 1851",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 95
+  },
+  "deces": {
+    "date": "AFT 1879",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case PA84",
+        "note": "validation de Laurent : sans couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500361"
+  },
+  "maj_le": "2026-12-22"
+}

@@ -1,0 +1,53 @@
+{
+  "sosa": 2524,
+  "generation": 11,
+  "nom": "Lairot",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "24 NOV 1700",
+    "lieu": "menades-89",
+    "lieu_texte": "Menades, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "5 Mi 562/10",
+        "vue": "25",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490c99f0739/daogrp/0/25",
+        "transcription": "Le 24 novembre 1700 fut inhumé dans l'église le corps de Pierre Lairot aagé d'environ 70 ans vivant laboureur à Menades, en presence de Jean Lairot son fils, Louis Lairot son cousin, Charle Panetrat. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Lazare (Domecy-sur-Cure, 1 FEB 1700, 5 Mi 1359/1 vues 617-618) : laboureur à Menades. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort à Menades le 24 NOV 1700 (5 Mi 562/10, 25/305) (dlhermitte1). (2026-12-25)",
+    "À confirmer : inhumation de Pierre Lairot, laboureur, à Menades le 24 NOV 1700 (5 Mi 562/10 vue 25), âge lu « 40 [?] » sans zoom, cousin Louis Lairot ; à relire avant d'inscrire (père d'un fils marié en février 1700). (2026-12-25)",
+    "Âge relu au zoom : 70 ans, donc né vers 1630 ; un fils Jean est présent. L'inhumation est confirmée. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

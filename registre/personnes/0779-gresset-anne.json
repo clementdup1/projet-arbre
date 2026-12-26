@@ -1,0 +1,41 @@
+{
+  "sosa": 779,
+  "generation": 9,
+  "nom": "Gresset",
+  "prenoms": "Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 778
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère et tutrice de Françoise Robbe-Griller, consent à son mariage (Les Hôpitaux, 29 MAY 1758, BMS 1737-1777, vue 108) : vivante à cette date. Aussi mère de Claude Antoine (mariage du 26 NOV 1758, vue 111). (2026-12-24)",
+    "« Anne Agathe » au mariage de 1727 (23 ans) et au baptême de sa fille (1735), « Anne » dans sa signature. Baptême probable : « Anne Huguette, fille de Denis Vincent Gresset, d'Entre-les-Fourgs, cloutier aux Hôpitaux-Neufs, et de Simonne Cannelle », 23 AUG 1703 (Les Hôpitaux, BMS 1694-1727, vue 31) : âge exact, et un Cannelle parent est témoin en 1727 ; prénom différent, voir registre/propositions/sosa_779_naissance.json. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

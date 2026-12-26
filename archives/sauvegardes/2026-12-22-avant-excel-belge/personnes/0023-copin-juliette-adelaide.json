@@ -1,0 +1,85 @@
+{
+  "sosa": 23,
+  "generation": 4,
+  "nom": "Copin",
+  "prenoms": "Juliette Adélaïde",
+  "sexe": "F",
+  "pere": 46,
+  "mere": 47,
+  "naissance": {
+    "date": "6 NOV 1880",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "6 NOV 1880",
+        "lieu_texte": "Haynecourt, Nord, France",
+        "depot": "Archives départementales du Nord",
+        "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+        "vue": "487/598",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/c148de0e-a371-4c0d-bcec-35039bf89f8b",
+        "transcription": "Acte n° 18 (page gauche, bas), Naissance, marge : Copin Juliette Adélaïde. « L'an mil huit cent quatre vingt, le six Novembre, à dix heures du matin, par devant nous Henri Herbet, Maire, officier de l'état civil de la commune de Haynecourt, canton de Cambrai Ouest... a comparu François Copin âgé de vingt-six [?] ans, chaumier [?], domicilié en cette commune, lequel nous a présenté un enfant du sexe féminin né aujourd'hui à sept heures du matin, de lui déclarant et de Hortense Lefebvre âgée de vingt-six [?] ans, [profession illisible], son épouse, domiciliée en cette commune, et auquel il a déclaré vouloir donner les prénoms de Juliette Adélaïde. Témoins : François Bouchez [?] âgé de quarante-deux [?] ans... et Charles [illisible] âgé de vingt-huit [?] ans ». Marge : mention de mariage (illisible, mairie de Rumilly, Haute-Savoie ; copie de l'acte). Table annuelle 1880 (vue 488) : Copin Juliette Adélaïde, 6 novembre 1880, n° 18.",
+        "personnes_citees": [
+          {
+            "nom": "Copin Juliette Adélaïde",
+            "role": "enfant",
+            "age": "0"
+          },
+          {
+            "nom": "Copin François",
+            "role": "père",
+            "age": "26 [?]"
+          },
+          {
+            "nom": "Lefebvre Hortense",
+            "role": "mère",
+            "age": "26 [?]"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0045, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 22
+  },
+  "deces": {
+    "date": "ABT 1948",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivatrice"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, mariages civils dans le Nord, 1792-1937",
+      "type_probable": "mariage",
+      "texte": "Jules Edouard Henri Joseph DELSAUX & Juliette Adelaide COPIN | Marié : Juliette Adelaide COPIN (DELSAUX) | Âge : 26",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Indice (Clément, 2026-12-20, sans source) : décès le 5 SEP 1948, lieu inconnu (MyHeritage : ABT 1948). À chercher : acte de décès 1948. Déjà vu : Geneanet (Copin/Delsaux 1940-1960) = arbres seulement ; marge de l'acte de naissance (AD Nord 1 Mi EC 294 R 001, vue 487) = mention du mariage 1907 seulement, pas de décès. (2026-12-20)",
+    "Piste lieu du décès : famille fixée à Bourguignon-sous-Montbavin (Aisne) de 1920 à 1951 (fille Fernande née 1920 et décédée 1951 ; mari Jules domicilié là, mort à Laon en 1927). Registres de 1923-1949 non en ligne aux AD Aisne : demander l'acte du 5 SEP 1948 à la mairie de Bourguignon-sous-Montbavin (puis Laon si absent). (2026-12-20)",
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PZ97), deces : 5 SEP 1948, lieu ? (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500318",
+    "ancien_projet": "P0064"
+  },
+  "maj_le": "2026-12-22"
+}

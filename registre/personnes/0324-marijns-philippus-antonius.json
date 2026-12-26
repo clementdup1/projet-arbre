@@ -1,0 +1,77 @@
+{
+  "sosa": 324,
+  "generation": 8,
+  "nom": "Marijns",
+  "prenoms": "Philippus Antonius",
+  "sexe": "M",
+  "pere": 648,
+  "mere": 649,
+  "naissance": {
+    "date": "5 FEB 1756",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre b1-p510, b1-p510-i6",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/b1-p510.htm#b1-p510-i6",
+        "transcription": "doop-akte, 05/02/1756, Mater, p *** ; b1-p510-i6, doopkind, Philippus Marens ; vader, Petrus Josephus Marens ; moeder, Maria Francisca De Merlier, conjuges ; getuige, Bonaventura Buijs ; getuige, Theresia Marens | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0510",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 OCT 1777",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre b1-p662a, b1-p662a-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/b1-p662a.htm#b1-p662a-i4",
+        "transcription": "trouw-akte, 14/10/1777, Mater, p *** ; b1-p662a-i4, bruidegom, Philippus Antonius Marijns ; bruid, Maria Theresia De Bock ; tekst, tertio proclamati contraxerunt matrimonium ; getuige, Joannes Baptista Marijns ; getuige, Regina Van Loven ; uitvoerder, H. Camberlyn, pastor in Maetere, Mater parochie-registers b1-p662a | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0663_r",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "12 FEB 1799",
+    "lieu": "mater-be",
+    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre oa07, a07-n24",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/oa07.htm#a07-n24",
+        "transcription": "overlijdensakte, 12/02/1799, Mater ; a07-n24, overledene, Philippus Maryns, +12-02-1799 leeftijd:45j beschrijving: °Bevere ; echtgenote, Rosalia De Rycke ; Opmerking, geen-namen-van-ouders overlijdensdatum gelijk aan aktedatum genomen wegens ontbreken in bewerking | image : https://agatha.arch.be/data/images/517/517_9999_999_758257_000/0_0192",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=486605 : https://www.prosapia.be/codigav2.php?p=486605 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

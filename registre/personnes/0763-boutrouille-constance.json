@@ -10,8 +10,20 @@
     "date": "26 APR 1728",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "52",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/89371133-8414-4a60-977c-8514f3bec3f1",
+        "transcription": "Constantia Boutrouille, filia legitima Joannis et Mariae Aldegondis Delaporte, baptisée le 26 avril 1728. Parrain Joannes Boutrouille, marraine Constantia Laurens [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,20 @@
     "date": "23 JAN 1799",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1793-1806)",
+        "vue": "81",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/5gd2t8fnhr7m/7bf697ef-42ad-494c-abcf-e39eb0914a36",
+        "transcription": "Acte du 4 pluviôse an VII : Constance Boutrouille, journalière, 71 ans, fille de Jean Boutrouille et de Marie Aldegonde Delporte, épouse de Nicolas Paul.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -34,5 +58,5 @@
   "origine": {
     "myheritage": "I500435"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

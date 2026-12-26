@@ -10,7 +10,7 @@
     "date": "26 AUG 1879",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,17 +21,46 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/gj1879.htm#j14",
         "transcription": "Marie Emma Leyman, ° 26-08-1879, père Augustinus Leyman, mère Pelagie Verbeken | image : Agatha (arch.be), connexion requise",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, naissances 1871-1880, acte n° 14",
+        "vue": "12",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_023/0_0012",
+        "transcription": "Marge : « 26 Augusti, N° 14, Leyman, Marie Emma » ; le texte nomme le père Augustinus Leyman (lecture de l'image à l'écran, texte manuscrit non transcrit en entier)",
+        "personnes_citees": [
+          {
+            "nom": "Augustinus Leyman",
+            "role": "père"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 20
+  },
   "deces": {
-    "date": null,
+    "date": "1940",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case BL97",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,9 +68,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Prosapia p=141444 : https://www.prosapia.be/codigav2.php?p=141444 (2026-12-20)"
+  ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-22"
 }

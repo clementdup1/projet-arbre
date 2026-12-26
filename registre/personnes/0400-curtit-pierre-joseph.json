@@ -1,0 +1,84 @@
+{
+  "sosa": 400,
+  "generation": 8,
+  "nom": "Curtit",
+  "prenoms": "Pierre Joseph",
+  "sexe": "M",
+  "pere": 800,
+  "mere": 801,
+  "naissance": {
+    "date": "13 JAN 1726",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, B 1713-1736 (f. 101)",
+        "vue": "19",
+        "url": "https://archives.doubs.fr/ark:/25993/lc8vm1324zbx/bf496f19-b15f-43e7-a7d7-884b8bfef492",
+        "transcription": "Petrus Josephus filius Claudii Stephani Curtil et Margaretae Ursulae Jobin, natus et baptisatus fuit die decima tertia januarii anno 1726. Susceptores Petrus Josephus Gurney et Maria Theresia Jobin, uterque hujus loci.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "21 FEB 1757",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790 (1757)",
+        "vue": "114",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/47a3b683-c654-439d-9934-8870bda2068a",
+        "transcription": "Matrimonium fuit celebratum in facie ecclesiae coram me parocho de Chamesol inter Petrum Josephum Curtil ex una parte et Suzannam Bonnot de Blamont ex altera, die vigesima prima mensis februarii 1757. Signent H. F. Romain, J. C. Riyot.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 401
+  },
+  "deces": {
+    "date": "21 DEC 1778",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "237",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/fa2406a2-d12e-40ba-bc07-5ecf8e935219",
+        "transcription": "Pierre Joseph fils de feu Claude Etienne Curtil, époux de Suzanne Bonnot, de Chamesol, âgé d'environ cinquante quatre ans, est mort le vingt un décembre 1778 et a été enterré le lendemain, en présence de Jean Baptiste Poupeney et d'Ermenfroid Frézard.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de son fils Claude Joseph (sosa 200), Chamesol, 24 OCT 1765, vue 157 (« Petri Josephi Curtil »). (2026-12-24)",
+    "Autres enfants baptisés à Chamesol : Marie Josèphe (16 DEC 1757, vue 117), Marie Thérèse (FEB 1761, parrain Honoré François Romain, vue 138), un fils (DEC 1763, vue 148). (2026-12-24)",
+    "Deux baptêmes possibles à Chamesol (B 1713-1736) : 11 FEB 1719, fils de Joseph Curtil et de Catherine Gudet [?] (vue 8), et 13 JAN 1726, fils de Claude Étienne Curtil et de Marguerite Ursule Jobin (vue 19). Absent des tables de décès 1793-1812 : mort avant 1793. (2026-12-24)",
+    "Le décès (1778, fils de feu Claude Étienne Curtil) tranche entre les deux baptêmes possibles : celui du 13 JAN 1726. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

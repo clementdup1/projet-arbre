@@ -1,0 +1,68 @@
+{
+  "sosa": 7423,
+  "generation": 12,
+  "nom": "Poli",
+  "prenoms": "Christina",
+  "sexe": "F",
+  "pere": 14846,
+  "mere": 14847,
+  "naissance": {
+    "date": "1 AUG 1633",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2PN-T43",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2PN-T43",
+        "transcription": "Christina Poli : naissance 1 AUG 1633. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "1 AUG 1633",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2PN-T43",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2PN-T43",
+        "transcription": "Christina Poli : bapteme 1 AUG 1633. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 7422
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2PN-T43), non prouvé, à justifier. Autres graphies : Christina Polli. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,39 @@
+{
+  "sosa": 334,
+  "generation": 8,
+  "nom": "Noterman",
+  "prenoms": "Jacobus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": "volkegem-be",
+    "lieu_texte": "Volkegem, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "deces : donnée de l'arbre Prosapia (p=216520), sans acte lié (2026-12-20)",
+    "Prosapia p=216520 : https://www.prosapia.be/codigav2.php?p=216520 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

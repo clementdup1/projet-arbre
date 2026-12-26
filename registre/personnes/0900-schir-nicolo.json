@@ -1,0 +1,84 @@
+{
+  "sosa": 900,
+  "generation": 9,
+  "nom": "Schir",
+  "prenoms": "Nicolo'",
+  "sexe": "M",
+  "pere": 1800,
+  "mere": 1801,
+  "naissance": {
+    "date": "28 JAN 1662",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GL79-7RF",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GL79-7RF",
+        "transcription": "Nicolo' Schir : naissance 28 JAN 1662. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "28 JAN 1662",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GL79-7RF",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GL79-7RF",
+        "transcription": "Nicolo' Schir : bapteme 28 JAN 1662. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "11 JUN 1691",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GL79-7RF",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GL79-7RF",
+        "transcription": "Mariage Nicolo' Schir x Maria Ciech, 11 JUN 1691. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 901
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GL79-7RF), non prouvé, à justifier. Autres graphies : Nicolai Schir. FamilySearch cite : Folgaria, naissances vol. IV (1653-1703), p. 60, n° 7 : Nicolaus, fils de Michaelis et Apollonia, de Trambileno, 2e épouse. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

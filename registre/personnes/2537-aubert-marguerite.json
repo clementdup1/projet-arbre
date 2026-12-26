@@ -1,0 +1,39 @@
+{
+  "sosa": 2537,
+  "generation": 11,
+  "nom": "Aubert",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean (Cierges, 22 NOV 1701, 5Mi1165 vue 80). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : née en 1646, fille de Guillaume Aubert et Jeanne Crevet (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

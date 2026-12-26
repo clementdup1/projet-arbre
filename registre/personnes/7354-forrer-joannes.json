@@ -1,0 +1,67 @@
+{
+  "sosa": 7354,
+  "generation": 12,
+  "nom": "Forrer",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": 14708,
+  "mere": 14709,
+  "naissance": {
+    "date": "ABT 1587",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LR46-X7Q",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LR46-X7Q",
+        "transcription": "Joannes Forrer : naissance ABT 1587. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "2 MAR 1615",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LR46-X7Q",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LR46-X7Q",
+        "transcription": "Mariage Joannes Forrer x Margarita Rella, 2 MAR 1615. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7355
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LR46-X7Q), non prouvé, à justifier. Autres graphies : Joannis Forer. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

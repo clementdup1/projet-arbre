@@ -4,22 +4,98 @@
   "nom": "Filz",
   "prenoms": "Olderico Guerrino",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 28,
+  "mere": 29,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "14 JUN 1892",
+    "lieu": "rovereto-it",
+    "lieu_texte": "Rovereto, Trentin-Haut-Adige, Italie",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "presse",
+        "niveau": "B",
+        "depot": "Gallica (Journal officiel, lois et décrets)",
+        "cote": "JO du 10 septembre 1933, p. 9604, 3e colonne",
+        "vue": "f16",
+        "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6546547h/f16.item.r=filz",
+        "transcription": "FILZ (Olderico), maçon, né le 11 [ou 14 ?] juin 189[2 ?] à Rovereto (Italie), demeurant à Vieux-Charmont (Doubs), ayant six enfants mineurs : 1° Guiseppina, née le 15 mars 1920 à Rovereto ; 2° Lino, né le 3 janvier 1922 à Rovereto ; 3° César, né le 1er mars 1923 à Rovereto ; 4° Assunta, née le 10 mars 1925 à Vanza-de-Trambilleno ; 5° Maria, née le 31 juillet 1929 à Vieux-Charmont ; 6° Natale, né le 22 décembre 1931 à Vieux-Charmont. — Remise totale.",
+        "personnes_citees": [
+          {
+            "nom": "Olderico Filz",
+            "role": "naturalisé",
+            "metier": "maçon"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "arbre FamilySearch consulté par Clément (2026-12-21), sans accès aux registres",
+        "transcription": "Naissance vers Rovereto, 14 juin 1892 (données concordantes avec les informations de l'arbre de Clément). Non prouvé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "cote": "fiche nascita_2019508, id_access 895777",
+        "url": "https://www.natitrentino.mondotrentino.net/",
+        "transcription": "Olderico Guerrino Filz, né le 14 juin 1892, père Basilio, mère Giuseppina Trojer, paroisse Sacco - S. Giovanni Battista (Rovereto) ; aussi nascita_1346123 (Serrada) : Olderico Filz, même date, père Cesare, mère Giuseppina Troier.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      },
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHVF-YCZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHVF-YCZ",
+        "transcription": "Olderico Guerrino Filz : naissance 14 JUN 1892. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
   },
-  "bapteme": null,
+  "bapteme": {
+    "date": "16 JUN 1892",
+    "lieu": "rovereto-it",
+    "lieu_texte": "San Giovanni Battista, Sacco, Rovereto, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHVF-YCZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHVF-YCZ",
+        "transcription": "Olderico Guerrino Filz : bapteme 16 JUN 1892. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "12 FEB 1919",
+    "lieu": "rovereto-it",
+    "lieu_texte": "San Giovanni Battista, Rovereto, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHVF-YCZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHVF-YCZ",
+        "transcription": "Mariage Olderico Guerrino Filz x Amelia Bisoffi, 12 FEB 1919. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
     "conjoint": 15
   },
   "deces": {
@@ -31,7 +107,9 @@
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "maçon"
+  ],
   "residences": [
     {
       "date": "1931",
@@ -90,11 +168,17 @@
     "MyHeritage (non fiable) donnait naissance : 14 JUN 1892, Rovereto, Trentin-Haut-Adige, Italie",
     "MyHeritage (non fiable) donnait bapteme : 16 JUN 1892, Sacco, Rovereto, Trento, Italia",
     "MyHeritage (non fiable) donnait deces : 1964, ?",
-    "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées"
+    "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
+    "Naturalisation (décret du JO du 10 sept. 1933, p. 9604) : né à Rovereto, maçon à Vieux-Charmont. Jour et année de naissance difficiles à lire sur la reproduction (bord de page) : Clément avait trouvé le 14 juin 1892, à confirmer par l'acte de Rovereto/Sacco. Six enfants mineurs dont Giuseppina (= sosa 7 Claudine Pierrette Filz, née en 1936 à Vieux-Charmont, donc postérieure au décret ; à ne pas confondre avec Guiseppina, 1920). Parents : à chercher (Clément : mère Giuseppina Trojer/Troier/Trair ; arbre FamilySearch, non prouvé, niveau arbre tiers). (2026-12-21)",
+    "Correction de la note précédente : Claudine Pierrette Filz (sosa 7, née en 1936) est postérieure au décret de 1933 et ne figure pas parmi les six enfants listés ; Guiseppina (1920) est une autre enfant du couple. (2026-12-21)",
+    "Recherche du mariage Filz × Bisoffi (2026-12-21) : non trouvé. Geneanet : 5 résultats par nom (Olderico Filz, puis Amelia Bisoffi), tous des arbres, aucun relevé. FamilySearch : session non connectée, collection diocèse de Trente (1430983) inaccessible. Nati in Trentino : pas de mariages ; enfants du couple nés à Sacco (Rovereto) le 15 MAR 1920, 1922 et 1923, donc mariage probable vers 1919 (déduction). À reprendre : FamilySearch connecté, Trambileno et Sacco, 1918-1920. (2026-12-21)",
+    "Mariage Filz × Bisoffi, 2e passage (2026-12-21, FamilySearch connecté, collection 1430983) : aucun mariage du couple dans l'index (recherches Filz + conjoint Bisoffi ; Olderico Filz ; Amelia Bisoffi mariage 1913-1921). Seuls les baptêmes des parents (1892, 1896) et des 3 enfants (1920-1923). Image du baptême de Giuseppina (ark:/61903/1:1:QLRG-Z5WY) visible seulement en centre FamilySearch ou bibliothèque affiliée. À voir sur place : ce baptême et celui d'Amelia (Trambileno 1896), mention marginale possible du mariage. (2026-12-21)",
+    "Père identifié par les relevés : Cesare Basilio Filz (nommé Cesare à Serrada, Basilio à Sacco, Cesare Basilio pour cinq frères et sœurs, 1889-1899). Proposition en attente : registre/propositions/italie_filz_bisoffi.json. (2026-12-24)",
+    "Arbre FamilySearch (fiche PHVF-YCZ), non prouvé, à justifier. (2026-12-25)"
   ],
   "origine": {
     "myheritage": "I500010",
     "ancien_projet": "P0037"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-25"
 }

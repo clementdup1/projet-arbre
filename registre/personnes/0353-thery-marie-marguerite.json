@@ -1,0 +1,50 @@
+{
+  "sosa": 353,
+  "generation": 8,
+  "nom": "Théry",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "24 OCT 1813",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Thery&prenom=Marie+Marguerite&only_individu_principal=1&page=1",
+        "transcription": "24/10/1813. Théry Marguerite Josèphe, 74 ans, cultivatrice, conjoint Delsaux Pierre François. Témoins : Delsaux Pierre Joseph et Joachim Joseph, fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Pierre Joseph Delsaux (sosa 176), 1811 ; « Marguerite Josèphe » aux décès (relevés). (2026-12-24)",
+    "Piste Geneanet (arbre dmdoyen, actes transcrits par l'auteur ; Pas-de-Calais, site bloqué) : 1739-1813, 34 ans à son mariage, fille de Jean Philippe Antoine Théry, fermier, et Marie Anne Joseph Mortercrete. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

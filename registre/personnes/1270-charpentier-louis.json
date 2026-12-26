@@ -1,0 +1,71 @@
+{
+  "sosa": 1270,
+  "generation": 10,
+  "nom": "Charpentier",
+  "prenoms": "Louis",
+  "sexe": "M",
+  "pere": 2540,
+  "mere": 2541,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "23 NOV 1717",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "110",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/110",
+        "transcription": "Le mardy vingt trois de novembre : Louis Charpentier, fils de deffunt Sébastien Charpentier vivant laboureur et de Marie Cheval ; Marie Magdeleine Robert, fille de deffunt Gilles Robert vivant laboureur et de Magdeleine Gallé [ou Hallé] ; tous de cette paroisse. Dispense de consanguinité au 4e degré, accordée à Soissons le 30 octobre 1717.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1271
+  },
+  "deces": {
+    "date": "10 JUN 1748",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "236",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/236",
+        "transcription": "Mil sept cent quarante huit le dix de juin est décédé Louis Charpentier laboureur en cette paroisse âgé de cinquante six ans marié avec Magdelaine Robert. Présents : Sébastien Charpentier, laboureur ; Nicolas Charpentier, laboureur de Vézilly ; Jean Baptiste Charpentier, fils du défunt ; Nicolas Blin, charron à Cierges.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie (Cierges, 5Mi1165 (1676-1752) vue 201, 17 OCT 1741) : laboureur à Cierges, présent. Frères Sébastien et Philippe. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Cierges le 23 NOV 1717 (110/258) ; né le 4 DEC 1692, mort le 10 JUN 1748 (genea12018). (2026-12-25)",
+    "Baptême à chercher : 4 DEC 1692 (Geneanet), compatible avec 56 ans en juin 1748. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

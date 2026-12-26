@@ -1,0 +1,54 @@
+{
+  "sosa": 579,
+  "generation": 9,
+  "nom": "Aubiot",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": 1158,
+  "mere": 1159,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 578
+  },
+  "deces": {
+    "date": "27 APR 1782",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "278",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/278",
+        "transcription": "L'an mil sept cent quatre vingt deux, le vingt sept avril est décédée Marie Marguerite Aubert agée de soixante neuf ans, femme de François Carouge manouvrier, en sa présence et de Robert et Balthazard Dodement [?] ses neveux maçons.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de sa fille Marie Marguerite (Villers-sur-Fère, 25 SEP 1742, 5Mi1189 (1728-1751) vue 118) ; nom lu « Aubiot [?] », « Oubiot » ou « Aublot » possibles. Frère Nicolas. (2026-12-24)",
+    "Vivante et présente à Villers-sur-Fère le 8 JAN 1770 (mariage de sa fille), nom lu « Aubert [?] » dans cet acte, « Aubiot [?] » au baptême de 1742. (2026-12-24)",
+    "Nommée « Marguerite Aubert », lecture nette, à son mariage (14 NOV 1741), comme son père ; environ 27 ans, donc née vers 1714. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

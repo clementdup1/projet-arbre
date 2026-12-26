@@ -1,0 +1,54 @@
+{
+  "sosa": 627,
+  "generation": 9,
+  "nom": "Bourdillat",
+  "prenoms": "Gabrielle",
+  "sexe": "F",
+  "pere": 1254,
+  "mere": 1255,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 626
+  },
+  "deces": {
+    "date": "6 OCT 1766",
+    "lieu": "marigny-l-eglise-58",
+    "lieu_texte": "Marigny-l'Église, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 157/3",
+        "vue": "62",
+        "url": "https://archives.nievre.fr/ark:/60877/kj43d8tmlpwg",
+        "transcription": "Gabrielle Bourdillat femme de Jean Solivot manouvrier à la Tronçois, âgée d'environ soixante et dix ans, est morte le six 8bre et le sept inhumée, en présence dudit Solivot son mari, de Jean Jacqueau [?] son voisin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie (Quarré-les-Tombes, 29 JAN 1760, 4 E 318/E 5 vue 76) ; sans doute remariée à Jean Soliveau [?], dit beau-père de l'épouse. (2026-12-24)",
+    "Piste Geneanet (joffroyp) : vers 1706-1766, fille de Damasse Bourdillat et Marguerite Finot. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Marigny-l'Église le 6 OCT 1766 (4 E 157/3, 62/181), remariée le 14 MAY 1745 à Jean Solivot (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

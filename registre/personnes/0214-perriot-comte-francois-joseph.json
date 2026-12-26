@@ -4,30 +4,66 @@
   "nom": "Perriot Comte",
   "prenoms": "Francois Joseph",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 428,
+  "mere": 429,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "21 NOV 1752",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1751-1769 (1752, f. 11)",
+        "vue": "26",
+        "url": "https://archives.doubs.fr/ark:/25993/9wmc0rp25f6k/1d8893a6-91d1-494b-8732-db9c01bb4702",
+        "transcription": "François Joseph, fils de Pierre Joseph Perriot-Compte et de Anne Claude Humbert, des Seignottes de Maîche, laboureurs de profession, est né en légitime mariage le vingt et unième jour de novembre 1752 et a été baptisé le jour suivant. Parrain Claude Joseph Barbier, du Plain Bois du Miroir ; marraine Ursule Parent, du Friollet.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "25 OCT 1780",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1770-1790",
+        "vue": "159-160",
+        "url": "https://archives.doubs.fr/ark:/25993/xv186gkzwr52/eb8b7224-9fc6-4079-be7b-54da719ae9c1",
+        "transcription": "Mariage entre François Joseph, fils de Pierre Joseph Perriot-Comte, laboureur des Seignottes de Maîche, et d'Anne Claude Humbert, ses père et mère, âgé de vingt-huit ans, du consentement de son père et de sa mère, et Jeanne Ursule Théodore, fille de Charles Joseph Guyot, laboureur des Bichets, et d'Anne Marie Morel, aussi ses père et mère qui consentent au mariage, âgée de vingt-trois ans. Témoins Jean Baptiste Humbert, Maximin Perriot-Comte, Jean Baptiste Perriot-Comte, Alexandre Guyot, parents des époux.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 215
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "14 APR 1842",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1813-1867 (1842, acte n° 4)",
+        "vue": "172",
+        "url": "https://archives.doubs.fr/ark:/25993/3w4d91nfs72c/30578d08-29a9-4d06-b7b3-047cee9e81c4",
+        "transcription": "Acte du 15 avril 1842 : le jour d'hier à dix heures du soir, François Joseph Périocomte, âgé de quatre-vingt-douze ans, rentier, époux de feue Jeanne Ursule Téodore Guyot, fils de Pierre Joseph et de Anne Claude Humbert, est décédé en sa demeure aux Seignottes, hameau de Maîche.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Âge (56 ans) cité dans l'acte de mariage de sa fille, sosa 107 (1807) ; cultivateur à Maîche. (2026-12-20)",
+    "Vivant le 21 APR 1832, cultivateur aux Seignottes (Maîche), dit 77 ans (décès de sa femme). (2026-12-24)",
+    "naissance : date « ABT 1751 » remplacée par « 21 NOV 1752 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500352"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

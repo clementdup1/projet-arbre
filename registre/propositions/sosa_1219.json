@@ -1,0 +1,32 @@
+[
+ {
+  "sosa": 1219,
+  "evenement": "naissance",
+  "date": "11 DEC 1691",
+  "lieu": "Sergy, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1182 (1675-1753)",
+   "vue": "49",
+   "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/49",
+   "transcription": "onziesme jour de decembre mil six cent quatre vingt onze a esté née et baptizée marguerite fille de charle priollet mareschal et de Jeanne Jobert sa femme. Parain Jacque Cotteretz, marainne Nicolle Hubié."
+  }
+ },
+ {
+  "sosa": 1219,
+  "evenement": "deces",
+  "date": "15 JAN 1764",
+  "lieu": "Sergy, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1182 (1754-1775)",
+   "vue": "74",
+   "url": "https://archives.aisne.fr/ark:/63271/vtab0d7ee2fb96cbb5e/daogrp/0/74",
+   "transcription": "le quinzième jour du mois de Janvier est décédée Margueritte Priollet veuve de Jean Crapart, agée d'environ soixante sept ans."
+  }
+ }
+]

@@ -1,0 +1,52 @@
+{
+  "sosa": 862,
+  "generation": 9,
+  "nom": "Morel",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "25 OCT 1750",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1750 (1750, f. 10 v.)",
+        "vue": "175",
+        "url": "https://archives.doubs.fr/ark:/25993/27k63cdtbwv1/f3ea6b52-254f-4e55-861c-6bac689c22f7",
+        "transcription": "Jean Baptiste Morel, des Breuseux, laboureur, âgé environ de soixante et douze ans, muni des sacrements de l'église, a rendu son âme à Dieu le vingt-cinquième jour du mois d'octobre mil sept cent cinquante, et fut inhumé dans l'église de Maîche le jour suivant, présents les sieurs Blaise Joseph Voisard, prêtre, Jean Claude Joly, recteur d'école.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Cité mort (« fut ») au mariage de sa fille Anne Marie (Maîche, 26 JAN 1751) ; des Bréseux. (2026-12-24)",
+    "Des Bréseux. Mariage avec Anne Antoine Jacquot absent de Maîche en 1706-1716 (q40twbxlkr52) ; les mariages de Maîche 1717-1736 manquent. (2026-12-24)",
+    "Autres filles mariées à Maîche : Marguerite Ursule avec Jacques Joseph Coulon le 16 MAY 1747 (27k63cdtbwv1, vue 130), Jeanne Antoine avec Blaise Joseph Burnequel [?] le 11 AUG 1751 (9wmc0rp25f6k, vue 9). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

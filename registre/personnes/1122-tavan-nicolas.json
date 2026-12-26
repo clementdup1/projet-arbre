@@ -1,0 +1,38 @@
+{
+  "sosa": 1122,
+  "generation": 10,
+  "nom": "Tavan",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Jeanne (Saint-Jorioz, 12 FEB 1756, EDEPOT 242 GG 8 vue 66) : mort avant cette date ; nom lu « Tovan[d ?] », « Thavan » pour sa fille en 1760. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

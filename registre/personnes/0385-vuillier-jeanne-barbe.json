@@ -20,9 +20,21 @@
   "deces": {
     "date": "8 JAN 1789",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1760-1790",
+        "vue": "161",
+        "url": "https://archives.doubs.fr/ark:/25993/dtf8k0n2lwhs/50dbf699-e7aa-4d88-8fee-b8a738373a04",
+        "transcription": "Jeanne Barbe Vuillier, épouse de Pierre Simon Roch, laboureur à Provenchère, âgée de soixante-huit ans, est morte le huit janvier 1789 ; inhumée le lendemain, en présence de Pierre Joseph, fils de Claude Philippe Roch, et d'Antoine Joseph, fils de feu François Xavier Racine.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -49,5 +61,5 @@
   "origine": {
     "myheritage": "I500179"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,38 @@
+{
+  "sosa": 1588,
+  "generation": 10,
+  "nom": "Richard",
+  "prenoms": "Claude François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "De Cour ; père cité aux baptêmes de ses enfants Jean François (10 JUN 1694), Jeanne Ursule (22 DEC 1696), Pierre Joseph (sosa 794, 28 APR 1699) et Charles François (24 DEC 1701), Cour-Saint-Maurice, BMS 1691-1705, vues 22, 25, 28, 30. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

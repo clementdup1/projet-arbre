@@ -1,0 +1,39 @@
+{
+  "sosa": 323,
+  "generation": 8,
+  "nom": "Derweduwen",
+  "prenoms": "Maria Catharina",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "ABT 1838",
+    "lieu": "asper-be",
+    "lieu_texte": "Asper, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=363484 : https://www.prosapia.be/codigav2.php?p=363484 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

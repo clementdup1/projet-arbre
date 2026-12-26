@@ -20,9 +20,21 @@
   "deces": {
     "date": "30 DEC 1823",
     "lieu": "les-plains-et-grands-essarts-25",
-    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Plains-et-Grands-Essarts, D 1793-1842",
+        "vue": "106",
+        "url": "https://archives.doubs.fr/ark:/25993/zm534dt2ng0q/3a59773d-be53-49fa-b2c4-9f1cc6e27dd0",
+        "transcription": "N° 9, 31 décembre 1823. François Xavier Pêche, 50 ans, cultivateur, mari de la défunte, et Marcelin Courvoisier, 43 ans, voisin, déclarent que hier trente décembre à onze heures du soir Marie Rose Frossard, 46 ans, fille de feu Alexis Frossard et de défunte Marie Anne Simonin, cultivatrice, est décédée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +50,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "L'acte de mariage de son fils (Charquemont, 13 APR 1846, vue 24, extrait mortuaire cité) la dit décédée aux Plains-et-Grands-Essarts le 31 décembre 1823 ; MyHeritage dit le 30. Acte de décès à voir. (2026-12-22)",
+    "Âges cités : 29 ans au mariage (19 APR 1807), 46 ans au décès (30 DEC 1823), donc née vers 1777-1778 et non 1772 ; meunière à Ocourt (Suisse) avant son mariage : y chercher sa naissance. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500338"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

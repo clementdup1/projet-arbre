@@ -1,0 +1,68 @@
+{
+  "sosa": 170,
+  "generation": 7,
+  "nom": "Van de Velde",
+  "prenoms": "Constantinus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1748",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 MAR 1778",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b5-p109, b5-p109-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b5-p109.htm#b5-p109-i3",
+        "transcription": "trouw-akte, 14/03/1778, Gavere, p **** ; b5-p109-i3, tekst, die 14ta martii 1778 coram me infrascripto obtenta dispensatione super tribus bannis et tempore clauso legitime contraxerunt matrimonium Constantinus Van de Velde et Maria Theresia Wymaere cum legimationis prolis ab ipsa nata quarta 9bris 1776 et in baptismo nominata Hubertus coram his testibus nempe R. D. Philippus Le cat et Theresia Van Poucke coram quibus testibus etiam praefatus Constantinus prolem ut suam ab ipsa generandam J. L. Kieckepoost Pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0109_r",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "1 MAR 1816",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, état civil, décès 1816, acte n° 5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/oj1816.htm#j5",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=207471 : https://www.prosapia.be/codigav2.php?p=207471 (2026-12-20)",
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case AY78), naissance : 1748, Dikkelvenne, Belgique (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

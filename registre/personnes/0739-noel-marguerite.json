@@ -1,0 +1,67 @@
+{
+  "sosa": 739,
+  "generation": 9,
+  "nom": "Noël",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": 1478,
+  "mere": 1479,
+  "naissance": {
+    "date": "12 MAR 1715",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "106",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/31dbe37a-d3f8-40e8-9daa-d812f128540a",
+        "transcription": "hac die duodecima martii 1715 baptisata fuit margaritta catharina noë filia legitima petri antonii et mariae catharinae cuvilliers, quam susceperunt martinus Blousez et Ysabella Laurens. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 738
+  },
+  "deces": {
+    "date": "3 OCT 1782",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "12",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/16ae6a8b-f8cf-44d2-949d-da10a615c2ed",
+        "transcription": "L'an mil sept cent quatrevingt Deux le vendredy quatre du mois D'octobre le corps de Marie Marguerite noël âgée de soixante sept ans épouse de Défunt hubert philippe boutrouille journaliers décédée le trois le matin du mois susdit a été inhumée dans le Cimetière de cette église.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Henriette Josephe (Haynecourt, BMS 1658-1780 (5 Mi 013 R 012), vue 281, 24 OCT 1780) : vivante. (2026-12-24)",
+    "Baptême possible vu : margaritta catharina noë, fille légitime de Pierre Antoine et de Marie Catherine Cuvilliers, Haynecourt, 12 MAR 1715 (5 Mi 013 R 012 vue 106 et second exemplaire vue 29). Conforme à l'arbre mimie83 ; non inscrit : aucun acte lu ne donne son âge ni ses parents. À confirmer par sa sépulture (après octobre 1780). (2026-12-25)",
+    "Absente de la table des décès 1792-an X de Haynecourt. BMS 1781-92 (41w2rgsk8lnx) parcouru sans succès : vues 9-11, 13-17, 19-26, 60, 63-64 ; restent 3-7, 12, 27-59, 61, 62. (2026-12-25)",
+    "67 ans à son décès : confirme le baptême du 12 mars 1715. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

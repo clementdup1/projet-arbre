@@ -1,0 +1,40 @@
+{
+  "sosa": 567,
+  "generation": 9,
+  "nom": "Mermilliod",
+  "prenoms": "Perrine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Maître Bazin (Les Villards-sur-Thônes, 12 JUL 1763, EDEPOT 302 GG 2 vue 70) : morte avant cette date. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : 1698-1757, Les Villards-sur-Thônes (josettev). (2026-12-25)",
+    "Sépulture probable, non inscrite : Perrine Mermilliod, morte le 17 MAR 1757, environ 60 ans, Les Villards-sur-Thônes (EDEPOT 302 GG 2, vue 218) ; ni mari ni parents nommés. Voir registre/propositions/sosa_283-567.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

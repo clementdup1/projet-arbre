@@ -7,10 +7,10 @@
   "pere": 12,
   "mere": 13,
   "naissance": {
-    "date": "1930",
+    "date": "12 FEB 1930",
     "lieu": "valentigney-25",
-    "lieu_texte": "Valentigney, Doubs,  France",
-    "statut": "a_verifier",
+    "lieu_texte": "Valentigney, Doubs, France",
+    "statut": "famille",
     "sources": [
       {
         "type": "recensement",
@@ -73,24 +73,53 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0006, vérification : confirme"
+      },
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "12 NOV 1955",
+    "lieu": "vieux-charmont-25",
+    "lieu_texte": "Vieux-Charmont, Doubs, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 7
   },
   "deces": {
     "date": "5 NOV 2007",
     "lieu": "montbeliard-25",
-    "lieu_texte": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Montbéliard, Doubs, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": {
     "date": null,
@@ -177,11 +206,12 @@
   ],
   "notes": [
     "acquis — source : arbre MyHeritage de Clément, non prouvé",
-    "T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)"
+    "T0003 : naissance précisé(e) par l'acte (avant : 12 FEB 1930 à Valentigney, Doubs,  France)",
+    "naissance : date « 1930 » remplacée par « 12 FEB 1930 » (2026-12-20)"
   ],
   "origine": {
     "myheritage": "I500005",
     "ancien_projet": "P0006"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

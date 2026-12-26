@@ -1,0 +1,71 @@
+{
+  "sosa": 1210,
+  "generation": 10,
+  "nom": "Levasseur",
+  "prenoms": "Jacques",
+  "sexe": "M",
+  "pere": 2420,
+  "mere": 2421,
+  "naissance": {
+    "date": "29 AUG 1701",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "149",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/149",
+        "transcription": "Baptisé le 31 août 1701 : Jacques né de deux jours, fils de Toussaint Levasseur et d'Antoinette Blanzy sa femme. Parrain Jacque Sellier, marraine Louise Prieur.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 APR 1722",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "6",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/6",
+        "transcription": "Jacque Levasseur fils de feu Toussaint Levasseur et d'Antoinette Blanzy ; Anne Guiart fille de Philippe Guiart et de feue Jeanne Bayot. En présence du père et des parents et amis.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1211
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Joseph (Beuvardes, 26 NOV 1749, 5Mi1159 (1722-1753) vue 258) : garde de la terre de Beuvardes, mort avant cette date. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Beuvardes le 28 APR 1722, né le 29 AUG 1701, mort le 21 SEP 1733, fils de Toussaint Levasseur et Antoinette Blanzy, donc frère de Pierre (1198) (thomas4824). (2026-12-25)",
+    "À trancher : décès d'un Jacques Levasseur, environ 30 ans, le 21 SEP 1733 à Beuvardes (1722-1753, vue 84), sans femme ni métier cités. JSON : registre/propositions/sosa_1210_deces.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

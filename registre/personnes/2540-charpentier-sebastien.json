@@ -1,0 +1,51 @@
+{
+  "sosa": 2540,
+  "generation": 11,
+  "nom": "Charpentier",
+  "prenoms": "Sébastien",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "4 MAY 1716",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "106",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/106",
+        "transcription": "Le quatre de may est décédé Sébastien Charpentier charron âgé de soixante cinq ans ou environ, inhumé le cinq, ses enfans et parens y ont assisté.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Louis (Cierges, 23 NOV 1717, 5Mi1165 vue 110) : laboureur, mort avant cette date. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort à Cierges le 4 MAY 1716 (106/258), né en 1651 (genea12018). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,49 @@
+{
+  "sosa": 118728,
+  "generation": 16,
+  "nom": "Rech Daldosso",
+  "prenoms": "Andreas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1503",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GV6F-6Z5",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GV6F-6Z5",
+        "transcription": "Andreas Rech Daldosso : naissance ABT 1503. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GV6F-6Z5), non prouvé, à justifier. Même personne que sosa 59280 ; ascendants rangés sous 59280. Autres graphies : Andrea Rech detto Daldosso. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

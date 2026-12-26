@@ -1,0 +1,65 @@
+{
+  "sosa": 1505,
+  "generation": 10,
+  "nom": "Dehez",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 3010,
+  "mere": 3011,
+  "naissance": {
+    "date": "MAR 1687",
+    "lieu": "blecourt-59",
+    "lieu_texte": "Blécourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 004 (baptêmes 1672-1725)",
+        "vue": "6",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/47tpw3vdkrqh/bba89446-c384-4c7e-b638-1682c5d2f0da",
+        "transcription": "Le 3e [?] du mois de marts 1687 fust baptisé Marie Dehé, son pere Antoine Dehé, sa mere Marie Dumont, son parain Augustin Billouet, sa maraine Marie Magdeleine Bernard. (Date de baptême, quantième douteux.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1504
+  },
+  "deces": {
+    "date": "26 JAN 1734",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 001 (sépultures 1717-1740)",
+        "vue": "6",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/p4jklqd6s95z/4904e165-90aa-44d2-a2f0-81132b1b2808",
+        "transcription": "le 26 de Janvier 1734 est morte Marie Dehez femme de Simon Lefeure.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de son fils Albert François (Abancourt, 12 AUG 1720, 5 Mi 013 R 001 (baptêmes 1610-1740) vue 94). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : 1687-1734, fille d'Anthoine Dehez et Marie Dumont (mimie83). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

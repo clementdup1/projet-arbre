@@ -1,0 +1,166 @@
+{
+  "sosa": 25,
+  "generation": 4,
+  "nom": "Curtit",
+  "prenoms": "Marie Valentine Irma",
+  "sexe": "F",
+  "pere": 50,
+  "mere": 51,
+  "naissance": {
+    "date": "16 SEP 1870",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "18 SEP 1870",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Naissances N 1865-1892, acte n° 57 de 1870",
+        "vue": "87/423",
+        "url": "https://archives.doubs.fr/ark:/25993/17sj3pqcdtxr/87ad224a-47fd-490d-af58-f01aafc83f53",
+        "transcription": "Marge : N°57 Naissance de Curtit Marie Valentine Irma, 16 sept 1870. Corps de l'acte (déclaration du dix-huit septembre 1870 [lu : « dix-huit Septembre »], sept heures du matin [?], devant Petit Michel Napoléon Joseph, maire de Charquemont, canton de Maiche, Doubs) : est comparu Curtit Lucien Pierre Laurent, âgé de vingt-six ans, horloger, domicilié au village de Charquemont, lequel a présenté un enfant du sexe féminin, né en son domicile « le jour d'avant-hier à onze heures du soir » [?], de lui déclarant et de Pêche Reine Elisa son épouse, âgée de vingt-quatre ans, même profession et domicile que son mari ; auquel enfant il a donné les prénoms de Marie Valentine Irma. Témoins : Joubert Constant et Malfroyet Laurent Joseph [graphies ?], les deux âgés de quarante-six ans [?], horlogers, domiciliés au village de Charquemont. Signatures […].",
+        "personnes_citees": [
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "enfant",
+            "age": "née le 16 sept 1870"
+          },
+          {
+            "nom": "Curtit Lucien Pierre Laurent",
+            "role": "père",
+            "age": "26"
+          },
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "mère",
+            "age": "24"
+          },
+          {
+            "nom": "Joubert Constant",
+            "role": "témoin",
+            "age": "46 [?]"
+          },
+          {
+            "nom": "Malfroyet Laurent Joseph",
+            "role": "témoin",
+            "age": "46 [?]"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0009, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "16 DEC 1887",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Mariages M 1873-1900, acte n° 15 de 1887",
+        "vue": "131/249",
+        "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/a1478e77-4781-43de-9a69-761a697398e1",
+        "transcription": "Marge : N°15 Mariage entre Roch Paul Léon Aimé et Curtit Marie Valentine Irma, le 16 décembre [lu : « 16 xbre »]. Corps de l'acte : « L'an mil huit cent quatre vingt sept, le seize du mois de Décembre, à sept heures du soir » devant Pierre Ernest [?], maire de Charquemont : comparu Roch Paul Léon Aimé, âgé de vingt-trois ans, horloger, domicilié à Charquemont où il est né le quatre octobre mil huit cent soixante-quatre, mineur, fils de feu Roch Hippolyte Lucien, décédé à Charquemont le vingt-six avril dernier, et de Poncot Herminie Honorine, âgée de quarante-huit ans, horlogère [domicile : Charquemont], d'une part ; et Demoiselle Curtit Marie Valentine Irma, âgée de dix-sept ans, horlogère, domiciliée à Charquemont où elle est née le seize septembre mil huit cent soixante-dix, mineure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize août mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]",
+        "personnes_citees": [
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "époux",
+            "age": "23"
+          },
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "épouse",
+            "age": "17"
+          },
+          {
+            "nom": "Curtit Lucien Pierre Laurent",
+            "role": "père de l'épouse",
+            "age": "40-43 [?]"
+          },
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "mère de l'épouse, décédée",
+            "age": null
+          },
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "père de l'époux, décédé",
+            "age": null
+          },
+          {
+            "nom": "Poncot Herminie Honorine",
+            "role": "mère de l'époux",
+            "age": "48"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0010, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 24
+  },
+  "deces": {
+    "date": "21 AUG 1941",
+    "lieu": "les-ecorces-25",
+    "lieu_texte": "Les Écorces, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "type_acte": "deces",
+        "date": "21 AUG 1941",
+        "lieu_texte": "Les Écorces, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Tables décennales, Les Écorces 1933-1942 (actes de décès), AE 00146, média 6-7/7",
+        "vue": "média 6/7",
+        "url": "https://archives.doubs.fr/ark:/25993/d3s87wg0tvhc/1c9fea76-b9a7-4855-b7e5-93368b30b1a2",
+        "transcription": "Table décennale des décès, Les Écorces 1933-1942 : « CURTIT Marie, Irma, Valentine … 21 Août 1941 ».",
+        "personnes_citees": [
+          {
+            "nom": "Curtit Marie Irma Valentine",
+            "role": "défunt",
+            "age": ""
+          }
+        ],
+        "niveau": "B",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0057, vérification : à confirmer"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "horlogère"
+  ],
+  "residences": [
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Marie ROCH | Sexe : Femme | Naissance : 1870 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Résidence : 1911 - Charquemont, Doubs, Bourgogne-Franche-Comté, France | Mari : Paul ROCH | Enfant : Paul ROCH, Claire ROCH, Emile ROCH, Juliette ROCH, Gaston ROCH | Recensement : tment DoubsHead; Paul ROCH ; 1864 | Wife; Marie ROCH ; 1870 | Daughter; Claire ROCH ; 1889 | Son; Emile ROCH ; 1892 | Son; Paul ROCH ; 1893 | Son; Gaston ROCH ; 1895 | Daughter; Juliette ROCH ; 1902",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Acte non en ligne : AD Doubs, Les Écorces, registres D s'arrêtent en 1912. Seule la table décennale 1933-1942 est consultable ; acte à demander à la mairie des Écorces (décès 21 août 1941). Vérifié le 2026-12-20. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500028",
+    "ancien_projet": "P0010"
+  },
+  "maj_le": "2026-12-20"
+}

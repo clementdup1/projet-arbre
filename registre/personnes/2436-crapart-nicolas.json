@@ -1,0 +1,39 @@
+{
+  "sosa": 2436,
+  "generation": 11,
+  "nom": "Crapart",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de son fils François (Ronchères, 27 SEP 1690, 5Mi1180 vue 47). La mère, au nom illisible sur ce microfilm (« Jeanne Matelou » [?]), est à relire avant de créer sa fiche. (2026-12-24)",
+    "Mort avant le 11 JAN 1718 (mariage de son fils François, Sergy). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,60 @@
+{
+  "sosa": 173,
+  "generation": 7,
+  "nom": "Waeyenberge",
+  "prenoms": "Seraphina",
+  "sexe": "F",
+  "pere": 346,
+  "mere": 347,
+  "naissance": {
+    "date": "8 DEC 1796",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, registre ga05, a05-n3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/ga05.htm#a05-n3",
+        "transcription": "geboorte-akte, 08/12/1796, Baaigem ; a05-n3, geborene, Seraphina Waeyenberge, °08-12-1796 ; vader, Joannes Bernardus Van Waeyenbergh ; moeder, Florentina Ludwig | image : https://genealogie.arch.be/514/514_9999_999_761603_000/0_0007",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "11 MAY 1874",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1874, acte n° 4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1874.htm#j4",
+        "transcription": "overlijdensakte, 12/05/1874, Baaigem ; j1874-n4, overledene, Seraphina Waeyenberge, +11-05-1874 leeftijd:77j beschrijving: zonder-beroep °alhier ; vader, Joannes Bernardus Van Waeyenbergh ; moeder, Florentina Ludwig ; echtgenoot, Celestinus Verbeken | image : https://genealogie.arch.be/514/514_9997_997_44020_031/0_0020",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=68655 : https://www.prosapia.be/codigav2.php?p=68655 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

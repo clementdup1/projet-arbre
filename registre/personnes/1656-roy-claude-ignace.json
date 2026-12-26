@@ -1,0 +1,38 @@
+{
+  "sosa": 1656,
+  "generation": 10,
+  "nom": "Roy",
+  "prenoms": "Claude Ignace",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Des Fontenelles ; père cité au baptême (1712) et au mariage (1739, où le père présent est écrit « Pierre Ignace Roy ») de son fils Guillaume Joseph (sosa 828). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

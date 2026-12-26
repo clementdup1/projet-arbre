@@ -1,0 +1,39 @@
+{
+  "sosa": 1053,
+  "generation": 10,
+  "nom": "Mangot",
+  "prenoms": "Claire",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Julien (Montcornet, 7 JAN 1749, EDEPOT/MONTCORNET/E 3 vue 26), morte avant cette date. Piste Geneanet (grabuge) : vers 1687-1741. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Montcornet le 4 JUN 1741 (registre 1741, p. 48) (grabuge). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

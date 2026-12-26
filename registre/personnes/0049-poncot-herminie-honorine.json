@@ -62,9 +62,20 @@
   "deces": {
     "date": "10 JAN 1927",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Doubs, Charquemont, table décennale 1923-1932 (6ETD)",
+        "vue": "23/24, page de gauche, section Décès (ordre alphabétique)",
+        "url": "https://archives.doubs.fr/ark:/25993/lp0h2kfzg3vd/d06ffe73-de17-491f-a70c-fc0635d60213",
+        "transcription": "Ponçot — Honorine Herminie — 10 janvier 1927 (date de l'acte). L'acte lui-même n'est pas en ligne : le registre D de Charquemont s'arrête en 1922.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -109,10 +120,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décès relevé dans la table décennale 1923-1932 ; l'acte de 1927 n'est pas en ligne (copie à demander à la mairie de Charquemont). La table donne la date de l'acte, qui peut précéder d'un jour la date du décès. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500166",
     "ancien_projet": "P0012"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

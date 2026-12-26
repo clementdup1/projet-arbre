@@ -1,0 +1,38 @@
+{
+  "sosa": 221,
+  "generation": 7,
+  "nom": "Portalese",
+  "prenoms": "Magdelaeine",
+  "sexe": "F",
+  "pere": 442,
+  "mere": 443,
+  "naissance": {
+    "date": "10 FEB 1789",
+    "lieu": "saint-imier-ch",
+    "lieu_texte": "Saint-Imier, Canton de Bern, Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 220
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500406"
+  },
+  "maj_le": "2026-12-19"
+}

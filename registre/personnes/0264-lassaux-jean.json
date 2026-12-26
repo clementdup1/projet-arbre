@@ -4,7 +4,7 @@
   "nom": "Lassaux",
   "prenoms": "Jean",
   "sexe": "M",
-  "pere": null,
+  "pere": 528,
   "mere": null,
   "naissance": {
     "date": "1721",
@@ -23,11 +23,23 @@
     "conjoint": 265
   },
   "deces": {
-    "date": null,
+    "date": "9 SEP 1798",
     "lieu": "thin-le-moutier-08",
-    "lieu_texte": "Thin-le-Moutier, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/THIN-LE-MOUTIER/E 4 (1793-1809)",
+        "vue": "38",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 17, vingt quatre [?] fructidor an VI, cinq heures du matin, devant Noël Jacquet, agent municipal : Joseph Lassaux manouvrier âgé de quarante ans et Bertelemy Lassaux manouvrier âgé de trente huit ans […] Jean Lassaux manouvrier né en ladite commune de Thin le moutier est décédé hier à onze heures du soir en son domicile. Signatures : Jacquet, Lassaux, Lassaux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -45,9 +57,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DUPIN, case IV73), naissance : 1721, Thin-le-Moutier, Ardennes, France (2026-12-22)",
+    "Piste Excel (feuille DUPIN, case IV73), deces : 9 SEP 1798, Thin-le-Moutier, Ardennes, France (2026-12-22)",
+    "Père de sosa 132 selon l'acte de décès de celui-ci (Thin-le-Moutier, 9 février 1820, 2E449 3 vue 67) ; mort avant cette date, en son vivant domicilié à Thin. (2026-12-22)",
+    "L'acte de décès (23 fructidor an VI) ne donne ni âge, ni parents, ni épouse ; identité par la date de l'arbre Excel, le lieu et le métier. Né à Thin-le-Moutier. Déclarants Joseph (40 ans) et Barthélemy (38 ans) Lassaux, peut-être ses fils. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né vers 1728 à Thin (et non 1721), fils de Jean Lassaux (vers 1702-1793) et de Marie Caradet (serj08). (2026-12-25)"
+  ],
   "origine": {
     "myheritage": "I500377"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-25"
 }

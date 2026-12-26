@@ -1,0 +1,38 @@
+{
+  "sosa": 409,
+  "generation": 8,
+  "nom": "ligier",
+  "prenoms": "Thérèse Ursule",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1725",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 408
+  },
+  "deces": {
+    "date": "15 SEP 1777",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500575"
+  },
+  "maj_le": "2026-12-19"
+}

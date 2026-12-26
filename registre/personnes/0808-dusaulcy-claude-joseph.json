@@ -1,0 +1,59 @@
+{
+  "sosa": 808,
+  "generation": 9,
+  "nom": "Dusaulcy",
+  "prenoms": "Claude Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JUL 1731",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, M 1646-1736 (f. 151)",
+        "vue": "24",
+        "url": "https://archives.doubs.fr/ark:/25993/8mb1rnh47dsk/2d912a39-58dc-4337-8cac-5d7ceeb30cb8",
+        "transcription": "Obtenta quarti consanguinitatis aut affinitatis gradus dispensatione, celebratum fuit matrimonium inter Petrum Josephum du Sauley et Mariam Annam Saulnier, die octava julii [1731], praesentibus Petro Cuenin et Jacobo du Sauley.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 809
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême (1745) et au décès (1828) de son fils Claude Joseph (sosa 404). Un Claude Joseph Dusaulcy d'environ 55 ans meurt à Chamesol le 24 AUG 1761 (BMS, vue 139) : possible, non prouvé. (2026-12-24)",
+    "Mariage « Petrum Josephum du Sauley et Mariam Annam Saulnier » à Chamesol, 8 JUL 1731 (M 1646-1736, vue 24, dispense du 4e degré) : même épouse mais prénom Pierre Joseph au lieu de Claude Joseph. Non appliqué. Aucun mariage Claude Joseph Dusaulcy x Saulnier dans ce registre. (2026-12-24)",
+    "L'acte de mariage dit « Pierre Joseph » : seul mariage du Sauley x Marie Anne Saulnier du registre, et les baptêmes suivants donnent Claude Joseph et Marie Anne Saulnier (Marie Josèphe, 24 JAN 1733, B 1713-1736, vue 28 ; Marie Catherine, JAN 1736, vue 31). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,42 @@
+{
+  "sosa": 2393,
+  "generation": 11,
+  "nom": "Gallier [?]",
+  "prenoms": "Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 2392
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Louis (Beuvardes, 10 SEP 1726, 5Mi1159 1722-1753 vue 32) : « Galli[?] ». Piste Geneanet (bmariegeorges) : vers 1667-1733, d'Épieds. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : « Gallier », morte à Épieds le 20 FEB 1733 (307/326), fille de Pierre Gallier et Marie Verot (bmariegeorges). (2026-12-25)",
+    "« Gallié » à son mariage (Fossoy, 22 NOV 1689) : Gallier confirmé ; son père, non nommé, vivait à Fossoy. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -4,35 +4,126 @@
   "nom": "Poncot",
   "prenoms": "François",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 392,
+  "mere": 393,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
+    "date": "7 JUN 1780",
+    "lieu": "godoncourt-88",
+    "lieu_texte": "Godoncourt, Vosges, France",
+    "statut": "a_verifier",
     "sources": []
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "10 OCT 1809",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Doubs",
+        "cote": "Tables décennales de Besançon, NMD 1803-1812 (mariages, lettre P)",
+        "vue": "282",
+        "url": "https://archives.doubs.fr/ark:/25993/xmp7kdf2bqvr/de4e2a55-67d7-42ea-b6ea-95d6f367e198",
+        "transcription": "Ponsot, françois, marié à marie antoine Simonin, 10 octobre 1809.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive), registre des mariages 1809",
+        "cote": "1E587",
+        "vue": "lot 1, média 147 (d'après le fichier téléchargé par Clément)",
+        "transcription": "L'an mil huit cent neuf, le dix octobre à onze heures et quart du matin. Acte de mariage du Sr François Ponsot, négociant, âgé de vingt-neuf ans, né à Godoncourt, département des Voges, le sept du mois de juin an mil sept cent quatre-vingt, demeurant à Besançon, département du Doubs, fils majeur de Charles Ponsot, propriétaire, demeurant audit Godoncourt, département des Voges, et de Jeanne Robert, d'une part. Et de Dlle Marie Antoine Simonin, couseuse en linge, âgée de dix-huit ans et demi, née à Besançon le vingt-trois du mois de février mil sept cent quatre-vingt-onze, demeurant à ladite ville, fille mineure de Jean Antoine Simonin, journalier, demeurant à ladite ville, et de feue Marie Monvoisin, d'autre part. [Publications à Besançon les 24 septembre et 1er octobre ; extraits de naissance des futurs époux ; consentement authentique des ascendants dudit futur ; certificat de plus d'un an de résidence en cette ville ; la future autorisée du Sr Simonin son père soussigné.] En présence de Charles Louis Monvoisin, propriétaire, âgé de soixante-quinze ans, ayeul maternel de la future épouse ; de Nicolas Monvoisin, négociant, âgé de quarante-un ans, oncle de ladite future, les deux domiciliés à Besançon ; de Charles Ponsot, entrepreneur de bâtiments, demeurant à Vesoul (Hte Saône), âgé de quarante-un ans, cousin germain du futur époux ; et de François Xavier Cuenot, négociant à Besançon, âgé de trente-neuf [?] ans, ami des contractants. [Officier : Jean Madeleine Ste Agathe, adjoint délégué du maire. Signatures : Marie Simonin, Simonin, Monvoisin (deux), Ponsot (deux), Cuenot, Ste Agathe]",
+        "personnes_citees": [
+          {
+            "nom": "François Ponsot",
+            "role": "époux",
+            "age": "29 ans",
+            "metier": "négociant"
+          },
+          {
+            "nom": "Marie Antoine Simonin",
+            "role": "épouse",
+            "age": "18 ans et demi",
+            "metier": "couseuse en linge"
+          },
+          {
+            "nom": "Charles Ponsot",
+            "role": "père de l'époux",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Jeanne Robert",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Jean Antoine Simonin",
+            "role": "père de l'épouse",
+            "metier": "journalier"
+          },
+          {
+            "nom": "Marie Monvoisin",
+            "role": "mère de l'épouse (décédée)"
+          },
+          {
+            "nom": "Charles Louis Monvoisin",
+            "role": "aïeul maternel de l'épouse, témoin",
+            "age": "75 ans",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Nicolas Monvoisin",
+            "role": "oncle de l'épouse, témoin",
+            "age": "41 ans",
+            "metier": "négociant"
+          },
+          {
+            "nom": "Charles Ponsot",
+            "role": "cousin germain de l'époux, témoin, de Vesoul",
+            "age": "41 ans",
+            "metier": "entrepreneur de bâtiments"
+          },
+          {
+            "nom": "François Xavier Cuenot",
+            "role": "ami, témoin",
+            "age": "39 ans [?]",
+            "metier": "négociant"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
     "conjoint": 197
   },
   "deces": {
-    "date": null,
+    "date": "20 MAY 1849",
     "lieu": "bouverans-25",
-    "lieu_texte": "Bouvérans, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Bouverans, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "NMD 1841-1860 (décès 1849, 3e acte)",
+        "vue": "114",
+        "url": "https://archives.doubs.fr/ark:/25993/078nl5xr1mhg/caf76f4f-89ca-4737-9f10-264c37393b42",
+        "transcription": "François Ponsot, âgé de soixante-dix ans, retraité des douanes, domicilié à Bouverans, marié, né à Gondoncourt, département des Vosges, est décédé le vingt du mois de mai à deux heures du soir à Bouverans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
   "metiers": [
-    "Douanier"
+    "Douanier",
+    "négociant"
   ],
   "residences": [],
   "indices": [
@@ -45,9 +136,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Pas d'acte de naissance : déduit de l'acte de naissance de sa fille Jeannette (Bouverans, 18 oct. 1821, NMD 1821-1840, acte n° 8, vue 3/252, https://archives.doubs.fr/ark:/25993/krfnxz7tqpjl/bc8769f2-3e57-4ef0-b22c-9778c2cf08c0) : « François Poncot, 48 ans, préposé des douanes royales de poste à Bouverans, originaire de Gaudoncourt, département des Vosges », époux de Marie Simonnin. Même origine à la naissance d'Adolphe aux Fourgs en 1813 (âge lu ~31 ans, à relire). Lieu = origine déclarée, non vérifié. (2026-12-21)",
+    "« Gaudoncourt / Gondoncourt (Vosges) » = très probablement Godoncourt (Vosges) : naissance à chercher aux AD 88, entre 1772 et 1783 (âge dit : 48 ans en 1821, 54 en 1836, 70 en 1849). Enfants : Charles (25 ans en 1836, préposé des douanes au Russey), Adolphe 1813, Jeannette 1821, Marie Eugénie née à Dompierre vers 1830, mariée à Bouverans le 8 JAN 1850 avec Hugues Rozotte (vue 121). Mariage à chercher vers 1808-1811. (2026-12-24)",
+    "L'acte de mariage (Besançon, 10 OCT 1809), qui nommerait les parents des deux époux et leurs naissances, est aux Archives municipales de Besançon (memoirevive.besancon.fr) : site protégé contre les robots, à ouvrir par Clément. Rien aux Fourgs 1803-1812. (2026-12-24)",
+    "Acte lu sur les captures d'écran de Clément. Nom écrit « Ponsot ». (2026-12-25)",
+    "naissance : date « ABT 1773 » remplacée par « 7 JUN 1780 » (2026-12-25)",
+    "Date et lieu donnés par l'acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587), d'après son extrait de naissance. Baptême à lire aux AD Vosges. (2026-12-25)",
+    "Naissance : actes de mai à décembre 1780 non trouvés en ligne aux AD Vosges : Edpt211/GG_10-35542 s'arrête au 23 APR 1780 (vue 15) et 4E211/2-35543, annoncé 1780-1781, commence en JAN 1781. Piste Geneanet (niveau C) : né le 7 JUN 1780, parrain François Rouget, marraine Jeanne Robert, fille de Joseph (arbre de sylvainf88). (2026-12-25)"
+  ],
   "origine": {
     "myheritage": "I500315"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-25"
 }

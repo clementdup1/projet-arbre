@@ -1,0 +1,50 @@
+{
+  "sosa": 528,
+  "generation": 9,
+  "nom": "Lassaux",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 MAR 1793",
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/THIN-LE-MOUTIER/E 4",
+        "vue": "3",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Deux mars mil sept cent quatre vingt treize : jean Lassaux manouvrier et joseph Lassaux son fils, demeurants à Thin, déclarent que jean Lassaux leur père et grand père âgé de quatre vingt onze [?] ans environ, veuf en secondes noces de marie [Carand ?], étoit décédé ledit jour à une heure du matin en la maison dudit jean Lassaux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père de Jean Lassaux (sosa 264), déclaré mort par lui et par son petit-fils Joseph (Thin-le-Moutier, 2 MAR 1793, E 4 vue 3). Âge lu 91 ans [?], donc né vers 1702. Marié deux fois ; la mère de sosa 264 est sans doute la première femme (Marie Caradet selon l'arbre Geneanet serj08). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

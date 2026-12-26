@@ -9,9 +9,45 @@
   "naissance": {
     "date": "10 FEB 1810",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, N 1793-1822 (année 1810)",
+        "vue": "119/204",
+        "url": "https://archives.doubs.fr/ark:/25993/r8b73nm14d0g/4e622146-7109-4c22-8a64-e20e9413c1e0",
+        "transcription": "L'an mil huit cent dix le 10 du mois de feuvrie à dix heure du matin par devant moy Jean Baptiste Poupeney maire … de Chamesol … est comparu Jean Baptiste Protade du Saulci, âgé de trante trois ans, laboureur domicilié à Chamesol, lesquels nous ont présenté un enfans du sexe féminin né le dix feuvrie à quatre du matin de lui déclairant et de Janne Antoine Riot son épouse, auquel il déclaire vouloir donner le presnoms de Janne Colastique … en présence de Charles Alexandre Poupeney, âgé de vingt quatre ans, laboureur domicilié à Chamesol, et Jean Claude Félix Curtil, âgé de trante trois ans, laboureur domicilié à Chamesol …",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Protade du Saulci",
+            "role": "père, déclarant",
+            "age": "33 ans",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Janne Antoine Riot",
+            "role": "mère"
+          },
+          {
+            "nom": "Charles Alexandre Poupeney",
+            "role": "témoin",
+            "age": "24 ans",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Jean Claude Félix Curtil",
+            "role": "témoin (signe Curtit)",
+            "age": "33 ans",
+            "metier": "laboureur"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +56,39 @@
   "deces": {
     "date": "3 MAY 1886",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1873-1912, acte n° 14 de 1886",
+        "vue": "97/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/b0d11805-0945-480f-bda4-c6026a7883de",
+        "transcription": "L'an mil huit cent quatre vingt six, le trois du mois de mai, à dix heures du matin, par devant nous Pierre Ernest, maire … de Charquemont … sont comparus Curtit Lucien, âgé de quarante un ans, et Prenel Auguste, âgé de cinquante quatre ans, les deux horlogers domiciliés à Charquemont, le premier fils et le second gendre de la défunte, lesquels nous ont déclaré que la nommée Dusaucy Scolastique, âgée de soixante seize ans, sans profession, domiciliée à Charquemont, veuve de feu Curtit Xavier, était décédée en son domicile ce présent jour à quatre heures du matin, ajoutant que la défunte était née à Chamesol le dix février mil huit cent dix. Les noms et prénoms des père et mère de la défunte sont inconnus des déclarants et de nous …",
+        "personnes_citees": [
+          {
+            "nom": "Lucien Curtit",
+            "role": "déclarant, fils",
+            "age": "41 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Auguste Prenel",
+            "role": "déclarant, gendre",
+            "age": "54 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Xavier Curtit",
+            "role": "mari, décédé"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": {
     "date": "10 FEB 1810",
@@ -53,10 +119,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case MY84), naissance : 1811, lieu ? (2026-12-22)",
+    "Naissance 1810 : page de droite, 1er acte de l'année, table annuelle en vue 122. Piste Excel 1811 écartée. L'inhumation du 10 FEB 1810 (MyHeritage) reprend la date de naissance : erreur d'import. (2026-12-22)",
+    "Décès 1886 : page de gauche, 2e acte ; parents non nommés, née à Chamesol le 10 février 1810. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500305",
     "ancien_projet": "P0050"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

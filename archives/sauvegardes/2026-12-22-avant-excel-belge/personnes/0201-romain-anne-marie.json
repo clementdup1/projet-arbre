@@ -1,0 +1,38 @@
+{
+  "sosa": 201,
+  "generation": 7,
+  "nom": "Romain",
+  "prenoms": "Anne Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "8 SEP 1761",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 200
+  },
+  "deces": {
+    "date": "28 MAY 1820",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500332"
+  },
+  "maj_le": "2026-12-19"
+}

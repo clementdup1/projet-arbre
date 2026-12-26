@@ -1,0 +1,38 @@
+{
+  "sosa": 3041,
+  "generation": 11,
+  "nom": "Bugnicourt Benicourt",
+  "prenoms": "Marie Michelle",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1677",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3040
+  },
+  "deces": {
+    "date": "7 MAY 1755",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500445"
+  },
+  "maj_le": "2026-12-19"
+}

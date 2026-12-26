@@ -1,0 +1,103 @@
+{
+  "sosa": 1218,
+  "generation": 10,
+  "nom": "Crapart",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": 2436,
+  "mere": 2437,
+  "naissance": {
+    "date": "27 SEP 1690",
+    "lieu": "roncheres-02",
+    "lieu_texte": "Ronchères, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BU63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1180 (1668-1758)",
+        "vue": "47",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0593afb8885a2ae9/daogrp/0/47",
+        "transcription": "Le 27 septembre 1690 est né et baptisé François fils de Nicolas Crapa[rt] et de [nom illisible : « Jeanne Matelou » [?]] […] le parain François […] la maraine Françoise Malevit [?]. [Microfilm très pâle.]",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "11 JAN 1718",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "79",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/79",
+        "transcription": "François Crapart fils de feu Nicolas Crapart et de Marie Flippon ses père et mère, et Marie Priolet, fille de feu Charles Priolet et de Jeanne Jobert, demeurant en cette paroisse. Témoins : François Closon [?], parrain de l'époux ; Louis le Bec [?], oncle de l'épouse. Signatures : Toussaint Philippon, Pierre Lesmel [?], Gabriel Priolet.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 1219
+  },
+  "deces": {
+    "date": "21 JAN 1746",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BU63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "202",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/202",
+        "transcription": "François Crapart, manouvrier, âgé d'environ cinquante-huit ans, mort le vingt et un janvier 1746 vers cinq heures du soir, inhumé le lendemain ; présents François Priolet, maréchal à Sergy, Antoine Flipron [?], couvreur, cousin germain, Louis Flippon, laboureur à Fère, Toussaint Flippon, sa femme et ses enfants.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « CRAPART François » (2026-12-22)",
+    "Piste à relire : baptême à Sergy le 22 MAY 1718 d'une fille de François Crapart, manouvrier, et de « Marie Priolet [?] » (5Mi1182 1675-1753, vue 80). Mariage à chercher aux vues 66-73 (1712-1716) ; vues 74-76, 79-80, 84-85 survolées sans succès. (2026-12-24)",
+    "Sa mère est Marie Flippon d'après son mariage (1718) ; au baptême de 1690 (Ronchères, vue 47) le nom de la mère, très pâle, a été lu « Jeanne Matelou » [?] : à relire pour confirmer que ce baptême est le bon. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

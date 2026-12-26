@@ -4,14 +4,44 @@
   "nom": "Jacob",
   "prenoms": "Jeanne",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 286,
+  "mere": 287,
   "naissance": {
-    "date": "27 NOV 1781",
-    "lieu": "province-de-namur-be",
-    "lieu_texte": "Gros-Fays, Province de Namur, Belgique",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "17 DEC 1781",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros-Fays, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (registres paroissiaux de Gros-Fays, 1600-1796)",
+        "cote": "groupe 008189077",
+        "vue": "387",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLZ-LSNV-D",
+        "transcription": "L'an mil sept cent quatre vingt un le dixsept du mois de décembre a été baptisée Jeanne Jacob par moi vicaire de cette paroisse, née le même jour, fille légitime de Joseph Jacob de Grosfays et de Marie Joseph Petit d'Usimont, paroisse de Sansanru, ses père et mère, mariés à Sansanru. Le parrain Joseph Henry de Bouillon, la marraine Jeanne Jacob.",
+        "personnes_citees": [
+          {
+            "nom": "Joseph Jacob",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Joseph Petit",
+            "role": "mère"
+          },
+          {
+            "nom": "Joseph Henry",
+            "role": "parrain"
+          },
+          {
+            "nom": "Jeanne Jacob",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +50,43 @@
   "deces": {
     "date": "19 DEC 1871",
     "lieu": "saulces-monclin-08",
-    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Saulces-Monclin, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E402 7",
+        "vue": "306",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 41, 20 décembre 1871. Jean Pierre Favre, soixante trois ans, domestique, gendre, et Jean Nicolas Couvin [?], 47 ans, vannier, voisin. Jeanne Jacob, âgée de quatre-vingt-dix ans, sans profession, née à Grosfay (Belgique), domiciliée à Saulces-Monclin, veuve de feu Perpète Barbason, vivant journalier, domicilié et décédé au dit Grosfay, fille des défunts Joseph Jacob, vivant employé de l'Administration, et de Marie Josephe Petit, tous deux domiciliés et décédés au dit Grosfay, est décédée la veille à sept heures du soir.",
+        "personnes_citees": [
+          {
+            "nom": "Perpète Barbason",
+            "role": "mari, décédé",
+            "metier": "journalier"
+          },
+          {
+            "nom": "Joseph Jacob",
+            "role": "père, décédé",
+            "metier": "employé de l'Administration"
+          },
+          {
+            "nom": "Marie Josephe Petit",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Jean Pierre Favre",
+            "role": "gendre, déclarant",
+            "age": "63 ans",
+            "metier": "domestique"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +94,15 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille MACQUART Laure, case KF78), naissance : 27 SEP 1781, Gros Fays, Belgique (2026-12-22)",
+    "Née à Gros-Fays d'après son acte de décès (90 ans en 1871, soit ~1781) ; jour à vérifier : 27 septembre (Excel) ou 27 novembre (MyHeritage). (2026-12-22)",
+    "Mariage de 1812 : née le vingt-sept « 7bre ou 9bre [?] » 1781, 31 ans déclarés ; le mois reste ambigu, baptême à voir (FamilySearch, groupe 004933832, image 536). (2026-12-22)",
+    "naissance : date « 27 NOV 1781 » remplacée par « 17 DEC 1781 » (2026-12-22)",
+    "Baptême vu : 17 décembre 1781, et non le 27 septembre (Excel) ni le 27 novembre (MyHeritage). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500400"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

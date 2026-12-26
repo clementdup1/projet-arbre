@@ -1,0 +1,55 @@
+{
+  "sosa": 342,
+  "generation": 8,
+  "nom": "Weymaer",
+  "prenoms": "Petrus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "6 OCT 1743",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b6-p27, b6-p27-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b6-p27.htm#b6-p27-i1",
+        "transcription": "trouw-akte, 06/10/1743, Gavere, p *** ; b6-p27-i1, bruidegom, Petrus Weymaere ; bruid, Laurentia Van den Hove ; tekst, praeviis sponsalibus et tribus bannis ; getuige, Constantinus Kellens ; getuige, Maria Van Hecke ; registrator, P. Van Peteghem, pastor | image : https://genealogie.arch.be/514/514_1075_000_01684_000/0_0027_r",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=187393 : https://www.prosapia.be/codigav2.php?p=187393 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

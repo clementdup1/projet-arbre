@@ -8,9 +8,9 @@
   "mere": 55,
   "naissance": {
     "date": "17 SEP 1875",
-    "lieu": "villeret-ch",
-    "lieu_texte": "Villeret, canton de Berne, Suisse",
-    "statut": "a_verifier",
+    "lieu": "villeret-suisse-xx",
+    "lieu_texte": "Villeret (Suisse)",
+    "statut": "verifie",
     "sources": [
       {
         "type": "acte",
@@ -88,6 +88,27 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0018, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État de Berne",
+        "cote": "K St-Imier 13 (baptêmes 1874-1875)",
+        "vue": "26/76",
+        "url": "https://dls.sta.be.ch/records/232420/96788/preview",
+        "transcription": "[acte de baptême n° 347] Le 2 novembre [?] a été baptisée à Villeret Marie Alice, née le 17 septembre, fille illégitime de Cécile Elise Jeanneret, fille de feu Jules Albert [?]. Parrain : Fritz Aeschlimann, à Berne ; marraine : Constance, sa femme.",
+        "personnes_citees": [
+          {
+            "nom": "Cécile Elise Jeanneret",
+            "role": "mère"
+          },
+          {
+            "nom": "Fritz Aeschlimann",
+            "role": "parrain"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -96,11 +117,30 @@
     "voir": 26
   },
   "deces": {
-    "date": null,
+    "date": "ABT 1955",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC)",
+        "cote": "Ph 4706",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/120632",
+        "transcription": "Décès, Charquemont (Ec), 25 127 Z2, date 23/05/1955. Jeanneret Marie Alice, née le 17/09/1875, origine Villeret (Suisse), dt à Charquemont. Conjoint Mercier Léon Marcelin †. Mère Jeanneret Cécile Elisa †. Témoin : Mercier Ulysse, 48 ans, horloger, dt à Charquemont.",
+        "personnes_citees": [
+          {
+            "nom": "Ulysse Mercier",
+            "role": "témoin",
+            "age": "48 ans",
+            "metier": "horloger"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -138,10 +178,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Relevé CEGFC daté du 23/05/1955 : probablement la date de transcription ou d'enregistrement à Charquemont, comme pour le mari (sosa 26, transcrit le 15/11/1939 pour un décès du 13/10/1939 à Besançon). Date et lieu réels du décès à confirmer : acte à Charquemont si le décès y a eu lieu, sinon dans la commune du décès. Registres de décès de Charquemont en ligne seulement jusqu'en 1922 : passer par la mairie. (2026-12-20)",
+    "2026-12-20 : pas de paroisse « Villeret » aux Archives de l'État de Berne ; registres de St-Imier. K St-Imier 13 (baptêmes 1874-1875, https://dls.sta.be.ch/records/232420/96788/preview) : vue 1 = début 1874, début 1875 non localisé. K St-Imier 16 (naissances 1874-1875) non ouvert. Pas de relevé Geneanet de la naissance (seul relevé : mariage 1897). (2026-12-20)",
+    "Naissance hors mariage : père non nommé dans l'acte de baptême (2 novembre 1875 [?], Villeret). Sosa 54 laissé vide. (2026-12-20)",
+    "Acte de mariage 1897 (Charquemont, M 1873-1900, vue 216) : née à Villeret le 17 sept. 1875 selon extrait de naissance de St-Imier du 25 avril 1894 ; « fille naturelle » de Cécile Elisa Jeanneret, 42 ans ; aucun père nommé. (2026-12-20)",
+    "K St-Imier 16 (naissances 1874-1875, 36 vues, https://dls.sta.be.ch/records/232423/96795/preview) : vues 26 à 32 parcourues (juin à début octobre 1875), aucun acte de Villeret ni de Jeanneret lu (lecture à 59 %, non définitive). Registre apparemment limité à St-Imier, Sonvillier et Cortébert. (2026-12-20)",
+    "Tradition familiale orale (transmise par Clément, 2026-12-20), NON documentée : sa mère (sosa 55) aurait été employée par un bourgeois suisse (région St-Imier / Villeret), dont elle serait tombée enceinte ; elle aurait fui en France, enceinte ou avec l'enfant, malgré la volonté du bourgeois de reconnaître l'enfant. Compatible avec les actes : naissance hors mariage à Villeret (17/09/1875), père non nommé au baptême, mère domiciliée à Charquemont en 1897. Père éventuel = sosa 54 (voir cette fiche). (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500277",
     "ancien_projet": "P0017"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

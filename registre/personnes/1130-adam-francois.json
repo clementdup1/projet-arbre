@@ -1,0 +1,58 @@
+{
+  "sosa": 1130,
+  "generation": 10,
+  "nom": "Adam",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": 2260,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 JUN 1685",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 275 GG 4 (1681-1720)",
+        "vue": "153",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1430711/daogrp/0/153",
+        "transcription": "Du 26 Juin 1685 François fils d'hon. Estienne Adam et l'Anthoine fille de feu Jacques Janin tous deux des Granges ont receu la benediction nuptiale en presence d'Humbert Janin et de Claude Adam.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1131
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Louise (Talloires, 19 NOV 1726, EDEPOT 275 GG 5 vue 19) : de Talloires, mort avant cette date. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Talloires le 26 JUN 1685 (E DEPOT 275/GG 4), né le 14 APR 1662, mort le 7 SEP 1713, fils d'Étienne Adam et Maurise Similliat (savorgnan). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

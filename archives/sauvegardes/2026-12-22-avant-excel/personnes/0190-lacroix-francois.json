@@ -1,0 +1,43 @@
+{
+  "sosa": 190,
+  "generation": 7,
+  "nom": "Lacroix",
+  "prenoms": "Francois",
+  "sexe": "M",
+  "pere": 380,
+  "mere": 381,
+  "naissance": {
+    "date": "ABT 24 SEP 1792",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 NOV 1820",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 191
+  },
+  "deces": {
+    "date": "3 DEC 1862",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500428"
+  },
+  "maj_le": "2026-12-19"
+}

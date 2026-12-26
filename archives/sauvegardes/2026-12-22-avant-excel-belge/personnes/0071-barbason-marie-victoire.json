@@ -1,0 +1,137 @@
+{
+  "sosa": 71,
+  "generation": 6,
+  "nom": "Barbason",
+  "prenoms": "Marie Victoire",
+  "sexe": "F",
+  "pere": 142,
+  "mere": 143,
+  "naissance": {
+    "date": "15 AUG 1814",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros-Fays, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (état civil de Gros-Fays)",
+        "cote": "groupe 004933832, partie 3",
+        "vue": "134",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RSV-K3R",
+        "transcription": "Du quinzième jour du mois d'août mil huit cent quatorze, à huit heures du matin. Acte de naissance de Mary Victoir[e] Barbason, née le même jour à huit heures du matin, fille de Perpète Barbason et Jeanne Jacob, les père et mère ; le sexe de l'enfant a été reconnu être féminin. Premier témoin Jean Joseph Petit, âgé de trente-cinq ans, domicilié à Gros-Fays ; second témoin Jean Baptiste Petit, âgé de vingt [et un ?] ans, domicilié à Gros-Fays. Sur la réquisition à nous faite par Perpète Barbason, père de l'enfant. Henry Petit, maire.",
+        "personnes_citees": [
+          {
+            "nom": "Perpète Barbason",
+            "role": "père, déclarant"
+          },
+          {
+            "nom": "Jeanne Jacob",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Joseph Petit",
+            "role": "témoin",
+            "age": "35 ans"
+          },
+          {
+            "nom": "Jean Baptiste Petit",
+            "role": "témoin"
+          },
+          {
+            "nom": "Henry Petit",
+            "role": "maire"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 70
+  },
+  "deces": {
+    "date": "18 NOV 1884",
+    "lieu": "viel-saint-remy-08",
+    "lieu_texte": "Viel-Saint-Remy, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E472 11",
+        "vue": "67",
+        "transcription": "L'an mil huit cent quatre-vingt-quatre, le dix-huit novembre, à midi, par-devant nous Louis-Joseph Félicien Arnoult, maire, officier de l'état civil de Viel-Saint-Remy, canton de Novion, arrondissement de Rethel, ont comparu [?] Christel, 44 ans, boulanger, et Gaspard Alfred Paynot, 47 ans, instituteur, tous deux domiciliés à Viel-Saint-Remy, le premier gendre, le second voisin de la défunte, lesquels ont déclaré que Victoire Barbason, âgée de soixante-dix ans, sans profession, née à Gros-Fay (Belgique), domiciliée en cette commune, veuve de Pierre-Joseph Favre, décédé, domestique à Saulces-Monclin, son domicile, fille des défunts Jacques Barbason, décédé, journalier au Gros-Fay où il était domicilié, et de Jeanne Jacob, décédée sans profession à Saulces-Monclin, est décédée en cette commune aujourd'hui dix-huit novembre à six heures du matin. Acte n° 48 (table : folio 24).",
+        "personnes_citees": [
+          {
+            "nom": "Victoire Barbason",
+            "role": "défunte",
+            "age": "70 ans"
+          },
+          {
+            "nom": "Jacques Barbason",
+            "role": "père (décédé)",
+            "metier": "journalier"
+          },
+          {
+            "nom": "Jeanne Jacob",
+            "role": "mère (décédée)"
+          },
+          {
+            "nom": "Pierre-Joseph Favre",
+            "role": "époux (décédé)"
+          },
+          {
+            "nom": "[?] Christel",
+            "role": "déclarant, gendre",
+            "age": "44 ans",
+            "metier": "boulanger"
+          },
+          {
+            "nom": "Gaspard Alfred Paynot",
+            "role": "déclarant, voisin",
+            "age": "47 ans",
+            "metier": "instituteur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Joseph FÂVRE & Marie Victoire BARBASON | Type de document : Wedding | Époux : Pierre Joseph FÂVRE | Épouse : Marie Victoire BARBASON | Source : Archives des Ardennes | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Victoire BARBASON | Décès : 18 nov 1884 - Viel-Saint-Remy, Ardennes, Grand Est, France | Source : Archives des Ardennes | Information supplémentaire : Reference Number EC08472-1884-D-002219-0000000771",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0051",
+    "Acte n° 48 ; décédée à 6 h du matin le 18 nov. Née à Gros-Fay (Belgique). Père écrit « Jacques » (fiche sosa 142 : Perpete) ; âge 70 ans → naissance ~1814, cohérent. (2026-12-21)",
+    "naissance : date « ABT 15 AUG 1814 » remplacée par « 15 AUG 1814 » (2026-12-21)",
+    "Gros-Fays relevait alors du département de Sambre-et-Meuse, arrondissement de Saint-Hubert. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500390",
+    "ancien_projet": "P0072"
+  },
+  "maj_le": "2026-12-21"
+}

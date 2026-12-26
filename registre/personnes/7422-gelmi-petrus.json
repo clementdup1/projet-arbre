@@ -1,0 +1,84 @@
+{
+  "sosa": 7422,
+  "generation": 12,
+  "nom": "Gelmi",
+  "prenoms": "Petrus",
+  "sexe": "M",
+  "pere": 14844,
+  "mere": 14845,
+  "naissance": {
+    "date": "6 FEB 1634",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P8-72Z",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P8-72Z",
+        "transcription": "Petrus Gelmi : naissance 6 FEB 1634. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "6 FEB 1634",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P8-72Z",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P8-72Z",
+        "transcription": "Petrus Gelmi : bapteme 6 FEB 1634. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "17 OCT 1657",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P8-72Z",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P8-72Z",
+        "transcription": "Mariage Petrus Gelmi x Christina Poli, 17 OCT 1657. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7423
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2P8-72Z), non prouvé, à justifier. Autres graphies : Piero Gielmi. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

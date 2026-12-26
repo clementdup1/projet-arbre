@@ -1,0 +1,49 @@
+{
+  "sosa": 58872,
+  "generation": 15,
+  "nom": "Pras",
+  "prenoms": "Pietro",
+  "sexe": "M",
+  "pere": 117744,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1470",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Erspameri, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRXM-1RQ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRXM-1RQ",
+        "transcription": "Pietro Pras : naissance ABT 1470. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRXM-1RQ), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

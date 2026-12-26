@@ -1,0 +1,34 @@
+[
+ {
+  "sosa": 808,
+  "evenement": "deces",
+  "date": "24 AUG 1761",
+  "lieu": "Chamesol, Doubs, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Doubs",
+   "cote": "Chamesol, BMS 1737-1790",
+   "vue": "139",
+   "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/f4d6513e-1838-4aff-9ca5-9219ea3e0b9b",
+   "transcription": "Claudius Josephus Dusauley, annum agens quinquagesimum quintum, munitus sacramentis ecclesiae, obiit die vigesima quarta mensis augusti anno quo supra ; témoins J. Jobin, P. J. Dusaulcy, F. X. Girardin."
+  },
+  "note": "Parenté non dite dans l'acte. Indices : même mois que l'autre conjoint et que Marguerite Ursule Dusaulcy (20 ans, 19 SEP 1761), même témoin P. J. Dusaulcy ; le fils Claude Joseph se marie en 1771 sans que ses parents soient cités."
+ },
+ {
+  "sosa": 809,
+  "evenement": "deces",
+  "date": "26 SEP 1761",
+  "lieu": "Chamesol, Doubs, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Doubs",
+   "cote": "Chamesol, BMS 1737-1790",
+   "vue": "139",
+   "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/f4d6513e-1838-4aff-9ca5-9219ea3e0b9b",
+   "transcription": "Maria Anna Saulnie, annum agens quinquagesimum quartum, munita sacramentis ecclesiae, obiit die vigesima sexta septembris anno quo supra ; témoins Pierre Joseph Dusaulcy, F. X. Girardin."
+  },
+  "note": "Parenté non dite dans l'acte. Indices : même mois que l'autre conjoint et que Marguerite Ursule Dusaulcy (20 ans, 19 SEP 1761), même témoin P. J. Dusaulcy ; le fils Claude Joseph se marie en 1771 sans que ses parents soient cités."
+ }
+]

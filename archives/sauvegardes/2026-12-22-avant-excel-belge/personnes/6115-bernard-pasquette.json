@@ -1,0 +1,38 @@
+{
+  "sosa": 6115,
+  "generation": 12,
+  "nom": "Bernard",
+  "prenoms": "Pasquette",
+  "sexe": "F",
+  "pere": 12230,
+  "mere": 12231,
+  "naissance": {
+    "date": "ABT 1600",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 6114
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500499"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 881,
+  "generation": 9,
+  "nom": "Matthey",
+  "prenoms": "Elisabeth",
+  "sexe": "F",
+  "pere": 1762,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1710",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 880
+  },
+  "deces": {
+    "date": "16 JAN 1793",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500410"
+  },
+  "maj_le": "2026-12-19"
+}

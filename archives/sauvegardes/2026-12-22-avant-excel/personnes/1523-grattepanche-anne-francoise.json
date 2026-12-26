@@ -1,0 +1,38 @@
+{
+  "sosa": 1523,
+  "generation": 10,
+  "nom": "Grattepanche",
+  "prenoms": "Anne Francoise",
+  "sexe": "F",
+  "pere": 3046,
+  "mere": 3047,
+  "naissance": {
+    "date": "ABT 1705",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1522
+  },
+  "deces": {
+    "date": "6 FEB 1772",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500439"
+  },
+  "maj_le": "2026-12-19"
+}

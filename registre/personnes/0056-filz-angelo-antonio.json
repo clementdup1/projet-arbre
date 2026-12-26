@@ -1,0 +1,84 @@
+{
+  "sosa": 56,
+  "generation": 5,
+  "nom": "Filz",
+  "prenoms": "Angelo Antonio",
+  "sexe": "M",
+  "pere": 112,
+  "mere": 113,
+  "naissance": {
+    "date": "16 OCT 1829",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LX3V-TH9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LX3V-TH9",
+        "transcription": "Angelo Antonio Filz : naissance 16 OCT 1829. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "16 OCT 1829",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LX3V-TH9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LX3V-TH9",
+        "transcription": "Angelo Antonio Filz : bapteme 16 OCT 1829. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "27 NOV 1852",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LX3V-TH9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LX3V-TH9",
+        "transcription": "Mariage Angelo Antonio Filz x Teresa Rachele Filz, 27 NOV 1852. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 57
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LX3V-TH9), non prouvé, à justifier. Autres graphies : Filz detto bianco, Filz Dossi. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

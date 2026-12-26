@@ -1,0 +1,49 @@
+{
+  "sosa": 14436,
+  "generation": 13,
+  "nom": "Cucco",
+  "prenoms": "Valentino",
+  "sexe": "M",
+  "pere": 28872,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1541",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Mezzomonte, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PSSW-MZX",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PSSW-MZX",
+        "transcription": "Valentino Cucco : naissance ABT 1541. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PSSW-MZX), non prouvé, à justifier. Autres graphies : Valentino Suester. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

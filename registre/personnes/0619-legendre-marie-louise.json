@@ -1,0 +1,67 @@
+{
+  "sosa": 619,
+  "generation": 9,
+  "nom": "Legendre",
+  "prenoms": "Marie Louise",
+  "sexe": "F",
+  "pere": 1238,
+  "mere": 1239,
+  "naissance": {
+    "date": "12 JUN 1716",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "106",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/106",
+        "transcription": "Le 12 de juin est née et baptisée le quatorze […] marie louise fille de claude legendre manouvrier et de marie leclere ses père et mère mariez ensemble ; le parrein jean blin, la marreine jeanne leclere. (Année 1716 : titre du registre, vue 105.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 618
+  },
+  "deces": {
+    "date": "28 NOV 1791",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "141",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/141",
+        "transcription": "Inhumée le 29 novembre 1791 : Marie Louise Le Gendre, femme de deffunt Nicolas Le Gros vivant charbonnier, 77 ans, morte la veille. Présents : Josep Le Gros, son fils ; Nicolas David, meunier à Ronchères, et Jean Pierre Huyard, bourlier à Sergy, ses gendres ; Pierre Mercier, maçon à Cierges, neveu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Présente au mariage de sa fille sosa 309 (Fresnes-en-Tardenois, 5 novembre 1771, 5Mi1175 vue 78). (2026-12-22)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Cierges le 12 juin 1716, 5Mi1165 1676-1752 vue 106/258 ; inhumée à Fresnes le 29 novembre 1791, 1771-1795 vues 141-142/218 ; fille de Claude Legendre et de Marie Leclere (genea12018). (2026-12-25)",
+    "Baptême vu à Cierges, née le 12 juin, baptisée le 14 (5Mi1165 1676-1752, vta765d490f20498d04, vue 106) : fille de Claude le gendre, manouvrier, et de Marie le Clerc. Année non lue sur l'image : 1716 selon l'arbre genea12018, mais les âges (33 ans en février 1748, 77 ans en 1791) donnent 1714-1715. À contrôler vues 104-106 avant d'inscrire. (2026-12-25)",
+    "Âges donnés trop vieux d'un à deux ans (33 ans en 1748, 77 ans en 1791). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

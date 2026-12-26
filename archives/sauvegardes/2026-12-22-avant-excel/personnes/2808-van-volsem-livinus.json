@@ -1,0 +1,67 @@
+{
+  "sosa": 2808,
+  "generation": 11,
+  "nom": "Van Volsem",
+  "prenoms": "Livinus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "18 FEB 1684",
+    "lieu": "astene-be",
+    "lieu_texte": "Astene, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "30 APR 1717",
+    "lieu": "ertvelde-be",
+    "lieu_texte": "Ertvelde, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "rest, registre s8846, d176928",
+        "url": "https://www.prosapia.be/Ra_ftxt_rest8/s8846.htm#d176928",
+        "transcription": "",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "31 MAY 1744",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p745, b1a-p745-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p745.htm#b1a-p745-i5",
+        "transcription": "overlijdensakte, 31/05/1744, Dikkelvenne, p *** ; b1a-p745-i5, overledene, Livinus Van Volsem, +31-05-1744 ; tekst, obyt | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0746",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "naissance : donnée de l'arbre Prosapia (p=216394), sans acte lié (2026-12-20)",
+    "Prosapia p=216394 : https://www.prosapia.be/codigav2.php?p=216394 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

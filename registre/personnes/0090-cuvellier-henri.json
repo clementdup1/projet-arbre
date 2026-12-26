@@ -7,27 +7,60 @@
   "pere": 180,
   "mere": 181,
   "naissance": {
-    "date": "30 SEP 1844",
+    "date": "27 MAR 1825",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34100?nom=&prenom=Cuvellier&only_individu_principal=0&page=2",
+        "transcription": "27/03/25. Cuvellier Henri Joseph, fils de Cuvellier Alexandre et de Vigneron Séraphine. Témoins : Cousin Charles François Joseph, Richard Jean Pierre.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "19 JAN 1853",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2, p. 1556",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/33277/456",
+        "transcription": "Henri Joseph Cuvellier, 27 ans, journalier, fils d'Alexandre et de Séraphine Vigneron, et Albertine Josèphe Lecomte, 38 ans, débitante, fille de Jean Baptiste et de Catherine Théron.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 91
   },
   "deces": {
-    "date": "27 OCT 1906",
-    "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "10 JUN 1885",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/1924",
+        "transcription": "10 juin 1885. Henri Joseph Cuvellier, 60 ans, cabaretier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +68,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « 30 SEP 1844 » remplacée par « 27 MAR 1825 » (2026-12-24)",
+    "Les dates de MyHeritage (naissance 30 SEP 1844, décès 27 OCT 1906 à Haynecourt) concernent un autre Henri Cuvellier : il se marie à 27 ans en 1853. Parents d'après l'acte : Alexandre Cuvellier et Séraphine Vigneron. Voir registre/propositions/sosa_178-181.md. (2026-12-24)",
+    "deces : date « 27 OCT 1906 » remplacée par « 10 JUN 1885 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500323"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

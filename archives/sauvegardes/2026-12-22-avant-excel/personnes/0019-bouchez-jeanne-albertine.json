@@ -1,0 +1,110 @@
+{
+  "sosa": 19,
+  "generation": 4,
+  "nom": "Bouchez",
+  "prenoms": "Jeanne Albertine",
+  "sexe": "F",
+  "pere": 38,
+  "mere": 39,
+  "naissance": {
+    "date": "3 SEP 1885",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "4 SEP 1885",
+        "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+        "depot": "Archives départementales de l'Aisne",
+        "cote": "5Mi1435",
+        "vue": "282",
+        "url": "https://archives.aisne.fr/ark:/63271/vta60b610c029bad1fb/daogrp/0/282",
+        "transcription": "Naissance n° 12 (marge : « Bouchez Jeanne Albertine (légitime) », « 3 septembre »). Acte du 4 septembre 1885, à cinq heures du soir, devant Marlier Louis Adolphe, maire de Fresnes. Comparaît Henri Jean Baptiste Bouchez, âgé de trente-trois ans, cultivateur, demeurant à Fresnes, qui présente un enfant du sexe féminin né en cette commune hier trois septembre à onze heures du soir [?], de lui déclarant et de Bappeneau Joséphine Clarisse, âgée de trente-deux ans, son épouse, en la demeure ; prénoms donnés : Jeanne Albertine. Témoins : Dourlans Louis Hippolyte, 33 ans, boulanger, et Bouvry Joseph Nicolas, 38 ans, épicier, tous deux domiciliés à Fresnes, amis du déclarant. Marge (manuscrite, partiellement lisible) : mention […] « Bouchez Jeanne Albertine a contracté mariage avec Lefèvre Ernest Alphonse [?] », mention faite par le greffier du tribunal le 13 juin 1904 ; inscrit à la mairie de Fresnes le 9 juillet 1904 [?].",
+        "personnes_citees": [
+          {
+            "nom": "Bouchez Jeanne Albertine",
+            "role": "enfant",
+            "age": "née le 3 SEP 1885"
+          },
+          {
+            "nom": "Bouchez Henri Jean Baptiste",
+            "role": "père, déclarant",
+            "age": "33"
+          },
+          {
+            "nom": "Bappeneau Joséphine Clarisse",
+            "role": "mère",
+            "age": "32"
+          },
+          {
+            "nom": "Dourlans Louis Hippolyte",
+            "role": "témoin",
+            "age": "33"
+          },
+          {
+            "nom": "Bouvry Joseph Nicolas",
+            "role": "témoin",
+            "age": "38"
+          },
+          {
+            "nom": "Marlier Louis Adolphe",
+            "role": "maire",
+            "age": null
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0024, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 18
+  },
+  "deces": {
+    "date": "20 DEC 1940",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "3 Q 17/74 (table des successions et absences, bureau de Fère-en-Tardenois, 1930-1947)",
+        "vue": "23",
+        "url": "https://archives.aisne.fr/ark:/63271/1537822.1538441/daogrp/0/23",
+        "transcription": "n° 224. Bouchez, Jeanne Albertine dite Georgina, s.p., 55 ans, [décédée à] Fresnes-en-Tardenois, 20 décembre 1940, veuve, Lefèvre Ernest Alphonse",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Jeanne Albertine BOUCHEZ | Naissance : 4 sept 1885 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Père : Henri Jean Baptiste BOUCHEZ | Mère : Josephine Clarisse BAPPENEAU | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Décès non trouvé (2026-12-20). Piste non sourcée : 1940 d'après deux arbres Geneanet (georgesdurand, laurentdupin). Même impasse que sosa 18 : pas de registre AD02 1937+ en ligne pour Fresnes, aucun relevé de décès Geneanet. Mairie de Fresnes-en-Tardenois. (2026-12-20)",
+    "vivante au 4 avril 1940 : citée comme épouse survivante d'Ernest Lefèvre dans la table des successions de Fère-en-Tardenois (3 Q 17/74, vue 130, n° 284). Pour son décès, chercher à la lettre B (et L) de 3 Q 17/74 et 3 Q 17/75 (1947-1961). (2026-12-21)",
+    "décès lu sur la table des successions (image vue) ; prénom d'usage « Georgina » ; l'acte de décès n'est pas en ligne (mairie de Fresnes-en-Tardenois) (2026-12-21) (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500269",
+    "ancien_projet": "P0021"
+  },
+  "maj_le": "2026-12-21"
+}

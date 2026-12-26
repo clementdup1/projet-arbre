@@ -1,0 +1,54 @@
+{
+  "sosa": 1269,
+  "generation": 10,
+  "nom": "Roseaux",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 2538,
+  "mere": 2539,
+  "naissance": {
+    "date": "7 SEP 1683",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "26",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/26",
+        "transcription": "Le septiesme jour du mois de septembre fut née Marie, baptizée le huictiesme, fille de pierre Rozeau mareschal et de Marguerite Dervilé [?]. Parrein Estienne Rousseau, marreine Marie Parent.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1268
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Nicolas (Cierges, 5Mi1165 (1676-1752) vue 201, 17 OCT 1741), présente. Frère Pierre Roseaux, maréchal à Cierges ; sœur Marguerite. (2026-12-24)",
+    "« Roseaux », « Rozeau ». (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Cierges le 7 SEP 1683 (26/258), morte en 1763 (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,84 @@
+{
+  "sosa": 3668,
+  "generation": 11,
+  "nom": "Cuel",
+  "prenoms": "Christano",
+  "sexe": "M",
+  "pere": 7336,
+  "mere": 7337,
+  "naissance": {
+    "date": "25 DEC 1603",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVMZ-FV4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVMZ-FV4",
+        "transcription": "Christano Cuel : naissance 25 DEC 1603. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "25 DEC 1603",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVMZ-FV4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVMZ-FV4",
+        "transcription": "Christano Cuel : bapteme 25 DEC 1603. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "15 NOV 1628",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVMZ-FV4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVMZ-FV4",
+        "transcription": "Mariage Christano Cuel x Cristina Valle, 15 NOV 1628. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3669
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVMZ-FV4), non prouvé, à justifier. Autres graphies : Cristanus Coilÿ. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

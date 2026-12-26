@@ -1,0 +1,84 @@
+{
+  "sosa": 1852,
+  "generation": 10,
+  "nom": "Valzorgher",
+  "prenoms": "Andreas",
+  "sexe": "M",
+  "pere": 3704,
+  "mere": 3705,
+  "naissance": {
+    "date": "7 NOV 1686",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCP-FDC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCP-FDC",
+        "transcription": "Andreas Valzorgher : naissance 7 NOV 1686. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "7 NOV 1686",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCP-FDC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCP-FDC",
+        "transcription": "Andreas Valzorgher : bapteme 7 NOV 1686. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "16 APR 1711",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCP-FDC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCP-FDC",
+        "transcription": "Mariage Andreas Valzorgher x Lucia Graser, 16 APR 1711. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1853
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRCP-FDC), non prouvé, à justifier. Autres graphies : Andreas Falzorger, Andreas Valzorger. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

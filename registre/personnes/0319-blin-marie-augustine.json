@@ -1,0 +1,67 @@
+{
+  "sosa": 319,
+  "generation": 8,
+  "nom": "Blin",
+  "prenoms": "Marie Augustine",
+  "sexe": "F",
+  "pere": 638,
+  "mere": 639,
+  "naissance": {
+    "date": "25 DEC 1750",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "246",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/246",
+        "transcription": "L'an mil sept cent cinquante le vingt cinq de Decembre est née et Baptisée Marie Anne Augustine fille de Nicolas Blin, Charon, habitant de cette paroisse et de Marie Anne Prot mariés ensemble, le parain Nicolas Prot tonnelier en la paroisse de Trelou [?], la maraine Marie Priou femme de Antoine François Assailly laboureur a Cierge. Signatures : Nicolas Blin, Prot, Marie Priou, Dumont ; DeBeauvais, curé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 318
+  },
+  "deces": {
+    "date": "16 JUL 1782",
+    "lieu": "sainte-gemme-51",
+    "lieu_texte": "Sainte-Gemme, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "E dépôt 471 (1782)",
+        "vue": "7",
+        "url": "https://archives.marne.fr/ark:/86869/tjv57hb93wn4/f691c39e-c742-4658-b8f2-b489eead9e2a",
+        "transcription": "L'an de grace mil sept cent quatrevingt deux le dix sept de juillet […] ay inhumé le corps de Marie Anne Augustine Blin épouse de Jean Baptiste Glavier meunier du moulin de Neuville de cette paroisse, décédée d'hier, agée d'environ trente deux ans, en présence du susdit Jean Baptiste Glavier et de Nicolas Glavier son oncle de la paroisse de Cierges et de Jean François Glavier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Décès à « Ste Gemme » le 17 juillet 1782 cité au mariage de sa fille sosa 159 (Cierges, 15 janvier 1805, 5Mi1165 vue 19) ; Sainte-Gemme (Marne) est l'identification la plus probable. Acte à voir. (2026-12-22)",
+    "deces : date « 17 JUL 1782 » remplacée par « 16 JUL 1782 » (2026-12-24)",
+    "Décédée le 16 JUL 1782, inhumée le 17 (date de l'arbre Excel). Un fils ondoyé à la naissance le 29 MAY 1782 et inhumé le 30 (même registre, média 6). Double possible : 2 E 559/2. (2026-12-24) (2026-12-24)",
+    "23 ans à son mariage (janvier 1774), donc née vers 1750, parents de Cierges : baptême à chercher à Cierges, 5Mi1165 (1676-1752). (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

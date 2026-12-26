@@ -4,34 +4,135 @@
   "nom": "Bouchez",
   "prenoms": "Pierre Antoine",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 304,
+  "mere": 305,
   "naissance": {
     "date": "16 NOV 1780",
     "lieu": "fresnes-en-tardenois-02",
-    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "71",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/71",
+        "transcription": "L'an mil sept cent quatre vingt, le seize Novembre, a été baptisé par moi vicaire soussigné Pierre Antoine, né aujourd'huy à cinq heures du matin du légitime mariage de Charles Antoine Bouché, scieur de long, et de Marie Charlotte Cheval son épouse, de cette paroisse : le parrein Pierre Boucher de la paroisse de Villers-sur-Fère, la marreine Marie Jeanne Cheval de cette paroisse. Le père absent.",
+        "personnes_citees": [
+          {
+            "nom": "Charles Antoine Bouché",
+            "role": "père",
+            "metier": "scieur de long"
+          },
+          {
+            "nom": "Marie Charlotte Cheval",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre Boucher",
+            "role": "parrain"
+          },
+          {
+            "nom": "Marie Jeanne Cheval",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "10 MAR 1799",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1155 (1790-1800)",
+        "vue": "487-488",
+        "url": "https://archives.aisne.fr/ark:/63271/vta4ec6194dafe88399/daogrp/0/487",
+        "transcription": "Acte n° 25, 20 ventôse an VII, 11 h. Pierre Antoine Bouché, scieur de long, âgé de dix huit ans, fils de Charles Antoine Bouché, aussi scieur de long au dit Fresnes, et de Marie Charlotte Cheval, présents et consentants ; Marie Jeanne Midocq, âgée de vingt deux ans, demeurante au dit Fresnes, fille de Jean Baptiste Midocq, garde au dit Fresnes, et de Marie Jeanne Dubois, présents et consentants.",
+        "personnes_citees": [
+          {
+            "nom": "Charles Antoine Bouché",
+            "role": "père de l'époux",
+            "metier": "scieur de long"
+          },
+          {
+            "nom": "Marie Charlotte Cheval",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Jean Baptiste Midocq",
+            "role": "père de l'épouse",
+            "metier": "garde"
+          },
+          {
+            "nom": "Marie Jeanne Dubois",
+            "role": "mère de l'épouse"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 153
   },
   "deces": {
     "date": "4 JUN 1861",
-    "lieu": "goussancourt-02",
-    "lieu_texte": "Goussancourt, Aisne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1435 (1860-1885)",
+        "vue": "18",
+        "url": "https://archives.aisne.fr/ark:/63271/vta60b610c029bad1fb/daogrp/0/18",
+        "transcription": "[acte n° 11 du 4 juin 1861, 10 h du matin] Ont comparu Jean Pierre Antoine Bouchez, âgé de soixante et un ans, propriétaire, domicilié à Villeneuve-sur-Fère, & Henry [?] Jean Baptiste Bouzez, tisserand, domicilié à Fresnes, tous deux fils du défunt, lesquels ont déclaré que Pierre Antoine Bouzez, âgé de quatre-vingts ans, propriétaire, aussi domicilié audit Fresnes, né en cette commune le seize novembre mil sept cent quatre-vingt, fils des défunts Charles Antoine Bouchez & Marie Charlotte Cheval, veuf de feue Marie Josèphe Blet, est décédé en sa demeure […] aujourd'hui quatre juin, présent mois, à neuf heures du matin.",
+        "personnes_citees": [
+          {
+            "nom": "Charles Antoine Bouchez",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Charlotte Cheval",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Marie Josèphe Blet",
+            "role": "seconde épouse, décédée"
+          },
+          {
+            "nom": "Jean Pierre Antoine Bouchez",
+            "role": "déclarant, fils",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Henry [?] Jean Baptiste Bouchez",
+            "role": "déclarant, fils",
+            "metier": "tisserand"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "scieur de long"
+  ],
   "residences": [],
   "indices": [
     {
@@ -43,9 +144,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "scieur de long à Fresnes, présent et déclarant à la naissance de son fils sosa 76 (10 germinal an IX) (2026-12-21)",
+    "Mariage célébré au chef-lieu de canton (loi de l'an VI), les époux demeurant à Fresnes. Sosa 153 et 155 sont sœurs : mêmes parents (306 = 310, 307 = 311) ; 76 et 77 sont donc cousins germains. (2026-12-22)",
+    "Vivant le 2 septembre 1827, propriétaire et scieur de long à Fresnes (décès de sa femme sosa 153, 5Mi1175 1825-1840, vue 30). (2026-12-22)",
+    "Décès à Fresnes-en-Tardenois et non à Goussancourt (MyHeritage). Remarié avec Marie Josèphe Blet (arbres : 1831), morte sans doute le 21 mai 1854 (table décennale de Fresnes 1853-1862, 5Mi0007 vue 4). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500532"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

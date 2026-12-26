@@ -1,0 +1,84 @@
+{
+  "sosa": 224,
+  "generation": 7,
+  "nom": "Filz",
+  "prenoms": "Matteo",
+  "sexe": "M",
+  "pere": 448,
+  "mere": 449,
+  "naissance": {
+    "date": "27 APR 1754",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZ96-MXK",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZ96-MXK",
+        "transcription": "Matteo Filz : naissance 27 APR 1754. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "28 APR 1754",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZ96-MXK",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZ96-MXK",
+        "transcription": "Matteo Filz : bapteme 28 APR 1754. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "29 NOV 1775",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZ96-MXK",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZ96-MXK",
+        "transcription": "Mariage Matteo Filz x Catharina Schir, 29 NOV 1775. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 225
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GZ96-MXK), non prouvé, à justifier. Autres graphies : Joannes Mathias Vitalis Filz dal Dosso, Joannes Mathaeus Filz. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

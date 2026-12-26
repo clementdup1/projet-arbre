@@ -1,0 +1,39 @@
+{
+  "sosa": 1186,
+  "generation": 10,
+  "nom": "Le Bocq",
+  "prenoms": "Alexandre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Anne (sosa 593), Beuvardes, 1 MAR 1745 (5Mi1159 1722-1753, vue 206) ; maître d'école à Beuvardes, vivant et présent. Encore parrain de son petit-fils le 23 FEB 1746. (2026-12-24)",
+    "Déjà à Reuilly-Sauvigny en 1720 (parrain, 5Mi1142 vue 174). Mariage non vu à Reuilly de fin 1717 à janvier 1722 (vues 163-178, basse résolution) ; reste avant 1717 et les paroisses voisines. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

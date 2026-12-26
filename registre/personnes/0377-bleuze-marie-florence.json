@@ -1,0 +1,67 @@
+{
+  "sosa": 377,
+  "generation": 8,
+  "nom": "Bleuze",
+  "prenoms": "Marie Florence",
+  "sexe": "F",
+  "pere": 754,
+  "mere": 755,
+  "naissance": {
+    "date": "13 JUN 1742",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "117",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/d6a965dc-e025-49db-86c7-95cdfa717e5b",
+        "transcription": "Baptisée le 14, née la veille : marie florence bleuse fille legitime de jean et de marie agnesse chatelain. Parrain Pierre Aubert Brisville ; marraine Marie Josephe Boutrouille. Le père signe « jean bleuse ».",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 376
+  },
+  "deces": {
+    "date": "17 FEB 1818",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "155",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/b942f4ab-5ab8-40e7-a446-94ffd5ac5d6d",
+        "transcription": "Acte du 18 février 1818 : Marie Florence Bleuzé, ancienne cultivatrice, âgée de septante six ans, veuve d'Henry Lefebvre, morte la veille 17 en sa maison rue de Bourlon. Déclarants voisins Hilarion Copin, 39 ans, et Auguste Lalotte, 37 ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Citée comme mère d'Albert Lefebvre à son mariage (Haynecourt, 25 SEP 1811), cultivatrice, présente, ne sait pas signer. (2026-12-24)",
+    "Née vers 1742 d'après son décès (76 ans en 1818). (2026-12-24)",
+    "Piste non prouvée : sœur de Josué Bleusez, fils de Jean Bleusez et de défunte Marie Agnès Chatelain, fermiers, marié en 1773 avec Henry Lefebvre pour témoin (Haynecourt, BMS 1658-1780, vue 244). Josué est parrain d'un de ses fils le 26 APR 1774 (vue 251). (2026-12-24) (2026-12-24)",
+    "26 ans à son mariage (JUL 1769) : née vers 1743. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

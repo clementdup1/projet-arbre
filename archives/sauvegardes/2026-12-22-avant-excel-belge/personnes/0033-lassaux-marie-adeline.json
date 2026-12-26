@@ -1,0 +1,116 @@
+{
+  "sosa": 33,
+  "generation": 5,
+  "nom": "Lassaux",
+  "prenoms": "Marie Adeline",
+  "sexe": "F",
+  "pere": 66,
+  "mere": 67,
+  "naissance": {
+    "date": "16 MAY 1839",
+    "lieu": "signy-l-abbaye-08",
+    "lieu_texte": "Signy-l'Abbaye, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E419 3",
+        "vue": "176",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 32 de 1839 : Quentin Lassaux, laboureur, 36 ans, hameau de [Librecy ?] dépendant de Signy-l'Abbaye, présente une fille née le seize de ce mois de mai, de lui et de Jeanne Marie Marandelle son épouse, ménagère, [36 ?] ans ; prénoms Marie Adeline. Témoins : Antoine [Lecuyer ?], journalier, et Jean Baptiste [Osailly ?], 57 ans.",
+        "personnes_citees": [
+          {
+            "nom": "Quentin Lassaux",
+            "role": "père",
+            "age": "36 ans",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Jeanne Marie Marandelle",
+            "role": "mère",
+            "age": "[36 ?] ans",
+            "metier": "ménagère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 32
+  },
+  "deces": {
+    "date": "20 JUN 1900",
+    "lieu": "signy-l-abbaye-08",
+    "lieu_texte": "Signy-l'Abbaye, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E419 16",
+        "vue": "193-194",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Décès n° 66, 1900. « … comparu Jean Baptiste Lassaux, âgé de cinquante huit ans, propriétaire, domicilié à Librecy, dépendance de cette commune, Alphonse Paul Duval, âgé de quarante trois ans, débitant, domicilié à Signy l'Abbaye, le premier frère et le second neveu du côté paternel de la décédée ; lesquels nous ont déclaré que Marie Adeline Lassaux, âgée de soixante et un ans, sans profession, domiciliée à Librecy, dépendance de cette commune, où elle est née le seize mai mil huit cent trente neuf, veuve de Paul Emile Dupin, en son vivant menuisier, décédé à Paris (Seine) où il était domicilié, fille de Quentin Lassaux, en son vivant cordonnier, et de Marie Jeanne Marandelle, en son vivant sans profession, tous deux décédés à Librecy, où ils étaient domiciliés, est décédée en cette commune aujourd'hui vingt juin, à trois heures et demie de l'après-midi, dans son domicile. » Officier : Louis André Berthelemy, maire. Début de l'acte en bas de la vue 193, suite vue 194. Acte voisin : n° 68 du 29 juin 1900.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Lassaux",
+            "role": "déclarant, frère de la défunte",
+            "age": "58 ans",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Alphonse Paul Duval",
+            "role": "déclarant, neveu",
+            "age": "43 ans",
+            "metier": "débitant"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Louis Fernand DUPIN & Laure Philomène MACQUART | Type de document : Wedding | Mariage : 20 janv 1900 - Sainte-Menehould, Marne, Grand Est, France | Épouse 1 : Nom :Louis Fernand DUPINNaissance :29 mar 1876: Nom :Laure Philomène MACQUARTNaissance :23 avr 1883 - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adeline LASSAUX | Type de document : Wedding | Époux : Nom :Paul Emile DUPINNaissance :10 juin 1844rance-M-001219-0000000326",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Paul Emile DUPIN & Marie Adéline LASSAUX | Type de document : Wedding | Mariage : 15 sept 1867 - Virginy, Marne, Grand Est, France | Époux : | Nom : Paul Emile DUPIN | Naissance : Environ 1844 | Père : Joseph Alcindor DUPIN | Mère : Louise Célestine VIGNON | Épouse : | Nom : Marie Adéline LASSAUX | Naissance : Environ 1839 | Père : Quentin LASSAUX | Mère : Jeanne Marie MARANDELLE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Lieu : l'acte donne Signy-l'Abbaye (MyHeritage : « Frances »). Hameau lu [Librecy ?]. Table décennale 1833-1842 : elle n'y figure pas (table incomplète). (2026-12-20)",
+    "Décédée à son domicile de Librecy (hameau de Signy-l'Abbaye), à 15 h 30. L'acte donne son hameau natal : Librecy. Écarts : l'acte dit son mari « décédé à Paris (Seine) » (fiche sosa 32 : Villejuif, 7 FEB 1893) ; mère « Marie Jeanne Marandelle » (fiche : Jeanne Marie). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500131",
+    "ancien_projet": "P0030"
+  },
+  "maj_le": "2026-12-21"
+}

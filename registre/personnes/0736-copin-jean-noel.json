@@ -1,0 +1,63 @@
+{
+  "sosa": 736,
+  "generation": 9,
+  "nom": "Copin",
+  "prenoms": "Jean Noël",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "12 NOV 1737",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "42",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/ea8d04e7-b999-49c7-a3e9-2861161eb210",
+        "transcription": "Joannes Natalis Copin […] et Maria Magdalena Boubay [?], factis tribus bannis. Témoins : Augustinus Boutroulle, Ignatius Pose[?], Michael Teron [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 737
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de Juvénal Copin (Haynecourt, 8 APR 1818), mort à Haynecourt avant cette date. (2026-12-24)",
+    "Même homme que sosa 740 (implexe) : père de Juvénal et de Cornil, avec la même épouse, Marie Madeleine Boubaix (mariages de 1774 et 1780, Haynecourt). Vivant le 24 OCT 1780. (2026-12-24) (2026-12-24)",
+    "Vivant le 11 AUG 1757 (inhumation de sa femme). Piste Geneanet (mimie83) : 1713-1781, fils de Jean Copin (1683-1753) et Marie Anne Catherine Wargnier. (2026-12-24)",
+    "Aucune sépulture Copin à Haynecourt en 1781 (BMS 1781-92, vues 3-7) : la date 1781 de l'arbre est fausse, ou il est mort ailleurs. Vivant le 24 OCT 1780. (2026-12-25)",
+    "Baptême possible vu : Joannes natalis [?] copin, fils légitime de Jean et d'Anne Catherine Warnier, Haynecourt, septembre ou décembre 1713 (5 Mi 013 R 012 vue 29, f1d01ef0-256e-4372-802d-e805063677c2), prénom et quantième surchargés. Conforme à l'arbre mimie83 ; non inscrit, à confirmer par l'âge à sa sépulture (après octobre 1780). (2026-12-25)",
+    "Absent de la table des décès 1792-an X de Haynecourt. BMS 1781-92 (41w2rgsk8lnx) parcouru sans succès : vues 3-11, 13-17, 19-26, 60, 63-64 ; restent 12, 27-59, 61, 62. (2026-12-25)",
+    "Sépulture à trancher : Haynecourt, 30 JUL 1791 (BMS 1781-92, vue 56) : « jean louis Copin Époux De Marie Madelaine Boubaix âgé de soixante dix neuf ans ». L'épouse concorde, le prénom non ; voir registre/propositions/sosa_736_deces.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

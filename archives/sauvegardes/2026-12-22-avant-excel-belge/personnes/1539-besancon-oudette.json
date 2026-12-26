@@ -1,0 +1,51 @@
+{
+  "sosa": 1539,
+  "generation": 10,
+  "nom": "Besancon",
+  "prenoms": "Oudette",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1672",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1538
+  },
+  "deces": {
+    "date": "6 JAN 1742",
+    "lieu": "doubs-84",
+    "lieu_texte": "Vaucluse (RP), Vaucluse, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [
+    {
+      "date": "ABT 1742",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Oudette BESANCON | Type de document : Décès | Nom : Oudette BESANCON | Naissance : Environ 1672 | Résidence : Environ 1742ge, Doubs, Bourgogne-Franche-Comté, FranceMari : Pierre Claude MONNIN | Reference Number : 113310008647220256 | Notes : RP1/Ph 5404 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500187"
+  },
+  "maj_le": "2026-12-19"
+}

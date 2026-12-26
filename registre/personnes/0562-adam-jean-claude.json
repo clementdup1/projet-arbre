@@ -1,0 +1,115 @@
+{
+  "sosa": 562,
+  "generation": 9,
+  "nom": "Adam",
+  "prenoms": "Jean Claude",
+  "sexe": "M",
+  "pere": 1124,
+  "mere": 1125,
+  "naissance": {
+    "date": "4 AUG 1718",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GA68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 275 GG 1 (1717-1751)",
+        "vue": "13",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1430683/daogrp/0/13",
+        "transcription": "En marge : « Les Granges, Adam ». Le quattre Aoust mil sept Cent dix huit est né, et le six à été bâtisé Jean Claude fils de Maurice Adam, et de La Catherine Gay Mariez. Le Parrein à été Jean Claude Sevanz [?] et La Marraine La Mauriza Brachet tous de cette Parroisse. J. Delachinal vic.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 NOV 1747",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case FY68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 275 GG 5 (mariages 1720-1792)",
+        "vue": "61",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1430712/daogrp/0/61",
+        "transcription": "En marge : « les Granges et Talloires ». Le vingt huit novembre mille sept cent quarente sept Jean Claude Adam, et la Raymondine Excoffier ont contracté mariage par paroles du present, et après les trois proclamations […] en présence de Rodolphe Davit [?], et d'Antoine Moine. ainsi est Dubettier curé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 563
+  },
+  "deces": {
+    "date": "18 JUL 1787",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GA68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "4 E 206 (sépultures 1784-1787)",
+        "vue": "332",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/f981b1162b54812ee35083ec16844b65/daogrp/0/332",
+        "transcription": "L'an mil sept cent quatre vingt sept et le dix huit juillet vers les six heures du matin est décédé et le jour suivant a été inhumé J. Claude Adam […] muni des sacrements agé d'environ soixante ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « ADAM Jean Claude » (2026-12-22)",
+    "mariage : date « 21 NOV 1747 » remplacée par « 28 NOV 1747 » (2026-12-24)",
+    "L'acte de mariage (28 NOV 1747, et non le 21 comme dans l'arbre Excel) ne nomme aucun parent. Hameau des Granges. Autres enfants, vus en aperçu : Henri, inhumé le 22 SEP 1777 à environ 22 ans (GG 3, vue 40) ; Jean, marié le 4 JUN 1782 à Jeanne Marie Paget (GG 5, vue 139). Décès de 1787 : à chercher en 4 E 206 (table en vues 1-2), GG 3 s'arrêtant en 1783 pour les sépultures. (2026-12-24) (2026-12-24)",
+    "Son mariage de 1747 ne nomme pas ses parents : l'identité avec l'enfant baptisé en 1718 repose sur le nom, le hameau des Granges et l'arbre Excel. (2026-12-24) (2026-12-24)",
+    "Autre enfant : Jean François, né le 10 MAR 1753 aux Granges (GG 2 vue 108, lu sans zoom). (2026-12-24) (2026-12-24)",
+    "Sépulture de 1787 : 4 E 206, sépultures (f981b1162b54812ee35083ec16844b65) : Talloires 1785 = jusqu'à la vue 227 ; sections 1786 et 1787 non localisées (344 = Alex 1786, 352 = Chavanod 1786, 356 = Vieugy 1786). (2026-12-24)",
+    "L'acte de décès ne nomme ni femme ni parents ; identité par le nom et la date de l'arbre Excel. « Environ soixante ans », pour 68 ans d'après le baptême de 1718 : l'identité avec l'enfant de 1718 reste à confirmer. (2026-12-24)",
+    "Nommé, sans « feu », au décès de sa femme le 15 JAN 1786. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

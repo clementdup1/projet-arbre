@@ -1,0 +1,67 @@
+{
+  "sosa": 348,
+  "generation": 8,
+  "nom": "Bosschem",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": 696,
+  "mere": 697,
+  "naissance": {
+    "date": "ABT 1732",
+    "lieu": "schelderode-be",
+    "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 JUN 1784",
+    "lieu": "merelbeke-be",
+    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Merelbeke, registre b5-p25, b5-p25-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Merelbeke8/b5-p25.htm#b5-p25-i1",
+        "transcription": "",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "14 JAN 1799",
+    "lieu": "schelderode-be",
+    "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Schelderode, registre b4-p334, b4-p334-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Schelderode8/b4-p334.htm#b4-p334-i5",
+        "transcription": "overlijdensakte, 14/01/1799, Schelderode, p *** ; b4-p334-i5, overledene, Joannes Bosschem, +14-01-1799 ; tekst, hora sexta vespertina obiit conjux Joannae Mariae Barens in aetate sexaginta quinque annorum | image : https://genealogie.arch.be/514/514_1075_000_02206_000/B_0334",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=25801 : https://www.prosapia.be/codigav2.php?p=25801 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

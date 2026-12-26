@@ -21,8 +21,20 @@
     "date": "27 SEP 1768",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "215",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/1f993f77-337b-48b2-8396-16c27643f5c7",
+        "transcription": "Marie Catherine Cuviliers, âgée de 76 ans, veuve de Pierre Antoine Noël, ménagère, décédée le 27 septembre 1768 vers quatre heures après midi, inhumée le 28.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -34,5 +46,5 @@
   "origine": {
     "myheritage": "I500495"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

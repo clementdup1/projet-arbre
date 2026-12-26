@@ -1,0 +1,80 @@
+{
+  "sosa": 560,
+  "generation": 9,
+  "nom": "Favre",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": 1120,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1720",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GR68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "12 FEB 1756",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GT68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 242 GG 8 (1754-1762)",
+        "vue": "66",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/8130fd48b98479100b4fb46bac0be7d1/daogrp/0/66",
+        "transcription": "[Marge : La Rivaz & le Villard] La douze février année que dessus ont reçu la bénédiction nuptiale François fils à feu Thomas Favre, et Jeanne fille à feu Nicolas Tovan[d ?] : servatis servandis, présents Thomas Convers, et Jacques Lacombe. ainsy est. Comte curé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 561
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « FAVRE François » (2026-12-22)",
+    "Demeure au hameau de La Rivaz (Saint-Jorioz) en 1758. Mariage à chercher : Saint-Jorioz EDEPOT 242 GG 7 (1740-1753). (2026-12-24) (2026-12-24)",
+    "mariage : date « ABT 1750 » remplacée par « 12 FEB 1756 » (2026-12-24)",
+    "Remarié le 22 JUL 1760 à Saint-Jorioz (GG 8, vue 75), « veuf de la jeanne thavan », avec Lorence, fille de Jean Morsez [?], d'Entredozon. (2026-12-24)",
+    "Baptême cherché à Saint-Jorioz (GG 6, vues 48, 50, 52, 54, année 1727) : non trouvé ; autres vues et années à lire. Père : Thomas Favre. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

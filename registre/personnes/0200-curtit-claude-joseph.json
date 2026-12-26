@@ -4,14 +4,26 @@
   "nom": "Curtit",
   "prenoms": "Claude Joseph",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 400,
+  "mere": 401,
   "naissance": {
     "date": "24 OCT 1765",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "157",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/de4a5b06-3e51-4252-b3f5-b74f5d0cff08",
+        "transcription": "Claudius Josephus filius Petri Josephi Curtil et Suzannae Bonnot ; parrain Claude Joseph Renaud, marraine Marie Anne Dusaulcy.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -23,11 +35,23 @@
     "conjoint": 201
   },
   "deces": {
-    "date": "25 APR 1820",
+    "date": "29 JUN 1832",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1793-1852",
+        "vue": "193",
+        "url": "https://archives.doubs.fr/ark:/25993/z82thfwdr5cx/cfe684c6-36eb-46a3-b9ab-ffa298cae875",
+        "transcription": "Xavier Curtit, 25 ans, cultivateur, fils du défunt, et Jacques Joseph Poupeney, 32 ans, déclarent que le vingt-neuf juin à deux heures après midi Claude Joseph Curtit, 65 ans, cultivateur à Chamesol, marié, est décédé en la maison de Xavier Féte [?] à Chamesol. Signé X. Curtit.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -43,9 +67,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivant et présent au mariage de son fils (Chamesol, 23 DEC 1830, M 1793-1852, vue 122), dit âgé de 70 ans (né vers 1760) : le décès du 25 APR 1820 (MyHeritage) ne peut pas être le sien. (2026-12-22)",
+    "Déclare la naissance de son fils (Chamesol, 13 frimaire an XIV, 4 DEC 1805, vue 95) : 42 ans (né vers 1763), laboureur, signe. (2026-12-22)",
+    "Dit décédé à Chamesol dans l'acte de décès de son fils (22 DEC 1857, vue 22) : son décès est donc à chercher à Chamesol entre le 23 DEC 1830 et le 21 DEC 1857. (2026-12-22)",
+    "deces : date « 25 APR 1820 » remplacée par « 29 JUN 1832 » (2026-12-24)",
+    "Le décès du 25 APR 1820 donné par MyHeritage concerne un autre Claude Joseph Curtit (47 ans, berger, vue 141) : celui-ci déclare le décès de sa femme le 28 MAY 1820. L'acte de 1832 le dit « marié » : remariage possible après 1820. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500331"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

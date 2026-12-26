@@ -1,0 +1,77 @@
+{
+  "sosa": 47,
+  "generation": 5,
+  "nom": "Lefebvre",
+  "prenoms": "Hortense",
+  "sexe": "F",
+  "pere": 94,
+  "mere": 95,
+  "naissance": {
+    "date": "1 MAY 1854",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001",
+        "vue": "188-189",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/7210ad60-07ee-4c91-8a79-dc88ef5dc7c0",
+        "transcription": "Acte n°19 : l'an 1854 le 1er mai à huit heures du soir, comparu Lefebvre Jean Philippe, 31 ans, domestique, qui présente un enfant de sexe féminin né aujourd'hui à sept heures du soir, de lui et de Lacroix Adélaïde, 27 ans, lingère, son épouse ; prénom Hortense ; témoins deux cultivateurs de Haynecourt, 41 et 28 ans (noms [?]).",
+        "personnes_citees": [
+          {
+            "nom": "Jean Philippe Lefebvre",
+            "role": "père",
+            "age": "31 ans",
+            "metier": "domestique"
+          },
+          {
+            "nom": "Adélaïde Lacroix",
+            "role": "mère",
+            "age": "27 ans",
+            "metier": "lingère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 46
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Naissances Nord Civil , 1820-1915",
+      "type_probable": "naissance",
+      "texte": "Hortense LEFEBVRE | Sexe : Homme | Père : | Nom : François COPIN | Âge : 37 | Naissance (implicite) : Environ 1855 | Mère : | Nom : Hortense LEFEBVRE | Âge : 37 | Naissance (implicite) : Environ 1855 | Livre :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "naissance : date « ABT 1 MAY 1854 » remplacée par « 1 MAY 1854 » (2026-12-20)",
+    "Table décennale 1853-1863 (5 Mi 013 R 013, vue 49) : « Lefebvre Hortense 1er mai ». Témoins lus « Kiefquent Martial » et « Kiefquent Jean Baptiste » [?]. Âges des parents : père né vers 1823, mère vers 1827. (2026-12-20)",
+    "Recherche 2026-12-20 : aucun relevé Geneanet de décès. Même piste que sosa 46. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500326",
+    "ancien_projet": "P0066"
+  },
+  "maj_le": "2026-12-20"
+}

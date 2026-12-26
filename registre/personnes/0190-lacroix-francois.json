@@ -7,27 +7,63 @@
   "pere": 380,
   "mere": 381,
   "naissance": {
-    "date": "ABT 24 SEP 1792",
+    "date": "24 SEP 1792",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "62",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/36cea333-b1ac-45e0-8911-1f95e7f6f91f",
+        "transcription": "François Joseph de la Croix, né le 24 septembre 1792 vers quatre heures du soir et baptisé le même jour, fils de Nicolas Joseph de la Croix, journalier, et de Saturnine Paul. Parrain Vincent Boutrouille, marraine Marie Josèphe Boutrouille.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "8 NOV 1820",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "189-190",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/2ac086f6-71c1-4b56-9f2d-843fc057c9f1",
+        "transcription": "François Lacroix, journalier, 28 ans, fils de Nicolas [Joseph ?] Lacroix, décédé, et de Saturnine Paul, journalière, 63 ans, présente et consentante ; Clémentine Noël, journalière, 25 ans, fille de Léonard Noël, journalier, 66 [ou 61 ?] ans, et de Marie Josèphe Leroi, 54 [?] ans, présents et consentants ; tous domiciliés à Haynecourt. Témoins : [nom non lu] ; Hilarion Copin, 40 ans ; Charles Louis Lacroix, 24 ans, frère de l'époux ; François Bleuze, 20 ans.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 191
   },
   "deces": {
-    "date": "3 DEC 1862",
+    "date": "2 DEC 1862",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001 (Haynecourt, NMD 1838-1890)",
+        "vue": "299",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/ae142df6-7751-493c-9078-7c0bcef60cbc",
+        "transcription": "Acte n° 20 du 3 décembre 1862 : Lacroix François, soixante-douze ans, journalier, né et domicilié à Haynecourt, fils de Lacroix Nicolas et de Noël Saturnine [sic], décédés en cette commune, époux de Noël Clémentine, 68 ans, journalière, mort le 2 à dix heures du soir rue de Sauchy-Lestrée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PB78), naissance : 24 SEP 1792, Haynecourt, Nord, France (2026-12-22)",
+    "Dit défunt au décès de sa fille Adélaïde (Haynecourt, 21 MAR 1872). (2026-12-24)",
+    "naissance : date « ABT 24 SEP 1792 » remplacée par « 24 SEP 1792 » (2026-12-24)",
+    "deces : date « 3 DEC 1862 » remplacée par « 2 DEC 1862 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500428"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,53 @@
+{
+  "sosa": 741,
+  "generation": 9,
+  "nom": "Boubaix",
+  "prenoms": "Marie Madeleine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 740
+  },
+  "deces": {
+    "date": "11 AUG 1757",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "153",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/99a888dc-b94b-477c-92d9-e0fa4ad89b87",
+        "transcription": "Le onze d'aoust […] Marie Madelene Boubay Épouse de Jean Noel Copin, inhumée, accompagnée de son mari et de ses enfants.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Cornil (Haynecourt, 14 FEB 1774, BMS 1658-1780 (5 Mi 013 R 012) vue 250) : déjà morte ; nom lu « Boubaix [?] ». À comparer avec sosa 737 (Marguerite Goubé), mère de Juvénal. (2026-12-24)",
+    "Même femme que sosa 737 (implexe), établi par le mariage de Juvénal Copin le 24 OCT 1780. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

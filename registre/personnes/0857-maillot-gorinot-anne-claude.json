@@ -1,0 +1,52 @@
+{
+  "sosa": 857,
+  "generation": 9,
+  "nom": "Maillot Gorinot",
+  "prenoms": "Anne Claude",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 856
+  },
+  "deces": {
+    "date": "3 FEB 1717",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BS 1676-1717",
+        "vue": "170",
+        "url": "https://archives.doubs.fr/ark:/25993/sf2trch9dvlb/c7414333-9842-4569-952e-ad6cf60e48ca",
+        "transcription": "Die februarii tertio 1717, Anna Claudia Maillot-Gorinot, uxor Stephani Marci Perriault-Comte, des Seignottes, aetatis triginta septem annorum [lecture probable], inhumée le lendemain dans l'église de Maîche.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au décès de Pierre Joseph Perriot-Comte (Maîche, 27 vendémiaire an X) sous le nom d'Anne Claude Maillot. 37 ans [lecture probable] à son décès en 1717. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

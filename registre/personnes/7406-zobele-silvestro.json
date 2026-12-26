@@ -1,0 +1,67 @@
+{
+  "sosa": 7406,
+  "generation": 12,
+  "nom": "Zobele",
+  "prenoms": "Silvestro",
+  "sexe": "M",
+  "pere": 14812,
+  "mere": 14813,
+  "naissance": {
+    "date": "ABT 1599",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5K2-TR2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5K2-TR2",
+        "transcription": "Silvestro Zobele : naissance ABT 1599. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1636",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5K2-TR2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5K2-TR2",
+        "transcription": "Mariage Silvestro Zobele x Barbara [?], 1636. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7407
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G5K2-TR2), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

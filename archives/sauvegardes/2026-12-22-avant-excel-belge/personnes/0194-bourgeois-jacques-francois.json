@@ -1,0 +1,82 @@
+{
+  "sosa": 194,
+  "generation": 7,
+  "nom": "Bourgeois",
+  "prenoms": "Jacques François",
+  "sexe": "M",
+  "pere": 388,
+  "mere": 389,
+  "naissance": {
+    "date": "ABT 1766",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "18 JAN 1798",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HK78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 195
+  },
+  "deces": {
+    "date": "13 MAY 1846",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [
+    {
+      "date": "ABT 1846",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Claude Ligier Louis ROCH & Marie Julie Mélitine BOURGEOIS | Type de document : Mariage | Épouse 1 : Nom :Claude Ligier Louis ROCHNaissance :15 févr 1801rquemont, Doubs, Bourgogne-Franche-Comté, FranceCHFather's Death :18 févr 1819ère :Cultivatrice | Conjoint 2 : Nom :Marie Julie Mélitine BOURGEOISNaissance :22 juin 1804ard, Doubs, Bourgogne-Franche-Comté, France FARINEMother's Birth :Environ 1767 | famille_temoin : | Nom : François Léonard RACINE | Naissance : Environ 1803 | famille_temoin : | Nom : Hugues Joseph MOUGIN | Naissance : Environ 1761 | famille_temoin : | Nom : François Joseph CHATELAIN | Naissance : Environ 1781 | famille_temoin : | Nom : François Joseph LOMBARD | Naissance : Environ 1802 | Reference Number : 113320047355220364 | Notes : EC ph 4887;259 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jacques François BOURGEOIS | Type de document : Décès | Nom : Jacques François BOURGEOIS | Naissance : Environ 1766 | Résidence : Environ 1846-Comté, Francein Auguste Casimir BOURGEOIS | famille_temoin : Marcelin Charles NAPPEY | Conjoint : Thérèse FARINE | Reference Number : 113310014766920005 | Notes : ADD 5MI R79 (508) | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Jacques François BOURGEOIS | Décès : 13 mai 1846 - Damprichard, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case HC78), naissance : 1766, Damprichard, Doubs, France (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500170"
+  },
+  "maj_le": "2026-12-22"
+}

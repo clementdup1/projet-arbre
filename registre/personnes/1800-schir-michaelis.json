@@ -1,0 +1,84 @@
+{
+  "sosa": 1800,
+  "generation": 10,
+  "nom": "Schir",
+  "prenoms": "Michaelis",
+  "sexe": "M",
+  "pere": 3600,
+  "mere": 3601,
+  "naissance": {
+    "date": "18 AUG 1601",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2X5-D3C",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2X5-D3C",
+        "transcription": "Michaelis Schir : naissance 18 AUG 1601. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "19 AUG 1601",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2X5-D3C",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2X5-D3C",
+        "transcription": "Michaelis Schir : bapteme 19 AUG 1601. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "27 APR 1661",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2X5-D3C",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2X5-D3C",
+        "transcription": "Mariage Michaelis Schir x Apollonia [?], 27 APR 1661. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1801
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2X5-D3C), non prouvé, à justifier. Autres graphies : Michaël Schirt. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

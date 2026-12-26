@@ -1,0 +1,73 @@
+{
+  "sosa": 754,
+  "generation": 9,
+  "nom": "Bleuze",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "JAN 1734",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "42",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/ea8d04e7-b999-49c7-a3e9-2861161eb210",
+        "transcription": "juncti sunt matrimonio Joannes Bleusez et Maria Agnes Chatelain ex Haynnecourt. Témoins : Joannes Boutroulle, Jo[…] Capar, Jo[…] Dehordain, Petrus Michael Carlier. (Quantième illisible, avant le 10 janvier 1734.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 755
+  },
+  "deces": {
+    "date": "25 JUL 1777",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "265",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/d4e87254-d108-450f-9161-52c43992dcbc",
+        "transcription": "L'an mil sept cent soixante dix sept le vingt cinq de juillet est décédé Jean Bleusez âgé d'environ soixante dix huit ans fermier de l'ab[baye] du verger, son corps fut inhumé le lendemain au cimetière de cette paroisse. Signatures : Josué Bleusez fils ; Louis Laurent parent [?].",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Florence (Haynecourt, BMS 1658-1780 (5 Mi 013 R 012), vue 220, 18 JUL 1769) : fermier à Haynecourt. Piste : sépulture d'un Jean Bleusez, fermier, environ 77 ans [?], le 25 JUL 1777, signée « Josué Bleusez fils » (vue 265), lue en petit, à relire. (2026-12-24)",
+    "Environ 78 ans en 1777, donc né vers 1699. L'acte ne nomme pas sa femme ; identité par l'état de fermier et la signature de son fils Josué. (2026-12-24)",
+    "Vivant en janvier 1772 (veuf). Piste Geneanet (yannb92) : né le 5 FEB 1703, fils de Philippe Bleusez et Scholastique Crespin. (2026-12-24)",
+    "Baptême possible vu : Joannes, fils légitime de Philippe Bleusez et de Scholastique Crespin, Haynecourt, 5 FEB 1703 (5 Mi 013 R 012 vue 88, nvtsbkrc3m54/dbbc9e2f-b7ca-4986-bf49-dcc0688d7187). Non inscrit : 74 ans en 1777, alors que la sépulture dit environ 78. À confirmer par le mariage avec Marie Agnès Chatelain (absent d'Abancourt de mai 1727 à septembre 1736). (2026-12-25)",
+    "Mariage de janvier 1734 en latin, sans parents ni âges : le baptême de 1703 reste à confirmer. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

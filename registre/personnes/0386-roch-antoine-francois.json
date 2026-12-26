@@ -8,26 +8,62 @@
   "mere": 773,
   "naissance": {
     "date": "22 MAR 1724",
-    "lieu": "sancey-25",
-    "lieu_texte": "Sancey-le-Grand, Sancey, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "sancey-le-long-25",
+    "lieu_texte": "Sancey-le-Long, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Sancey-le-Long, B 1720-1740",
+        "vue": "38",
+        "url": "https://archives.doubs.fr/ark:/25993/zdcjvprgl60n/266e7ba5-4eb5-4081-a6e2-144ce9bf678c",
+        "transcription": "Provenchère : Antoine François, fils de Guillaume Louis [écrit « Ludorici »] Roch, de Provenchère, et de Claude Françoise Huot, sa femme, baptisé le 22 mars 1724 ; parrain Jean François Pepiot, marraine Antoine Girardot (acte en latin).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "29 JAN 1754",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1740-1759",
+        "vue": "88",
+        "url": "https://archives.doubs.fr/ark:/25993/zkvhtr45jxm8/ed46fe07-98ce-4109-9f32-10a1350d8aef",
+        "transcription": "Antoine François Roch de Provenchère et Jeanne Antoine Justine Huguenot de Peseux ont reçu la bénédiction nuptiale à Provenchère le vingt-neuf janvier 1754, présents leurs parents et amis. Signé N. J. Huguenot, G. L. Roch, J. J. Huguenot prêtre.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 387
   },
   "deces": {
     "date": "7 FEB 1807",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, D 1793-1841",
+        "vue": "38",
+        "url": "https://archives.doubs.fr/ark:/25993/428rhsdkvc9j/6ba8bcbd-b189-4ff0-b013-7bdf6f34dcdb",
+        "transcription": "Modeste Augustin Boniface Roch, fils, et Hermain Fro… Racine déclarent qu'Antoine François Roch, père du déclarant, est décédé le sept du présent mois à huit heures du soir en son domicile, veuf, fils de Guillaume Louis Roch et de Claude Françoise Huot, décédés à Provenchère, âgé de quatre-vingt-trois ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -54,5 +90,5 @@
   "origine": {
     "myheritage": "I500342"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

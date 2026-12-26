@@ -1,0 +1,39 @@
+{
+  "sosa": 1154,
+  "generation": 10,
+  "nom": "Le Vasseur",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Jeanne (Villers-sur-Fère, 2 JUL 1743, 5Mi1189 (1728-1751) vue 126) : manouvrier à Villers-sur-Fère, présent. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : fils de Pierre Levasseur et Anne Lhermitte (mezieresjean). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

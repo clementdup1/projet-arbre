@@ -1,0 +1,58 @@
+{
+  "sosa": 778,
+  "generation": 9,
+  "nom": "Robbe-Griller",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "4 MAR 1727",
+    "lieu": "les-hopitaux-vieux-25",
+    "lieu_texte": "Les Hôpitaux-Vieux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux, BMS 1727-1784",
+        "vue": "2",
+        "url": "https://archives.doubs.fr/ark:/25993/m2gdvr97lbt8/144b0437-4935-4ff5-9bed-016a9dffc594",
+        "transcription": "François Robbe-Griller, des Hôpitaux-Neufs, majeur d'âge, et Anne Agathe Gresset, dudit lieu, âgée de vingt-trois ans, du consentement et autorité de sa mère et de ses parents, ont contracté mariage en l'église Ste Catherine des Hôpitaux, après dispense du quatrième degré de consanguinité, le quatrième mars 1727 ; en présence de Pierre Robbe-Griller, Claude François Robbe-Griller, Philippe Cannelle, Jacques Gresset, tous parents des parties, Denis Girard, recteur d'école, et Claude Antoine Alexis Pareau. Signé : François Robbe Griller, Anne Gresset.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 779
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Des Hôpitaux-Neufs ; père cité, déjà mort, au mariage de sa fille Françoise (Les Hôpitaux, 29 MAY 1758, BMS 1737-1777, vue 108). Autres enfants : Claude Alexis, Claude Antoine (marié le 26 NOV 1758, vue 111), Jeanne Claudine (mariée le 1 FEB 1761, vue 122). (2026-12-24)",
+    "Décès possible : « François Robbe, des Hôpitaux-Neufs » enterré le 4 MAR 1736 (Les Hôpitaux, BMS 1727-1784, vue 24), sans âge ni épouse ; un homonyme, époux d'Anne Cannelle, vit au même endroit en 1734 : non retenu. Baptême possible : François, fils de Claude Robbe, des Hôpitaux-Neufs, et de Catherine Poix, 6 NOV 1694 (B 1664-1704, vue 95), à prouver. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

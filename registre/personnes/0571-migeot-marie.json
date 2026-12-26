@@ -1,0 +1,39 @@
+{
+  "sosa": 571,
+  "generation": 9,
+  "nom": "Migeot",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Joseph (Les Hautes-Rivières (Failloué), 23 APR 1781, EDEPOT/HAUTES-RIVIERES/E 13 vue 44) : morte avant cette date ; nom lu « Migeot [?] ». (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte avant le 2 JUL 1761 (michdenoncin). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

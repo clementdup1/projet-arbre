@@ -4,30 +4,66 @@
   "nom": "Etienne",
   "prenoms": "Jean Baptiste",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 524,
+  "mere": 525,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "14 NOV 1748",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/1",
+        "vue": "170",
+        "url": "https://archives.marne.fr/ark:/86869/90r68nzfv3td/c81b8041-ea99-4bff-84d7-603712f88b85",
+        "transcription": "L'an mil sept cent quarante huit le quatorzieme Novembre a esté Baptizé en leglise de Virginy le fils de Jean Estienne et de Marguerite Chausson Ses pere et mere Mariez ensemble habitants dudit Virginy, Jean Baptiste. Parein Jean Estienne, mareine Jeanne [Cornette ?] demeurant a Massiges. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "27 JAN 1777",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/1 (1693-1792)",
+        "vue": "315",
+        "url": "https://archives.marne.fr/ark:/86869/90r68nzfv3td/9aea75fe-80b3-49d5-943c-9bd0173e123a",
+        "transcription": "Jean baptiste Etienne fils mineur de vingt sept ans [?] de deffunt Jean baptiste Etienne Laboureur et de marguerite Chanson de cette paroisse, et marie Magdelaine Wiart fille majeure de deffunts Julien Wiart Bourgeois de montcornet en ardenne et d'Elisabeth petit. Présents : François Étienne, oncle paternel de l'époux ; François le jeune, Pierre et Jean Étienne, cousins germains ; Nicolas Étienne ; Mre Ponce Wiart, curé de Virginy, oncle paternel et tuteur de l'épouse ; Nicolas Wiart, frère de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 263
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 SEP 1813",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/6 (1793-1870)",
+        "vue": "135",
+        "url": "https://archives.marne.fr/ark:/86869/tl71h6ngprzb/b73b103d-364c-4844-8f4f-aecff63f86b4",
+        "transcription": "Jean Baptiste Etienne cultivateur âgé de soixante cinq ans, mort à six heures du soir rue des Fours. Déclarants : Marie Jeanne Guillot, sa veuve ; Jean Étienne, instituteur, 52 ans, cousin ; Jean Baptiste Varoquier, cultivateur, 33 ans, ami.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Remarié avec Marie Jeanne Guillot. L'acte de décès ne cite pas Marie Madeleine Wiart ; identité par le nom, le métier, la commune et un arbre concordant. Âge : 27 ans [?] en 1777, 65 ans en 1813 (né vers 1748-1750). (2026-12-24)",
+    "Baptême non repéré à Virginy (2 E 767/1, vues 181, 182, 184-188, 201, lecture en pleine page) ; restent 179-180, 183, 189-198 (1751-1752). (2026-12-25)",
+    "Baptême du 14 novembre 1748 : père appelé « Jean » seulement ; âges concordants à un an près (27 ans en janvier 1777, 65 en septembre 1813). Un second Jean Baptiste né en 1751 reste possible (médias 189-191 non lus). Remarié avec Marie Jeanne Guiot avant avril 1789. (2026-12-25)"
+  ],
   "origine": {
     "myheritage": "I500365"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-25"
 }

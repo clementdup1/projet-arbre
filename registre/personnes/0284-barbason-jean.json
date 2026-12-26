@@ -1,0 +1,61 @@
+{
+  "sosa": 284,
+  "generation": 8,
+  "nom": "Barbason",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 568,
+  "mere": 569,
+  "naissance": {
+    "date": "ABT 1745",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "23 APR 1781",
+    "lieu": "les-hautes-rivieres-08",
+    "lieu_texte": "Les Hautes-Rivières, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/HAUTES-RIVIERES[LES]/E 13 (1778-1784)",
+        "vue": "44",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Jean Barbason, fils majeur de Nicolas Barbason, manouvrier, et de deffunte Elisabeth Dyseuve [?], de la paroisse de Gros-Fays, et Marie Joseph Colas, fille mineure de Jean Jacques Colas, manouvrier, et de deffunte Marie Migeot [?], de la paroisse de Nafraiture, de droit, et de fait de ma paroisse de Failloué. Témoins : Jean Baptiste Barbason, manouvrier, frère du marié ; Guillaume Aivril [?] ; Jean Jacques Colas, père de la mariée ; Joseph Dominé [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 285
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "tisserand"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père de sosa 142, présent à son mariage à Gros-Fays le 5 septembre 1812, tisserand, 67 ans [?] (FamilySearch, groupe 004933832, image 536). (2026-12-22)",
+    "Piste : marié avec Marie Josèphe Colas « à Faloüe [?] leur paroisse », avant février 1789 (baptême de sosa 142, FamilySearch, groupe 008189077, image 400). (2026-12-22)",
+    "Pistes Geneanet : né le 9 MAR 1753 à Cornimont, mort le 17 JAN 1828 à Gros-Fays (FamilySearch groupe 004933832, connexion demandée). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

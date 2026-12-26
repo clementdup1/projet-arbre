@@ -1,0 +1,88 @@
+{
+  "sosa": 102,
+  "generation": 6,
+  "nom": "Peche",
+  "prenoms": "Fortuna",
+  "sexe": "M",
+  "pere": 204,
+  "mere": 205,
+  "naissance": {
+    "date": "7 MAR 1808",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "13 APR 1846",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 103
+  },
+  "deces": {
+    "date": "16 JUL 1897",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Plains-et-Grands-Essarts, état civil 1897 (lot n°1), acte n° 4",
+        "vue": "181/218",
+        "url": "https://archives.doubs.fr/ark:/25993/rxqht6flmwd1/e3d14ae9-8a7e-4500-b369-f297245bea46",
+        "transcription": "L'an 1897 le 17 juillet à 10 h du matin … sont comparus Amédée Lavaux [?], 73 ans, cultivateur, et Victor Clerc, 29 ans, garde champêtre, domiciliés aux Plains … le 16 juillet courant à 4 h du soir Fortunat Pêche, âgé de quatre-vingt-neuf ans, né en cette commune le 7 mars 1808, sans profession, fils majeur et légitime de feu François Xavier Pêche et de feue Rose Frossard, en leur vivant cultivateurs domiciliés et décédés aux Plains-et-Grands-Essarts, veuf de feue Victorine Gauthier, en son vivant journalière domiciliée et décédée à Charquemont, est décédé dans la maison d'habitation du premier comparant, au village des Plains.",
+        "personnes_citees": [
+          {
+            "nom": "Fortunat Pêche",
+            "role": "défunt",
+            "age": "89 ans"
+          },
+          {
+            "nom": "François Xavier Pêche",
+            "role": "père (décédé)"
+          },
+          {
+            "nom": "Rose Frossard",
+            "role": "mère (décédée)"
+          },
+          {
+            "nom": "Victorine Gauthier",
+            "role": "épouse prédécédée"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cordonnier",
+    "cordonnier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Reine Elisa PECHE | Type de document : Décès | Nom : Reine Elisa PECHE | Naissance : 3 févr 1846 | Résidence : Environ 1884uemont, Doubs, Bourgogne-Franche-Comté, Francet;br>Père : | Nom : Fortunat PECHE | Naissance : Environ 1809 | Profession : Cordonnier | Mère : | Nom : Victorine GAUTHIER | Naissance : Environ 1816 | Profession : Horlogère | famille_temoin : Alcide GUILLEREY | Conjoint : Lucien CURTIT | Reference Number : 113310085438920364 | Notes : E C 6416 N°20 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "L'acte donne aussi la naissance : aux Plains le 7 mars 1808 (89 ans), conforme à MyHeritage ; il confirme que Victorine Gauthier est décédée à Charquemont avant 1897. Nom du premier déclarant à relire. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500306",
+    "ancien_projet": "P0051"
+  },
+  "maj_le": "2026-12-21"
+}

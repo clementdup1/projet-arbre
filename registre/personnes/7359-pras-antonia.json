@@ -1,0 +1,51 @@
+{
+  "sosa": 7359,
+  "generation": 12,
+  "nom": "Pras",
+  "prenoms": "Antonia",
+  "sexe": "F",
+  "pere": 14718,
+  "mere": 14719,
+  "naissance": {
+    "date": "ABT 1584",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVW4-Q2J",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVW4-Q2J",
+        "transcription": "Antonia Pras : naissance ABT 1584. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 7358
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVW4-Q2J), non prouvé, à justifier. Autres graphies : Antonia Praasli. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,84 @@
+{
+  "sosa": 1844,
+  "generation": 10,
+  "nom": "Birti",
+  "prenoms": "Giacomo",
+  "sexe": "M",
+  "pere": 3688,
+  "mere": 3689,
+  "naissance": {
+    "date": "18 SEP 1640",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5FB-972",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5FB-972",
+        "transcription": "Giacomo Birti : naissance 18 SEP 1640. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "18 SEP 1640",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5FB-972",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5FB-972",
+        "transcription": "Giacomo Birti : bapteme 18 SEP 1640. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "13 AUG 1674",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5FB-972",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5FB-972",
+        "transcription": "Mariage Giacomo Birti x Dominica Birti, 13 AUG 1674. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1845
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G5FB-972), non prouvé, à justifier. Autres graphies : Jacobus Birt, Jacobus Birti. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

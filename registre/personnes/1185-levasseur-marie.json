@@ -1,0 +1,63 @@
+{
+  "sosa": 1185,
+  "generation": 10,
+  "nom": "Levasseur",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "26 JAN 1675",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case H63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1184
+  },
+  "deces": {
+    "date": "31 DEC 1750",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case H63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « LEVASSEUR Marie » (2026-12-22)",
+    "Baptême vu à Beuvardes le 26 JAN 1675 : Marie, fille de Toussaint Le Vasseur, maître d'école, et de Nicolle Piroux [?] (5Mi1159 1669-1721, vue 253). Rien ne prouve encore que c'est elle : voir registre/propositions/sosa_1184-1185.json. (2026-12-24)",
+    "Sépulture absente de Beuvardes au 31 DEC 1750 (5Mi1159 1722-1753, vues 268-269) ; essayer la fin de 1749, ou une autre année. (2026-12-24)",
+    "Sans doute la même femme que sosa 2405 : baptisée le 26 JAN 1675, fille de Toussaint Levasseur et de Nicolle Piroux, mariée le 20 NOV 1691 à Pierre Braale (mort en 1694), puis à Jacques Sellier. La sépulture du 1er JAN 1751 (« veuve en troisièmes noces ») va dans ce sens. À confirmer par le mariage Sellier x Levasseur (Beuvardes, vers 1695-1698). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

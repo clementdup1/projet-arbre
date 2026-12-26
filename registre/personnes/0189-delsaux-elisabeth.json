@@ -4,25 +4,58 @@
   "nom": "Delsaux",
   "prenoms": "Elisabeth",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 378,
+  "mere": 379,
   "naissance": {
-    "date": "ABT 1790",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "22 JUL 1790",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "51",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/9b061812-90fe-4faa-b3cd-337fa2a1e323",
+        "transcription": "Jeudi 22 juillet 1790 : a été baptisée Elisabeth Joseph Delseaux, née le même jour du légitime mariage de Pierre Joseph Delseaux, maçon de stil, et de Béatrice Hocquet son épouse. Parrain Albert Bleuse, jeune garçon ; marraine Henriette Liesquint, tous de cette paroisse.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 188
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "23 MAY 1866",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case OP78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001 (Haynecourt, NMD 1838-1890)",
+        "vue": "344",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/404f80e8-bcfa-458c-9e36-3cdef444fb00",
+        "transcription": "Acte n° 6 : Delsaux Élisabeth, soixante-quatorze ans, fileuse, née et domiciliée en cette commune, fille des feus Delsaux Pierre et Hocquet Béatrice, veuve de Lefebvre Albert, décédé en cette commune, morte le 23 mai 1866 à huit heures du matin rue de la Croix. Déclarant Lefebvre Jean Philippe, fils de la défunte, journalier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +63,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case OP78), naissance : 22 JUL 1790, Haynecourt, Nord, France (2026-12-22)",
+    "Fille légitimée au mariage, inscrite à Raillencourt (Nord) le 1er avril 1811 : la famille Delseau peut venir de Raillencourt (Sainte-Olle). (2026-12-24)",
+    "Née à Haynecourt d'après son acte de décès (pas à Raillencourt), vers 1790-1792. (2026-12-24)",
+    "naissance : date « ABT 1790 » remplacée par « 22 JUL 1790 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500427"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

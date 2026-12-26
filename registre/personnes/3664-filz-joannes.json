@@ -1,0 +1,66 @@
+{
+  "sosa": 3664,
+  "generation": 11,
+  "nom": "Filz",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": 7328,
+  "mere": 7329,
+  "naissance": {
+    "date": "16 MAR 1608",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKJQ-6WK",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKJQ-6WK",
+        "transcription": "Joannes Filz : naissance 16 MAR 1608. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "16 MAR 1608",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKJQ-6WK",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKJQ-6WK",
+        "transcription": "Joannes Filz : bapteme 16 MAR 1608. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LKJQ-6WK), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,86 @@
+{
+  "sosa": 69,
+  "generation": 6,
+  "nom": "Harbonville",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 138,
+  "mere": 139,
+  "naissance": {
+    "date": "30 JUN 1807",
+    "lieu": "guincourt-08",
+    "lieu_texte": "Guincourt, Ardennes, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Ardennes",
+        "cote": "2E/VOUZIERS 9",
+        "vue": "2",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Table décennale de Guincourt an XI-1812, Suite des Naissances : « Harbourville (Marie ? Jeanne) — le 30 juin 1807 » (date de l'acte).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 68
+  },
+  "deces": {
+    "date": "15 NOV 1850",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E402 4",
+        "vue": "56",
+        "transcription": "Acte n° 45, déclaré le 16 nov 1850 à 8 h du matin devant Isidor Beste, maire : comparaissent Réol Macquart, 44 ans, [journalier], mari, et Jean Lamblin, 50 ans, propriétaire, voisin, domiciliés à Monclin. Ils déclarent que Marie Jeanne Harbonville, 42 ans, sans profession, domiciliée à Monclin, née à Guincourt, épouse du premier déclarant, fille des défunts Jean Baptiste Harbonville, en son vivant tisserand, et Jeanne Catherine Taillard, son épouse, tous deux domiciliés et décédés à Guincourt, est décédée en cette commune, dans son domicile, hier 15 novembre à 11 h du soir.",
+        "personnes_citees": [
+          {
+            "nom": "Réol Macquart",
+            "role": "mari, déclarant",
+            "age": "44 ans"
+          },
+          {
+            "nom": "Jean Lamblin",
+            "role": "témoin, voisin",
+            "age": "50 ans",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Jean Baptiste Harbonville",
+            "role": "père (défunt)",
+            "metier": "tisserand"
+          },
+          {
+            "nom": "Jeanne Catherine Taillard",
+            "role": "mère (défunte)"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Âge 42 ans dans l'acte (soit née vers 1808) ; MyHeritage donne 30 JUN 1807 : écart de 1 an, naissance à Guincourt confirmée par l'acte. Épouse de Réol Macquart (sosa 68), donc morte 19 ans avant lui : sa seconde épouse est Marie Célestine Garnier. (2026-12-21)",
+    "Table décennale : date de l'acte, orthographe Harbourville (écart avec Harbonville à comparer plus tard). L'acte lui-même n'est pas en ligne (registres de Guincourt avant 1839 absents). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500388"
+  },
+  "maj_le": "2026-12-21"
+}

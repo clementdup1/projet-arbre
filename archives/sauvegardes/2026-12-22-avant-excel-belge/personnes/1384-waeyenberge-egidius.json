@@ -1,0 +1,66 @@
+{
+  "sosa": 1384,
+  "generation": 10,
+  "nom": "Waeyenberge",
+  "prenoms": "Egidius",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "17 MAY 1719",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b6-p56, b6-p56-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b6-p56.htm#b6-p56-i4",
+        "transcription": "",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "5 JAN 1740",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b7-p109, b7-p109-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b7-p109.htm#b7-p109-i1",
+        "transcription": "overlijdensakte, 05/01/1740, Oosterzele, p *** ; b7-p109-i1, overledene, Egidius Wajenberge, +05-01-1740 ; tekst, defunctus est conjugatus | image : https://genealogie.arch.be/514/514_1075_000_02171_000/0_0109",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=199246 : https://www.prosapia.be/codigav2.php?p=199246 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

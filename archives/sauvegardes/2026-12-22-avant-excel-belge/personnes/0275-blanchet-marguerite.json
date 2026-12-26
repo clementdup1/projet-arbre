@@ -1,0 +1,48 @@
+{
+  "sosa": 275,
+  "generation": 8,
+  "nom": "Blanchet",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": 550,
+  "mere": 551,
+  "naissance": {
+    "date": "1751",
+    "lieu": "gruyeres-08",
+    "lieu_texte": "Gruyères, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case DI73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 AUG 1837",
+    "lieu": "faux-lucquy-08",
+    "lieu_texte": "Faux-Lucquy, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Grand-mère maternelle de sosa 68, citée dans son 2e mariage (Novy-Chevrières, 2 janv. 1851, 2E330 3, vues 113-114) ; acte de décès à voir. (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

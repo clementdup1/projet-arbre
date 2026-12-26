@@ -1,0 +1,43 @@
+[
+ {
+  "sosa": 28,
+  "personne": {
+   "nom": "Filz",
+   "prenoms": "Cesare Basilio",
+   "sexe": "M"
+  },
+  "note": "Père d'Olderico Guerrino d'après les relevés de baptême (Sacco et Serrada, 14 JUN 1892). Cordonnier, mort du tétanos vers 1909 à 43 ans d'après Clément."
+ },
+ {
+  "sosa": 28,
+  "evenement": "naissance",
+  "date": "4 NOV 1865",
+  "lieu": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Nati in Trentino (diocèse de Trente)",
+   "cote": "fiche nascita_1345586, id_access 150365",
+   "url": "https://www.natitrentino.mondotrentino.net/",
+   "transcription": "Cesare Basilio Filz, né le 4 novembre 1865, père Angelo, mère Rachele Filz, paroisse Serrada - S. Cristina (Folgaria). Seul Cesare ou Basilio Filz né entre 1860 et 1870 dans la base."
+  }
+ },
+ {
+  "sosa": 56,
+  "personne": {
+   "nom": "Filz",
+   "prenoms": "Angelo",
+   "sexe": "M"
+  },
+  "note": "Père cité à la naissance de Cesare Basilio (4 NOV 1865) et de cinq autres enfants à Serrada, 1853-1861."
+ },
+ {
+  "sosa": 57,
+  "personne": {
+   "nom": "Filz",
+   "prenoms": "Rachele",
+   "sexe": "F"
+  },
+  "note": "Mère citée à la naissance de Cesare Basilio (4 NOV 1865), née Filz elle-même."
+ }
+]

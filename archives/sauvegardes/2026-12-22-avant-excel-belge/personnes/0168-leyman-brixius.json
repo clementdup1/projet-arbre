@@ -1,0 +1,77 @@
+{
+  "sosa": 168,
+  "generation": 7,
+  "nom": "Leyman",
+  "prenoms": "Brixius",
+  "sexe": "M",
+  "pere": 336,
+  "mere": 337,
+  "naissance": {
+    "date": "20 JUL 1741",
+    "lieu": "beerlegem-be",
+    "lieu_texte": "Beerlegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Beerlegem, registre b2-p27, b2-p27-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Beerlegem8/b2-p27.htm#b2-p27-i5",
+        "transcription": "doop-akte, 20/07/1741, Beerlegem, p *** ; b2-p27-i5, doopkind, Brixius Leyman ; vader, Joannes Leyman ; moeder, Livina Aelterman, coniuges ; getuige, Ludovicus Stevens ; getuige, Adriana Maria Aeltermans | image : https://genealogie.arch.be/517/517_0900_000_00007_000/0_0027_r",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 AUG 1786",
+    "lieu": "melsen-be",
+    "lieu_texte": "Melsen, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Melsen, registre b1-p556, b1-p556-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Melsen8/b1-p556.htm#b1-p556-i1",
+        "transcription": "trouw-akte, 29/08/1786, Melsen, p *** ; b1-p556-i1, bruidegom, Brixus Leyman, ex Berlegem ; bruid, Philippina Van der Meirsch, ex hac majorennes ; getuige, Joannes Baptista Van den Beurre, in Berleghem ; getuige, Petronilla Livina Van der Meirsch, in hac ; tekst, die 14a augusti contraxerunt sponsalia et factis tribus bannis ubique iniverunt matrimonium die 29a ejusdem ; registrator, J. J. Maes, quod attestor Pastor | image : https://genealogie.arch.be/514/514_1075_000_01994_000/0_0557",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "11 FEB 1810",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1810, acte n° 4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1810.htm#j4",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=182891 : https://www.prosapia.be/codigav2.php?p=182891 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

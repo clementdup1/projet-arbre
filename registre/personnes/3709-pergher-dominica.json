@@ -1,0 +1,68 @@
+{
+  "sosa": 3709,
+  "generation": 11,
+  "nom": "Pergher",
+  "prenoms": "Dominica",
+  "sexe": "F",
+  "pere": 7418,
+  "mere": 7419,
+  "naissance": {
+    "date": "29 JAN 1663",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Buse, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PW86-M6R",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PW86-M6R",
+        "transcription": "Dominica Pergher : naissance 29 JAN 1663. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "29 JAN 1663",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PW86-M6R",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PW86-M6R",
+        "transcription": "Dominica Pergher : bapteme 29 JAN 1663. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 3708
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PW86-M6R), non prouvé, à justifier. Autres graphies : Dominica Perger dallal Busa. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

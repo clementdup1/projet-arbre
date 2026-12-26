@@ -1,0 +1,70 @@
+{
+  "sosa": 149,
+  "generation": 7,
+  "nom": "Mansart",
+  "prenoms": "Marie Françoise Aimée",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "11 JUL 1793",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case D78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 148
+  },
+  "deces": {
+    "date": "13 OCT 1843",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "autre",
+        "niveau": "C",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160",
+        "vue": "232",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf8c82d404a65d13f/daogrp/0/232",
+        "transcription": "Mention dans l'acte de mariage n°58 de 1844 de son fils (sosa 74) : « défunte Marie Françoise Aimée Mansart, décédée en cette commune le treize octobre 1843 ».",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Alexandre CELLIER & Marguerite Euphrasie LOURDEZ | Type de document : Wedding | Époux : Nom :Jean Baptiste Alexandre CELLIERNaissance :13 déc 1820t;Épouse : Nom :Marguerite Euphrasie LOURDEZNaissance :6 mar 1816r>Source : Etat civil - Archives de l'Aisne | Information supplémentaire : his page : | Nom | Louis Jacques CAMUS",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "PISTE, pas une preuve : mention dans le mariage de son fils (1844). Acte de décès à chercher à Beuvardes, registre 1843 (5Mi1160, dès la vue 179). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500529"
+  },
+  "maj_le": "2026-12-22"
+}

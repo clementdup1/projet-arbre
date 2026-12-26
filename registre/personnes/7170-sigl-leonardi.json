@@ -1,0 +1,66 @@
+{
+  "sosa": 7170,
+  "generation": 12,
+  "nom": "Sigl",
+  "prenoms": "Leonardi",
+  "sexe": "M",
+  "pere": 14340,
+  "mere": 14341,
+  "naissance": {
+    "date": "6 NOV 1573",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GKGC-Q3Y",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GKGC-Q3Y",
+        "transcription": "Leonardi Sigl : naissance 6 NOV 1573. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "6 NOV 1573",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GKGC-Q3Y",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GKGC-Q3Y",
+        "transcription": "Leonardi Sigl : bapteme 6 NOV 1573. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GKGC-Q3Y), non prouvé, à justifier. Autres graphies : Lunardo della Villa. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

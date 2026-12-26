@@ -1,0 +1,66 @@
+{
+  "sosa": 1275,
+  "generation": 10,
+  "nom": "Brasle",
+  "prenoms": "Jeanne Eutrope",
+  "sexe": "F",
+  "pere": 2550,
+  "mere": 2551,
+  "naissance": {
+    "date": "12 JUN 1694",
+    "lieu": "champvoisy-51",
+    "lieu_texte": "Champvoisy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "E dépôt 4228",
+        "vue": "11",
+        "url": "https://archives.marne.fr/ark:/86869/ckxbhgn6slzf/a02d65ee-44a6-4f9f-8f9c-ecd550b64371",
+        "transcription": "Le traiziesme [?] jour du mois de juin a esté baptisée Jeanne Eutrope fille de françois Bralle vigneron et de Marie Maluict [Malcuit ?] ses pere et mere, elle est née le douziesme dudit mois. Parrain Eutrope de Robinière, seigneur en partie de Champvoisy, marraine Jeanne de Robinière.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1274
+  },
+  "deces": {
+    "date": "28 SEP 1783",
+    "lieu": "seringes-et-nesles-02",
+    "lieu_texte": "Seringes-et-Nesles, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1183 (1765-1783)",
+        "vue": "177",
+        "url": "https://archives.aisne.fr/ark:/63271/vta5e2f651a00162c75/daogrp/0/177",
+        "transcription": "Est morte et le surlandemain a été inhumée Jeanne Eutrope Bralle femme de Jean Sauvage ancien Laboureur agée de quatre vingts neuf ans et trois mois. Présents : Nicolas Brice Le Gros son fils garde vente de cette forêt, Jean François Glavier laboureur a Sergy son gendre, Jean Baptiste Le Gros sabotier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Jeanne (Sergy, 5Mi1182 (1675-1753) vue 231, 23 NOV 1751) ; remariée à Jean Sauvage, laboureur à Caën, hameau de Sergy ; marraine le 8 AUG 1752 (vue 233). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Champvoisy (Marne) le 1 JUN 1694 (E dépôt 1693-1702, 11/69), morte à Seringes-et-Nesles le 28 SEP 1783 (1765-1783, 177/179), fille de François Brale (vers 1654-1743) et de Marie Malcuit (vers 1661-1736) ; remariée à Pierre Bonamy (Sergy 1738) puis Jean Sauvage (Sergy 1743) (dlhermitte1). (2026-12-25)",
+    "89 ans et 3 mois en septembre 1783 : concorde avec la naissance du 12 juin 1694 (l'arbre dit le 1er juin). Son gendre Jean François Glavier (sosa 636) est présent à sa mort. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

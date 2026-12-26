@@ -1,0 +1,43 @@
+{
+  "sosa": 1526,
+  "generation": 10,
+  "nom": "Boutrouille",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 3052,
+  "mere": 3053,
+  "naissance": {
+    "date": "ABT FEB 1700",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 JUN 1723",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 1527
+  },
+  "deces": {
+    "date": "7 JAN 1768",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500442"
+  },
+  "maj_le": "2026-12-19"
+}

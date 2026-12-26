@@ -1,0 +1,67 @@
+{
+  "sosa": 295,
+  "generation": 8,
+  "nom": "Lefèvre",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 590,
+  "mere": 591,
+  "naissance": {
+    "date": "28 APR 1757",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1154 (1755-1759)",
+        "vue": "92",
+        "url": "https://archives.aisne.fr/ark:/63271/vta224e112ed59b9209/daogrp/0/92",
+        "transcription": "L'an mil sept cent cinquante sept le vingt neuf avril a été Baptisée […] Marie Jeanne née d'hier vers les neuf heures du soir du légitime mariage de Barthelemy le fevre manouvrier et de Marie Jeanne Medard [?] sa femme du hameau de Villemoyenne paroisse de Fère. Parrain Jean François Masson ; marraine Marie Jeanne Charpentier.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 294
+  },
+  "deces": {
+    "date": "14 APR 1840",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1157 (1831-1841)",
+        "vue": "432",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab00f3962038075f0/daogrp/0/432",
+        "transcription": "Acte n° 53 : Marie Jeanne Lefèvre, âgée de quatre vingt deux ans, née audit Villemoyenne le vingt huit avril mil sept cent cinquante sept, mariée à Nicolas Lecossois, âgé de quatre vingts ans, journalier, morte à trois heures du soir ; fille de défunt Barthelemy Lefèvre et défunte Marie Jeanne […]. Déclarants : Denis Simonnet [?], 36 ans, et Pierre Alexandre Doré, 31 ans, manouvrier, de Villemoyenne.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Présente au mariage de sa fille sosa 147 (Fère-en-Tardenois, 9 mai 1813, 5Mi1156 vue 180). (2026-12-22)",
+    "Mineure à son mariage (NOV 1782) : née après 1757. Piste Geneanet : morte en 1840. (2026-12-24)",
+    "Née à Villemoyenne (Fère) le 28 APR 1757 d'après son acte de décès : baptême à voir (Fère, 5Mi1154/1155, 1751-1774). (2026-12-25)",
+    "Au baptême la mère est lue « Medard [?] » ; le mariage de 1782 dit Le Vasseur. Date, père, métier et hameau concordent avec son acte de décès. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

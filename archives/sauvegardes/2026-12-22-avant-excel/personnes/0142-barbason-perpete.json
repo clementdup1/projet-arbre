@@ -1,0 +1,43 @@
+{
+  "sosa": 142,
+  "generation": 7,
+  "nom": "Barbason",
+  "prenoms": "Perpete",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 143
+  },
+  "deces": {
+    "date": "24 MAY 1841",
+    "lieu": "province-de-namur-be",
+    "lieu_texte": "Gros-Fays, Province de Namur, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500399"
+  },
+  "maj_le": "2026-12-19"
+}

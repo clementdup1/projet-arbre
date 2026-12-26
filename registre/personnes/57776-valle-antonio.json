@@ -1,0 +1,49 @@
+{
+  "sosa": 57776,
+  "generation": 15,
+  "nom": "Valle",
+  "prenoms": "Antonio",
+  "sexe": "M",
+  "pere": 115552,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1478",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1ZJ-9FB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1ZJ-9FB",
+        "transcription": "Antonio Valle : naissance ABT 1478. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G1ZJ-9FB), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

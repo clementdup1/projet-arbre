@@ -7,9 +7,9 @@
   "pere": 30,
   "mere": 31,
   "naissance": {
-    "date": "6 août 1896 (baptême 7 août 1896)",
+    "date": "6 AUG 1896",
     "lieu": "trambileno-it",
-    "lieu_texte": "San Mauro Abate, Trambileno, Trento, Italie",
+    "lieu_texte": "Trambileno, Trentin-Haut-Adige, Italie",
     "statut": "releve",
     "sources": [
       {
@@ -42,10 +42,64 @@
         "niveau": "B",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0050"
+      },
+      {
+        "type": "presse",
+        "niveau": "B",
+        "depot": "Gallica (Journal officiel, lois et décrets)",
+        "cote": "JO du 10 septembre 1933, p. 9607, 1re colonne",
+        "vue": "f19",
+        "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6546547h/f19.item.r=filz",
+        "transcription": "BISOFFI (Amelia), femme FILZ, née le 6 août 1896 à Vanza de Trambilleno (Italie), demeurant à Vieux-Charmont (Doubs).",
+        "personnes_citees": [
+          {
+            "nom": "Amelia Bisoffi",
+            "role": "naturalisée, épouse de Olderico Filz"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Nati in Trentino (diocèse de Trente)",
+        "cote": "fiche nascita_2034139, id_access 910410",
+        "url": "https://www.natitrentino.mondotrentino.net/",
+        "transcription": "Amalia Ermenegilda Bisoffi, née le 6 août 1896, père Francesco, mère Maria Bisoffi, paroisse Trambileno - S. Mauro.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      },
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKQY-FCQ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKQY-FCQ",
+        "transcription": "Amelia Bisoffi : naissance 6 AUG 1896. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
       }
     ]
   },
-  "bapteme": null,
+  "bapteme": {
+    "date": "7 AUG 1896",
+    "lieu": "trambileno-it",
+    "lieu_texte": "San Mauro, Moscheri, Trambileno, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKQY-FCQ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKQY-FCQ",
+        "transcription": "Amelia Bisoffi : bapteme 7 AUG 1896. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
   "mariage": {
     "voir": 14
   },
@@ -65,11 +119,14 @@
   "notes": [
     "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19",
     "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre).",
-    "MyHeritage (non fiable) donnait deces : 9 AUG 1989, ?"
+    "MyHeritage (non fiable) donnait deces : 9 AUG 1989, ?",
+    "Naturalisation du 10 sept. 1933 (p. 9607) : date 6 août 1896 conforme au relevé FamilySearch ; lieu = Vanza, hameau de Trambileno. Clément : mère possible née Zencher/Zenker/Zencker (arbre FamilySearch, non prouvé). (2026-12-21)",
+    "naissance : date « 6 août 1896 (baptême 7 août 1896) » remplacée par « 6 AUG 1896 » (2026-12-24)",
+    "Arbre FamilySearch (fiche LKQY-FCQ), non prouvé, à justifier. Autres graphies : Amalia Ermenegilda Bisoffi. La fiche FamilySearch cite aussi un « Baptism » du 20 AUG 1895 à Trambileno, incompatible avec la naissance du 6 AUG 1896 : probablement une autre enfant. (2026-12-25)"
   ],
   "origine": {
     "myheritage": "I500023",
     "ancien_projet": "P0038"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-25"
 }

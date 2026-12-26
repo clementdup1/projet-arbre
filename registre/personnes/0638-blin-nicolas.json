@@ -1,0 +1,60 @@
+{
+  "sosa": 638,
+  "generation": 9,
+  "nom": "Blin",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 FEB 1750",
+    "lieu": "trelou-sur-marne-02",
+    "lieu_texte": "Trélou-sur-Marne, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1147 (1730-1759)",
+        "vue": "393",
+        "url": "https://archives.aisne.fr/ark:/63271/vta99d356ffdf1540e0/daogrp/0/393",
+        "transcription": "Nicolas Blin, veuf de Marie Charpentier, âgé de trente quatre ans, de la paroisse de Cierge, et Marie Anne Prat, fille de Nicolas Prat et de Marie Anne Dorgemont ses père et mère, de Trélou, âgée de vingt deux ans. Présents : Sébastien Charpentier, laboureur à Cierges, oncle ; Michel Caillot, charron à Mont-Notre-Dame, frère [beau-frère ?] de l'époux ; Nicolas Prat, père ; Jean Prat, oncle de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 639
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Augustine (Cierges, 5Mi1165 (1753-1779) vues 132-133, 10 JAN 1774) : laboureur, de Cierges, vivant et présent. (2026-12-24)",
+    "Charron à Cierges en 1750, laboureur en 1774. Mariage avec Marie Anne Prot antérieur à DEC 1750, à chercher à Cierges 1745-1749 (vues 218-241) ou dans la paroisse de l'épouse, peut-être Trélou-sur-Marne. (2026-12-24) (2026-12-24)",
+    "Même homme que sosa 634 (implexe) : ses parents sont Jean Blin et Marie Roseaux (sosa 1268 et 1269). Né vers novembre 1716 ; pistes Geneanet (genea12018, niveau C) : né le 25 NOV 1716 (Cierges 1676-1752, vue 107), mort le 25 MAR 1798 (Cierges 1779-an XI, vue 190). (2026-12-24) (2026-12-24)",
+    "Naissance et décès vus : voir sosa 634 (même homme), 25 NOV 1716 et 26 MAR 1798 à Cierges. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

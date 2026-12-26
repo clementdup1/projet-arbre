@@ -1,0 +1,66 @@
+{
+  "sosa": 336,
+  "generation": 8,
+  "nom": "Leyman",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 JUL 1725",
+    "lieu": "scheldewindeke-be",
+    "lieu_texte": "Scheldewindeke, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Scheldewindeke, registre b2-p286, b2-p286-i7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Scheldewindeke8/b2-p286.htm#b2-p286-i7",
+        "transcription": "trouw-akte, 26/07/1725, Scheldewindeke, p *** ; b2-p286-i7, bruidegom, Joannes Leymans ; bruid, Livina Alterman ; getuige, Petrus Leymans ; getuige, Adriana Alterman, Scheldewindeke parochie-registers b2-p286 | image : https://genealogie.arch.be/514/514_1075_000_02211_000/0_0286",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "2 OCT 1773",
+    "lieu": "beerlegem-be",
+    "lieu_texte": "Beerlegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Beerlegem, registre b2-p80a, b2-p80a-i9",
+        "url": "https://www.prosapia.be/Ra_ftxt_Beerlegem8/b2-p80a.htm#b2-p80a-i9",
+        "transcription": "overlijdensakte, 02/10/1773, Beerlegem, p *** ; b2-p80a-i9, overledene, Joannes Leyman, +02-10-1773 ; tekst, obiit rite administratus maritus Livinae Aeltermans | image : https://genealogie.arch.be/517/517_0900_000_00007_000/0_0081_r",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=116706 : https://www.prosapia.be/codigav2.php?p=116706 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

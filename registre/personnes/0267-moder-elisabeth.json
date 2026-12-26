@@ -1,0 +1,38 @@
+{
+  "sosa": 267,
+  "generation": 8,
+  "nom": "Moder",
+  "prenoms": "Élisabeth",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Nommée dans l'acte de décès de sa fille sosa 133 (Thin-le-Moutier, 15 février 1816, 2E449 3 vue 47) ; nom très incertain, lu « Moder » [?] (Médar, Nodier ?). (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

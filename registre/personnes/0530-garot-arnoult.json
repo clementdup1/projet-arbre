@@ -1,0 +1,85 @@
+{
+  "sosa": 530,
+  "generation": 9,
+  "nom": "Garot",
+  "prenoms": "Arnoult",
+  "sexe": "M",
+  "pere": 1060,
+  "mere": 1061,
+  "naissance": {
+    "date": "1705",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IG68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1732",
+    "lieu": "prez-08",
+    "lieu_texte": "Prez, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IA68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 531
+  },
+  "deces": {
+    "date": "1765",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IG68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "maître cordonnier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « GAROT Arnoult » (2026-12-22)",
+    "Mariage non vu à Prez de févr. 1732 à janv. 1733 (E 4, vues 54-55) ; à chercher à Blombay, ou début 1733 (E 5). Signe « Arnoux Garot » à la sépulture de Mathieu Garot en 1738. (2026-12-24) (2026-12-24)",
+    "Mariage à Blombay : E 2, 1731 = vues 105-107 (parcourues, rien repéré), 1732 commence vue 108 ; lire 109-119. (2026-12-24) (2026-12-24)",
+    "Mariage non vu à Blombay de 1732 à FEB 1735 (E 2, vues 109-123, lecture à échelle réduite) ; chercher 1735-1741 (E 2 dès la vue 124, ou Prez E 5). (2026-12-24) (2026-12-24)",
+    "Mariage non vu à Blombay de février 1735 à septembre 1737 (E 2, vues 124-134, pages abîmées en 1736). À zoomer : vue 134, baptême de septembre 1737 où l'on croit lire « Alexise Pailla » mère ; vue 130, mariage de 1736 très lacunaire ; vue 131, signature « garot [?] ». (2026-12-24)",
+    "Mariage non repéré à Blombay de 1738 à février 1743 (E 2, vues 136-158, lues sans zoom). Suite : Blombay dès la vue 159, Prez E 6 (1743-1752). (2026-12-24)",
+    "Aucun enfant ni mariage repéré à Prez dans E 5 (vues 2-11 = 1733-début 1736, 28-32 = 1741-1742) ni E 6 (vues 1-16 = 1743-début 1748), lectures sans zoom. Reste E 5 vues 12-27, E 6 vues 17-31 et E 7 (1753-62). (2026-12-24)",
+    "Sépulture du 17 JUL 1781 (arbre Geneanet) absente de Prez (E 9, vue 32 : juin suivi du 21 juillet). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né vers 1705, mort vers 1765 à Prez, maître cordonnier, fils de Mathieu Garot et Catherine Parisot (serj08). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

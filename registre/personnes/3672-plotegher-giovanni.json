@@ -1,0 +1,67 @@
+{
+  "sosa": 3672,
+  "generation": 11,
+  "nom": "Plotegher",
+  "prenoms": "Giovanni",
+  "sexe": "M",
+  "pere": 7344,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1560",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Guardia, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2FC-LRM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2FC-LRM",
+        "transcription": "Giovanni Plotegher : naissance ABT 1560. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "30 MAY 1611",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2FC-LRM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2FC-LRM",
+        "transcription": "Mariage Giovanni Plotegher x Catarina Filz, 30 MAY 1611. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3673
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2FC-LRM), non prouvé, à justifier. Autres graphies : Joannis dalla Guardia, Zuane Guardia. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

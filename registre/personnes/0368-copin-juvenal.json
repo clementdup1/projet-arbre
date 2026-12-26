@@ -4,30 +4,66 @@
   "nom": "Copin",
   "prenoms": "Juvénal",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 736,
+  "mere": 737,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "7 JAN 1750",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "72",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/bca33df0-4876-45c9-a047-5619324244d2",
+        "transcription": "Die septima januarii 1750 baptisatus fuit Juvenalis Copin filius legitimus Joannis Natalis et Magdalenae Boubay conjugum. Parrain et marraine : Joannes [?] Bleusé et Adelgundis La[urent ?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "24 OCT 1780",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "281",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/b95d22f5-bad9-4068-9538-6ac37e494b77",
+        "transcription": "Juvénal Copin, menuisier [?] de son stil, âgé de trente ans, fils de Jean Noël et de défunte Marie Madeleine Boubaix, et Henriette Joseph Boutrouille âgée de trente-deux ans, fille de défunt Hubert Philippes [?] Boutrouille et de vivante Marguerite Noel. Témoins : Jean Noël Copin père, Mathias Copin frère, André et François Boutrouille frères de l'épouse. L'épouse ne sait écrire.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 369
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "8 APR 1818",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "155",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/b942f4ab-5ab8-40e7-a446-94ffd5ac5d6d",
+        "transcription": "Acte du 8 avril 1818 : le sieur Juvénal Copin, journalier, âgé de soixante sept ans, veuf de [Henriette ?] Boutrouille [?], fils de Jean Noël Copin et de Margueritte Goubé [ou Goubet ?], tous deux décédés à Haynecourt, mort le matin même. Déclarants voisins Hilarion Copin et Auguste Lalotte.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivant le 9 OCT 1811 (mariage de son fils Célestin, Haynecourt). (2026-12-24)",
+    "Né vers 1751 d'après son décès (67 ans en 1818). (2026-12-24)",
+    "Témoin au mariage de Cornil Copin (sosa 370), 14 FEB 1774, sans doute son frère. « Garçon » le 5 OCT 1773 : son mariage est à chercher entre 1774 et 1780. (2026-12-24) (2026-12-24)",
+    "30 ans à son mariage (OCT 1780) : né vers 1750. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500424"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

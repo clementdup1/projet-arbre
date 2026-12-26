@@ -4,14 +4,46 @@
   "nom": "Midocq",
   "prenoms": "Marie Jeanne",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 306,
+  "mere": 307,
   "naissance": {
-    "date": "23 SEP 1776",
+    "date": "23 NOV 1776",
     "lieu": "fresnes-en-tardenois-02",
-    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "46",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/46",
+        "transcription": "L'an mil sept cent soixante seize, le vingt quatre du mois de novembre, a été baptisée par moi curé soussigné Marie Jeanne, née d'hier à onze heures du soir du légitime mariage de Jean Baptiste Midocq, garde de la terre de Fresnes, et de Marie Jeanne Dubois son épouse, de cette paroisse : le parrain Jean Baptiste Santé, voiturier ; la marraine Marie Anne Barbin [?] sa femme.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Midocq",
+            "role": "père",
+            "metier": "garde de la terre de Fresnes"
+          },
+          {
+            "nom": "Marie Jeanne Dubois",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Baptiste Santé",
+            "role": "parrain",
+            "metier": "voiturier"
+          },
+          {
+            "nom": "Marie Anne Barbin [?]",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +52,47 @@
   "deces": {
     "date": "2 SEP 1827",
     "lieu": "fresnes-en-tardenois-02",
-    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1825-1840)",
+        "vue": "30",
+        "url": "https://archives.aisne.fr/ark:/63271/vta6baa142facedaa15/daogrp/0/30",
+        "transcription": "[acte n° 9 du 3 septembre 1827, 5 h du matin ; décès le jour d'hier à onze heures du soir, en sa demeure] Marie Jeanne Midocq âgée de cinquante et un ans, propriétaire, domiciliée à Fresnes, mariée à Pierre Antoine Bouchez âgé de quarante huit ans, propriétaire et scieur de long, domicilié audit Fresnes, née à Fresnes le vingt trois novembre mil sept cent soixante seize, fille de défunt Jean Baptiste Midocq, garde de la terre de Fresnes, domicilié en son vivant au susdit Fresnes, et de défunt[e] Marie Jeanne Dubois, aussi domiciliée en son vivant au même lieu. Déclarants : Pierre Antoine Bouchez, 27 ans, sabotier [?], à Villeneuve-sur-Fère, fils ; Louis Antoine Midocq, 38 ans, garde champêtre, frère.",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Antoine Bouchez",
+            "role": "mari",
+            "metier": "propriétaire et scieur de long"
+          },
+          {
+            "nom": "Jean Baptiste Midocq",
+            "role": "père, décédé",
+            "metier": "garde de la terre de Fresnes"
+          },
+          {
+            "nom": "Marie Jeanne Dubois",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Pierre Antoine Bouchez",
+            "role": "déclarant, fils",
+            "metier": "sabotier [?]"
+          },
+          {
+            "nom": "Louis Antoine Midocq",
+            "role": "déclarant, frère",
+            "metier": "garde champêtre"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +108,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "nommée dans la naissance de son fils sosa 76 (an IX) ; Françoise Midocq, tante de l'enfant, témoin (sœur probable de 153) (2026-12-21)",
+    "acte de mariage de son fils sosa 76 (1830) : « décédée le quinze septembre 1827 » ; MyHeritage donne le 2 septembre. Acte de décès à voir (2026-12-21)",
+    "naissance : date « 23 SEP 1776 » remplacée par « 23 NOV 1776 » (2026-12-22)",
+    "Née le 23 novembre, baptisée le 24 ; MyHeritage donnait le 23 septembre. (2026-12-22)",
+    "Décès vu : 2 septembre 1827 ; le « 15 septembre » du mariage de son fils (1830) est une erreur. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500533"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

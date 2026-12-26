@@ -1,0 +1,38 @@
+{
+  "sosa": 207,
+  "generation": 7,
+  "nom": "Roy",
+  "prenoms": "Thérèse Généreuse",
+  "sexe": "F",
+  "pere": 414,
+  "mere": 415,
+  "naissance": {
+    "date": "20 JUN 1788",
+    "lieu": "le-barboux-25",
+    "lieu_texte": "Le Barboux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 206
+  },
+  "deces": {
+    "date": "1 MAY 1845",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500340"
+  },
+  "maj_le": "2026-12-19"
+}

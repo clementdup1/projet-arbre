@@ -1,0 +1,60 @@
+{
+  "sosa": 1377,
+  "generation": 10,
+  "nom": "Matthijs",
+  "prenoms": "Petronella",
+  "sexe": "F",
+  "pere": 2754,
+  "mere": 2755,
+  "naissance": {
+    "date": "8 SEP 1714",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p129, b2-p129-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p129.htm#b2-p129-i2",
+        "transcription": "doop-akte, 08/09/1714, Bottelare, p *** ; b2-p129-i2, doopkind, Petronilla Matheys ; vader, Petrus Matheys ; moeder, Magdalena De Nase ; getuige, Petrus De Nase ; getuige, Petronella Van der ?? ; Opmerking, klapperlink: dopen p55 lijn 20 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0129",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "27 OCT 1780",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b3-p268, b3-p268-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b3-p268.htm#b3-p268-i1",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=55433 : https://www.prosapia.be/codigav2.php?p=55433 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

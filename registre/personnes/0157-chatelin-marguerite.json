@@ -4,25 +4,99 @@
   "nom": "Chatelin",
   "prenoms": "Marguerite",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 314,
+  "mere": 315,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "3 MAY 1770",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 203/2 (5 Mi 468/1, BMS 1745-1788)",
+        "vue": "141",
+        "url": "https://archives.yonne.fr/ark:/56431/vta534668597b204/daogrp/0/141",
+        "transcription": "Le trois may mil sept cens soixante et dix, est née et a été batisée le lendemain par le soussigné curé marguerite fille du legitime mariage de nicolas Chatelain metayer à l'huis Babin [?] et de marie courcel, a eüe pour parrein joseph Poillo[t/n ?] fils de philippe laboureur à Illan le Saulsoy [?] et pour marreine marguerite Moriau fille de jean Moriau laboureur audit [l'huis ?] Babin.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas Chatelain",
+            "role": "père",
+            "metier": "métayer"
+          },
+          {
+            "nom": "Marie Courcel",
+            "role": "mère"
+          },
+          {
+            "nom": "Joseph Poillo[t/n ?]",
+            "role": "parrain"
+          },
+          {
+            "nom": "Marguerite Moriau",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 156
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 SEP 1819",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DT78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "5Mi17 812 (1800-1841)",
+        "vue": "549",
+        "url": "https://archives.nievre.fr/ark:/60877/mt17fwjpc93r/fc7a4bf4-ef6a-44d8-bff7-147c48fbf021",
+        "transcription": "Acte du 7 septembre 1819. Louis Rappeneau, manœuvre à Serée, âgé de quarante huit ans, accompagné de Jean Rappeneau son frère, manœuvre à Serée, cinquante huit ans [?], et de Philibert Charrier son voisin, a déclaré que Marguerite Chatelain sa femme, âgée de quarante huit ans, fille de défunt Nicolas Chatelain et de défunte Marie Courcelle, était décédée le six septembre à sept heures du matin.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Rappeneau",
+            "role": "mari, déclarant",
+            "age": "48 ans",
+            "metier": "manœuvre"
+          },
+          {
+            "nom": "Jean Rappeneau",
+            "role": "beau-frère, déclarant",
+            "age": "58 ans [?]",
+            "metier": "manœuvre"
+          },
+          {
+            "nom": "Nicolas Chatelain",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Courcelle",
+            "role": "mère, décédée"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +104,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "décédée avant le 28 déc 1831, en son vivant domiciliée à Sérée, Saint-André (Nièvre) ; acte de mariage de son fils sosa 78 (2026-12-21)",
+    "PISTE (arbre Geneanet joffroyp, niveau C, à vérifier) : « Margueritte Chatelain », née à Island (Yonne) le 3 mai 1770 (AD89 2E203/2, p. 141/251), morte à Sérée le 6 septembre 1819 (AD58 5Mi17 812, p. 549/1248), fille de Nicolas Chatelain (1724-1793) et Marie de Courcelle (1729-1790). (2026-12-22)",
+    "Âge (48 ans) cité dans son acte de décès (1819, 5Mi17 812 vue 549), sans lieu de naissance ; piste d'arbre : Island (Yonne), 3 mai 1770. (2026-12-22)",
+    "naissance : date « ABT 1771 » remplacée par « 3 MAY 1770 » (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500537"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

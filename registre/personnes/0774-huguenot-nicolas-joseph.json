@@ -8,26 +8,62 @@
   "mere": 1549,
   "naissance": {
     "date": "17 JUN 1680",
-    "lieu": "peseux-25",
-    "lieu_texte": "Péseux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, B 1663-1698",
+        "vue": "23",
+        "url": "https://archives.doubs.fr/ark:/25993/8957xhtmcdws/81524ca9-0a14-46b6-98a0-d67d0a954fd8",
+        "transcription": "Nicolas Joseph, fils de Nicolas Huguenot de Peseux et de Catherine Bouhelier de Blancheroche, sa femme, baptisé le 17 juin 1680 ; parrain Nicolas Bouhelier, marraine Claudine Bonvallot, de Solemont (acte en latin).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": "20 NOV 1707",
+    "date": "22 NOV 1707",
     "lieu": "les-terre-de-chaux-25",
     "lieu_texte": "Les Terre-de-Chaux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, M 1703-1761",
+        "vue": "8",
+        "url": "https://archives.doubs.fr/ark:/25993/0ztv8dr3hlg9/1671e8f0-caeb-45a7-83a0-40c70315ea67",
+        "transcription": "Nicolaus Josephus Huguenot de Peseux et Joanna Baptista Jacquot du Friolet matrimonium contraxerunt, obtenta duorum bannorum dispensatione, vigesima secunda novembris 1707, praesentibus Domino Hyacintho Magnin de Courcelles et Jacobo Cheval ludimagistro.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 775
   },
   "deces": {
-    "date": "5 JAN 1757",
-    "lieu": "peseux-25",
-    "lieu_texte": "Péseux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "5 FEB 1757",
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, BMS 1739-1762",
+        "vue": "185",
+        "url": "https://archives.doubs.fr/ark:/25993/wh4flzrxkq6j/cb12960d-4877-470c-b335-0112b6816fe5",
+        "transcription": "Nicolas Joseph Huguenot, de Peseux, âgé de septante-sept ans, muni des sacrements, est mort le cinq et a été enterré le sept février [« janvier » biffé] 1757 au cimetière de Chaux, en présence du Sr Jacque Joseph Huguenot, curé de Provenchère, et du Sr Félix Huguenot, chapelain de Peseux, ses deux fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,15 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case EQ68), mariage : 22 JAN 1707, Chaux les Chatillon, Doubs, France (2026-12-22)",
+    "mariage : date « 20 NOV 1707 » remplacée par « 22 NOV 1707 » (2026-12-24)",
+    "MyHeritage : 20 NOV 1707 ; Excel : 22 JAN 1707. L'acte dit 22 novembre. (2026-12-24)",
+    "deces : date « 5 JAN 1757 » remplacée par « 5 FEB 1757 » (2026-12-24)",
+    "L'acte porte « février », écrit au-dessus de « janvier » biffé : décès le 5 FEB 1757 (MyHeritage : 5 JAN). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500544"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

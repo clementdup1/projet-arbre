@@ -1,0 +1,49 @@
+{
+  "sosa": 689,
+  "generation": 9,
+  "nom": "Pelsmaecker",
+  "prenoms": "Maria Livina",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "21 FEB 1776",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b3-p261, b3-p261-i14",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b3-p261.htm#b3-p261-i14",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=27016 : https://www.prosapia.be/codigav2.php?p=27016 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

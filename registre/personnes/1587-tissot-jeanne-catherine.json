@@ -1,0 +1,82 @@
+{
+  "sosa": 1587,
+  "generation": 10,
+  "nom": "Tissot",
+  "prenoms": "Jeanne Catherine",
+  "sexe": "F",
+  "pere": 3174,
+  "mere": 3175,
+  "naissance": {
+    "date": "20 JUN 1673",
+    "lieu": "trevillers-25",
+    "lieu_texte": "Trévillers, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case IS63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Trévillers, B 1672-1751",
+        "vue": "2",
+        "url": "https://archives.doubs.fr/ark:/25993/6gncsrk58f3w/c680a598-bdda-444e-a8bd-fced98e98214",
+        "transcription": "[Joa]nna Catharina, fille d'honorable Claude Humbert Tissot, de Trévillers, et de Françoise [Sa]ulnier, conjoints, est née le vingt et a été baptisée le vingt et un juin 1673 ; parrain Jacques Rondot, de Charmauvillers, marraine Jeanne Catherine Gouthier (acte en latin).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1586
+  },
+  "deces": {
+    "date": "20 AUG 1739",
+    "lieu": "montandon-25",
+    "lieu_texte": "Montandon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case IS63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Montandon, BMS 1737-1790",
+        "vue": "15",
+        "url": "https://archives.doubs.fr/ark:/25993/f4nkwrlv96mx/cc323da5-0bbc-4ce8-bed5-9cbec6ac4af3",
+        "transcription": "Jeanne Catherine Tissot, veuve de feu Jean Guillaume Perret, de Montandon, âgée de soixante-cinq ans environ, munie des saints sacrements, est décédée le vingt d'août et a été inhumée le vingt-deux du même mois au cimetière de Montandon, l'an 1739, en présence de Thiébaud Cattin et d'Étienne Chevroulet.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « TISSOT Jeanne Catherine » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,67 @@
+{
+  "sosa": 283,
+  "generation": 8,
+  "nom": "Boisin",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 566,
+  "mere": 567,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GY73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 282
+  },
+  "deces": {
+    "date": "12 FEB 1801",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "4 E 500 (1801-1837)",
+        "vue": "243",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/cd15ededc9f118cbae713b931c9f3768/daogrp/0/243",
+        "transcription": "Du vingt troisieme jour du mois de pluviose l'an neuf : Acte de décès de Marion Bazin veuve de joseph Berger décédée cejourdhuy à huit heures du matin laboureuse agée de soixante ans née de la commune des Villards sur thones domiciliée de la presente commune de Bluffy. Déclarants : joseph marie Berger, fils de la decedée, et françois Berger[t ?], neveu, laboureurs.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOISIN Marie » (2026-12-22)",
+    "Dite défunte au mariage de sa fille sosa 141 (Bluffy, 8 février 1803, 1 J 3102 vue 7) ; nom lu « Basin » [?], « Marion Barir » au relevé du mariage civil. (2026-12-22)",
+    "Nom : « Maître Basin » ou « Basin » dans les relevés. Relevé Geneanet (colgnecac73d/293832) : décès de Marion Basin, 60 ans, conjoint Joseph Berget, Bluffy, 23 pluviôse an IX (12 FEB 1801 ; le relevé écrit aussi 1800). Absente en février 1800 (EDEPOT 36 1E 4, vue 18) : voir 4 E 500 (décès 1801-1837). (2026-12-24)",
+    "Née aux Villards-sur-Thônes vers 1741 d'après son acte de décès : baptême et mariage à y chercher. Nom écrit « Bazin » en 1801. (2026-12-24)",
+    "Nommée « Marie, fille de Jean François Maître Bazin » à son mariage (1763). Baptême cherché aux Villards-sur-Thônes (EDEPOT 302 GG 1, a011483973557b2fTbMgyh), janvier 1740 à novembre 1742 (vues 148-155), survol sans résultat ; restent les vues 143-147 et 156-161. (2026-12-24)",
+    "Baptême probable, non inscrit : Marie Françoise, 9 OCT 1735, Les Villards-sur-Thônes (EDEPOT 302 GG 1, vue 137), fille de Jean François Maître dit Basin et de Perrine Mermilliod ; seul enfant du couple vu de juin 1735 à janvier 1744 (vues 136-162). Réserve : 65 ans en 1801 au lieu de 60, et prénom double. Voir registre/propositions/sosa_283-567.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

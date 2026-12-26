@@ -1,0 +1,52 @@
+{
+  "sosa": 1206,
+  "generation": 10,
+  "nom": "Le Roux",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "12 MAR 1755",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1747-1770)",
+        "vue": "42",
+        "url": "https://archives.aisne.fr/ark:/63271/vta79c768cdd72b0858/daogrp/0/42",
+        "transcription": "L'an mil sept cent cinquante cinq le douzieme jour du mois de mars est décédé antoine le roux laboureur agée de quatre vint douze ans ou environ. Présents : jean baptiste Cheval et françois Cheval, neveux du deffunt ; jean thomas Dumont, clerc ; adrien le gros, tonnelier. Signe aussi Pierre Le Roux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Anne (Beuvardes, 11 JAN 1745, 5Mi1159 (1722-1753) vue 203) : laboureur à Beuvardes, présent. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort à Fresnes le 2 MAR 1755 (1747-1770, 42/152), né vers 1663, laboureur, fils d'Antoine Leroux (lourdeaux1). (2026-12-25)",
+    "92 ans environ en mars 1755, donc né vers 1663. Les neveux Cheval sont les enfants de Charles Cheval et Marie Ferrand (2440, 2441) : Anne Ferrand (1207) était leur tante. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,39 @@
+{
+  "sosa": 2539,
+  "generation": 11,
+  "nom": "Davillers [?]",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie (Cierges, 22 NOV 1701, 5Mi1165 vue 80) : « d'Avilles [?] », Davillez ou Davillers. (2026-12-25)",
+    "« Dervilé [?] » au baptême de sa fille Marie (Cierges, 8 SEP 1683, vue 26) ; « d'Avilles [?] » au mariage de celle-ci (1701). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

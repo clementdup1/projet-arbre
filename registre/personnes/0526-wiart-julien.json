@@ -1,0 +1,71 @@
+{
+  "sosa": 526,
+  "generation": 9,
+  "nom": "Wiart",
+  "prenoms": "Julien",
+  "sexe": "M",
+  "pere": 1052,
+  "mere": 1053,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "7 JAN 1749",
+    "lieu": "montcornet-08",
+    "lieu_texte": "Montcornet, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/MONTCORNET/E 3",
+        "vue": "26",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "L'an de grace mil sept cens quarente neuf, le septième jour du mois de janvier : julien wiart fils de deffunt jean wiart et de deffunte claire mangot de cette paroisse, et elisabeth petit fille de deffunt jean baptiste petit et de jeanne l'allemant aussi de cette paroisse. Célébrant : Ponce Wiart, vicaire de Marquigny.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 527
+  },
+  "deces": {
+    "date": "25 JUN 1767",
+    "lieu": "montcornet-08",
+    "lieu_texte": "Montcornet, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/MONTCORNET/E 3",
+        "vue": "113",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "25 juin 1767 : julien Wiart en son vivant tailleur d'habits et époux de deffunte elizabeth petit, inhumé le lendemain. Présents : Nicolas et François Petit, Jean François Wiart.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Magdelaine (Virginy, 27 JAN 1777, 2 E 767/1 vue 315) : bourgeois de Montcornet en Ardenne, mort avant cette date ; un frère, Ponce Wiart, curé de Virginy. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Montcornet (Ardennes) le 7 JAN 1749 (registre 1749, p. 47), mort à Montcornet le 25 JUN 1767 (registre 1767, p. 19), tailleur d'habits, fils de Jean Wiart et Claire Mangot (grabuge). (2026-12-25)",
+    "Âge lu 62 ans [?] à son décès, donc né vers 1705. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -4,14 +4,26 @@
   "nom": "Tournier",
   "prenoms": "Marie Antoine",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 426,
+  "mere": 427,
   "naissance": {
-    "date": "ABT 1748",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "26 DEC 1748",
+    "lieu": "noel-cerneux-25",
+    "lieu_texte": "Noël-Cerneux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1790 (1748)",
+        "vue": "53",
+        "url": "https://archives.doubs.fr/ark:/25993/lp4nvzrx09qs/11b0ad06-b82c-401d-ba5d-1c6cb1ee8a0b",
+        "transcription": "Le vingt-sixième jour du mois de décembre de la présente année, une fille de Jean Claude Tournier, du Noël-Cerneux, et de Claude Pierrette Pertuisier, mari et femme, est née et a été baptisée le même jour en l'église du Noël-Cerneux ; à laquelle fille les noms de Marie Antoine ont été donnés. Parrain Guillaume Antoine Racine, du Noël-Cerneux ; marraine Anne Marie Guillemin, du Bizot.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -38,9 +50,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivante [?] le 12 NOV 1814 (« Marie Tournier », décès de son mari). Absente des tables de décès de Maîche 1813-1842 sous Tournier. (2026-12-24)",
+    "Famille de Noël-Cerneux (Doubs) : le parrain de sa fille Marie Mélanie (Maîche, 6 SEP 1779) est Pierre Joseph Tournier, laboureur de Noël-Cerneux. (2026-12-24)",
+    "naissance : date « ABT 1748 » remplacée par « 26 DEC 1748 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500351"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

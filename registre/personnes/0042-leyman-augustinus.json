@@ -4,23 +4,63 @@
   "nom": "Leyman",
   "prenoms": "Augustinus",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 84,
+  "mere": 85,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "4 AUG 1830",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, naissances 1830, acte n° 15",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/gj1830.htm#j15",
+        "transcription": "geboorte-akte, 04/08/1830, Baaigem ; j1830-n15, geborene, Augustinus Leyman, °04-08-1830 ; vader, Judocus Leyman ; moeder, Anna Van de Velde | image : https://genealogie.arch.be/514/514_9999_999_761603_000/0_0297",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "date": "21 MAY 1902",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, état civil, mariages 1902, acte n° 8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/tj1902.htm#j8",
+        "transcription": "trouw-akte, 21/05/1902, Meilegem ; j1902-n8, bruidegom, Petrus Blauwaert ; bruid, Pelagie Verbeken ; vader-man, Charles Louis Blauwaert ; moeder-man, Pelagie Wittebroodt ; vader-vrouw, Vital Verbeken ; moeder-vrouw, Eulanie Bosschens | image : https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q1-799C?i=47&cat=1482040",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 43
+  },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 JAN 1897",
+    "lieu": "schelderode-be",
+    "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Schelderode, état civil, décès 1897, acte n° 3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Schelderode8/oj1897.htm#j3",
+        "transcription": "overlijdensakte, 25/01/1897, Schelderode ; j1897-n3, overledene, Augustinus Leyman, +24-01-1897 beschrijving: landbouwer ; echtgenote, Pelagie Verbeken ; vader, Judocus Leyman, + ; moeder, Anna Van de Velde, + ; klik hier voor volgende foto te zien van onderstaande akte(s) op arch.be (tamelijke foutmarge mogelijk) | image : https://genealogie.arch.be/514/514_9997_997_44043_059/0_0118",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -29,7 +69,8 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "père de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia) (2026-12-20)"
+    "père de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia) (2026-12-20)",
+    "Prosapia p=142456 : https://www.prosapia.be/codigav2.php?p=142456 (2026-12-20)"
   ],
   "origine": {
     "cree_par": "maj"

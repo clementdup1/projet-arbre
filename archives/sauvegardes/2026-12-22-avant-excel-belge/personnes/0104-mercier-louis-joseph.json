@@ -1,0 +1,181 @@
+{
+  "sosa": 104,
+  "generation": 6,
+  "nom": "Mercier",
+  "prenoms": "Louis Joseph",
+  "sexe": "M",
+  "pere": 208,
+  "mere": 209,
+  "naissance": {
+    "date": "23 JAN 1780",
+    "lieu": "saignelegier-ch",
+    "lieu_texte": "Vatenalvre, Saignelégier, Canton du Jura, Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "23 NOV 1814",
+    "lieu": "goumois-25",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Goumois, M 1793-1832 (registre de supplément 1814), 1er acte",
+        "vue": "45-46",
+        "url": "https://archives.doubs.fr/ark:/25993/x42qflcb6z38/29386d1d-bf1b-4284-a278-2ed39e281821",
+        "transcription": "23 novembre 1814, devant François Joseph Willemin, maire : Louis Joseph Mercier, 34 ans, né à Vautenaivre le 23 janvier 1780, cultivateur à Vautenaivre, fils de Pierre François Mercier, cultivateur, présent et consentant, et de Marie Barbe Moris, décédée à Vautenaivre le 17 juin 1811 ; et Mélanie Willemin, 22 ans, née à Goumois le 30 mars 1792, cultivatrice, fille de Pierre François Willemin, cultivateur, présent et consentant, et de Jeanne Marie Mercier. Témoins : Pierre François Mercier (68 ans, père de l'époux), Jean Baptiste Mercier (36 ans, [lien non lu]), Pierre François Willemin (70 ans, père de l'épouse), Claude François Willemin (29 ans, [lien non lu]), tous cultivateurs.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Joseph Mercier",
+            "role": "époux",
+            "age": "34 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Mélanie Willemin",
+            "role": "épouse",
+            "age": "22 ans",
+            "metier": "cultivatrice"
+          },
+          {
+            "nom": "Pierre François Mercier",
+            "role": "père de l'époux",
+            "age": "68 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Pierre François Willemin",
+            "role": "père de l'épouse",
+            "age": "70 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 105
+  },
+  "deces": {
+    "date": "25 NOV 1833",
+    "lieu": "goumois-25",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "30 MAY 1849",
+        "lieu_texte": "Urtière, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Urtière, M 1793-1912 (166 vues), registre de 1849, acte n° 1 (début vue 77, fin vue 78)",
+        "vue": "77/166",
+        "url": "https://archives.doubs.fr/ark:/25993/l38c91jzvds7/4429dd47-18fd-41c4-a904-9a2cf57fd43f",
+        "transcription": "L'an mil huit cent quarante neuf le trente du mois de Mai à six heures du matin, par devant nous Louis Chardon maire, officier de l'état civil de la commune d'Urtière, canton de Maîche, département du Doubs, sont comparus en la maison commune Jean Joseph Auguste (dit Eugène vulgairement), âgé de vingt quatre ans, né à Montbaron commune de Goumois, horloger domicilié audit Montbaron, majeur, fils de défunt Louis Joseph Mercier en son vivant cultivateur audit Montbaron y étant décédé le vingt cinq novembre mil huit cent trente trois comme il est constaté par l'acte de décès délivré à Goumois le dix avril mil huit cent quarante huit, et de Mélanie Villemin [Willemin ?], âgée de cinquante sept ans, sans profession, domiciliée audit Montbaron, ici présente et consentante ; et demoiselle Marie Justine Choulet, âgée de vingt trois ans, cultivatrice domiciliée à Urtière, née à Maîche, fille majeure de défunt Jean Baptiste Désiré Choulet décédé à Urtière le premier avril mil huit cent quarante sept, et de Reine Joseph[?] Marceline Perriat [...] âgée de soixante six ans, cultivatrice domiciliée à Urtière, ici présente et consentante [...] Que Jean Joseph Auguste Eugène Mercier et Marie Justine Choulet sont unis par le mariage [...] en présence d'Aristide Léger[?], âgé de vingt huit ans, cultivateur domicilié à Urtière, beau-frère par alliance de l'époux, premier témoin, et de Charles Choulet âgé de vingt deux ans, cultivateur, second témoin, d'Auguste Clémence âgé de trente quatre ans horloger, troisième témoin, et d'Alexis Clémence âgé de cinquante et un ans cultivateur, [quatrième témoin] ; [...] Mélanie Villemin mère de l'époux a déclaré ne pouvoir signer. Table annuelle 1849 : « Mercier Jh Jh auguste Eugène à Choulet Marie Justine, 30 mai 1849 » (acte n° 1). Acte de 1851 (vue 81, mariage d'un frère Charles Zéphirin Mercier, né à Montbaron, 24 ans) : fils de défunt Louis Joseph Mercier, décédé à Goumois le 25 nov. 1833, et de défunte Mélanie Willemin, décédée à Montbaron le 11 nov. 1850.",
+        "personnes_citees": [
+          {
+            "nom": "Mercier Jean Joseph Auguste dit Eugène",
+            "role": "époux",
+            "age": "24 ans"
+          },
+          {
+            "nom": "Mercier Louis Joseph",
+            "role": "père de l'époux, décédé le 25 novembre 1833",
+            "age": null
+          },
+          {
+            "nom": "Villemin (Willemin) Mélanie",
+            "role": "mère de l'époux, présente et consentante",
+            "age": "57 ans"
+          },
+          {
+            "nom": "Choulet Marie Justine",
+            "role": "épouse",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Choulet Jean Baptiste Désiré",
+            "role": "père de l'épouse, décédé le 1er avril 1847",
+            "age": null
+          },
+          {
+            "nom": "Perriat Reine Joseph Marceline",
+            "role": "mère de l'épouse",
+            "age": "66 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0039, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Goumois, D 1822-1912, acte n° 4 de 1833",
+        "vue": "27-28",
+        "url": "https://archives.doubs.fr/ark:/25993/c0j2fnq3tzlw/97ac21c4-0e3d-4c5c-8b46-f4ed3fb04b0d",
+        "transcription": "26 novembre 1833 : comparaissent Casimir Willemin (37 ans, cultivateur) et Félix Taillard (35 ans, cultivateur), voisins ; déclarent le décès, le 25 novembre, de Louis Mercier, 59 ans, cultivateur domicilié à Goumois, marié, en sa maison.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Mercier",
+            "role": "défunt",
+            "age": "59 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Casimir Willemin",
+            "role": "déclarant",
+            "age": "37 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Félix Taillard",
+            "role": "déclarant",
+            "age": "35 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur",
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=50973483-F&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Eugène Joseph MERCIER | Type de document : Décès | Nom : Eugène Joseph MERCIER | Naissance : 21 juin 1825 | Résidence : Environ 1905eamp;gt;Conjoint : Nom :Justine CHOULETDécès :14 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Âge de 59 ans erroné (déclaration de voisins) : né le 23/01/1780, il avait 53 ans. Identité prouvée par l'acte de mariage de son fils Eugène (Urtière 1849, sosa 52), qui cite ce décès du 25/11/1833 à Montbaron. (2026-12-20)",
+    "Naissance 23/01/1780 à Vautenaivre (pays de Porrentruy, ancien évêché de Bâle) : donnée par l'acte de mariage de 1814 (mention, pas l'acte de baptême, non trouvé). La fiche indique Saignelégier : à comparer, voir a_trancher.md. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500311",
+    "ancien_projet": "P0053"
+  },
+  "maj_le": "2026-12-20"
+}

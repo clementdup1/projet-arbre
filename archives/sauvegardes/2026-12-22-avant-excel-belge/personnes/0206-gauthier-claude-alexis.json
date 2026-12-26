@@ -1,0 +1,138 @@
+{
+  "sosa": 206,
+  "generation": 7,
+  "nom": "Gauthier",
+  "prenoms": "Claude Alexis",
+  "sexe": "M",
+  "pere": 412,
+  "mere": 413,
+  "naissance": {
+    "date": "10 JAN 1777",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Grand'Combe-des-Bois, BMS 1737-1790 (registre 1777)",
+        "vue": "275/372",
+        "url": "https://archives.doubs.fr/ark:/25993/d42tgch6s3jp/63f95a7c-938b-4ea5-841b-682c93fc6e49",
+        "transcription": "Claude Alexis, fils de Claude François Gauthier de Morteau, résidant à la Grand'Combe-des-Bois, négociant, et de Geneviève Baume sa femme, est né le 10 du mois de janvier de l'an 1777 et a été baptisé le jour suivant. Parrain : Claude Alexis Brailhotte [?] du Russey, laboureur ; marraine : Marie Dorothée Chopard, fille de laboureur de la Grand'Combe-des-Bois.",
+        "personnes_citees": [
+          {
+            "nom": "Claude François Gauthier",
+            "role": "père",
+            "metier": "négociant, de Morteau"
+          },
+          {
+            "nom": "Geneviève Baume",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "7 SEP 1809",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Grand'Combe-des-Bois, M 1793-1822 (registre 1809)",
+        "vue": "26/82",
+        "url": "https://archives.doubs.fr/ark:/25993/k813pdfvgrhz/59f5e9e6-0978-4ec9-ba4d-f8cc21b25841",
+        "transcription": "L'an 1809 le 7 septembre … Claude Alexis Gauthier, 32 ans, né à la Grand'Combe-des-Bois, cultivateur, fils de Claude François Gauthier, cultivateur, présent et consentant, et de feue Marie Geneviève Baume, décédée le dernier jour de nivôse an VI ; et demoiselle Thérèse Généreuse Roy, 20 ans, née au Barboux, cultivatrice, fille majeure de François Xavier Roy, cultivateur, et de Marie Agnès Godot, demeurant au Barboux, le père présent et consentant. Témoins : Pierre Antoine Mercier, 63 ans, et Nicolas Joseph Mercier, 70 ans, Félix Racine [?], 60 ans, et Jean Baptiste Isabey, 64 ans, oncle de l'épouse, tous à la Grand'Combe. Père de l'époux : 73 ans ; père de l'épouse : 66 ans (François Xavier Roy, domicilié au Barboux).",
+        "personnes_citees": [
+          {
+            "nom": "Claude Alexis Gauthier",
+            "role": "époux",
+            "age": "32 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Thérèse Généreuse Roy",
+            "role": "épouse",
+            "age": "20 ans"
+          },
+          {
+            "nom": "Claude François Gauthier",
+            "role": "père de l'époux",
+            "age": "73 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "François Xavier Roy",
+            "role": "père de l'épouse",
+            "age": "66 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 207
+  },
+  "deces": {
+    "date": "28 JUN 1816",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Grand'Combe-des-Bois, D 1793-1912 (registre 1816)",
+        "vue": "73/304",
+        "url": "https://archives.doubs.fr/ark:/25993/lbc47vsp35fd/83f3b466-abe5-4255-a900-4ac416947bae",
+        "transcription": "L'an 1816 le 28 juin … ont comparu Charles François Barnabé Perrot, 29 ans, et Alexis François Perrot, 23 ans, laboureurs, voisins du défunt, lesquels ont déclaré que Claude Alexis Gauthier, âgé de 38 ans, marié à Marie Thérèse Généreuse Roy, cultivateur résidant au lieu, fils de défunt Claude François Gauthier et de défunte Marie Geneviève Baume, de résidence à la Grand'Combe, a décédé le présent jour à 11 h du matin en la maison des héritiers de Jacques Théophile Étevenard, section B.",
+        "personnes_citees": [
+          {
+            "nom": "Claude Alexis Gauthier",
+            "role": "défunt",
+            "age": "38 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Claude François Gauthier",
+            "role": "père (décédé avant 1816)"
+          },
+          {
+            "nom": "Marie Geneviève Baume",
+            "role": "mère (décédée)"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "naissance : date « ABT 1778 » remplacée par « 10 JAN 1777 » (2026-12-21)",
+    "Baptisé le 11 janvier 1777. Père dit « de Morteau », négociant (à la Grand'Combe). À noter : l'acte de décès de 1816 le dit âgé de 38 ans (39 attendus). (2026-12-21)",
+    "Mère de l'époux, Marie Geneviève Baume, décédée « le dernier jour de nivôse an VI » (19 janvier 1798), ce qui confirme l'acte de décès. Épouse dite 20 ans (née le 20 juin 1788 selon MyHeritage, soit 21 ans : à vérifier dans l'acte de naissance au Barboux). (2026-12-21)",
+    "Son père Claude François Gauthier est dit « défunt » en 1816 : il est donc mort entre 1809 (73 ans, témoin au mariage) et 1816. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500339"
+  },
+  "maj_le": "2026-12-21"
+}

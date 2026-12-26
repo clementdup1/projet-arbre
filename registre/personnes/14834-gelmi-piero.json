@@ -1,0 +1,67 @@
+{
+  "sosa": 14834,
+  "generation": 13,
+  "nom": "Gelmi",
+  "prenoms": "Piero",
+  "sexe": "M",
+  "pere": 29668,
+  "mere": 29669,
+  "naissance": {
+    "date": "ABT 1588",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P8-3QB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P8-3QB",
+        "transcription": "Piero Gelmi : naissance ABT 1588. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 JUN 1613",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P8-3QB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P8-3QB",
+        "transcription": "Mariage Piero Gelmi x Doratia Targher, 5 JUN 1613. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 14835
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2P8-3QB), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

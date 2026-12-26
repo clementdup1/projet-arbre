@@ -1,0 +1,49 @@
+{
+  "sosa": 1405,
+  "generation": 10,
+  "nom": "Weymers",
+  "prenoms": "Joanna",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "19 JUL 1754",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p754, b1a-p754-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p754.htm#b1a-p754-i1",
+        "transcription": "overlijdensakte, 19/07/1754, Dikkelvenne, p *** ; b1a-p754-i1, overledene, Joanna Weymers, +19-07-1754 ; tekst, obiit uxor Egidii Van Volsem ; Opmerking, kopie akte: b0-p84-i5 | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0755",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=214845 : https://www.prosapia.be/codigav2.php?p=214845 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

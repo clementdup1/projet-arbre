@@ -7,27 +7,63 @@
   "pere": 404,
   "mere": 405,
   "naissance": {
-    "date": "ABT 17 MAY 1778",
+    "date": "17 MAY 1778",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "233",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/4ff8052a-e4b8-467d-bd9b-7d93f9faf7ff",
+        "transcription": "Jean Baptiste Prothade, fils de Claude Joseph Dusaulcy et de Marie Anne Donzelot ; parrain Jean Baptiste Poupenez, marraine Anne Françoise Tournoux ; le père présent.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "4 OCT 1808",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, M 1793-1852",
+        "vue": "36-37",
+        "url": "https://archives.doubs.fr/ark:/25993/0dmzc3k18p4h/651b2543-80f9-4dae-af18-bd8aa7195e51",
+        "transcription": "4 octobre 1808. Jean Baptiste Protade Dusaulcy, 31 ans [?], né à Chamesol, laboureur, fils de Claude Joseph Dusaulcy et de Marie Anne Donzelot, présents ; et Jeanne Antoine Riot, 33 ans, couturière, fille de feu Jean Joseph Riot, laboureur, et de feue Claude Françoise Miget. Témoins : Jean Claude Curtit, 60 ans, Joseph Xavier Riot, 25 ans, frère de l'épouse, Charles Alexandre Poupeney, 23 ans, Pierre Curtit, 38 ans.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 203
   },
   "deces": {
     "date": "8 FEB 1845",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1793-1852",
+        "vue": "236",
+        "url": "https://archives.doubs.fr/ark:/25993/z82thfwdr5cx/6145a8f0-eafa-42ea-8d15-e7361a19a383",
+        "transcription": "N° 2. Eugène Dusaulcy, 22 ans, fils du défunt, et Jacques Joseph Poupeney, 45 ans, déclarent que Jean Baptiste Prothade Dusaulcy, 68 ans, cultivateur, veuf de Jeanne Antoine Riot, époux de Marie Anne Meyer, est décédé le 8 février 1845 à une heure du soir.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -43,9 +79,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivant et présent au mariage de sa fille (Chamesol, 23 DEC 1830, vue 122), dit âgé de 51 ans (né vers 1779). (2026-12-22)",
+    "Déclare la naissance de sa fille (Chamesol, 10 FEB 1810, vue 119) : 33 ans (né vers 1777), laboureur. (2026-12-22)",
+    "naissance : date « ABT 17 MAY 1778 » remplacée par « 17 MAY 1778 » (2026-12-24)",
+    "Remarié à Marie Anne Meyer après 1820 (acte de décès de 1845). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500335"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

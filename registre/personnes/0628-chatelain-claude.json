@@ -1,0 +1,60 @@
+{
+  "sosa": 628,
+  "generation": 9,
+  "nom": "Chatelain",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": 1256,
+  "mere": 1257,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JUN 1717",
+    "lieu": "saint-andre-en-terre-plaine-89",
+    "lieu_texte": "Saint-André-en-Terre-Plaine, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 333/E 1 (5 Mi 715/11)",
+        "vue": "86",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490cb30c645/daogrp/0/86",
+        "transcription": "huitieme Juin mil sept cent dix sept : Claude Chatelin fils de Jean Chatelin manouvrier au lieu de Bo[u]rnoult le Bas [?] paroisse de Dun les places et de deffunte Guillemette Belot ; Françoise Soilly fille de Francois Soilly manouvrier a St andré en terre plaine et de deffunte Sebastienne Barbue. Présents : Antoine Minard, Jean Soilly, Pierre Cadoux, Didier Boileau.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 629
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Nicolas (Island, 9 JUN 1744, 2 E 203/1 vue 266) : manouvrier à Saint-André-en-Terre-Plaine, mort avant cette date. Prénommé « Nicolas » [?] au décès de son fils (1793). (2026-12-24)",
+    "Piste Geneanet (joffroyp) : né en 1692, fils de Jean Chatelain et Guillemette Belot. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Dun-les-Places le 21 OCT 1692 ; mariage à Saint-André-en-Terre-Plaine le 8 JUN 1717 (reliavech, pierreferriere). (2026-12-25)",
+    "Fendeur (décès de sa veuve, 1764), mort avant le 22 AUG 1764. Baptême de 1692 invérifiable : le registre de Dun-les-Places (4 E 106/1) semble sauter de 1677 à 1717. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

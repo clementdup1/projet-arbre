@@ -1,0 +1,65 @@
+{
+  "sosa": 281,
+  "generation": 8,
+  "nom": "Adam",
+  "prenoms": "Jeanne Claudine",
+  "sexe": "F",
+  "pere": 562,
+  "mere": 563,
+  "naissance": {
+    "date": "16 MAY 1751",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GA73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 275 GG 2 (1751-1777)",
+        "vue": "95",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1430684/daogrp/0/95",
+        "transcription": "En marge : « Les Granges / jeanne Claudine Adan ». Le seize may mil sept cent cinquante un environ les huit heures du soir est née, et le lendemain a été baptisée la jeanne claudine fille de jean claude Adan et de la raymondine Escoffier ses père et mère mariés, le parain a été Mauris Brachet, la maraine jeanne claudine Escoffier ainsy est.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 280
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « ADAM Jeanne Claudine » (2026-12-22)",
+    "Dite défunte (« feue Claudine Adam ») au mariage de son fils sosa 140 (Bluffy, 8 février 1803, 1 J 3102 vue 7). (2026-12-22)",
+    "Appelée seulement « Claudine » à son mariage (Talloires, 5 FEB 1782). (2026-12-24) (2026-12-24)",
+    "Baptême cherché à Talloires (GG 2, 1430684) : vues 100 (janv.-févr. 1752) et 120 (août-sept. 1754) lues, sans Adam ; restent environ 93-125. (2026-12-24) (2026-12-24)",
+    "naissance : date « BET 16 MAY 1751 AND 1754 » remplacée par « 16 MAY 1751 » (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

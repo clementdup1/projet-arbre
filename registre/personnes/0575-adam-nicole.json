@@ -1,0 +1,60 @@
+{
+  "sosa": 575,
+  "generation": 9,
+  "nom": "Adam",
+  "prenoms": "Nicole",
+  "sexe": "F",
+  "pere": 1150,
+  "mere": 1151,
+  "naissance": {
+    "date": "9 APR 1724",
+    "lieu": "bellevaux-be",
+    "lieu_texte": "Bellevaux, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case MY68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 574
+  },
+  "deces": {
+    "date": "11 AUG 1798",
+    "lieu": "ucimont-be",
+    "lieu_texte": "Ucimont, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case MY68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « ADAM Nicole » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

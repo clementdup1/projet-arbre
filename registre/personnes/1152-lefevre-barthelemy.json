@@ -1,0 +1,59 @@
+{
+  "sosa": 1152,
+  "generation": 10,
+  "nom": "Lefèvre",
+  "prenoms": "Barthélemy",
+  "sexe": "M",
+  "pere": 2304,
+  "mere": 2305,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 FEB 1695",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1153 (1693-1700)",
+        "vue": "85-86",
+        "url": "https://archives.aisne.fr/ark:/63271/vta3064270f1762077f/daogrp/0/85",
+        "transcription": "Le quatorzieme fevrier 1695 : Bartelmy le Feure de la parroisse de Beuvarde, fils de Jacques le feure en son vivant manouvrier et de Jeanne Chenal [?], et Magdelaine Le Velon de cette parroisse, fille de pierre Le Velon en son vivant jardinier et de marie le Mair. Présents : Jean et Jacques le feure, frères de l'époux ; Pierre Le Velon, frère de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1153
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Barthélemy (Fère-en-Tardenois, 19 FEB 1737, 5Mi1154 (1735-1740, vta15dff9095ba5c492) vue 68, premier mariage avec Marie Anne Morlet) : manouvrier à Beuvardes, présent. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né en 1671 ; mariage vers 1695 à Beuvardes (michel1602, mezieresjean). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Fère-en-Tardenois le 14 FEB 1695 (mezieresjean). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

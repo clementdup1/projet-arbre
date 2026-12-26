@@ -1,0 +1,61 @@
+{
+  "sosa": 31,
+  "generation": 4,
+  "nom": "Zencker",
+  "prenoms": "Maria",
+  "sexe": "F",
+  "pere": 62,
+  "mere": 63,
+  "naissance": {
+    "date": "17 DEC 1865",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LKQY-F7C",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LKQY-F7C",
+        "transcription": "Maria Bisoffi : naissance 17 DEC 1865. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 30
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0050",
+    "MyHeritage (non fiable) donnait naissance : 17 DEC 1865, ?",
+    "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
+    "nom corrigé : « Zenker » → « Bisoffi » (2026-12-20)",
+    "mère d'Amelia, nommée « Maria Bisoffi » dans l'index FamilySearch de son baptême (Trambileno 1896) ; MyHeritage disait Maria Zenker (2026-12-20)",
+    "Arbre FamilySearch (niveau C, non prouvé) : la mère d'Amelia aurait pour nom de famille Zencher / Zenker / Zencker (cohérent avec une note MyHeritage antérieure). (2026-12-21)",
+    "Candidate : Maria Teresa Bisoffi, née le 17 DEC 1865 à Trambileno, fille de Domenico et de Maria Zencher (Nati in Trentino, nascita_2032606). Le nom Zencher serait donc celui de sa mère. D'autres Maria Bisoffi naissent à Trambileno les mêmes années : à prouver par son mariage (avant 1889). (2026-12-24)",
+    "Arbre FamilySearch (fiche LKQY-F7C), non prouvé, à justifier. Autres graphies : Maria Teresa Bisoffi. La fiche FamilySearch donne aussi un autre conjoint, Giuseppe Bisoffi (PF3T-FNN) : identité à contrôler. (2026-12-25)",
+    "nom corrigé : « Bisoffi » → « Zencker » (2026-12-25)",
+    "Nom confirmé par Clément (2026-12-25) : Maria Zencker. L'index du baptême d'Amelia (Trambileno, 1896) et l'arbre FamilySearch la nomment Maria Bisoffi ; graphies Zencher / Zenker. (2026-12-25)"
+  ],
+  "origine": {
+    "myheritage": "I500025",
+    "ancien_projet": "P0070"
+  },
+  "maj_le": "2026-12-25"
+}

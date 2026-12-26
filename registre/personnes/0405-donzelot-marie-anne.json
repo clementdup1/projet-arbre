@@ -4,25 +4,49 @@
   "nom": "Donzelot",
   "prenoms": "Marie Anne",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 810,
+  "mere": 811,
   "naissance": {
     "date": "10 APR 1737",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "4",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/361e3018-8e71-4922-8dc5-7d43e241ebf1",
+        "transcription": "Marie Anne, fille de Pierre Joseph Donzelot et de Claudine Curtil, née et baptisée le dix avril 1737 ; parrain Claude Antoine Loiez [?], laboureur de Solemont, marraine Anne Françoise Donzelot de Chamesol.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 404
   },
   "deces": {
-    "date": "7 MAR 1817",
+    "date": "6 MAR 1817",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1793-1852",
+        "vue": "118",
+        "url": "https://archives.doubs.fr/ark:/25993/z82thfwdr5cx/ec96628c-a610-4742-ac25-e8b204cdda45",
+        "transcription": "7 mars 1817. Jean Baptiste Prothade Dusaulcy, 35 ans, laboureur, fils, et Pierre François Poupenez, 40 ans, déclarent que le 6 mars à huit heures du soir Marianne Donzelot, septante-neuf ans, épouse de Claude Joseph Dusaulcy, laboureur, fille de feu Joseph Donzelot et de feue Claudine Curtit, est décédée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 7 MAR 1817 » remplacée par « 6 MAR 1817 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500577"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

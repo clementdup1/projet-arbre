@@ -1,0 +1,60 @@
+{
+  "sosa": 85,
+  "generation": 6,
+  "nom": "Van de Velde",
+  "prenoms": "Anna",
+  "sexe": "F",
+  "pere": 170,
+  "mere": 171,
+  "naissance": {
+    "date": "15 JUN 1792",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b5-p78a, b5-p78a-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b5-p78a.htm#b5-p78a-i4",
+        "transcription": "doop-akte, 16/06/1792, Gavere, p *** ; b5-p78a-i4, doopkind, Anna Vandevelde, °15-06-1792 nata heri hora 11a vespertina ; vader, Constantinus Vandevelde, ex Dickelvinne ; moeder, Maria Weymaere, ex Gavere conjuges ; getuige, Ludovicus Vandevelde ; getuige, Angela Vanderstricht ; registrator, P. J. De Smet, pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0079_r",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "31 JAN 1858",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1858, acte n° 3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1858.htm#j3",
+        "transcription": "overlijdensakte, 31/01/1858, Baaigem ; j1858-n3, overledene, Anna Van de Velde, +31-01-1858 leeftijd:68j beschrijving: landbouwer ; echtgenoot, Judocus Leyman ; vader, Constantinus Van de Velde, +Gavere ; moeder, Marie Weymaere, +Gavere | image : https://familysearch.org/pal:/MM9.3.1/TH-266-13030-87680-49?cc=2138513&wc=STJQ-C68:1068737103,1068735601",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=142063 : https://www.prosapia.be/codigav2.php?p=142063 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

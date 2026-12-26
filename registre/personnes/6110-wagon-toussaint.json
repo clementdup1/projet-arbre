@@ -15,19 +15,43 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": "20 JAN 1701",
+    "date": "20 JAN 1664",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "33",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/fea1a940-e893-4fd9-81f4-7b2950621169",
+        "transcription": "20 janvier 1664, Toussain Vuagon et Margueritte del Vigne, de Graincourt [?]. Témoins Thomas du Breux [?], Jean Lieuquin, Gaspard Vuagon, Jean Marlart pasteur.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 6111
   },
   "deces": {
     "date": "20 SEP 1692",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "44",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/909e7821-274d-4b8e-a672-bb313e5125f8",
+        "transcription": "Le 20 7bre est décédé de ce monde Toussaint Wagon (année 1692 déduite de la suite du registre).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +59,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "mariage : date « 20 JAN 1701 » remplacée par « 20 JAN 1664 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500486"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

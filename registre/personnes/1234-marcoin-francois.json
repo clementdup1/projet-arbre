@@ -1,0 +1,38 @@
+{
+  "sosa": 1234,
+  "generation": 10,
+  "nom": "Marcoin",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage David x Marcoin (Saint-Gilles, 27 NOV 1747, 2 E 573/1 vue 140) : déjà mort ; habitant Saint-Gilles au baptême de sa fille en 1723. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

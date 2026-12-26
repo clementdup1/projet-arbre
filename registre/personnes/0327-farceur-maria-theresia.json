@@ -1,0 +1,38 @@
+{
+  "sosa": 327,
+  "generation": 8,
+  "nom": "Farceur",
+  "prenoms": "Maria Theresia",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Maria Regina Delbecq (sosa 163), Berchem, 19 JUN 1800 : déjà morte à Berchem, écrite « Jasseur » ; « Farceur » au décès de 1837. Orthographe à vérifier sur l'image. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

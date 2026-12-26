@@ -1,0 +1,43 @@
+{
+  "sosa": 828,
+  "generation": 9,
+  "nom": "Roy",
+  "prenoms": "Guillaume Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "6 FEB 1712",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 829
+  },
+  "deces": {
+    "date": "8 JUL 1777",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500568"
+  },
+  "maj_le": "2026-12-19"
+}

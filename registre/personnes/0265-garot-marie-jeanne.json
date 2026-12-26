@@ -4,25 +4,45 @@
   "nom": "GAROT",
   "prenoms": "Marie Jeanne",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 530,
+  "mere": 531,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "27 MAY 1741",
+    "lieu": "prez-08",
+    "lieu_texte": "Prez, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IH73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 264
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "17 JAN 1806",
+    "lieu": "prez-08",
+    "lieu_texte": "Prez, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IH73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +58,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mère de sosa 132 selon l'acte de décès de celui-ci (Thin-le-Moutier, 9 février 1820, 2E449 3 vue 67) ; morte avant cette date, en son vivant domiciliée à Thin. (2026-12-22)",
+    "Baptême du 27 MAY 1741 absent de Prez (E 5, 1741 = vues 27-29 ; années 1736 à 1742 regardées à la fin mai) ; restent 1733-1735. Décès du 17 JAN 1806 absent de Prez (E 16 : aucun acte de 1806 ; table an XI-1812 2E/ROCROI 8, rien à Garot) : chercher à Thin-le-Moutier, où habitait la défunte. (2026-12-24) (2026-12-24)",
+    "Décès cherché à Thin-le-Moutier (EDEPOT/THIN-LE-MOUTIER/E 4, 1793-1809) : aucun acte entre le 11 et le 24 JAN 1806 (vue 98), ni en janvier 1807 (vues 105-106) ; restent nivôse an XIII (vers vues 89-91) et les autres années. (2026-12-24) (2026-12-24)",
+    "Absente des tables des décès de Thin-le-Moutier : an VIII, an XII, an XIII (E 4, vues 61, 90, 96), an XI-1812 (2E/CHARLEVILLE 9, vue 9) et 1813-1822 (2E/CHARLEVILLE 18, vue 13), à la lettre G. Reste les actes de l'an VII (E 4, vues 40-51), de l'an IX (62-67) et de l'an X (69-73), et avant septembre 1798. (2026-12-24)",
+    "Si sa mère est la veuve Sarazin (voir sosa 531), une naissance le 27 MAY 1741 est très serrée : elle avait encore un enfant de Jean Baptiste Sarazin en avril 1740. (2026-12-24)",
+    "Décès du 17 JAN 1810 (arbre Geneanet) absent de Prez (E 16, vue 17 : un seul acte en 1810, le 31 mai). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : « Marie Catherine » Garot, morte à Prez le 17 JAN 1810 ; ses enfants dès 1755 rendent la naissance de 1741 douteuse (serj08). (2026-12-25)"
+  ],
   "origine": {
     "myheritage": "I500378"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-25"
 }

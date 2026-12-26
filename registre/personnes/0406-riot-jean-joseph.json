@@ -4,30 +4,66 @@
   "nom": "Riot",
   "prenoms": "Jean Joseph",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 812,
+  "mere": 813,
   "naissance": {
     "date": "24 NOV 1734",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, B 1713-1736",
+        "vue": "30",
+        "url": "https://archives.doubs.fr/ark:/25993/lc8vm1324zbx/516a7954-8af8-44a3-8118-4cf611688a98",
+        "transcription": "Joannes Josephus Ruot filius Josephi Ruot et Claudiae Franciscae Bonnot, natus et baptizatus vigesima quarta novembris ; parrain Jean Guillaume Tournoux, marraine de Montécheroux.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "26 APR 1774",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "203",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/b710049f-a813-4419-af92-5b31738c3790",
+        "transcription": "26 avril 1774. Jean Joseph, fils de Pierre Joseph Ruot et de Claude Françoise Bonnot, laboureurs, et Claude Françoise, fille de feu Pierre Ligier Miget et de Jeanne Ignace Mercier, laboureurs de Fleurey. Témoins : Claude Ligier Miget, Jean Claude Cuvier, Pierre Joseph Riot.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 407
   },
   "deces": {
     "date": "3 MAR 1808",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1793-1852",
+        "vue": "80",
+        "url": "https://archives.doubs.fr/ark:/25993/z82thfwdr5cx/1193775d-1152-4980-8811-dbc077c6a0da",
+        "transcription": "4 mars 1808. Xavier Riot, fils, déclare que Jean Joseph Riot, septante-six ans, fils de Joseph Riot et de Françoise Bonnot, est décédé le 3 mars à sept heures du soir.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +75,5 @@
   "origine": {
     "myheritage": "I500578"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

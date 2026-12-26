@@ -1,0 +1,83 @@
+{
+  "sosa": 856,
+  "generation": 9,
+  "nom": "Perriot Comte",
+  "prenoms": "Étienne Marc",
+  "sexe": "M",
+  "pere": 1712,
+  "mere": 1713,
+  "naissance": {
+    "date": "3 AUG 1675",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1644-1691 (1675)",
+        "vue": "60",
+        "url": "https://archives.doubs.fr/ark:/25993/l8rcgdw05j4v/d8a7f451-a362-4c1a-a6f0-aea5d7829a14",
+        "transcription": "Stephanus Marcus filius Petri Claudii Perriot de Maiche et Stephanae Bouaillard [?] ejus uxoris baptizatus fuit tertio augusti, cujus susceptores fuerunt Marcus Curtil et Anna Mougin, 1675.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "2 OCT 1709",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "M 1692-1717",
+        "vue": "23",
+        "url": "https://archives.doubs.fr/ark:/25993/q40twbxlkr52/7df1bb00-6223-4850-9cea-c70d65a6c9e6",
+        "transcription": "Inter Stephanum Marcum Perriaut-Comte, de Maîche, et Annam Claudiam Maillot-Gorinot, de Maîche, die secunda octobris 1709. Témoins Hugues Petit et Pierre Perret.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 857
+  },
+  "deces": {
+    "date": "16 APR 1746",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1750 (1746, f. 4)",
+        "vue": "113",
+        "url": "https://archives.doubs.fr/ark:/25993/27k63cdtbwv1/22331551-0759-455e-a51b-82806ffe431f",
+        "transcription": "Étienne Marc Perriot Comte, âgé d'environ soixante-douze ans, étant muni des sacrements de l'église, a rendu son âme à Dieu le seizième jour du mois d'avril de l'an mil sept cent quarante-six. Le jour après son corps fut inhumé dans l'église de Maîche, présents le sieur curé et Jean Claude Joly, recteur d'école.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de Pierre Joseph Perriot-Comte (Maîche, 27 vendémiaire an X). Des Seignottes de Maîche ; « Perriaut-Comte » en 1709, « Perriault-Comte » en 1717. (2026-12-24)",
+    "Remarié avec Claudinette Mairot : « veuve de fut Étienne Marc Perriot Compte », morte à Maîche le 30 MAR 1751 à 78 ans (BMS 1751-1769, 9wmc0rp25f6k, vue 5). Âge au décès : né vers 1674. (2026-12-24)",
+    "Baptême de 1675 : prénoms rares (Étienne Marc), nom, lieu et âge (72 ans environ en avril 1746) concordent. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

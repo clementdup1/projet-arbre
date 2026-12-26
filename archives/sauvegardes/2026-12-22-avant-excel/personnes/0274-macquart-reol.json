@@ -1,0 +1,69 @@
+{
+  "sosa": 274,
+  "generation": 8,
+  "nom": "Macquart",
+  "prenoms": "Réol",
+  "sexe": "M",
+  "pere": 548,
+  "mere": 549,
+  "naissance": {
+    "date": "ABT 1757",
+    "lieu": "auboncourt-vauzelles-08",
+    "lieu_texte": "Auboncourt-Vauzelles, Ardennes, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "10 NOV 1825",
+    "lieu": "faux-lucquy-08",
+    "lieu_texte": "Faux-Lucquy, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/FAUX/E 21",
+        "vue": "10",
+        "transcription": "10 novembre 1825 : Félix Macquart, instituteur, 26 ans, fils, et Jean Baptiste Villain, cordonnier, 62 ans, voisin, ont déclaré que le dix novembre à six heures du matin Réol Macquart, instituteur, âgé de soixante-huit ans, marié avec Marguerite Blanchet, fils de Thomas Maquart, berger de son vivant, et de Marie Fermine [?] son épouse, né à Auboncourt-Vauzelles, est décédé.",
+        "personnes_citees": [
+          {
+            "nom": "Félix Macquart",
+            "role": "fils",
+            "age": "26 ans",
+            "metier": "instituteur"
+          },
+          {
+            "nom": "Thomas Macquart",
+            "role": "père",
+            "metier": "berger"
+          },
+          {
+            "nom": "Marie Fermine [?]",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "instituteur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Grand-père maternel de sosa 68, cité dans son 2e mariage (Novy-Chevrières, 2 janv. 1851, 2E330 3, vues 113-114) ; acte de décès à voir. (2026-12-22)",
+    "Âge (68 ans) et lieu cités dans son acte de décès (EDEPOT/FAUX/E 21, vue 10). (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

@@ -1,0 +1,40 @@
+{
+  "sosa": 143,
+  "generation": 7,
+  "nom": "Jacob",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": 286,
+  "mere": 287,
+  "naissance": {
+    "date": "27 NOV 1781",
+    "lieu": "province-de-namur-be",
+    "lieu_texte": "Gros-Fays, Province de Namur, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 142
+  },
+  "deces": {
+    "date": "19 DEC 1871",
+    "lieu": "saulces-monclin-08",
+    "lieu_texte": "Saulces-Monclin, Ardennes, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Piste Excel (feuille MACQUART Laure, case KF78), naissance : 27 SEP 1781, Gros Fays, Belgique (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500400"
+  },
+  "maj_le": "2026-12-22"
+}

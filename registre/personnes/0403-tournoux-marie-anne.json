@@ -1,0 +1,39 @@
+{
+  "sosa": 403,
+  "generation": 8,
+  "nom": "Tournoux",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "De Chamesol ; mère citée au baptême (Chamesol, 1761, vue 139) et au décès (1820) de sa fille Anne Marie Romain (sosa 201). (2026-12-24)",
+    "Deux décès possibles à Chamesol, toutes deux célibataires : Marianne Tournoux, 76 ans, le 28 fructidor an VIII (15 SEP 1800), déclarant Hugues Joseph Tournoux, neveu (D 1793-1852, vue 51) ; Marianne Tournoux, 86 ans, le 11 MAR 1810, fille de Claude Antoine Tournoux et de Claude Ursule Vaugier (vue 88). Non tranché. La seconde peut être celle baptisée le 26 JAN 1725, fille de Pierre Antoine Tournoux et d'Ursule Vaugier (B 1713-1736, vue 18). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

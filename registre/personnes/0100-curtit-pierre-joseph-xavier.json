@@ -9,24 +9,100 @@
   "naissance": {
     "date": "3 DEC 1805",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, N 1793-1822 (an XIV)",
+        "vue": "95/204",
+        "url": "https://archives.doubs.fr/ark:/25993/r8b73nm14d0g/7573b143-ca13-4895-bd37-b83505bb8fdc",
+        "transcription": "L'an quatorze … le treize du mois de frimaire à huit heures du matin par devant moi Pierre Curtit maire … de Chamesol … ai comparu Claude Joseph Curtit, âgé de quarante deux ans, laboureur domicilié à Chamesol, lequel nous a présenté un enfant du sexe masculin né le douze du mois de frimaire à sept heures du matin de lui déclarant et Marie Joseph Roman son épouse, et auquel il déclare vouloir donner les prénoms de Pierre Joseph Exavier … en présence de Pierre Hermenfroid Curtit, âgé de vingt huit ans, laboureur domicilié à Chamesol, et de Jacques Joseph Tournoux, âgé de trente deux ans, laboureur domicilié à Chamesol …",
+        "personnes_citees": [
+          {
+            "nom": "Claude Joseph Curtit",
+            "role": "père, déclarant",
+            "age": "42 ans",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Marie Joseph Roman",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre Hermenfroid Curtit",
+            "role": "témoin",
+            "age": "28 ans",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Jacques Joseph Tournoux",
+            "role": "témoin",
+            "age": "32 ans",
+            "metier": "laboureur"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "23 DEC 1830",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, M 1793-1852",
+        "vue": "122/256",
+        "url": "https://archives.doubs.fr/ark:/25993/0dmzc3k18p4h/7d8f493e-59b1-458b-a455-65cd85595ebd",
+        "transcription": "L'an mil huit cent trente le vingt trois du mois de décembre … Pierre Joseph Xavier Curtit, âgé de vingt cinq ans, garde champêtre, domicilié à Chamesol, fils majeur de Claude Joseph Curtit, âgé de septante ans, cultivateur, domicilié à Chamesol, ici présent consentant, et d'Anne Marie Romain, décédée à Chamesol le vingt huit may mil huit cent vingt [« vingt » repassé à l'encre], d'une part ; et demoiselle Jeanne Scolastique Dusauley, âgée de vingt et une ans, fille majeure de Jean Baptiste Protard Dusaucy [?], âgé de cinquante et une ans, cultivateur, domicilié à Chamesol, ici présent consentant, et de feu Jeanne Antoine Riot, décédée à Chamesol le huit mai mil huit cent vingt …",
+        "personnes_citees": [
+          {
+            "nom": "Claude Joseph Curtit",
+            "role": "père de l'époux, présent",
+            "age": "70 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Anne Marie Romain",
+            "role": "mère de l'époux, décédée le 28 mai 1820"
+          },
+          {
+            "nom": "Jean Baptiste Protard Dusaucy [?]",
+            "role": "père de l'épouse, présent",
+            "age": "51 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Jeanne Antoine Riot",
+            "role": "mère de l'épouse, décédée le 8 mai 1820"
+          },
+          {
+            "nom": "Louis Curtit",
+            "role": "témoin, frère",
+            "age": "27 ans",
+            "metier": "garde champêtre"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 101
   },
   "deces": {
     "date": "21 DEC 1857",
     "lieu": "chamesol-25",
     "lieu_texte": "Chamesol, Doubs, France",
-    "statut": "a_verifier",
+    "statut": "verifie",
     "sources": [
       {
         "type": "acte",
@@ -68,6 +144,44 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0036, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1853-1912, acte n° 24 de 1857",
+        "vue": "22/302",
+        "url": "https://archives.doubs.fr/ark:/25993/69xpbsdzhmt2/ea7cc0f1-5f95-4478-97da-0b9f323a47ea",
+        "transcription": "L'an mil huit cent cinquante sept, le vingt deux du mois de décembre, à huit heures du matin, devant nous Xavier Jobin, maire … de Chamesol … sont comparus Curtit Jaque Louis, âgé de cinquante quatre ans, cultivateur domicilié à Chamesol, frère du défunt, Fête Charles, âgé de trente ans, garde champêtre domicilié à Chamesol, neveu [?] du défunt, lesquels nous ont déclaré que Curtit Pierre Joseph Xavier, âgé de cinquante deux ans, cultivateur domicilié à Chamesol, était décédé le vingt un du mois de décembre mil huit cent cinquante sept à six heures du soir, en son domicile à Chamesol, ajoutant que le défunt était né à Chamesol le trois décembre mil huit cent cinq, fils de feu Claude Joseph Curtit et de feue Marie Joseph Romain, les deux cultivateurs décédés à Chamesol, époux de Scolastique Dusauley, cultivatrice domiciliée à Chamesol …",
+        "personnes_citees": [
+          {
+            "nom": "Jacques Louis Curtit",
+            "role": "déclarant, frère",
+            "age": "54 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Charles Fête",
+            "role": "déclarant, neveu [?]",
+            "age": "30 ans",
+            "metier": "garde champêtre"
+          },
+          {
+            "nom": "Claude Joseph Curtit",
+            "role": "père, décédé à Chamesol"
+          },
+          {
+            "nom": "Marie Joseph Romain",
+            "role": "mère, décédée à Chamesol"
+          },
+          {
+            "nom": "Scolastique Dusauley",
+            "role": "épouse",
+            "metier": "cultivatrice"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
       }
     ]
   },
@@ -88,10 +202,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mariage 1830 : épouse dite âgée de 21 ans (20 attendus si née le 10/02/1810). Dates et lieux de naissance des époux non donnés. (2026-12-22)",
+    "Naissance 1805 : 12 frimaire an XIV = 3 décembre 1805. Acte à cheval sur les deux pages de la vue 95. (2026-12-22)",
+    "Décès 1857 : acte du 22 décembre, page de gauche ; table annuelle sur la même vue. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500304",
     "ancien_projet": "P0049"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

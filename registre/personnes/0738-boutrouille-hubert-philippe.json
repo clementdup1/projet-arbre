@@ -1,0 +1,60 @@
+{
+  "sosa": 738,
+  "generation": 9,
+  "nom": "Boutrouille",
+  "prenoms": "Hubert Philippe",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "17 FEB 1738",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "42",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/ea8d04e7-b999-49c7-a3e9-2861161eb210",
+        "transcription": "Philippus Hubertus Boutroulle et Margarita Noe. Témoins : Joannes Augustinus Boutroulle, Joannes [?] et Josephus Philippus Herbert.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 739
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Henriette Josephe (Haynecourt, BMS 1658-1780 (5 Mi 013 R 012), vue 281, 24 OCT 1780) : mort avant cette date ; deuxième prénom lu « Philippes [?] ». Fils André et François. (2026-12-24)",
+    "Mort avant le 25 FEB 1772 (mariage de son fils André, Haynecourt, 5 Mi 013 R 012 vue 238). Piste Geneanet (mimie83) : né vers 1711, fils d'Hubert Boutrouille (1679-1742) et Justine Brisville (enterrée le 11 FEB 1757, vue 152). (2026-12-24)",
+    "Baptême non trouvé : l'année 1711 manque dans les deux exemplaires de Haynecourt (1710 s'arrête en avril ; reprise en 1712 ou en septembre 1713). Le couple Hubert Boutrouille x Justine Brisville y baptise d'autres enfants en 1709 et 1716. (2026-12-25)",
+    "Déjà mort à la sépulture de sa femme (Haynecourt, 4 OCT 1782). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

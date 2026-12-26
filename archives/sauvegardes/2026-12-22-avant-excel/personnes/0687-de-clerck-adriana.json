@@ -1,0 +1,49 @@
+{
+  "sosa": 687,
+  "generation": 9,
+  "nom": "De Clerck",
+  "prenoms": "Adriana",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "12 JUL 1724",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p728, b1a-p728-i17",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p728.htm#b1a-p728-i17",
+        "transcription": "overlijdensakte, 12/07/1724, Dikkelvenne, p *** ; b1a-p728-i17, overledene, Adriana De Clercq, +12-07-1724 ; tekst, obiit uxor Judoci Van den Hove | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0728",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=216729 : https://www.prosapia.be/codigav2.php?p=216729 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

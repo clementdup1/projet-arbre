@@ -1,0 +1,52 @@
+{
+  "sosa": 177,
+  "generation": 7,
+  "nom": "Delsaux",
+  "prenoms": "Marie Amélie",
+  "sexe": "F",
+  "pere": 354,
+  "mere": 355,
+  "naissance": {
+    "date": "ABT 1789",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 176
+  },
+  "deces": {
+    "date": "4 JUN 1847",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Delsaux&prenom=Marie+Am%C3%A9lie&only_individu_principal=1&page=1",
+        "transcription": "05/06/47. Delsaux Marie Amélie, 58 ans, née à Épinoy, conjoint Delsaux Pierre Joseph, fille de Delsaux Pierre Louis et de Defontaine Marie Élisabeth. Témoins : Delsaux François Joseph, Delsaux Édouard.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "nom corrigé : «  » → « Delsaux » (2026-12-24)",
+    "Nom de famille d'après son mariage (1811) et son décès (1847) : Delsaux, comme son mari. Décès : relevé daté du 5 JUN 1847 (sans doute l'acte), MyHeritage donne le 4. (2026-12-24)"
+  ],
+  "origine": {
+    "myheritage": "I500419"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,53 @@
+{
+  "sosa": 45,
+  "generation": 5,
+  "nom": "Cuvellier",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": 90,
+  "mere": 91,
+  "naissance": {
+    "date": "12 OCT 1854",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 44
+  },
+  "deces": {
+    "date": "1 JUL 1881",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "page 976",
+      "url": "https://archivesenligne.pasdecalais.fr/v2/ad62/visualiseur/etat_civil.html?id=381147619",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Joseph DELSAUX & Catherine CUVELLIER | Type de document : Wedding | Époux : Pierre Joseph DELSAUX | Épouse : Catherine CUVELLIER | Source : Archives du Pas-de-Calais | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500320"
+  },
+  "maj_le": "2026-12-19"
+}

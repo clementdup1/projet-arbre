@@ -1,0 +1,214 @@
+{
+  "sosa": 16,
+  "generation": 4,
+  "nom": "Dupin",
+  "prenoms": "Louis Fernand",
+  "sexe": "M",
+  "pere": 32,
+  "mere": 33,
+  "naissance": {
+    "date": "29 MAR 1876",
+    "lieu": "reims-51",
+    "lieu_texte": "Reims, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "20 JAN 1900",
+        "lieu_texte": "Sainte-Menehould, Marne, France",
+        "depot": "Archives départementales de la Marne",
+        "cote": "2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)",
+        "vue": "média 315/343, acte n° 4 (page de gauche)",
+        "url": "https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d",
+        "transcription": "N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fernand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-vingt-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en brevet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il appert des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'acte de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturière ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chemins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.",
+        "personnes_citees": [
+          {
+            "nom": "Dupin Louis Fernand",
+            "role": "époux",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Dupin Paul Émile",
+            "role": "père de l'époux, décédé le 7 février 1893",
+            "age": null
+          },
+          {
+            "nom": "Lassaux Marie Adeline",
+            "role": "mère de l'époux",
+            "age": "59 ans"
+          },
+          {
+            "nom": "Macquart Laure Philomène",
+            "role": "épouse",
+            "age": null
+          },
+          {
+            "nom": "Macquart Jean-Baptiste",
+            "role": "père de l'épouse",
+            "age": "55 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0019, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 534/284",
+        "vue": "180",
+        "url": "https://archives.marne.fr/ark:/86869/9zc03mfr6txp/12180ae5-08fa-4f3a-a4b9-6874d8f91869",
+        "transcription": "Acte n° 707, déclaré le 30 mars 1876 par Paul Emile Dupin, 30 [?] ans, menuisier : garçon né le 29 mars à 4 h du soir en sa demeure, de lui et de son épouse Marie Delphine Lassaux [?], 36 [?] ans, sans profession ; prénommé Louis Fernand. Témoins : François Trovin [?], 48 ans, menuisier ; Jean Charles Stéphane Merlival [?], 47 ans, menuisier. Mentions marginales : mariage à Sainte-Menehould le 20 janvier 1900 ; décédé à Châlons-sur-Marne le 12 sept. 1968.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Emile Dupin",
+            "role": "père",
+            "age": "30 ans [?]",
+            "metier": "menuisier"
+          },
+          {
+            "nom": "Marie Delphine Lassaux [?]",
+            "role": "mère",
+            "age": "36 ans [?]"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 JAN 1900",
+    "lieu": "sainte-menehould-51",
+    "lieu_texte": "Sainte-Menehould, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "20 JAN 1900",
+        "lieu_texte": "Sainte-Menehould, Marne, France",
+        "depot": "Archives départementales de la Marne",
+        "cote": "2 E 563/43 (Sainte-Menehould. Mariages 1892-1900)",
+        "vue": "média 315/343, acte n° 4 (page de gauche)",
+        "url": "https://archives.marne.fr/ark:/86869/3kdbm5sxpfr6/a5a52846-cfb3-4e03-8033-9e779cdf3d3d",
+        "transcription": "N° 4. En marge : Dupin Louis Fernand et Macquart Laure Philomène. « L'an mil neuf cent, le vingt janvier, à dix heures et demie du matin [...] ont comparu publiquement à la Mairie : Louis Fernand Dupin, âgé de vingt-trois ans, garçon, boulanger, domicilié à Sainte-Menehould, fils majeur légitime de Paul Émile Dupin, décédé à V[illejuif ?] (Seine) le sept février mil huit cent quatre-vingt-treize, et de Marie Adeline [Lassaux ?], âgée de cinquante-neuf ans, sans profession, domiciliée à [Libercy ?], commune de Signy-l'Abbaye (Ardennes), consentant au mariage de son fils par acte en brevet passé devant le maire de Signy-l'Abbaye le trente décembre dernier. Louis Fernand Dupin, ci-dessus nommé, est né à Reims (Marne) le vingt-neuf mars mil huit cent soixante-seize, ainsi qu'il appert des extraits de leurs actes de naissance et de décès. Le futur époux a satisfait à la loi sur le recrutement de l'armée, comme engagé volontaire [...] [passage sur une erreur de prénom] : dans l'acte de décès du père du futur époux, le père de celui-ci est prénommé Paul, au lieu de Paul-Émile [lecture partielle]. D'une part, et Laure Philomène Macquart, âgée de seize ans, [profession : bouturière ?], domiciliée à Sainte-Menehould où elle est née le vingt-trois avril mil huit cent quatre-vingt-trois, fille mineure légitime de Jean-Baptiste Macquart, âgé de cinquante-cinq ans, employé des chemins de fer [...] et de Louise Adèle [Favre ?], son épouse [...]. Mention Dupin Louis Fernand, Macquart Laure Philomène.",
+        "personnes_citees": [
+          {
+            "nom": "Dupin Louis Fernand",
+            "role": "époux",
+            "age": "23 ans"
+          },
+          {
+            "nom": "Dupin Paul Émile",
+            "role": "père de l'époux, décédé le 7 février 1893",
+            "age": null
+          },
+          {
+            "nom": "Lassaux Marie Adeline",
+            "role": "mère de l'époux",
+            "age": "59 ans"
+          },
+          {
+            "nom": "Macquart Laure Philomène",
+            "role": "épouse",
+            "age": null
+          },
+          {
+            "nom": "Macquart Jean-Baptiste",
+            "role": "père de l'épouse",
+            "age": "55 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0019, vérification : confirme"
+      }
+    ],
+    "conjoint": 17
+  },
+  "deces": {
+    "date": "12 SEP 1968",
+    "lieu": "chalons-en-champagne-51",
+    "lieu_texte": "Châlons-En-Champagne, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "matricule",
+        "niveau": "A",
+        "depot": "AD Marne (image vue via Geneanet)",
+        "cote": "1 R 1216, Châlons-sur-Marne, registre matricule 1896, matricule n° 545, classe 1894",
+        "vue": "85/895",
+        "url": "https://www.geneanet.org/registres/view/2263784/85?individu_filter=66470282",
+        "transcription": "Dupin Louis Fernand, né le 29 mars 1876 à Reims, résidant à Suippes, profession ouvrier en lames, fils de feu Paul Émile et de Marie Adeline Lasseaux, domiciliés à Suippes. Engagé volontaire pour quatre ans le 5 janvier 1895 à la mairie de Châlons-sur-Marne ; campagne d'Algérie 1895-1899 ; passé dans la réserve de l'armée active le 5 janvier 1899. Résidence : Châlons, 12 juin 1899. Rappelé en août 1914 (campagne contre l'Allemagne), libéré du service militaire en janvier 1934.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Émile Dupin",
+            "role": "père (dit « feu », donc décédé avant 1896)"
+          },
+          {
+            "nom": "Marie Adeline Lasseaux",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "militaire",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "metiers": [
+    "boulanger",
+    "employé au chemin de fer",
+    "ouvrier en lames"
+  ],
+  "residences": [
+    {
+      "date": "1911",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "Recensement français de 1911",
+      "type_probable": "recensement",
+      "texte": "Louis Fernand DUPIN | Sexe : Homme | Naissance : 1876 - Reims-la-Brûlée, Marne, Grand Est, France | Résidence : 1911 - Châlons-en-Champagne, Marne, Grand Est, France | Femme : Laure Philomene DUPIN | Enfant : André DUPIN, Madeleine Jeanne DUPIN, Pierre Fernand DUPIN | Recensement : ampagne href=\"https://www.myheritage.fr/research/collection-20330/recensement-francais-de-1911?s=1697284450&itemId=13868790-&groupId=e90a32859ad31576f58d6443066f595c&action=showRecord&recordTitle=Louis+Fernand+DUPIN\">Louis Fernand DUPIN ; 1876 | Wife; Laure Philomene DUPIN ; 1883 | Son; André DUPIN ; 1902 | Daughter; Madeleine Jeanne DUPIN ; 1906 | Son; Pierre Fernand DUPIN ; 1910",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Louis Fernand DUPIN & Laure Philomène MACQUART | Type de document : Wedding | Mariage : 20 janv 1900 - Sainte-Menehould, Marne, Grand Est, France | Épouse 1 : Nom :Louis Fernand DUPINNaissance :29 mar 1876: Nom :Laure Philomène MACQUARTNaissance :23 avr 1883 - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Louis Fernand DUPIN & Laure Philomène MACQUART | Type de document : Wedding | Épouse 1 : | Nom : Louis Fernand DUPIN | Naissance : Environ 1877 | Père : Paul Emile DUPIN | Mère : Marie Adelaïde LASSAUX | Conjoint 2 : | Nom : Laure Philomène MACQUART | Naissance : Environ 1884 | Père : Jean Baptiste MACQUART | Mère : Louise Adéle PAVRO | Source : Etat civil - Archives de la Marne | Information supplémentaire : -0000000833",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Mention marginale de décès (12 sept. 1968, Châlons-sur-Marne) : indice seulement, l'acte de décès reste à voir. (2026-12-20)",
+    "Fiche matricule : père Paul Émile (sosa 32) dit « feu » : décédé avant l'engagement de 1895. Orthographe « Lasseaux » pour sosa 33. Index Geneanet (lefebvrepatrick) : même fiche. Dates de 1914 et 1934 lues sur l'image, à relire. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500126",
+    "ancien_projet": "P0024"
+  },
+  "maj_le": "2026-12-21"
+}

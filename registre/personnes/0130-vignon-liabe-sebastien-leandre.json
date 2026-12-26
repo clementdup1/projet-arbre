@@ -15,23 +15,123 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "4 FEB 1805",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé Centre Généalogique et Héraldique de la Marne)",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcghmarnem/588990",
+        "transcription": "Mariages (Marne) : époux VIGNON Sébastien-Léandre, 25 ans, de Virginy, fils de Georges et de Catherine Vinciquart ; épouse ETIENNE Marguerite, de Virginy, fille de Jean-Baptiste et de Marie-Madeleine Wiart (décédée) ; date « AN13.PL.15 » = 15 pluviôse an XIII = 4 février 1805 ; Virginy. Deuxième relevé (n° 588991) : époux « Vignon-Liabé », origine « Lintz Autriche ».",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/4",
+        "vue": "67",
+        "url": "https://archives.marne.fr/ark:/86869/6mncvks9tfdp/1e5df86f-eb6e-4c7b-81d9-c65424a5ae58",
+        "transcription": "Virginy, Mariages 1793-1870, an XIII. [Lecture partielle] L'an treize de la République, le [quinze] pluviôse, devant nous Rigobert Legère, maire et officier de l'état civil de la commune de Virginy, canton de Ville-sur-Tourbe, sont comparus Sébastien Léandre Vignon Liabé, âgé de vingt-cinq ans, né à Linz (Autriche) le vingt-deux janvier 1780 [« mil sept cent quatre-vingt »], actuellement domicilié à Virginy, fils majeur de Georges Vignon Liabé, marchand, domicilié à Linz, et de Catherine Vinciquart, ses père et mère, la naissance constatée par un acte de notoriété présenté par le juge de paix du canton de Ville-sur-Tourbe ; et demoiselle Marie Marguerite Étienne, née à Virginy le cinq janvier 1770 [« mil sept cent soixante-dix »], fille majeure de Jean-Baptiste Étienne, cultivateur, domicilié à Virginy, présent et consentant, et de défunte Marie Madeleine Wiart [Sergère ?]. Publications : première le 1er pluviôse à midi, seconde le 7 pluviôse à midi ; certificat du maire de Somme-Suippe.",
+        "personnes_citees": [
+          {
+            "nom": "Sébastien Léandre Vignon Liabé",
+            "role": "époux",
+            "age": "25 ans",
+            "metier": "[?]"
+          },
+          {
+            "nom": "Marie Marguerite Étienne",
+            "role": "épouse",
+            "age": "35 ans (née 5 janv 1770)"
+          },
+          {
+            "nom": "Georges Vignon Liabé",
+            "role": "père de l'époux",
+            "metier": "marchand"
+          },
+          {
+            "nom": "Catherine Vinciquart",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Jean-Baptiste Étienne",
+            "role": "père de l'épouse, présent et consentant",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Madeleine Wiart",
+            "role": "mère de l'épouse, décédée"
+          },
+          {
+            "nom": "Rigobert Legère",
+            "role": "maire"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
     "conjoint": 131
   },
   "deces": {
-    "date": "29 JUN 1849",
+    "date": "28 JUN 1849",
     "lieu": "virginy-51",
-    "lieu_texte": "Virginy, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/6",
+        "vue": "293",
+        "url": "https://archives.marne.fr/ark:/86869/tl71h6ngprzb/1da96f13-08a1-41eb-90d4-e4d7e92d5d16",
+        "transcription": "Virginy, Décès 1793-1870, acte n° 9 (page droite, bas), marge « Décès de Sébastien Léandre Vignon ». [Lecture partielle] L'an 1849, le vingt-neuvième jour du mois de juin, à dix heures du matin, devant nous Nicolas Pierre Mattlin, maire officier de l'état civil de Virginy, canton de Ville-sur-Tourbe, sont comparus Jean Auguste Vignon, 41 ans, propriétaire, fils du défunt, et Joseph Alcindor Dupin, 40 ans, tonnelier, gendre du défunt, tous deux domiciliés à Virginy, lesquels ont déclaré que le jour d'hier, vingt-huit juin, [heure illisible], Sébastien Léandre Vignon, né à Linz en Autriche, âgé de soixante-[neuf/dix] ans, vivant propriétaire, époux de défunte Marguerite Étienne, fils de défunt [Georges] Liabé Vignon et de défunte Catherine Sigar, est décédé en la maison dudit Joseph Alcindor Dupin, son gendre, à Virginy, rue Charmont ; constaté, le décès a été reconnu. Signatures : Vignon, Dupin, Mattlin.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Auguste Vignon",
+            "role": "déclarant, fils du défunt",
+            "age": "41 ans",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Joseph Alcindor Dupin",
+            "role": "déclarant, gendre du défunt",
+            "age": "40 ans",
+            "metier": "tonnelier"
+          },
+          {
+            "nom": "Marguerite Étienne",
+            "role": "épouse, décédée"
+          },
+          {
+            "nom": "Liabé Vignon",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Catherine Sigar",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Nicolas Pierre Mattlin",
+            "role": "maire"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "propriétaire"
+  ],
   "residences": [],
   "indices": [
     {
@@ -50,9 +150,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte lu en image (média 67, début de l'acte au bas de la page gauche). Jour lu « quatorze/quinze » pluviôse : retenu 15 (relevé Geneanet AN13.PL.15 ; publications 1er et 7 pluviôse) = 4 février 1805. Époux né à Linz (Haute-Autriche) le 22 janv 1780, fils de Georges marchand ; épouse née à Virginy le 5 janv 1770 (35 ans, plus âgée que lui de 10 ans), fille de Jean-Baptiste Étienne cultivateur et de feue Marie Madeleine Wiart. Confirme les parents des sosa 260, 261, 262, 263. (2026-12-21)",
+    "Mention dans l'acte de mariage du 15 pluviôse an XIII (2 E 767/4 vue 67) : né à Linz (Autriche) le 22 janvier 1780, acte de naissance remplacé par un acte de notoriété du juge de paix de Ville-sur-Tourbe. Pas de preuve directe de la naissance (registre autrichien à chercher). (2026-12-21)",
+    "deces : date « 29 JUN 1849 » remplacée par « 28 JUN 1849 » (2026-12-21)",
+    "Décédé le 28 juin 1849 (« le jour d'hier »), acte dressé le 29 juin à 10 h ; la date 29 juin (MyHeritage) est celle de l'acte. Mort chez son gendre Joseph Alcindor Dupin (sosa 64), rue Charmont à Virginy. Fils : Jean Auguste Vignon (41 ans, né vers 1808, propriétaire, frère de sosa 65). Âge lu 69 ou 70 ans (né 1780 : 69) à confirmer. Père cité « Liabé Vignon », mère « Catherine Sigar ». (2026-12-21)",
+    "2026-12-21 : âge au décès lu « soixante-douze ans » par Clément (→ né vers 1777) ; le mariage de 1805 donne 25 ans, né le 22 janv 1780. Écart à trancher (voir a_trancher.md). Mon 69/70 était une lecture douteuse. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500137"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

@@ -1,0 +1,64 @@
+{
+  "sosa": 1239,
+  "generation": 10,
+  "nom": "Leclerc",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 2478,
+  "mere": 2479,
+  "naissance": {
+    "date": "10 JAN 1687",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "36",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/36",
+        "transcription": "Baptisée le 11 janvier 1687, née le 10 : Marie, fille de Laurent Le clercq manouvrier et Simone Balbien, le parrein Denis Balbien, serviteur domestique à Sergy, la marreine Catherine le clercq fille de Jacques le Clercq manouvrier.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "1 APR 1751",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "249",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/249",
+        "transcription": "est decedée Marie le Clerc de cette paroisse agée de soixant cinq ans, veuve de Claude le gendre manouvrier. Présents : Pierre Mercié, maçon, son gendre ; Claude le Gendre, manouvrier, son fils ; Nicolas Legros, charbonnier à Fresnes.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage Legros x Legendre (Cierges, 26 FEB 1748, 5Mi1165 vues 234-235) : « Marie le Clerc », vivante. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Cierges le 10 JAN 1687 (5Mi1165 1676-1752, vue 36/258), morte le 1 APR 1751, fille de Laurent Leclerc (1659-1729) et de Simone Balbien (1667-1699) (genea12018). (2026-12-25)",
+    "Même femme que sosa 1267 (implexe). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

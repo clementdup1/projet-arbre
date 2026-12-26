@@ -168,11 +168,23 @@
     "conjoint": 19
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "4 APR 1940",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "autre",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "3 Q 17/74 (table des successions et absences, bureau de Fère-en-Tardenois, 1930-1947)",
+        "vue": "130",
+        "url": "https://archives.aisne.fr/ark:/63271/1537822.1538441/daogrp/0/130",
+        "transcription": "n° 284 — Lefèvre Ernest Alphonse, s.p., 61 ans, Fresnes-en-Tardenois, 4 avril 1940, ép. Bouchez Jeanne",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -197,10 +209,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décès non trouvé (2026-12-20). Pistes non sourcées : arbres Geneanet donnent 1939 (laurentdupin) ou 1940 (georgesdurand), Fresnes-en-Tardenois. AD02 : pas de registre 1937-1945 en ligne pour Fresnes (seul 1 E 355/11, 1921-1936), tables décennales 1933-1942 introuvables. Aucun relevé Geneanet de décès. À demander à la mairie de Fresnes-en-Tardenois (décès librement communicables) ou via mention marginale sur l'acte de mariage de 1904 / de naissance. (2026-12-20)",
+    "décès lu sur la table des successions (image vue) ; l'acte de décès lui-même n'est pas en ligne (mairie de Fresnes) (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500266",
     "ancien_projet": "P0020"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

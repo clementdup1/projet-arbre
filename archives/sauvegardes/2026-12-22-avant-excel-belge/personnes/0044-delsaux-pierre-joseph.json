@@ -1,0 +1,60 @@
+{
+  "sosa": 44,
+  "generation": 5,
+  "nom": "Delsaux",
+  "prenoms": "Pierre Joseph",
+  "sexe": "M",
+  "pere": 88,
+  "mere": 89,
+  "naissance": {
+    "date": "10 OCT 1849",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "21 JAN 1874",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 45
+  },
+  "deces": {
+    "date": "5 JUN 1900",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, mariages civils dans le Nord, 1792-1937",
+      "type_probable": "mariage",
+      "texte": "Jules Edouard Henri Joseph DELSAUX & Juliette Adelaide COPIN | Marié : Joseph DELSAUX | Âge : 26",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Joseph DELSAUX & Catherine CUVELLIER | Type de document : Wedding | Mariage : 21 janv 1874 - Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France | Époux : Pierre Joseph DELSAUX | Épouse : Catherine CUVELLIER | Source : Archives du Pas-de-Calais | Information supplémentaire : C62298-1874-M-001880-0000000154",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case TB91), naissance : 11 OCT 1849, Epinoy, Pas-de-Calais, France (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500319"
+  },
+  "maj_le": "2026-12-22"
+}

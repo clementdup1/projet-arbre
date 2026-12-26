@@ -1,0 +1,41 @@
+{
+  "sosa": 549,
+  "generation": 9,
+  "nom": "Fermine (?)",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 1098,
+  "mere": 1099,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 548
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de sosa 274 d'après son acte de décès (Faux, 10 nov. 1825, EDEPOT/FAUX/E 21, vue 10). Nom de lecture douteuse : Fermine ou Germaine. (2026-12-22)",
+    "Le mariage (1756) et le baptême de Réol (1757) la nomment Jeanne Nicole Guillaume. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+  "sosa": 1156,
+  "generation": 10,
+  "nom": "Carrouge",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils François (Villers-sur-Fère, 14 NOV 1741, 5Mi1189 (1728-1751) vue 112) : manouvrier, mort avant cette date. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : vers 1667-1715, Le Charmel ; femme vers 1673-1741 (mezieresjean). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

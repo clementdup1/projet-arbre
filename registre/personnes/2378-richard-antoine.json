@@ -1,0 +1,70 @@
+{
+  "sosa": 2378,
+  "generation": 11,
+  "nom": "Richard",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 JAN 1682",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "46",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/46",
+        "transcription": "Le vingt septiesme jour du mois de janvier 1682 furent mariés Antoine Richart, de la paroisse de ferre [?], assisté de Charle Hennin [?] et de françois lembour, amis, et Catherine louvet, assistée de ses père et mère et autres parens. (Parents non nommés.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2379
+  },
+  "deces": {
+    "date": "6 JUN 1712",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "256",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/256",
+        "transcription": "Le 6e jour de juin 1712 a esté inhumé Antoine Richart agé de soixante ans ou environ. Présents : François Ferand et Philippe Quiart [?]. (Date d'inhumation ; François Ferand est son gendre.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Magdelaine (Beuvardes, 20 FEB 1702, 5Mi1159 vue 151) : manouvrier. Piste Geneanet (cbellec1) : mort en 1712. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Beuvardes le 20 JAN 1682 (p. 46), mort à Beuvardes le 6 JUN 1712 (cbellec1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

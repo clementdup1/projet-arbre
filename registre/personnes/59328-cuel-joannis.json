@@ -1,0 +1,49 @@
+{
+  "sosa": 59328,
+  "generation": 15,
+  "nom": "Cuel",
+  "prenoms": "Joannis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1524",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GR6Z-8X4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GR6Z-8X4",
+        "transcription": "Joannis Cuel : naissance ABT 1524. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GR6Z-8X4), non prouvé, à justifier. Même personne que sosa 59312 ; ascendants rangés sous 59312. Autres graphies : Joannis Cramer. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

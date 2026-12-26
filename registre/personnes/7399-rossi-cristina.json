@@ -1,0 +1,51 @@
+{
+  "sosa": 7399,
+  "generation": 12,
+  "nom": "Rossi",
+  "prenoms": "Cristina",
+  "sexe": "F",
+  "pere": 14798,
+  "mere": 14799,
+  "naissance": {
+    "date": "ABT 1600",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G26Q-WXS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G26Q-WXS",
+        "transcription": "Cristina Rossi : naissance ABT 1600. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 7398
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G26Q-WXS), non prouvé, à justifier. Autres graphies : Cristina Rossÿ. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

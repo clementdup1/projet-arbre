@@ -10,8 +10,20 @@
     "date": "9 DEC 1753",
     "lieu": "le-barboux-25",
     "lieu_texte": "Le Barboux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Le Barboux, BMS 1738-1790",
+        "vue": "93",
+        "url": "https://archives.doubs.fr/ark:/25993/qg0kc85fsdw7/66f3bfa6-13d8-4a85-8a45-ed52fb8ddd81",
+        "transcription": "Marie Agnès, fille de Jean Pierre Godot de la Montagne des Bois et de Jeanne [sic] Françoise Henriette du Noël-Cerneux, mari et femme, née le 9 décembre 1753, baptisée le 10 au Barboux ; parrain Pierre Denis Épenoy du Bélieu, marraine Anne Marie Guyon de la Grand'Combe-des-Bois.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -30,9 +42,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Encore vivante au décès de son mari (Le Barboux, 8 FEB 1815). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500566"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

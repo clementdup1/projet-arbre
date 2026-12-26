@@ -65,11 +65,23 @@
     "voir": 18
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "20 DEC 1940",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "3 Q 17/74 (table des successions et absences, bureau de Fère-en-Tardenois, 1930-1947)",
+        "vue": "23",
+        "url": "https://archives.aisne.fr/ark:/63271/1537822.1538441/daogrp/0/23",
+        "transcription": "n° 224. Bouchez, Jeanne Albertine dite Georgina, s.p., 55 ans, [décédée à] Fresnes-en-Tardenois, 20 décembre 1940, veuve, Lefèvre Ernest Alphonse",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -85,10 +97,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décès non trouvé (2026-12-20). Piste non sourcée : 1940 d'après deux arbres Geneanet (georgesdurand, laurentdupin). Même impasse que sosa 18 : pas de registre AD02 1937+ en ligne pour Fresnes, aucun relevé de décès Geneanet. Mairie de Fresnes-en-Tardenois. (2026-12-20)",
+    "vivante au 4 avril 1940 : citée comme épouse survivante d'Ernest Lefèvre dans la table des successions de Fère-en-Tardenois (3 Q 17/74, vue 130, n° 284). Pour son décès, chercher à la lettre B (et L) de 3 Q 17/74 et 3 Q 17/75 (1947-1961). (2026-12-21)",
+    "décès lu sur la table des successions (image vue) ; prénom d'usage « Georgina » ; l'acte de décès n'est pas en ligne (mairie de Fresnes-en-Tardenois) (2026-12-21) (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500269",
     "ancien_projet": "P0021"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

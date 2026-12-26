@@ -1,0 +1,83 @@
+{
+  "sosa": 742,
+  "generation": 9,
+  "nom": "Noël",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 1484,
+  "mere": 1485,
+  "naissance": {
+    "date": "AUG 1716",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "107",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/ab6da13d-c668-4e37-8054-83797537a7b0",
+        "transcription": "hac die 3tia [?] augusti 1716 baptisatus fuit petrus Josephus noë filius legitimus petri antonii et mariae catharinae cuvilier, quem susceperunt petrus Laurens et maria Josepha Liefuequin [?], ambo ex hainnecourt. (Baptême entre le 2 et le 5 août, quantième douteux.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 FEB 1746",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "122",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/d8625ce7-459f-42be-a9e7-d9c4b3ddb7e4",
+        "transcription": "Pierre Joseph Noé, journalier de profession, agé de vingt neuf ans et demie, fils de Pierre Antoine Noé mort et de Marie Catherine Cuvelier vivante et Anne Marguerite Herbert agée de vingt neuf ans et demie, fille de Valentin Herbert vivant et d'Anne Françoi[…] morte. Témoins : Jean Baptiste Herbert, cousin ; Pierre Antoine Dubois.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 743
+  },
+  "deces": {
+    "date": "29 APR 1753",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "133",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/2b875327-fbcb-4575-9182-a29a2defb56c",
+        "transcription": "Pierre Joseph Noé Époux d'Anne Marguerite Herbert, mort à onze heures du soir, âgé de 37 ans, accompagné de sa femme, de sa mère et de ses frères et sœurs.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Catherine (Haynecourt, 14 FEB 1774, BMS 1658-1780 (5 Mi 013 R 012) vue 250) : mort avant cette date. (2026-12-24)",
+    "37 ans à son décès, donc né vers 1716. Piste Geneanet : fils de Pierre Antoine Noël (1672-1731) et Marie Catherine Cuvilier (même couple que 1528 et 1529). (2026-12-24)",
+    "Prénommé Pierre Joseph à son mariage. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

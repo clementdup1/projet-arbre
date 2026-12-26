@@ -72,10 +72,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Indice (Clément, 2026-12-20, sans source) : décès le 5 SEP 1948, lieu inconnu (MyHeritage : ABT 1948). À chercher : acte de décès 1948. Déjà vu : Geneanet (Copin/Delsaux 1940-1960) = arbres seulement ; marge de l'acte de naissance (AD Nord 1 Mi EC 294 R 001, vue 487) = mention du mariage 1907 seulement, pas de décès. (2026-12-20)",
+    "Piste lieu du décès : famille fixée à Bourguignon-sous-Montbavin (Aisne) de 1920 à 1951 (fille Fernande née 1920 et décédée 1951 ; mari Jules domicilié là, mort à Laon en 1927). Registres de 1923-1949 non en ligne aux AD Aisne : demander l'acte du 5 SEP 1948 à la mairie de Bourguignon-sous-Montbavin (puis Laon si absent). (2026-12-20)",
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PZ97), deces : 5 SEP 1948, lieu ? (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500318",
     "ancien_projet": "P0064"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

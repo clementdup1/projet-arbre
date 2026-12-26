@@ -1,0 +1,39 @@
+{
+  "sosa": 2414,
+  "generation": 11,
+  "nom": "Ferrand",
+  "prenoms": "Jacques",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême d'Anne Ferrand (Fresnes, 27 JAN 1685, 5Mi1175 vue 89) : manouvrier. Piste Geneanet (levistrejp) : 1654-1723. (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : mariage 19 OCT 1677 à Fresnes, fils d'Étienne Ferrand et de Marguerite Sottin. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

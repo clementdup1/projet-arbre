@@ -1,0 +1,124 @@
+{
+  "sosa": 107,
+  "generation": 6,
+  "nom": "Perriot Comte",
+  "prenoms": "Reine Josephte Marceline",
+  "sexe": "F",
+  "pere": 214,
+  "mere": 215,
+  "naissance": {
+    "date": "9 MAR 1787",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1770-1790",
+        "vue": "254",
+        "url": "https://archives.doubs.fr/ark:/25993/xv186gkzwr52/18935c3a-b353-4351-b41e-c16c72db7faf",
+        "transcription": "Baptême. Reine Joseph Marcelline [Josephte Marceline], fille de François Joseph Perriot Comte et de Jeanne Ursule Théodore Guyot son épouse, est née le neuf et a été baptisée le dix mars mil sept cent quatre vingt sept. Elle a eu pour parrain Claude Joseph Bruno, habitant de St Julien, pour marraine Agnès Marcelline Guyot des Bichots [lecture incertaine]. Signé : Olivier curé.",
+        "personnes_citees": [
+          {
+            "nom": "François Joseph Perriot Comte",
+            "role": "père"
+          },
+          {
+            "nom": "Jeanne Ursule Théodore Guyot",
+            "role": "mère"
+          },
+          {
+            "nom": "Claude Joseph Bruno",
+            "role": "parrain",
+            "domicile": "St Julien"
+          },
+          {
+            "nom": "Agnès Marcelline Guyot",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "10 MAR 1787",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1770-1790",
+        "vue": "254",
+        "url": "https://archives.doubs.fr/ark:/25993/xv186gkzwr52/18935c3a-b353-4351-b41e-c16c72db7faf",
+        "transcription": "Baptisée le dix mars 1787 (née le neuf), voir naissance.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 106
+  },
+  "deces": {
+    "date": "4 AUG 1851",
+    "lieu": "urtiere-25",
+    "lieu_texte": "Urtière, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case PE84",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Justine CHOULET | Type de document : Décès | Nom : Marie Justine CHOULET | Naissance : 6 déc 1825 | Résidence : Environ 1866 Maiche, Maîche, Doubs, Bourgogne-Franche-Comté, Franceère : Désiré CHOULET | Mère : Reine Josephte Marceline PERRIOT COMTE | Mari : | Nom : Eugène MERCIER | Profession : Cultivateur | Profession : Cultivatrice | famille_temoin : Aristide LIGIER | famille_temoin : Eugène MERCIER | Reference Number : 113310024844920005 | Notes : EC Mairie 3938 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jean Baptiste Désiré CHOULET & Reine Josèphe Marceline PERRIOT COMTE | Type de document : Mariage | Épouse 1 : Nom :Jean Baptiste Désiré CHOULETNaissance :20 mai 1781Résidence :Environ 1807amp;lt;br>Conjoint 2 : Nom :Reine Josèphe Marceline PERRIOT COMTENaissance :9 mar 1787Résidence :Environ 1807h PERRIOT COMTEFather's Birth :Environ 1751Métier du père :CultivateurMère :Jeanne Ursule Théodore GUIOT | famille_temoin : | Nom : Félix Modeste DARD | Naissance : Environ 1770 | famille_temoin : | Nom : Louis Maximin CHOULET | Naissance : Environ 1783 | famille_temoin : | Nom : François Joseph CHOULET | Naissance : Environ 1741 | famille_temoin : | Nom : Claude Antoine SIMONIN | Naissance : Environ 1760 | Reference Number : 113320011518419107 | Notes : Mairie ph 3284 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Désiré CHOULET & Marie Joseph Marceline PERRIOT COMTE | Type de document : Wedding | Mariage : 9 sept 1807 - Maîche, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Jean Baptiste Désiré CHOULET | Conjoint 2 : Marie Joseph Marceline PERRIOT COMTE | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "naissance : date « 14 SEP 1783 » remplacée par « 9 MAR 1787 » (2026-12-20)",
+    "Date et lieu cités dans son acte de mariage (20 ans). L'ancienne date MyHeritage, 14 SEP 1783, est celle de sa sœur Marie Thérèse Éléonor (même acte de mariage). Acte de naissance à chercher (BMS 1770-1790, Maîche, vers mars 1787). (2026-12-20)",
+    "Prénoms dans l'acte : « Reine Joseph Marcelline » (lecture Joseph/Josephte à vérifier). Parrain Claude Joseph Bruno (St Julien), marraine Agnès Marcelline Guyot (probablement parente de la mère). Vue 254 du registre BMS 1770-1790 : mars 1787 (vue 252 = 5 fév 1787, vue 256 = mai 1787). (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500297",
+    "ancien_projet": "P0058"
+  },
+  "maj_le": "2026-12-22"
+}

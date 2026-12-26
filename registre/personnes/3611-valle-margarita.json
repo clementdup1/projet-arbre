@@ -1,0 +1,51 @@
+{
+  "sosa": 3611,
+  "generation": 11,
+  "nom": "Valle",
+  "prenoms": "Margarita",
+  "sexe": "F",
+  "pere": 7222,
+  "mere": 7223,
+  "naissance": {
+    "date": "ABT 1586",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2H2-QY5",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2H2-QY5",
+        "transcription": "Margarita Valle : naissance ABT 1586. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3610
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2H2-QY5), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

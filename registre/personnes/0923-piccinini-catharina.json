@@ -1,0 +1,79 @@
+{
+  "sosa": 923,
+  "generation": 9,
+  "nom": "Piccinini",
+  "prenoms": "Catharina",
+  "sexe": "F",
+  "pere": 1846,
+  "mere": 1847,
+  "naissance": {
+    "date": "25 OCT 1686",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1W7-5C9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1W7-5C9",
+        "transcription": "Catharina Piccinini : naissance 25 OCT 1686. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "25 OCT 1686",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1W7-5C9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1W7-5C9",
+        "transcription": "Catharina Piccinini : bapteme 25 OCT 1686. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 922
+  },
+  "deces": {
+    "date": null,
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1W7-5C9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1W7-5C9",
+        "transcription": "Catharina Piccinini : deces sans date. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G1W7-5C9), non prouvé, à justifier. Autres graphies : Catharina Picinini. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

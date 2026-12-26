@@ -1,0 +1,84 @@
+{
+  "sosa": 111,
+  "generation": 6,
+  "nom": "Iltste",
+  "prenoms": "Marianne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 110
+  },
+  "deces": {
+    "date": "BEF 13 JUN 1909",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "deces",
+        "date": "13 JUN 1909",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1873-1912, acte n° 15 de 1909",
+        "vue": "269/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/e905b223-92ac-44ef-8394-626144f555e5",
+        "transcription": "Marge : « Décès de Jeanneret, Cécile Elisa. Le 13 juin 1909 ». Texte : l'an 1909, le quatorze juin, à cinq heures du soir, comparaissent Laurent Henri, 44 ans, facteur rural, et Beaufils Lucien, 52 ans, horloger, domiciliés à Charquemont, ni parent ni voisin de la défunte ; déclarent que Jeanneret Cécile Elisa, âgée de cinquante-cinq ans, horlogère domiciliée à Charquemont, épouse de Roy Victor Emile, âgé de cinquante-sept ans, horloger, est décédée en son domicile, maison Binétruy, le jour d'hier à onze heures et demie du soir ; « fille de feu Jeanneret Jules Albert et de feue Marianne Ilste [?], était née à la Chaux-de-Fonds (Suisse), le dix-neuf juin mil huit cent cinquante-quatre ».",
+        "personnes_citees": [
+          {
+            "nom": "Jeanneret Cécile Elisa",
+            "role": "défunte",
+            "age": "55 ans"
+          },
+          {
+            "nom": "Jeanneret Jules Albert",
+            "role": "père (feu)",
+            "age": null
+          },
+          {
+            "nom": "Ilste [?] Marianne",
+            "role": "mère (feue)",
+            "age": null
+          },
+          {
+            "nom": "Roy Victor Emile",
+            "role": "époux",
+            "age": "57 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0043, vérification : confirme"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Cécile Elisa JEANNERET | Type de document : Décès | Nom : Cécile Elisa JEANNERET | Naissance : 19 juin 1854 | Résidence : Environ 1909amp;lt;br>Père : Jules Albert JEANNERET | Mère : Marianne ILTSTE | Profession : Horlogère | famille_temoin : Lucien BEAUFILS | famille_temoin : Henri LAURENT | Conjoint : Victor Emile ROY | Reference Number : 113310059410720364 | Notes : E C 7993 N°15 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500300",
+    "ancien_projet": "P0062"
+  },
+  "maj_le": "2026-12-19"
+}

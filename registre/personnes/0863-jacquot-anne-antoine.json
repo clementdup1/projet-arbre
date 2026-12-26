@@ -1,0 +1,51 @@
+{
+  "sosa": 863,
+  "generation": 9,
+  "nom": "Jacquot",
+  "prenoms": "Anne Antoine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "28 DEC 1767",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1751-1769 (1767, f. 12)",
+        "vue": "244",
+        "url": "https://archives.doubs.fr/ark:/25993/9wmc0rp25f6k/3244d437-3a16-44e2-876e-54e071e03cf5",
+        "transcription": "Anne Antoine Jaquot, âgée de soixante et douze ans, étant munie des sacrements, a rendu son âme à Dieu le vingt-huitième jour du mois de décembre mil sept cent soixante-sept ; le jour suivant son corps fut inhumé dans le cimetière de Maîche, présents le sieur Petit, vicaire, Jean Claude Joly, recteur d'école, et plusieurs autres.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage d'Anne Marie Morel (Maîche, 26 JAN 1751). (2026-12-24)",
+    "L'acte de 1767 ne nomme ni mari ni enfants ; identité retenue parce qu'aucune autre Anne Antoine Jacquot adulte n'apparaît dans les sépultures de Maîche de 1751 à 1769. Citée comme mère, sans être dite morte, aux mariages de ses enfants en 1751, 1755, 1757 et 1758. Née vers 1695. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

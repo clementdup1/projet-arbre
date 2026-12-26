@@ -1,0 +1,38 @@
+{
+  "sosa": 3078,
+  "generation": 11,
+  "nom": "Besançon",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de sa fille Oudette (Vaucluse, 1er JUL 1675, BMS 1631-1737, vue 58) ; de La Grange. Autre enfant : Hugues, 22 DEC 1669 (vue 51). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

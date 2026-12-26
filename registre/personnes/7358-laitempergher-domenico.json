@@ -1,0 +1,67 @@
+{
+  "sosa": 7358,
+  "generation": 12,
+  "nom": "Laitempergher",
+  "prenoms": "Domenico",
+  "sexe": "M",
+  "pere": 14716,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1593",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVW4-Q24",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVW4-Q24",
+        "transcription": "Domenico Laitempergher : naissance ABT 1593. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 JUN 1611",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVW4-Q24",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVW4-Q24",
+        "transcription": "Mariage Domenico Laitempergher x Antonia Pras, 15 JUN 1611. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7359
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVW4-Q24), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

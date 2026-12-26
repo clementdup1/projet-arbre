@@ -1,0 +1,40 @@
+{
+  "sosa": 339,
+  "generation": 8,
+  "nom": "Van Rysselbergh",
+  "prenoms": "Joanna",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "laarne-be",
+    "lieu_texte": "Laarne, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": "zingem-be",
+    "lieu_texte": "Zingem, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia non convertie : //1 (2026-12-20)",
+    "deces : donnée de l'arbre Prosapia (p=163557), sans acte lié (2026-12-20)",
+    "Prosapia p=163557 : https://www.prosapia.be/codigav2.php?p=163557 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

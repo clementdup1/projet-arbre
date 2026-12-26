@@ -1,0 +1,50 @@
+{
+  "sosa": 351,
+  "generation": 8,
+  "nom": "Van Volsem",
+  "prenoms": "Anna Christina",
+  "sexe": "F",
+  "pere": 702,
+  "mere": 703,
+  "naissance": {
+    "date": "BET 1771 AND 1776",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "20 NOV 1828",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1828, acte n° 9",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1828.htm#j9",
+        "transcription": "overlijdensakte, 20/11/1828, Baaigem ; j1828-n9, overledene, Anna Christina Van Volsem, +20-11-1828 leeftijd:57j beschrijving: spinster ; echtgenoot, Franciscus Van Cauwenberge ; vader, Livinus Van Volsem, +Gavere ; moeder, Magdalena Van de Velde, +Gavere ; klik hier voor volgende foto te zien van onderstaande akte(s) op familysearch.org | image : https://familysearch.org/pal:/MM9.3.1/TH-266-13030-87287-46?cc=2138513&wc=34JQ-829:1068737103,1068735601",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "naissance : donnée de l'arbre Prosapia (p=71549), sans acte lié (2026-12-20)",
+    "Prosapia p=71549 : https://www.prosapia.be/codigav2.php?p=71549 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

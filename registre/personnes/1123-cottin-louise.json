@@ -1,0 +1,38 @@
+{
+  "sosa": 1123,
+  "generation": 10,
+  "nom": "Cottin",
+  "prenoms": "Louise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de sa fille Jeanne Tavan (Saint-Jorioz, 9 FEB 1734, EDEPOT 242 GG 6 vue 116) : « Louÿse Cottin ». « Coutin » dans un arbre Geneanet. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

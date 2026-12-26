@@ -1,0 +1,50 @@
+{
+  "sosa": 355,
+  "generation": 8,
+  "nom": "Defontaine",
+  "prenoms": "Marie Élisabeth",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "21 MAR 1830",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Defontaine&prenom=Marie+Elisabeth&only_individu_principal=1&page=1",
+        "transcription": "22/03/1830 (+ le 21). Defontaine Marie Élisabeth, 72 ans, ouvrière, conjoint Delsaux Pierre Louis. Témoins : Delsaux François Joseph, Cousin Charles François Joseph.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Amélie Delsaux (sosa 177), Épinoy, 14 FEB 1811 (relevé Geneanet). (2026-12-24)",
+    "Piste Geneanet (arbre mimie83 ; Pas-de-Calais, site bloqué) : née en 1758, fille de Nicolas Joseph Defontaine (né en 1720) et Marie Sainte Duporge (1711-1788). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

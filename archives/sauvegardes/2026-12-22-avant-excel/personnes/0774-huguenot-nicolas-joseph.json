@@ -1,0 +1,43 @@
+{
+  "sosa": 774,
+  "generation": 9,
+  "nom": "Huguenot",
+  "prenoms": "Nicolas Joseph",
+  "sexe": "M",
+  "pere": 1548,
+  "mere": 1549,
+  "naissance": {
+    "date": "17 JUN 1680",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 NOV 1707",
+    "lieu": "les-terre-de-chaux-25",
+    "lieu_texte": "Les Terre-de-Chaux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 775
+  },
+  "deces": {
+    "date": "5 JAN 1757",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500544"
+  },
+  "maj_le": "2026-12-19"
+}

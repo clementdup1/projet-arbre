@@ -1,0 +1,50 @@
+{
+  "sosa": 30,
+  "generation": 4,
+  "nom": "Bisoffi",
+  "prenoms": "Francesco",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 31
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "créé par le moteur d'index depuis PR0050",
+    "MyHeritage (non fiable) donnait naissance : 1862, ?",
+    "branche au-dessus coupée le 2026-12-20 : branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
+    "prenoms corrigé : « Francesco Giovanni » → « Francesco » (2026-12-20)",
+    "père d'Amelia d'après l'index FamilySearch de son baptême (Trambileno 1896) ; seule donnée confirmée par le projet (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500024",
+    "ancien_projet": "P0069"
+  },
+  "maj_le": "2026-12-20"
+}

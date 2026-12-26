@@ -1,0 +1,68 @@
+{
+  "sosa": 315,
+  "generation": 8,
+  "nom": "Courcelle",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 630,
+  "mere": 631,
+  "naissance": {
+    "date": "29 MAY 1729",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 203/1 (1691-1744)",
+        "vue": "179",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346685949a49/daogrp/0/179",
+        "transcription": "Marie fille née le 29 may 1729 du légitime mariage de Sebastien Courcelle lab. à l'huis Batin paroisse d'Islan le Saussois et de Madelaine Lairot a esté batisée led. jour ; parrain Leonard Poichot […] ; marraine marie Lairot fille de Lazare, lab. à Menade, et de Jeanne Rappineau.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 314
+  },
+  "deces": {
+    "date": "21 APR 1790",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 203/3 (1789-an IX)",
+        "vue": "16",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53466859b6361/daogrp/0/16",
+        "transcription": "Le vingt deux avril mil sept cent quatre vingt dix a été inhumée, décédée de la veille, âgée d'environ soixante et un ans […] marie Courcel épouse de nicolas chatelain laboureur à l'huis bazin […] en présence de nicola[s] Chatelain son époux, de pierre Chatelain son fils, de baptiste [?], Edme et Jean Chatelain.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Nommée, défunte, dans l'acte de décès de sa fille sosa 157 (Saint-André-en-Morvan, 1819, 5Mi17 812 vue 549). Piste (arbre Geneanet joffroyp, niveau C) : « de Courcelle », 1729-1790, Island (Yonne). (2026-12-22)",
+    "Dite défunte le 17 septembre 1792 au mariage de sa fille sosa 157 (Island, AD Yonne 4 E 203/E 8, vue 92) ; nom mal lisible dans l'acte. (2026-12-22)",
+    "Mariage de 1792 relu : « deffunte Marie Courcel », nom confirmé ; morte avant le 17 septembre 1792. (2026-12-22)",
+    "15 ans à son mariage (JUN 1744), donc née vers 1729. (2026-12-24)",
+    "deces : date « BEF 6 SEP 1819 » remplacée par « 21 APR 1790 » (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

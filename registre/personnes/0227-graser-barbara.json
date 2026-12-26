@@ -1,0 +1,60 @@
+{
+  "sosa": 227,
+  "generation": 7,
+  "nom": "Graser",
+  "prenoms": "Barbara",
+  "sexe": "F",
+  "pere": 454,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1755",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LJ1H-333",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LJ1H-333",
+        "transcription": "Barbara Graser : naissance ABT 1755. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 MAY 1841",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LJ1H-333",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LJ1H-333",
+        "transcription": "Barbara Graser : deces 2 MAY 1841. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LJ1H-333), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

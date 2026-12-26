@@ -1,0 +1,66 @@
+{
+  "sosa": 86,
+  "generation": 6,
+  "nom": "Verbeken",
+  "prenoms": "Vitalis",
+  "sexe": "M",
+  "pere": 172,
+  "mere": 173,
+  "naissance": {
+    "date": "4 FEB 1828",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, naissances 1828, acte n° 2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/gj1828.htm#j2",
+        "transcription": "geboorte-akte, 04/02/1828, Baaigem ; j1828-n2, geborene, Vitalis Verbeken, °04-02-1828 ; vader, Celestinus Verbeken ; moeder, Seraphina Waeyenberge ; klik hier voor volgende foto te zien van onderstaande akte(s) op arch.be (kleine foutmarge mogelijk) | image : https://genealogie.arch.be/514/514_9999_999_761603_000/0_0280",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 JAN 1851",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, mariages 1851, acte n° 1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/tj1851.htm#j1",
+        "transcription": "trouw-akte, 15/01/1851, Baaigem ; j1851-n1, bruidegom, Vitalis Verbeken, houtzager 22j hier-wonende °Baaigem_op_04/02/1828 ; bruid, Eulalia Bosschem, spinster 21j °Schelderode_op_18/03/1829 hier-wonende ; klik hier voor volgende foto te zien van onderstaande akte(s) op arch.be (kleine foutmarge mogelijk) | image : https://genealogie.arch.be/514/514_9999_999_761605_000/0_0344",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=76759 : https://www.prosapia.be/codigav2.php?p=76759 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

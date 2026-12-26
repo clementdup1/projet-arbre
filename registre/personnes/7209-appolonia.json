@@ -1,0 +1,77 @@
+{
+  "sosa": 7209,
+  "generation": 12,
+  "nom": "[?]",
+  "prenoms": "Appolonia",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1577",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVMC-XTC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVMC-XTC",
+        "transcription": "Appolonia : naissance ABT 1577. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "11 FEB 1641",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVMC-XTC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVMC-XTC",
+        "transcription": "Appolonia : deces 11 FEB 1641. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": {
+    "date": "11 FEB 1641",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVMC-XTC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVMC-XTC",
+        "transcription": "Appolonia : inhumation 11 FEB 1641. Donnée d'arbre, non prouvée.",
+        "type_acte": "inhumation",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVMC-XTC), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,52 @@
+{
+  "sosa": 860,
+  "generation": 9,
+  "nom": "Guyot",
+  "prenoms": "Jean Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "27 JUN 1744",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1750 (1744)",
+        "vue": "94",
+        "url": "https://archives.doubs.fr/ark:/25993/27k63cdtbwv1/e9411b9c-9383-41d3-85ae-015603f1ffe9",
+        "transcription": "Jean Nicolas Guijot, des Bichets, paroisse de Maîche, laboureur de profession, âgé environ de soixante ans, étant muni de tous les sacrements de l'église, a rendu son âme à Dieu le vingt-septième jour du mois de juin de l'an mil sept cent quarante-quatre ; le jour suivant son corps a été inhumé dans l'église dudit lieu, en présence du sieur Chatellain, prêtre vicaire, de Jean Claude Joly, recteur d'école.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Cité mort (« fut ») au mariage de son fils Charles Joseph (Maîche, 26 JAN 1751) ; des Bichets. (2026-12-24)",
+    "Aux Bichets de Maîche. Autres enfants baptisés à Maîche : Marie Anne (13 APR 1718, vue 5), Jeanne Ignace (26 SEP 1720, vue 15), Ludivine (7 JUL 1723, vue 26), Claude François (17 DEC 1725, vue 34). Mariage absent de Maîche en 1706-1716 (q40twbxlkr52, vues 21-41). (2026-12-24)",
+    "Sa fille Marie Anne se marie à Maîche le 16 AUG 1745 avec Claude François Berceot : « fille de fut Jean Nicolas Guyot et Jeanne Baptiste Grandjean » (vue 105), ce qui confirme le décès de 1744. Un autre J. N. Guyot signe encore après cette date (1746, 1754). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

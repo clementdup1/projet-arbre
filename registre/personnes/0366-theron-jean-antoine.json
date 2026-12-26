@@ -1,0 +1,39 @@
+{
+  "sosa": 366,
+  "generation": 8,
+  "nom": "Théron",
+  "prenoms": "Jean Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Catherine (sosa 183), Épinoy, 21 APR 1807 ; le relevé du décès de celle-ci (1855) écrit « François » [?]. (2026-12-24)",
+    "Piste Geneanet (arbre mimie83 ; Pas-de-Calais, site bloqué) : né le 21 FEB 1743 à Épinoy, journalier, marié le 14 JAN 1772 à Épinoy, fils d'Antoine Théron (1703-1770) et Jeanne Catherine Dartois. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

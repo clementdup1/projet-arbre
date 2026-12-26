@@ -1,0 +1,43 @@
+{
+  "sosa": 408,
+  "generation": 8,
+  "nom": "Pêche",
+  "prenoms": "Jacques Ignace",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "21 MAY 1724",
+    "lieu": "courtefontaine-25",
+    "lieu_texte": "Courtefontaine, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 MAR 1756",
+    "lieu": "courtefontaine-25",
+    "lieu_texte": "Courtefontaine, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 409
+  },
+  "deces": {
+    "date": "1 FEB 1785",
+    "lieu": "les-plains-et-grands-essarts-25",
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500574"
+  },
+  "maj_le": "2026-12-19"
+}

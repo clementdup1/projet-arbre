@@ -8,26 +8,62 @@
   "mere": 409,
   "naissance": {
     "date": "4 MAR 1770",
-    "lieu": "les-plains-et-grands-essarts-25",
-    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "courtefontaine-25",
+    "lieu_texte": "Courtefontaine, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Courtefontaine, BMS 1763-1772",
+        "vue": "54",
+        "url": "https://archives.doubs.fr/ark:/25993/mvktg58d0c3q/9ff4669c-70af-4961-803d-ca20ca30b893",
+        "transcription": "François Xavier, fils de Jacque Ignace Pesche et de Marie Thérèse Legier, mari et femme, est né et a été baptisé le quatre mars 1770 ; parrain Jean François Crevoisier, marraine Marie Thérèse Jeangle [?], tous des Plains.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "19 APR 1807",
     "lieu": "les-plains-et-grands-essarts-25",
-    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Plains-et-Grands-Essarts, M 1793-1856",
+        "vue": "34-35",
+        "url": "https://archives.doubs.fr/ark:/25993/cpm3fv58zs6k/08de4db0-082c-411d-b78e-724207d960a6",
+        "transcription": "19 avril 1807. François Xavier Pêche, 37 ans, né aux Plains, cultivateur, fils majeur de défunt Jacques Ignace Pêche, décédé aux Plains-Grands-Essarts le 1er février 1785, et de défunte Thérèse Ligier, décédée au même lieu le 15 septembre 1777 ; et Marie Rose Frossard, 29 ans, meunière domiciliée à Ocourt, fille majeure de défunt François Alexis Frossard, meunier, décédé au moulin du Doubs, commune d'Ocourt, le 12 décembre 1806, et de Marie Anne Simonnin, présente et consentante. Témoins : Hugues Joseph Romain, 55 ans ; Joseph Frossard, 31 ans, d'Ocourt, frère de l'épouse ; J. Ignace Bresse, 34 ans ; Charles Mairot, 35 ans.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 205
   },
   "deces": {
     "date": "21 NOV 1831",
     "lieu": "les-plains-et-grands-essarts-25",
-    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Les Plains-et-Grands-Essarts, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Plains-et-Grands-Essarts, D 1793-1842",
+        "vue": "131",
+        "url": "https://archives.doubs.fr/ark:/25993/zm534dt2ng0q/15f73ddf-4b49-467a-8709-6edb7e22bd8d",
+        "transcription": "N° 7, 21 novembre 1831. François Xavier Tatu, 42 ans, et Alexis Benjamin Clémence, 23 ans, instituteur, voisins, déclarent que ce jour à six [?] heures du soir François Xavier Pêche, 60 ans, cultivateur, époux de Marie Pierre [?], est décédé dans sa maison à Grand-Essart.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -52,9 +88,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case NN78), naissance : ABT 1770, lieu ? (2026-12-22)",
+    "Piste Excel (feuille ROCH - FILZ, case NN78), deces : 29 NOV 1831, Les Plains-et-Grands-Essarts, Doubs, France (2026-12-22)",
+    "L'acte de mariage de son fils (Charquemont, 13 APR 1846, vue 24, extrait mortuaire cité) le dit décédé aux Plains-et-Grands-Essarts le 29 novembre 1831, comme l'Excel ; MyHeritage dit le 21. Acte de décès à voir. (2026-12-22)",
+    "Déclare la naissance de son fils (Les Plains-et-Grands-Essarts, 7 MAR 1808, vue 82) : 37 ans (né vers 1770-1771), cultivateur aux Plains. (2026-12-22)",
+    "Acte de décès vu : 21 novembre 1831 (le « 29 » cité au mariage de son fils en 1846 est une erreur de copie). Il y est dit époux de « Marie Pierre [?] » : remarié après 1823, ou erreur. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500337"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

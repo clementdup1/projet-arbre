@@ -1,0 +1,56 @@
+{
+  "sosa": 199,
+  "generation": 7,
+  "nom": "Simonnin",
+  "prenoms": "Généreuse",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "6 FEB 1774",
+    "lieu": "noirefontaine-25",
+    "lieu_texte": "Noirefontaine, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HX78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 198
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Joseph Delphine BOICHOTSIMONNIN",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=107392016&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500329"
+  },
+  "maj_le": "2026-12-22"
+}

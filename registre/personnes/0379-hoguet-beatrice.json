@@ -1,0 +1,66 @@
+{
+  "sosa": 379,
+  "generation": 8,
+  "nom": "Hoguet",
+  "prenoms": "Béatrice",
+  "sexe": "F",
+  "pere": 758,
+  "mere": 759,
+  "naissance": {
+    "date": "26 NOV 1765",
+    "lieu": "raillencourt-sainte-olle-59",
+    "lieu_texte": "Raillencourt-Sainte-Olle, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 020 (Raillencourt, BMS 1737-1791)",
+        "vue": "118",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/qzsx38pl9j5h/bc3d07ea-5a79-4dd7-bc0e-be1070dd56f9",
+        "transcription": "Béatrice josephe hocquet fille de jean pierre et de béatrice Bezet [?] son épouse légitime. Parrain : Charle Fouton [?], de la paroisse de Sailly ; marraine : Angélique Chovin [?]. Père absent.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 378
+  },
+  "deces": {
+    "date": "22 OCT 1833",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "368",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/dadb5579-74cd-4d08-aebd-7152d14d49bf",
+        "transcription": "Acte n° 23 du 23 octobre 1833 : hier à huit heures du soir, en sa maison rue de Bourlon, Hocquet Béatrice âgée de soixante neuf ans, épouse de Delsaux Pierre, cultivateur âgé de soixante treize ans demeurant à Haynecourt. Témoins voisins : Lalotte Auguste, cultivateur, 50 ans ; Bocquet Benoît, ménager, 46 ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Citée comme mère d'Elisabeth Delseau à son mariage (Haynecourt, 25 SEP 1811), présente, ne sait pas signer. (2026-12-24)",
+    "« Béatrice Hocquet » au baptême de sa fille Elisabeth (Haynecourt, 22 JUL 1790, vue 51). (2026-12-24)",
+    "Née vers 1764 d'après son décès (69 ans en 1833) ; nom écrit « Hocquet ». (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

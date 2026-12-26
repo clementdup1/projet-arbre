@@ -1,0 +1,50 @@
+{
+  "sosa": 697,
+  "generation": 9,
+  "nom": "Coolens",
+  "prenoms": "Maria",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1701",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "5 AUG 1774",
+    "lieu": "schelderode-be",
+    "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Schelderode, registre b4-p296, b4-p296-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Schelderode8/b4-p296.htm#b4-p296-i3",
+        "transcription": "overlijdensakte, 05/08/1774, Schelderode, p *** ; b4-p296-i3, overledene, Maria Coolens, +05-08-1774 ; tekst, obiit vidua Judoci Bosschem in aetate 73 annorum ; Opmerking, klapperlink: overl. p6 lijn 13 | image : https://genealogie.arch.be/514/514_1075_000_02206_000/B_0297",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=33314 : https://www.prosapia.be/codigav2.php?p=33314 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

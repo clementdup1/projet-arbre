@@ -1,0 +1,60 @@
+{
+  "sosa": 171,
+  "generation": 7,
+  "nom": "Weymaere",
+  "prenoms": "Maria Theresia",
+  "sexe": "F",
+  "pere": 342,
+  "mere": 343,
+  "naissance": {
+    "date": "25 MAR 1753",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b3-p7, b3-p7-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b3-p7.htm#b3-p7-i3",
+        "transcription": "",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "8 MAR 1817",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, état civil, décès 1817, acte n° 7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/oj1817.htm#j7",
+        "transcription": "overlijdensakte, 08/03/1817, Gavere ; j1817-n7, overledene, Marie Weymaere, +08-03-1817 leeftijd:61j beschrijving: °Gavere ; vader, Petrus Weymaer ; moeder, Laurentia Jacoba Van den Hove ; echtgenoot, Constantinus Van de Velde | image : https://www.familysearch.org/ark:/61903/3:1:S7WF-9FRK-P9?i=224&wc=Q82R-ZDM%3A1068854801%2C1068737702&cc=2138513",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=188274 : https://www.prosapia.be/codigav2.php?p=188274 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

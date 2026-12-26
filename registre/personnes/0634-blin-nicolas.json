@@ -1,0 +1,83 @@
+{
+  "sosa": 634,
+  "generation": 9,
+  "nom": "Blin",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 1268,
+  "mere": 1269,
+  "naissance": {
+    "date": "25 NOV 1716",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "107",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/107",
+        "transcription": "Le vingt cinq de novembre est né et baptisé ledit jour Nicolas fils de Jean Blin charon et de Marie Rozeau ses pere et mere mariez ensemble. Parrain Charles Rozeau, marraine Anne Robert.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "17 OCT 1741",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "201",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/201",
+        "transcription": "Nicolas Blin, charon de Cierge, garçon âgé de vingt cinq ans moins un mois, fils mineur de défunt Jean Blin, charon, et de Marie Roseaux, et Marie Charpentier âgée de vingt quatre ans moins trois mois, fille mineure de Louis Charpentier, laboureur en cette paroisse, et de Marie Magdelaine Robert. Présents : Marie Roseaux, mère ; Simphorien Racelet, notaire à Fresnes, André Petrus, charron à Fresnes, Pierre Michaux, oncles paternels ; Pierre Roseaux, maréchal à Cierges, Jean Le Cler, oncles maternels ; Sébastien Charpentier, laboureur à Cierges, Philippe Charpentier, receveur de Vézilly, Charles Cheval, laboureur à Fresnes, oncles de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 635
+  },
+  "deces": {
+    "date": "26 MAR 1798",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1779-an XI)",
+        "vue": "190",
+        "url": "https://archives.aisne.fr/ark:/63271/vtac83035d2422f1c65/daogrp/0/190",
+        "transcription": "6 germinal an VI, décès le même jour à trois heures après midi de Nicolas Blin, cultivateur, en sa maison, âgé de quatre vingt deux ans quatre mois. Déclarants : Hubert Blin son garçon et Pierre Claude Mercier maçon son gendre.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Madeleine (Cierges, 5Mi1165 (1753-1779) vue 71, 14 NOV 1768) : charron et laboureur, vivant et présent. Même homme que sosa 638 : remarié le 3 FEB 1750 à Marie Anne Prot (Trélou-sur-Marne, 5Mi1147 (1730-1759) vue 393, 3 FEB 1750). (2026-12-24)",
+    "Pistes Geneanet (genea12018, niveau C) : né le 25 NOV 1716 (Cierges 1676-1752, vue 107), mort le 25 MAR 1798 (Cierges 1779-an XI, vue 190). (2026-12-24) (2026-12-24)",
+    "L'année 1716 du baptême est déduite de la vue précédente. Décès le 6 germinal an VI (26 MAR 1798), et non le 5 comme dans l'arbre Geneanet. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

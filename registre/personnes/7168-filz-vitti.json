@@ -1,0 +1,95 @@
+{
+  "sosa": 7168,
+  "generation": 12,
+  "nom": "Filz",
+  "prenoms": "Vitti",
+  "sexe": "M",
+  "pere": 14336,
+  "mere": 14337,
+  "naissance": {
+    "date": "ABT 1578",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G27Q-DMG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G27Q-DMG",
+        "transcription": "Vitti Filz : naissance ABT 1578. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 JUN 1603",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G27Q-DMG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G27Q-DMG",
+        "transcription": "Mariage Vitti Filz x Magdalena Valle, 19 JUN 1603. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 7169
+  },
+  "deces": {
+    "date": "23 MAR 1621",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G27Q-DMG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G27Q-DMG",
+        "transcription": "Vitti Filz : deces 23 MAR 1621. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": {
+    "date": "23 MAR 1621",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G27Q-DMG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G27Q-DMG",
+        "transcription": "Vitti Filz : inhumation 23 MAR 1621. Donnée d'arbre, non prouvée.",
+        "type_acte": "inhumation",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G27Q-DMG), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

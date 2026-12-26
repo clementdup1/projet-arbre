@@ -21,8 +21,20 @@
     "date": "25 SEP 1729",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "55",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/b1334a7a-9d31-49e1-bb4c-e70efd667595",
+        "transcription": "Hac die vigesima quinta septembris 1729 obiit Maria Aldegondis Delaporte, uxor Joannis Boutroulle.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -34,5 +46,5 @@
   "origine": {
     "myheritage": "I500443"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

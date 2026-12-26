@@ -16,6 +16,8 @@ numérotée par sosa (Clément = 1, père = 2, mère = 3 ; père de N = 2N, mèr
 |---|---|
 | `verifie` | l'image de l'acte de l'événement a été vue (source niveau **A**) |
 | `releve` | un index ou un relevé cite l'acte (source niveau **B** : FamilySearch, Geneanet, table décennale…) |
+| `famille` | information familiale sûre, papier manquant (niveau **B**, type `famille`), affichée en bleu |
+| `arbre` | donnée d'un arbre tiers (FamilySearch, Geneanet…), jamais une preuve (niveau **C**, `type: arbre`), affichée en **rose**. Dès qu'un acte (A) ou un relevé (B) de l'événement est ajouté, le statut repasse tout seul en vert |
 | `a_verifier` | date/lieu venant de MyHeritage, sans source |
 | `manquant` | rien |
 
@@ -47,8 +49,8 @@ Seul l'acte de l'événement lui-même compte : l'acte de mariage d'un fils qui 
 
 - `evenement` : `naissance`, `bapteme`, `mariage`, `deces`, `inhumation`, `militaire` (fiche matricule).
 - Dates au format GEDCOM : `10 JUN 1844`, `ABT 1844`, `BET 1844 AND 1845`, `JUN 1844`.
-- `source.type` : `acte`, `releve`, `table_decennale`, `matricule`, `recensement`, `presse`, `autre`.
-- `source` exige `url` ou `cote`. Niveau `A` seulement si l'image de l'acte a réellement été vue.
+- `source.type` : `acte`, `releve`, `table_decennale`, `matricule`, `recensement`, `presse`, `famille`, `arbre`, `autre`.
+- `source` exige `url` ou `cote`. Niveau `A` seulement si l'image de l'acte a réellement été vue.  Niveau `C` (`type: arbre`) pour une donnée d'arbre tiers.
 - Le mariage d'un couple est rangé chez le mari (sosa pair) ; donner le sosa de l'un ou l'autre, l'outil range.
 - **Nouvel ancêtre** (parents trouvés dans un acte) : `{"sosa": 64, "personne": {"nom": "Dupin", "prenoms": "Joseph Alcindor", "sexe": "M"}, "evenement": "naissance", "date": "ABT 1816", "note": "âge (28 ans) cité dans l'acte de naissance de son fils sosa 32"}`.
 - Corriger un nom : `{"sosa": 39, "personne": {"nom": "Rappeneau"}, "note": "orthographe de l'acte de mariage"}`.
@@ -65,6 +67,12 @@ Depuis le 2026-12-20, Clément a **Geneanet Premium** et il est **connecté dans
   L'acte devient `verifie` (niveau A) seulement quand l'image de l'acte a été vue sur le site d'archives.
 - Les arbres Geneanet d'autres membres restent des pistes : jamais une source.
 - Utilise la session ouverte de Clément ; ne saisis jamais d'identifiant. Si la session est déconnectée, dis-le et continue sans Geneanet.
+
+## Même personne à deux numéros sosa (croisement de branches)
+
+Quand un acte prouve que deux sosas sont la même personne : garder les deux fiches, puis
+`python3 outils/arbre.py croisement 306 310 --raison "mariage de …"` (`--statut probable` tant que ce n'est pas prouvé).
+Un couple = deux déclarations (l'homme, la femme). Leurs ascendants suivent tout seuls. La vue Croisements et la carte en dépendent.
 
 ## Lieux
 

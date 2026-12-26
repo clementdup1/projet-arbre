@@ -10,24 +10,60 @@
     "date": "17 JAN 1743",
     "lieu": "les-fontenelles-25",
     "lieu_texte": "Les Fontenelles, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Fontenelles, BMS 1737-1790",
+        "vue": "38",
+        "url": "https://archives.doubs.fr/ark:/25993/r0z8tw43gkbp/fb9ffceb-559f-4e3b-94b2-63cd804155fd",
+        "transcription": "François Xavier, fils de Guillaume Joseph Roi et d'Anne Élisabeth Regnie[r] sa femme, des Fontenelles, laboureurs, né le dix-septième de l'an 1743, baptisé le lendemain ; parrain François Xavier Regnaud, étudiant la rhétorique, marraine Pierrette Roy, tante.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "8 JUL 1776",
     "lieu": "le-barboux-25",
     "lieu_texte": "Le Barboux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Le Barboux, BMS 1738-1790",
+        "vue": "204",
+        "url": "https://archives.doubs.fr/ark:/25993/qg0kc85fsdw7/911eb683-a3bd-4126-9191-6159ec344212",
+        "transcription": "François Xavier Roy, 33 ans, fils de Guillaume Joseph Roy, présent, et d'Anne Élisabeth Regnier ; Marie Agnès Godot, 23 ans, fille de Jean Pierre Godot, de la Montagne des Bois, et de Claude Françoise Henriet. Témoins : Claude François Roy, frère de l'époux, Antoine Joseph et Claude François Godot, frères de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 415
   },
   "deces": {
     "date": "8 FEB 1815",
     "lieu": "le-barboux-25",
     "lieu_texte": "Le Barboux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Le Barboux, D 1791-1852",
+        "vue": "72",
+        "url": "https://archives.doubs.fr/ark:/25993/75xhtj9dmszk/59a6f578-13c4-474a-880b-6a89626faa26",
+        "transcription": "Pierre Modeste Roy, 48 ans, neveu, déclare que François Xavier Roy, 71 ans, cultivateur, marié à Marie Agnès Godot, survivante, fils de Guillaume Joseph Roy et d'Anne Élisabeth Regnier, est décédé le 8 février 1815 à sept heures du matin, partie de Bise du Barboux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -41,5 +77,5 @@
   "origine": {
     "myheritage": "I500565"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

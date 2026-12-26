@@ -1,0 +1,45 @@
+{
+  "sosa": 184,
+  "generation": 7,
+  "nom": "Copin",
+  "prenoms": "Céléstin",
+  "sexe": "M",
+  "pere": 368,
+  "mere": 369,
+  "naissance": {
+    "date": "25 APR 1781",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 185
+  },
+  "deces": {
+    "date": "17 MAY 1823",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PY78), naissance : ABT 1781, lieu ? (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500420"
+  },
+  "maj_le": "2026-12-22"
+}

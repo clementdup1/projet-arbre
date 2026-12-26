@@ -53,7 +53,7 @@
     "date": "28 SEP 1951",
     "lieu": "bourguignon-sous-montbavin-02",
     "lieu_texte": "Bourguignon-sous-Montbavin, Aisne, France",
-    "statut": "a_verifier",
+    "statut": "releve",
     "sources": [
       {
         "type": "acte",
@@ -85,6 +85,17 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0044, vérification : confirme"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Archives départementales de l'Aisne (mention marginale de l'acte de naissance)",
+        "cote": "1 E 126/4_10 (acte n° 5)",
+        "vue": "3/5",
+        "url": "https://archives.aisne.fr/ark:/63271/2282760/daogrp/0/3#marge-deces",
+        "transcription": "Marge de l'acte de naissance n° 5 de 1920 : « Décédée à Bourguignon s/Montbavin le 28 sept 1951 ». L'acte de décès lui-même n'a PAS été lu (registre 1951 non en ligne).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -103,11 +114,14 @@
   ],
   "autres_sources": [],
   "notes": [
-    "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19"
+    "ACQUIS : lien avec Marie-Cécile Juliette Emma De Groote accepté par Clément sans preuve (ACQUIS sur décision de Clément (2026-12-19) : Julien Oscar né vers Gand ; naissance prouvée Gentbrugge n° 201, 2 AUG 1910 (BOOKPART 60365 vue 183), parents Aloysius Isidorus De Groote × Marie Stephanie De Pryck), 2026-12-19",
+    "Recherche AD Aisne 2026-12-20 : Bourguignon-sous-Montbavin, décès 1951 et table décennale : « Aucun résultat » (registres de 1923-1949+ non versés/en ligne). Piste : mairie, ou relevés Geneanet / MatchID (décès INSEE depuis 1970 : non applicable en 1951). (2026-12-20)",
+    "Décès connu par la mention marginale de l'acte de naissance ; acte de décès non lu (à demander à la mairie). (2026-12-20)",
+    "Décès connu par la mention marginale de l'acte de naissance ; acte de décès non lu (à demander à la mairie). (2026-12-20)"
   ],
   "origine": {
     "myheritage": "I500144",
     "ancien_projet": "P0060"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

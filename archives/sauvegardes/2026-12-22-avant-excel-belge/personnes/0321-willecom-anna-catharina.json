@@ -1,0 +1,50 @@
+{
+  "sosa": 321,
+  "generation": 8,
+  "nom": "Willecom",
+  "prenoms": "Anna Catharina",
+  "sexe": "F",
+  "pere": 642,
+  "mere": 643,
+  "naissance": {
+    "date": "ABT 1725",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "17 MAR 1805",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre oa13, a13-n18",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oa13.htm#a13-n18",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=185569 : https://www.prosapia.be/codigav2.php?p=185569 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,68 @@
+{
+  "sosa": 1809,
+  "generation": 10,
+  "nom": "Pfetner detta Chircler",
+  "prenoms": "Dorotea",
+  "sexe": "F",
+  "pere": 3618,
+  "mere": 3619,
+  "naissance": {
+    "date": "12 FEB 1645",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GVDN-T3T",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GVDN-T3T",
+        "transcription": "Dorotea Pfetner detta Chircler : naissance 12 FEB 1645. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "12 FEB 1645",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GVDN-T3T",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GVDN-T3T",
+        "transcription": "Dorotea Pfetner detta Chircler : bapteme 12 FEB 1645. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 1808
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GVDN-T3T), non prouvé, à justifier. Autres graphies : Dorethea Churchangset/Kircher/Chircher. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

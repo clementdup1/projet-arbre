@@ -1,0 +1,118 @@
+{
+  "sosa": 151,
+  "generation": 7,
+  "nom": "Louvet",
+  "prenoms": "Marie Geneviève Eléonore",
+  "sexe": "F",
+  "pere": 302,
+  "mere": 303,
+  "naissance": {
+    "date": "26 JUL 1788",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1788-an IX)",
+        "vue": "14-15",
+        "url": "https://archives.aisne.fr/ark:/63271/vta33674d8196910880/daogrp/0/14",
+        "transcription": "(marge : Louvet) L'an mil sept cent quatre vingt huit le vingt six du mois de juillet est née et le lendemain a été baptisée par moi curé soussigné Marie Genevieve Eleonore fille du légitime mariage de Louis Joseph le jeune [?] et de Marie Genevieve Le Vistre. Le parain a été Jean Nicolas Brun[neteaux] garçon, la marraine Marie Genevieve En…[?] Philipon qui ont signé.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Joseph [Louvet] le jeune [?]",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Genevieve Le Vistre",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Nicolas Brunneteaux",
+            "role": "parrain"
+          },
+          {
+            "nom": "Marie Genevieve Philipon",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 150
+  },
+  "deces": {
+    "date": "11 FEB 1853",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "5Mi0007 (table décennale des décès, Beuvardes, 1853-1862)",
+        "vue": "18",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa8cc0b437481cd13/daogrp/0/18",
+        "transcription": "n° 272, Louvet Marie Geneviève Éléonore, 11 février 1853",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160 (1848-1859)",
+        "vue": "137",
+        "url": "https://archives.aisne.fr/ark:/63271/vta91a1d353eca287e4/daogrp/0/137",
+        "transcription": "[résumé de lecture] Acte n° 13 du 11 février 1853 à midi. Marie Geneviève Eléonore Louvet, 65 ans, sans profession, née à Beuvardes le dix mars 1788, fille des défunts Louis Louvet et Marie Geneviève Levistre (prénoms et mère corrigés par renvois), décédée en sa demeure ce jour à 4 h du matin. Déclarants : Ambroise Lourdez, 66 ans, manouvrier, l'époux ; Augustin Stanislas Lourdez, 38 ans, manouvrier, fils de la défunte.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Louvet",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Geneviève Levistre",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Ambroise Lourdez",
+            "role": "mari, déclarant",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Augustin Stanislas Lourdez",
+            "role": "déclarant, fils",
+            "metier": "manouvrier"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "prenoms corrigé : « Marie Gennevièvre Eleonore » → « Marie Geneviève Eléonore » (2026-12-21)",
+    "orthographe « Marie Geneviève » de l'acte de naissance de sa fille sosa 75 (1816) ; « Eléonore » n'y figure pas (MyHeritage) (2026-12-21)",
+    "naissance : date « ABT 1792 » remplacée par « 26 JUL 1788 » (2026-12-22)",
+    "Naissance du 26 juillet 1788 citée dans son acte de mariage (Beuvardes, 5Mi1160 vue 12), lieu non lu. « Éléonore » figure bien dans cet acte. (2026-12-22)",
+    "Date et trois prénoms identiques à ceux de l'acte de mariage de 1813 ; père lu « Louis Joseph le jeune [?] », patronyme sûr par la marge seulement. (2026-12-22)",
+    "L'acte de décès la dit née le 10 mars 1788 ; le baptême (26 juillet 1788) est gardé. (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500531"
+  },
+  "maj_le": "2026-12-22"
+}

@@ -1,0 +1,53 @@
+{
+  "sosa": 385,
+  "generation": 8,
+  "nom": "Vuillier",
+  "prenoms": "Jeanne Barbe",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1721",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 384
+  },
+  "deces": {
+    "date": "8 JAN 1789",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=47151812-M&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Pierre Simon ROCH & Jeanne Barbe VUILLIER | Type de document : Mariage | Mariage : 3 févr 1750 - Provenchère (RP), Provenchère, Doubs, Bourgogne-Franche-Comté, France | Époux : Pierre Simon ROCH | Épouse : Jeanne Barbe VUILLIER | famille_temoin : Pierre Ligier ROCH | famille_temoin : Jean Claude ROCH | famille_temoin : Claude Athanase VUILLIER | famille_temoin : Claude François VANNOT | Reference Number : 113320045728319189 | Notes : 222 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500179"
+  },
+  "maj_le": "2026-12-19"
+}

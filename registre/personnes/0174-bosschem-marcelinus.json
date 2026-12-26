@@ -1,0 +1,77 @@
+{
+  "sosa": 174,
+  "generation": 7,
+  "nom": "Bosschem",
+  "prenoms": "Marcelinus",
+  "sexe": "M",
+  "pere": 348,
+  "mere": 349,
+  "naissance": {
+    "date": "6 NOV 1786",
+    "lieu": "schelderode-be",
+    "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Schelderode, registre b3-p307, b3-p307-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Schelderode8/b3-p307.htm#b3-p307-i1",
+        "transcription": "doop-akte, 07/11/1786, Schelderode, p *** ; b3-p307-i1, doopkind, Marcelinus Bosschem, °06-11-1786 natus pridie hora 10ma vespert. ; vader, Joannes Bosschem, ex hac parochia ; moeder, Joanna Maria Barens, ex Merlebeke ; getuige, Joannes Franciscus Hebbelinck ; getuige, Petronilla Bosschem ; registrator, J. De Tiege, quod attestor pastor in Schelderode ; Opmerking, klapperlink: dopen p4 lijn 22 | image : https://genealogie.arch.be/514/514_1075_000_02206_000/A_0308",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 NOV 1821",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, mariages 1821, acte n° 8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/tj1821.htm#j8",
+        "transcription": "trouw-akte, 15/11/1821, Baaigem ; j1821-n8, bruidegom, Marcelinus Bosschem, wever hier-wonende °Schelderode_op_06/11/1786 ; bruid, Amelie Van Volsem, spinster hier-wonende ° ; klik hier voor volgende foto te zien van onderstaande akte(s) op familysearch.org | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14184-15093-87?cc=2138513&wc=9DLB-T38:1068737103,1068766801",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "30 MAY 1844",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1844, acte n° 6",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1844.htm#j6",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=33291 : https://www.prosapia.be/codigav2.php?p=33291 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

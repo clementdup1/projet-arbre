@@ -1,0 +1,38 @@
+{
+  "sosa": 326,
+  "generation": 8,
+  "nom": "Delbecq",
+  "prenoms": "Franciscus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage (Berchem, 19 JUN 1800, vivant, domicilié à Berchem) et au décès (Mater, 1837) de sa fille Maria Regina (sosa 163) ; relevés Prosapia. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

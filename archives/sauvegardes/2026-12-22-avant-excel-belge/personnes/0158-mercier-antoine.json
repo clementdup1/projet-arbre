@@ -1,0 +1,66 @@
+{
+  "sosa": 158,
+  "generation": 7,
+  "nom": "Mercier",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": 316,
+  "mere": 317,
+  "naissance": {
+    "date": "ABT 1778",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 159
+  },
+  "deces": {
+    "date": "18 OCT 1834",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DX78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "maçon"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean RAPPENEAU & Marie Florinne MERCIER | Type de document : Wedding | Époux : Nom :Jean RAPPENEAUNaissance :Environ 1799rgogne-Franche-Comté, France93-1831-M-001098-0000000638",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "vivant et présent au mariage de sa fille le 28 déc 1831, maçon, né et domicilié à Cierges ; AD Aisne 5Mi1165 vue 352 (2026-12-21)",
+    "âge (32 ans) cité dans l'acte de naissance de sa fille sosa 79 (9 janv. 1810) ; « né à Cierges » d'après l'acte de mariage de celle-ci (1831) (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500538"
+  },
+  "maj_le": "2026-12-22"
+}

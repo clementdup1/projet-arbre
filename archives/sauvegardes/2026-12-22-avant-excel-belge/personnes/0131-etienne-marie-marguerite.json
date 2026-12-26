@@ -1,0 +1,57 @@
+{
+  "sosa": 131,
+  "generation": 7,
+  "nom": "Etienne",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": 262,
+  "mere": 263,
+  "naissance": {
+    "date": "5 JAN 1770",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, Grand Est, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 130
+  },
+  "deces": {
+    "date": "10 SEP 1834",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Joseph Alsindor DUPIN & Louise Celestine VIGNON | Type de document : Wedding | Époux : | Nom : Joseph Alsindor DUPIN | Naissance : Environ 1810 | Mère : Marie Catherine DUPIN | Épouse : | Nom : Louise Celestine VIGNON | Naissance : Environ 1814 | Père : Sebastien Leandre VIGNON | Mère : Marie Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Margueritte ETIENNE | Source : Etat civil - Archives de la Marne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Mention dans l'acte de mariage du 15 pluviôse an XIII (2 E 767/4 vue 67) : née à Virginy le 5 janvier 1770, fille de Jean-Baptiste Étienne et de Marie Madeleine Wiart ; acte de naissance de 1770 à chercher (registre paroissial). (2026-12-21)",
+    "2026-12-21 : registre paroissial Virginy 1693-1792 (2 E 767/1), médias 281-283 parcourus (nov 1769 – juil 1770) : aucun baptême d'une Étienne début janvier 1770 ; le registre de 1770 commence au média 282 (premier acte lu comme un décès de février). Date et année de l'acte de mariage 1805 à relire. À chercher : baptêmes 1769-1771 (médias ~279-290), ou autre paroisse. (2026-12-21)",
+    "2026-12-21 : relecture de l'acte de mariage 1805 (2 E 767/4 vue 67, page droite) : « née à Virginy le cinq janvier mil sept cent soixante dix, fille majeure de Jean Baptiste Étienne, cultivateur, domicilié à Virginy, présent et consentant, et de défunte Marie Madeleine Wiart ». Lecture « cinq janvier » nette ; « soixante-dix » lu avec une encre un peu chargée sur « sept cent » : à confirmer par Clément. Si 1770 est exact, le baptême aurait dû figurer dans le registre de 1770 (médias 282-283) : absent, à chercher plus largement. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500138"
+  },
+  "maj_le": "2026-12-21"
+}

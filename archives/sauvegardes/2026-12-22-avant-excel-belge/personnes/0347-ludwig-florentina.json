@@ -1,0 +1,60 @@
+{
+  "sosa": 347,
+  "generation": 8,
+  "nom": "Ludwig",
+  "prenoms": "Florentina",
+  "sexe": "F",
+  "pere": 694,
+  "mere": 695,
+  "naissance": {
+    "date": "13 MAY 1758",
+    "lieu": "elene-be",
+    "lieu_texte": "Elene, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Elene, registre b4-p317, b4-p317-i6",
+        "url": "https://www.prosapia.be/Ra_ftxt_Elene8/b4-p317.htm#b4-p317-i6",
+        "transcription": "doop-akte, 13/05/1758, Elene, p *** ; b4-p317-i6, doopkind, Florentina Ludwigh ; vader, Joannes Theodorus Ludwigh ; moeder, Maria Magdalena Baso?, coniuges vagi ; getuige, Petrus Sijmons ; getuige, Florentina Sijmons | image : https://genealogie.arch.be/517/517_0900_000_00073_000/0_0318",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "12 MAY 1821",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1821, acte n° 3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1821.htm#j3",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=143413 : https://www.prosapia.be/codigav2.php?p=143413 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

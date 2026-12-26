@@ -1,0 +1,42 @@
+{
+  "sosa": 2425,
+  "generation": 11,
+  "nom": "Hannier",
+  "prenoms": "Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 2424
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage Levistre x Baudin (Beuvardes, 18 OCT 1718, 5Mi1159 1669-1721 vue 295). (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : morte le 4 MAR 1728 (44/303). (2026-12-25)",
+    "Sépulture à trancher : Beuvardes, 4 MAR 1728 (5Mi1159 1722-1753, vue 44), Anne Hannier, « quatre vingt neuf ans », présents Pierre et Jean Le Vistre, aucun mari nommé. L'âge est impossible pour la mère de Jean, né en 1697. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

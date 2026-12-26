@@ -1,0 +1,82 @@
+{
+  "sosa": 286,
+  "generation": 8,
+  "nom": "Jacob",
+  "prenoms": "Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "12 APR 1744",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros Fays, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case KE73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 APR 1773",
+    "lieu": "sensenruth-be",
+    "lieu_texte": "Sensenruth, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case MX73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 287
+  },
+  "deces": {
+    "date": "9 MAR 1832",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros Fays, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case KE73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Seigneur",
+    "employé de l'Administration",
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « JACOB Joseph » (2026-12-22)",
+    "Domicilié et décédé à Gros-Fays avant décembre 1871, d'après l'acte de décès de sa fille sosa 143 (Saulces-Monclin, 2E402 7 vue 306). (2026-12-22)",
+    "Vivant à Gros-Fays le 5 septembre 1812, cultivateur, 68 ans (né vers 1744), témoin au mariage de sa fille sosa 143 (FamilySearch, groupe 004933832, image 536). (2026-12-22)",
+    "Piste : marié avec Marie Josèphe Petit à Sensenruth (« Sansanru ») avant décembre 1781 (baptême de sosa 143, FamilySearch, groupe 008189077, image 387). (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

@@ -4,25 +4,49 @@
   "nom": "Boutrouille",
   "prenoms": "Henriette Josephe",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 738,
+  "mere": 739,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "17 MAR 1748",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "130",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/52c8c235-c739-4f79-acc0-35fdf5b0306b",
+        "transcription": "Henriette Justine Joseph Boutrouille née à trois heures après midy, fille d'hubert philippe Boutrouille et de Marguerite Noé[l] son épouse legitime. Parrain Guillaume Lievequin [?] ; marraine Anne Joseph Voisin.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 368
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "18 SEP 1788",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "42",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/178bd9f8-48af-4614-845c-f6f7a185b36e",
+        "transcription": "Inhumée le vendredi 19 septembre 1788, morte la veille, Henriette Boutrouille épouse de Juvénal Copin menuisier de stil[e], âgée de trente six ans. Témoins : Lazare Boutrouille, Fr. Herbert.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Morte avant le 9 OCT 1811 (mariage de son fils Célestin, Haynecourt). (2026-12-24)",
+    "32 ans à son mariage (OCT 1780) : née vers 1748. (2026-12-24) (2026-12-24)",
+    "36 ans déclarés à son décès, 40 d'après son baptême. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500425"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

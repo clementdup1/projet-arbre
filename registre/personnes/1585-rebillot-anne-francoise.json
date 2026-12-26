@@ -1,0 +1,51 @@
+{
+  "sosa": 1585,
+  "generation": 10,
+  "nom": "Rebillot",
+  "prenoms": "Anne \"Françoise\"",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "bief-25",
+    "lieu_texte": "Bief, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case JN63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1584
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « REBILLOT Anne \"Françoise\" » (2026-12-22)",
+    "Baptême non trouvé à Dampjoux (B 1659-1684, zxsdg6217v9f, vues 3-6 lues, 1662-1674 ; registre recopié et lacunaire). Parents possibles : Richard Rebillot et Anne Monnot, de Bief : leur fils Jean Claude est parrain de sa fille Marie Antoine le 24 MAR 1692 (BS 1680-1726, vue 13). Non prouvé. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 2402,
+  "generation": 11,
+  "nom": "Levent",
+  "prenoms": "Christophe",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Louise (Beuvardes, 21 OCT 1715, 5Mi1159 vue 275) et à son baptême (19 AUG 1693, vue 122). Piste Geneanet (levistrejp) : 1654-1718. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

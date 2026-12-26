@@ -1,0 +1,68 @@
+{
+  "sosa": 57,
+  "generation": 5,
+  "nom": "Filz",
+  "prenoms": "Teresa Rachele",
+  "sexe": "F",
+  "pere": 114,
+  "mere": 115,
+  "naissance": {
+    "date": "15 MAR 1832",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GC1J-QFB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GC1J-QFB",
+        "transcription": "Teresa Rachele Filz : naissance 15 MAR 1832. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "16 MAR 1832",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Santa Cristina, Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GC1J-QFB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GC1J-QFB",
+        "transcription": "Teresa Rachele Filz : bapteme 16 MAR 1832. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 56
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GC1J-QFB), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

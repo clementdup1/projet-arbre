@@ -1,0 +1,39 @@
+{
+  "sosa": 4893,
+  "generation": 12,
+  "nom": "Bouet [?]",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils François (Fresnes, 14 MAY 1685, 5Mi1175 vue 91) : nom à relire. (2026-12-25)",
+    "« Bouet » se lit bien au baptême de son fils François (Fresnes, 14 MAR 1660, 5Mi1190 vue 35). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

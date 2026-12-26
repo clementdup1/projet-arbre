@@ -1,0 +1,77 @@
+{
+  "sosa": 666,
+  "generation": 9,
+  "nom": "Kellens",
+  "prenoms": "Antonius Franciscus",
+  "sexe": "M",
+  "pere": 1332,
+  "mere": 1333,
+  "naissance": {
+    "date": "4 APR 1720",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1-p484, b1-p484-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1-p484.htm#b1-p484-i3",
+        "transcription": "doop-akte, 04/04/1720, Dikkelvenne, p *** ; b1-p484-i3, doopkind, Jacobus Kellens ; doopkind, Antonius Franciscus Kellens, filij gemini ; vader, Judocus Kellens ; moeder, Anna De Ridder, conj. ; getuige, Jacobus Willems ; getuige, Francisca Willems, susc. Jacobi ; getuige, Antonius Limayge ; getuige, Petronella De Pauw, susc. Antonij Francisci | image : https://genealogie.arch.be/514/514_1075_000_01586_000/A_0484",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 NOV 1745",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p666, b1a-p666-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p666.htm#b1a-p666-i2",
+        "transcription": "trouw-akte, 27/11/1745, Dikkelvenne, p *** ; b1a-p666-i2, bruidegom, Antonius Kellens ; bruid, Petronilla Alfaene, juncti sunt matrimonio coram me pastore et testibus ; getuige, Petrus Alfaene ; getuige, Maria Joanna Alfaene | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0667",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "4 JUL 1789",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b4-p1106, b4-p1106-i7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b4-p1106.htm#b4-p1106-i7",
+        "transcription": "overlijdensakte, 04/07/1789, Dikkelvenne, p *** ; b4-p1106-i7, overledene, Anthonius Kellens, +04-07-1789 ; tekst, quadrante post duodecimam noctis obiit aetatis circiter sexaginta quinque annorum viduus | image : https://genealogie.arch.be/514/514_1075_000_01587_000/0_1107",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=127335 : https://www.prosapia.be/codigav2.php?p=127335 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

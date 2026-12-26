@@ -26,8 +26,20 @@
     "date": "6 MAR 1731",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "55",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/b1334a7a-9d31-49e1-bb4c-e70efd667595",
+        "transcription": "Hac die sexta martii 1731 obiit Petrus Antonius Noe, maritus Mariae Catharinae Cuvillie[z].",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +51,5 @@
   "origine": {
     "myheritage": "I500494"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

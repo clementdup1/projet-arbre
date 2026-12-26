@@ -1,0 +1,49 @@
+{
+  "sosa": 61,
+  "generation": 5,
+  "nom": "Patrich",
+  "prenoms": "Catterina",
+  "sexe": "F",
+  "pere": 122,
+  "mere": 123,
+  "naissance": {
+    "date": "1828",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVY5-8KN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVY5-8KN",
+        "transcription": "Catterina Patrich : naissance 1828. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVY5-8KN), non prouvé, à justifier. DOUTE : son père est nommé Matteo Stedile, pas Patrich ; filiation à contrôler. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -24,10 +24,22 @@
   },
   "deces": {
     "date": "6 JAN 1696",
-    "lieu": "peseux-25",
-    "lieu_texte": "Péseux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, MS 1630-1705",
+        "vue": "40",
+        "url": "https://archives.doubs.fr/ark:/25993/v6m7cxp3nzbk/34cb4791-48dc-4717-870c-9e07c9915eeb",
+        "transcription": "Le corps de Blaise Huguenot, de Peseux, âgé d'environ quatre-vingts ans, muni des sacrements, a été inhumé au cimetière de l'église paroissiale de Chaux le 6 janvier 1696 (acte en latin).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +47,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "6 JAN 1696 est la date d'inhumation. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500548"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

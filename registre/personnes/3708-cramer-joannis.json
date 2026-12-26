@@ -1,0 +1,67 @@
+{
+  "sosa": 3708,
+  "generation": 11,
+  "nom": "Cramer",
+  "prenoms": "Joannis",
+  "sexe": "M",
+  "pere": 7416,
+  "mere": 7417,
+  "naissance": {
+    "date": "ABT 1644",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PC7Z-B33",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PC7Z-B33",
+        "transcription": "Joannis Cramer : naissance ABT 1644. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 JUN 1687",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PC7Z-B33",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PC7Z-B33",
+        "transcription": "Mariage Joannis Cramer x Dominica Pergher, 9 JUN 1687. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3709
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PC7Z-B33), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

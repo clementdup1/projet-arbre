@@ -10,8 +10,20 @@
     "date": "24 JAN 1827",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "276",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/7af6fd00-90ce-4ef8-99da-ec3ea4e7b9b1",
+        "transcription": "Acte du 25 janvier 1827 : François Lacroix, journalier, 34 ans, déclare la naissance d'Adélaïde Joseph, née le 24 janvier à neuf heures du soir, de lui et de Clémentine Noël, 31 ans. Témoins Hilarion Copin, 47 ans, et Auguste Lalotte, 43 ans.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,20 @@
     "date": "21 MAR 1872",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001 (NMD 1838-1890)",
+        "vue": "403",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/243d61fd-1510-4a7b-ae9d-8c08c42873ce",
+        "transcription": "Acte n° 10. Jean Baptiste Lefebvre, 49 ans, journalier, époux de la défunte, et Jean Baptiste Fievez [?], voisin, déclarent qu'aujourd'hui 21 mars 1872 à deux heures de relevée Adélaïde Lacroix, 45 ans, lingère, née et domiciliée en cette commune, fille des défunts François Lacroix et Clémentine Noël, est décédée en sa demeure rue de Sauchy-Lestrée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PC84), naissance : 25 JAN 1827, Haynecourt, Nord, France (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500362"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

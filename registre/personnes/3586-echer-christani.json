@@ -1,0 +1,78 @@
+{
+  "sosa": 3586,
+  "generation": 11,
+  "nom": "Echer",
+  "prenoms": "Christani",
+  "sexe": "M",
+  "pere": 7172,
+  "mere": 7173,
+  "naissance": {
+    "date": "ABT 1605",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2JR-DZ2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2JR-DZ2",
+        "transcription": "Christani Echer : naissance ABT 1605. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "ABT 1628",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2JR-DZ2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2JR-DZ2",
+        "transcription": "Mariage Christani Echer x Maria Perini, ABT 1628. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3587
+  },
+  "deces": {
+    "date": null,
+    "lieu": "caldonazzo-it",
+    "lieu_texte": "Caldonazzo, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2JR-DZ2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2JR-DZ2",
+        "transcription": "Christani Echer : deces sans date. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2JR-DZ2), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 407,
+  "generation": 8,
+  "nom": "Miget",
+  "prenoms": "Claude Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "3 MAY 1748",
+    "lieu": "pont-de-roide-25",
+    "lieu_texte": "Pont-de-Roide, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 406
+  },
+  "deces": {
+    "date": "5 SEP 1807",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500579"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -9,9 +9,21 @@
   "naissance": {
     "date": "10 MAY 1752",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1740-1759",
+        "vue": "77",
+        "url": "https://archives.doubs.fr/ark:/25993/zkvhtr45jxm8/a7121c77-2f8f-4bd2-b19a-1dd0adb1e0ad",
+        "transcription": "Désiré fils de Pierre Simon Roch et de Jeanne Barbe Vuillier sa femme est né le dixième may 1752, les parrains sont Adrien Désiré Racine et Melchide [?] Roch, tous de Provenchère.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -25,14 +37,27 @@
   "deces": {
     "date": "18 FEB 1819",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, D 1793-1841",
+        "vue": "71-72",
+        "url": "https://archives.doubs.fr/ark:/25993/428rhsdkvc9j/d6525020-e507-4cbe-982d-e077b77a30b8",
+        "transcription": "18 février 1819. Augustin Marcel Roch, fils du décédé, et Pierre Fulgence Willier déclarent que ce jour à trois heures du matin Désiré Roch, 66 ans, cultivateur à Provenchère, marié, fils de feu Pierre Simon Roch et de feue Jeanne Barbe Willier, est décédé en son domicile.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
   "metiers": [
-    "Douanier"
+    "Douanier",
+    "cultivateur"
   ],
   "residences": [],
   "indices": [
@@ -59,9 +84,11 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "L'acte de mariage de son fils (Charquemont, 11 JAN 1837, vue 223) le dit décédé à Provenchère le 18 février 1819 : conforme à MyHeritage, acte de décès à voir. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500174"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

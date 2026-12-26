@@ -4,40 +4,169 @@
   "nom": "Barbason",
   "prenoms": "Perpete",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 284,
+  "mere": 285,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "9 FEB 1789",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros-Fays, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case HO78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (registres paroissiaux de Gros-Fays, 1600-1796)",
+        "cote": "groupe 008189077",
+        "vue": "400",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLZ-LSNV-T",
+        "transcription": "L'an mil sept cent quatre vingt neuf le neuf de février a été baptisé par moi curé de cette paroisse soussigné, né le même jour, Perpète Barbason fils légitime de Jean Barbason et de Marie Joseph Colas de Grosfays, mariés ensemble à Faloüe [?] leur paroisse. Le parrain Perpète Barbason, la marraine Anne Marie Colas sa femme, de Grosfays.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barbason",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Joseph Colas",
+            "role": "mère"
+          },
+          {
+            "nom": "Perpète Barbason",
+            "role": "parrain"
+          },
+          {
+            "nom": "Anne Marie Colas",
+            "role": "marraine, femme du parrain"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "5 SEP 1812",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros-Fays, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case KF78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (état civil de Gros-Fays)",
+        "cote": "groupe 004933832, partie 3",
+        "vue": "536",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRSV-K4D",
+        "transcription": "[résumé de lecture] 5 septembre 1812, 9 h du matin (« cinquième jour du mois de Septembre mil huit cent douze »). Perpète Barbason de Gros-Fays, 23 ans, né à Gros-Fays le « vingt-neuf février [?] » 1789, cultivateur, fils de Jean Barbason et de Marie Joseph Collas demeurant à Gros-Fays ; Jeanne Jacob de Gros-Fays, 31 ans, née à Gros-Fays le vingt-sept [7bre ou 9bre ?] 1781, fille de Joseph Jacob et Marie Joseph Petit, demeurant à Gros-Fays. Témoins : Jean Barbason, père du futur, tisserand, 67 ans [?] ; Jean Joseph Barbason, frère du futur, tisserand, 31 ans ; Joseph Jacob, père de l'épouse, cultivateur, 68 ans ; Jean Jacques, beau-frère de l'épouse, 46 ans.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barbason",
+            "role": "père de l'époux, témoin",
+            "metier": "tisserand"
+          },
+          {
+            "nom": "Marie Joseph Collas",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Joseph Jacob",
+            "role": "père de l'épouse, témoin",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Joseph Petit",
+            "role": "mère de l'épouse"
+          },
+          {
+            "nom": "Jean Joseph Barbason",
+            "role": "témoin, frère de l'époux",
+            "metier": "tisserand"
+          },
+          {
+            "nom": "Jean Jacques",
+            "role": "témoin, beau-frère de l'épouse"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 143
   },
   "deces": {
     "date": "24 MAY 1841",
-    "lieu": "province-de-namur-be",
-    "lieu_texte": "Gros-Fays, Province de Namur, Belgique",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros-Fays, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (état civil de Gros-Fays)",
+        "cote": "groupe 004933832",
+        "vue": "880",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRSK-9FY",
+        "transcription": "[résumé de lecture] Acte du 25 mai 1841, 7 h du matin. Perpète Barbason, cultivateur, âgé de cinquante six ans, né à Gros-Fays, y demeurant, fils de Jean Barbason et de Marie Joseph Colas, décédé le 24 mai à 11 h du matin. Déclarants : Jean Baptiste Barbason, 39 ans, cultivateur, frère du défunt ; Nicolas Bauduin [?], 39 ans, receveur [?], ami [?] du défunt.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barbason",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Joseph Colas",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Baptiste Barbason",
+            "role": "déclarant, frère",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Nicolas Bauduin [?]",
+            "role": "déclarant"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "journalier",
+    "cultivateur"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Journalier, domicilié et décédé à Gros-Fays d'après l'acte de décès de sa veuve (Saulces-Monclin, 1871, 2E402 7 vue 306), sans date ; le 24 mai 1841 reste à vérifier. (2026-12-22)",
+    "mariage : date « 5 DEC 1812 » remplacée par « 5 SEP 1812 » (2026-12-22)",
+    "Mariage vu : 5 septembre 1812, et non le 5 décembre (piste Excel). Né le « vingt-neuf février [?] » 1789 d'après cet acte (année non bissextile), le 9 février selon l'Excel : baptême à voir. (2026-12-22)",
+    "56 ans à son décès (né vers 1785), 23 ans à son mariage de 1812 (né en 1789) : année de naissance à vérifier par le baptême (registre paroissial de Gros-Fays 1600-1796, FamilySearch groupe 008189077). (2026-12-22)",
+    "Baptême vu : 9 février 1789 confirmé ; le « vingt-neuf février » lu au mariage et les 56 ans du décès sont des erreurs. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500399"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

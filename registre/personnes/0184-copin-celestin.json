@@ -15,19 +15,43 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "9 OCT 1811",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "56",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/eb3deb0d-6d98-473d-bb60-bd94b5c2cce7",
+        "transcription": "Célestin Copin, menuisier, 30 ans, fils de Juvénal Copin, consentant, et de feue Henriette Boutrouille ; Désirée Copin, 28 ans, fille de Cornil Copin, présent et consentant, et de Catherine Noël. Témoins : Noël Copin, 24 ans, frère ; Liévin Gratepanche, 60 ans, cousin ; Hilarion Copin, frère ; Xavier Copin, frère de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 185
   },
   "deces": {
-    "date": "17 MAY 1823",
+    "date": "16 MAY 1823",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "226",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/da49eb6d-56bf-48a8-81b8-a944cb93c204",
+        "transcription": "Acte du 17 mai 1823 : Célestin Copin, âgé de quarante-deux ans, est mort la veille à dix heures du matin en sa maison rue de Bourlon, époux de Désirée Copin, 40 ans, ménagère. Déclarants Hilarion Copin, charron, 44 ans, et Auguste Lalotte, ménager, 42 [?] ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +59,18 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PY78), naissance : ABT 1781, lieu ? (2026-12-22)",
+    "deces : date « 17 MAY 1823 » remplacée par « 16 MAY 1823 » (2026-12-24)",
+    "Naissance du 25 APR 1781 non vue à Haynecourt : BMS 1781-1792 vues 5 et 12 survolées (mars-juin 1781, avril-juin 1782). Reste à lire les vues 5-6 acte par acte, puis 1783-1784. (2026-12-24)",
+    "Baptême absent du 25 APR 1781 à Haynecourt : BMS 1781-1792 lu aux vues 5, 12, 17-18 et 23-24 (1781 à 1784). Reste 1780 et avant (BMS 1658-1780, vues 276-283). (2026-12-24)",
+    "Baptême absent de Haynecourt en avril 1781 (BMS 1781-1792, vues 4-5) ; pas vu en avril 1780 ni avril 1782. À voir : 1779 (BMS 1658-1780, vers les vues 274-277) et la suite de 1782 (vue 13). (2026-12-24) (2026-12-24)",
+    "Parents mariés le 24 OCT 1780 : naissance après cette date. Baptême absent de Haynecourt en avril 1781, 1782 et 1783 ; vues 8-11, 13-15 et 19 et suivantes (1784 et après) de BMS 1781-1792 à lire. (2026-12-24) (2026-12-24)",
+    "30 ans à son mariage (9 OCT 1811), donc né entre OCT 1780 et OCT 1781. Baptêmes de janvier à octobre 1781 lus à Haynecourt (BMS 1781-1792, vues 3-6) : absent. Reste la fin de 1780 (BMS 1658-1780, vues 281-283), sinon une autre paroisse. (2026-12-24)",
+    "Fin 1780 lue aussi (BMS 1658-1780, vues 281-283) : absent. Pas de baptême à Haynecourt d'octobre 1780 à octobre 1781 ; reste novembre-décembre 1781, sinon une autre paroisse. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500420"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

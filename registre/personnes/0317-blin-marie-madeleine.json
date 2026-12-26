@@ -1,0 +1,88 @@
+{
+  "sosa": 317,
+  "generation": 8,
+  "nom": "Blin",
+  "prenoms": "Marie Madeleine",
+  "sexe": "F",
+  "pere": 634,
+  "mere": 635,
+  "naissance": {
+    "date": "8 SEP 1744",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DY73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "217",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/217",
+        "transcription": "L'an mil sept cent quarante quatre le huit Septembre est née et Baptisée le lendemain Marie Magdelaine fille de Nicolas Blin Charon et de Marie Charpentier mariés ensemble, le parain Sebastien Charpentier laboureur en cette paroisse, la maraine Marie Magdelaine Robert femme de Louis Charpentier laboureur aussi en cette paroisse ayeuls [maternels ?] de la fille Baptisée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 316
+  },
+  "deces": {
+    "date": "20 AUG 1814",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DY73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (an XII-1835)",
+        "vue": "145",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0f3e7c4f1ce382a5/daogrp/0/145",
+        "transcription": "Marie Madelaine Blin, agée d'environ soixante dix ans, femme de Pierre claude Mercier, maçon, est décédée en sa maison maritale le vingt du dit mois d'août à six heures du soir. Déclarants : Jean Bapt. Blin, charron, et Jacques Lemaire, propriétaire, domiciliés en cette commune ; maire Jean François Glavier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BLIN Marie Madeleine » (2026-12-22)",
+    "Sœur : Marie Anne Blin, épouse de Firmin [?] Barbier, laboureur à Champvoisy, dite tante maternelle au baptême de Nicolas Simon Mercier (Cierges, 26 mai 1777, 5Mi1165 1753-1779, vue 155). (2026-12-22)",
+    "Dite défunte au décès de son fils sosa 158 (Cierges, 19 octobre 1834, 5Mi1165 an XII-1835, vue 390). (2026-12-22)",
+    "Ses parents ne sont pas nommés à son décès ; rien ne dit si elle est parente de Marie Augustine Blin (sosa 319). (2026-12-24) (2026-12-24)",
+    "Naissance probable, en proposition (registre/propositions/sosa_317.json) : Marie Magdelaine, fille de Nicolas Blin, charron, et de Marie Charpentier, née à Cierges le 8 SEP 1744 (5Mi1165 1676-1752, vue 217). À confirmer par son mariage avec Pierre Claude Mercier. (2026-12-24) (2026-12-24)",
+    "naissance : date « ABT 1744 » remplacée par « 8 SEP 1744 » (2026-12-24)",
+    "Parents prouvés par son mariage (14 NOV 1768) ; demi-sœur de Marie Augustine Blin (sosa 319), même père. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

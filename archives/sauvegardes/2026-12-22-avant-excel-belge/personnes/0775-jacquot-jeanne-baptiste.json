@@ -1,0 +1,38 @@
+{
+  "sosa": 775,
+  "generation": 9,
+  "nom": "Jacquot",
+  "prenoms": "Jeanne Baptiste",
+  "sexe": "F",
+  "pere": 1550,
+  "mere": 1551,
+  "naissance": {
+    "date": "19 MAY 1688",
+    "lieu": "mont-de-vougney-25",
+    "lieu_texte": "Mont-de-Vougney, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 774
+  },
+  "deces": {
+    "date": "14 JAN 1757",
+    "lieu": "peseux-25",
+    "lieu_texte": "Péseux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500545"
+  },
+  "maj_le": "2026-12-19"
+}

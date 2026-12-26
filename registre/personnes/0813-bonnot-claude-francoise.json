@@ -1,0 +1,52 @@
+{
+  "sosa": 813,
+  "generation": 9,
+  "nom": "Bonnot",
+  "prenoms": "Claude Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "AUG 1776",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "220",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/35b3c548-42ec-4493-8117-c208eb7bdea5",
+        "transcription": "Claude Françoise Bonnot, femme de Pierre Joseph Ryot, de Chamesol, âgée de soixante dix ans, est morte le vingt[...] aoust 1776 et a été enterrée le lendemain, en présence de Pierre Joseph Ryot, de Pierre Claude Ryot et de Pierre [Antoine] Tournoux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême (1734), au mariage (1774) et au décès (1808) de son fils Jean Joseph Riot (sosa 406). (2026-12-24)",
+    "Décès entre le 20 et le 29 AUG 1776 (fin du jour prise dans la reliure). Née vers 1706. (2026-12-24)",
+    "Mariage avec Pierre Joseph Riot absent aussi de Blamont 1712-1723 ; il a dû se faire vers 1730, dans la lacune de Blamont, ou ailleurs. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

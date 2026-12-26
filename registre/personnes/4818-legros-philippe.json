@@ -1,0 +1,40 @@
+{
+  "sosa": 4818,
+  "generation": 12,
+  "nom": "Legros",
+  "prenoms": "Philippe",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de sa fille Marie (Beuvardes, 22 MAR 1663, 5Mi1235 vue 221) : notaire à Beuvardes. Piste Geneanet (levistrejp) : vers 1623-1693. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : notaire royal, né vers 1623 à Fresnes, mort le 28 OCT 1693 (levistrejp). (2026-12-25)",
+    "Décès donné au 28 OCT 1693 (levistrejp) : absent à cette date à Beuvardes (vue 123 lue de près). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

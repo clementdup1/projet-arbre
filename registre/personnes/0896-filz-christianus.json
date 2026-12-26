@@ -1,0 +1,84 @@
+{
+  "sosa": 896,
+  "generation": 9,
+  "nom": "Filz",
+  "prenoms": "Christianus",
+  "sexe": "M",
+  "pere": 1792,
+  "mere": 1793,
+  "naissance": {
+    "date": "9 OCT 1678",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRHK-HQ4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRHK-HQ4",
+        "transcription": "Christianus Filz : naissance 9 OCT 1678. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "9 OCT 1678",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRHK-HQ4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRHK-HQ4",
+        "transcription": "Christianus Filz : bapteme 9 OCT 1678. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "23 JAN 1702",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRHK-HQ4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRHK-HQ4",
+        "transcription": "Mariage Christianus Filz x Maria Cumer, 23 JAN 1702. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 897
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRHK-HQ4), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

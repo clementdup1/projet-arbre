@@ -16,23 +16,78 @@
   "bapteme": null,
   "mariage": {
     "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case HR78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 133
   },
   "deces": {
-    "date": "2 FEB 1820",
+    "date": "9 FEB 1820",
     "lieu": "thin-le-moutier-08",
-    "lieu_texte": "Thin-le-Moutier, Ardennes, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Ardennes",
+        "cote": "2E/CHARLEVILLE 18",
+        "vue": "14",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Table décennale 1813-1822, décès : « Lassaux, Jean Baptiste, 9 février 1820 » (date de l'acte). Acte à voir dans 2E449 3.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E449 3",
+        "vue": "67",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Acte n° 3 de 1820, 9 février. Barthélemy Lassaux, âgé de soixante deux ans, et Paul Dufay [?], cinquante huit ans, domiciliés audit Thin, déclarent que cejourd'hui à midi Jean Baptiste Lassaux, leur frère, âgé de cinquante trois ans, domicilié audit Thin, veuf, fils de Jean Lassaux et de Marie Jeanne Garot son épouse, en leur vivant domiciliés audit Thin, est décédé en sa maison.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Lassaux",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Jeanne Garot",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Barthélemy Lassaux",
+            "role": "frère, déclarant",
+            "age": "62 ans"
+          },
+          {
+            "nom": "Paul Dufay [?]",
+            "role": "déclarant, beau-frère probable",
+            "age": "58 ans"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "age": "52-53"
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "cordonnier"
+  ],
   "residences": [],
   "indices": [
     {
@@ -44,9 +99,18 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mariage avec Marie Catherine Dimart non trouvé. Geneanet (relevés naissances) : enfants nés à Thin-le-Moutier en 1793, 1795, 1800 et 1802 (Quentin, acte vu) => mariage probablement avant 1793, donc dans les registres paroissiaux 1782-1792 de Thin-le-Moutier (pas dans l'état civil E 3), vers 1785-1792. Aucun relevé de mariage sur Geneanet. (2026-12-20)",
+    "Table décennale 1813-1822 de Thin-le-Moutier (AD Ardennes 2E/CHARLEVILLE 18, vue 14, décès, lettre L) : « Lassaux, Jean Baptiste, 9 février 1820 » (date de l'acte ; MyHeritage donne 2 FEB 1820). Acte lui-même à voir dans 2E449 3 (décès 1810-1847, 241 vues) pour confirmer l'identité (il y a d'autres Lassaux). (2026-12-20)",
+    "deces : date « 2 FEB 1820 » remplacée par « 9 FEB 1820 » (2026-12-20)",
+    "acte de décès 1878 de son fils sosa 66 : cordonnier, domicilié et décédé à Thin-le-Moutier (avant 1826 d'après le mariage). (2026-12-21)",
+    "Piste Excel (feuille DUPIN, case IU78), naissance : 1767, Thin-le-Moutier, Ardennes, France (2026-12-22)",
+    "Mariage avec Dimart cherché : seul registre paroissial de Thin-le-Moutier en ligne avant 1793 = EDEPOT/THIN-LE-MOUTIER/E 1 (1791, 12 images) ; 1782-1790 et 1792 absents d'AD08. Non vu en E 1 vues 1-4, 6, 11 (5, 7-10, 12 non vues) ni en E 3 vues 2-3 (février-avril 1793). Geneanet : aucun Dimart dans les Ardennes 1780-1795. Piste (arbre lbernard14, niveau C) : Marie Josèphe Lassaux, née à Thin le 7 octobre 1788, mariée le 15 octobre 1811 à Henry Larue (2E449 2) : si elle est leur fille, le mariage est antérieur à 1788. (2026-12-22)",
+    "L'épouse n'est pas nommée (« veuf ») ; identité : date de la table décennale, veuvage depuis 1816, parents. Le 2 février de MyHeritage est écarté. (2026-12-22)",
+    "Mariage Lassaux/Dimart (2e essai) : tout le registre paroissial 1791 de Thin (E 1, 12 images) parcouru, rien, ni baptême d'un enfant du couple ; relevés Geneanet Lassaux × Dimart : aucun mariage du couple. Le mariage est sans doute avant 1791 (années absentes d'AD08 pour Thin) ou hors de Thin. Pistes : mariages d'enfants, Thin 1813 (2E449 2, 328 images), Signy 1822, Paris 1824 ; E 3 (1793) après la vue 3. Naissance (~1767) : aucun registre de Thin en ligne avant 1791. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500367"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

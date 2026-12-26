@@ -1,0 +1,53 @@
+{
+  "sosa": 757,
+  "generation": 9,
+  "nom": "Brizaile",
+  "prenoms": "Jeanne Ursule",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "6 SEP 1793",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, tables 1792-1884)",
+        "vue": "7",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/8961c23d-662d-4d5f-8a31-5096204cdcb6",
+        "transcription": "[…]uerie Ursule, épouse de Jean Antoine Delseaux, 6 septembre 1793.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au décès de son fils Pierre (Haynecourt, 21 NOV 1837, NMD 1804-1840 vue 416) : journalière, morte à Haynecourt avant cette date ; nom lu « Brizaile [?] », « Brizaille » ou « Briquet » possibles. (2026-12-24)",
+    "Nommée « Ursule Lacoquerie » au baptême (25 NOV 1761) et au premier mariage (8 JAN 1785) de son fils Pierre Joseph : le nom « Brizaile [?] » ne vient que du décès de celui-ci (1837). Voir a_trancher.md. (2026-12-24)",
+    "Acte de décès de 1793 non localisé (NMD 1793-1806, vues 7-9, 40, 60). (2026-12-25)",
+    "NMD 1793-1806 : vues 3, 6, 8, 10, 22, 32 = naissances ; les décès de 1793 n'y sont pas repérés. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

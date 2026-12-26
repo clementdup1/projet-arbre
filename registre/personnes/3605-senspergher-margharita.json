@@ -1,0 +1,51 @@
+{
+  "sosa": 3605,
+  "generation": 11,
+  "nom": "Senspergher",
+  "prenoms": "Margharita",
+  "sexe": "F",
+  "pere": 7210,
+  "mere": 7211,
+  "naissance": {
+    "date": "ABT 1600",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DBH",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DBH",
+        "transcription": "Margharita Senspergher : naissance ABT 1600. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3604
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVM4-DBH), non prouvé, à justifier. Autres graphies : Margharita Schenspergheri, Margharita Schösperger. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

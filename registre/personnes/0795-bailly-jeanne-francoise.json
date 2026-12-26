@@ -1,0 +1,85 @@
+{
+  "sosa": 795,
+  "generation": 9,
+  "nom": "Bailly",
+  "prenoms": "Jeanne-Françoise",
+  "sexe": "F",
+  "pere": 1590,
+  "mere": 1591,
+  "naissance": {
+    "date": "24 SEP 1697",
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case LH68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, BMS 1691-1705",
+        "vue": "26",
+        "url": "https://archives.doubs.fr/ark:/25993/gkjq6nbm9c32/be7d5c67-c67c-4699-8157-7a2733c87c5f",
+        "transcription": "Jeanne Françoise, fille de Claude Bailly, de Droitfontaine, et de la Jeanne Antoine Bouhelier, sa femme, née et baptisée le 24 7bre 1697 ; parrain Nicolas Breuillot, marraine Françoise Morel, les deux de Droitfontaine.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 794
+  },
+  "deces": {
+    "date": "24 SEP 1778",
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case LH68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, BMS 1760-1790",
+        "vue": "179",
+        "url": "https://archives.doubs.fr/ark:/25993/7k4dm5gl0rph/caf94724-9f17-4246-a841-7237f29b2846",
+        "transcription": "Jeanne Françoise Bailly, veuve de Pierre Joseph Richard, de Cour-Saint-Maurice, est morte âgée de quatre-vingt-deux ans le vingt-quatre septembre 1778 et a été enterrée le lendemain, en présence de Jean François Xavier Motet, recteur d'école, et de Maurice Bigot.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BAILLY Jeanne-Françoise » (2026-12-22)",
+    "Dite « de Droitfontaine » à son mariage (Cour-Saint-Maurice, 22 NOV 1718, vue 20) : naissance à chercher à Droitfontaine / Belleherbe. (2026-12-24)",
+    "naissance : date « ABT 1696 » remplacée par « 24 SEP 1697 » (2026-12-24)",
+    "Mois lu « 7bre » (septembre) ; « 9bre » (novembre) reste possible [?]. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

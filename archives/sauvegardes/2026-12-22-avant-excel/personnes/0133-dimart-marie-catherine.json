@@ -1,0 +1,61 @@
+{
+  "sosa": 133,
+  "generation": 7,
+  "nom": "Dimart",
+  "prenoms": "Marie Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "1768",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 132
+  },
+  "deces": {
+    "date": "15 FEB 1816",
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Ardennes",
+        "cote": "2E/CHARLEVILLE 18",
+        "vue": "13",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Table décennale 1813-1822, décès : « Dimart, Marie Catherine, 15 février 1816 » (date de l'acte). Acte à voir dans 2E449 3.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "age": "47-48"
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Table décennale 1813-1822 de Thin-le-Moutier (AD Ardennes 2E/CHARLEVILLE 18, vue 13, décès, lettre D) : « Dimart, Marie Catherine, 15 février 1816 » : concorde avec MyHeritage (15 FEB 1816). Acte lui-même à voir dans 2E449 3 (décès 1810-1847). (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500368"
+  },
+  "maj_le": "2026-12-20"
+}

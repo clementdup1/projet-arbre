@@ -1,0 +1,38 @@
+{
+  "sosa": 415,
+  "generation": 8,
+  "nom": "Godot",
+  "prenoms": "Marie Agnès",
+  "sexe": "F",
+  "pere": 830,
+  "mere": 831,
+  "naissance": {
+    "date": "9 DEC 1753",
+    "lieu": "le-barboux-25",
+    "lieu_texte": "Le Barboux, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 414
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500566"
+  },
+  "maj_le": "2026-12-19"
+}

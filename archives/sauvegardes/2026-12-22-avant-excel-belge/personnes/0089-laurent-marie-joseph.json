@@ -1,0 +1,46 @@
+{
+  "sosa": 89,
+  "generation": 6,
+  "nom": "Laurent",
+  "prenoms": "Marie Joseph",
+  "sexe": "F",
+  "pere": 178,
+  "mere": 179,
+  "naissance": {
+    "date": "EST 7 SEP 1816",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 88
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Edouard Joseph DELSAUX & Marie Josephe LAURENT | Type de document : Wedding | Époux : Edouard Joseph DELSAUX | Épouse : Marie Josephe LAURENT | Source : Archives du Pas-de-Calais | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500322"
+  },
+  "maj_le": "2026-12-19"
+}

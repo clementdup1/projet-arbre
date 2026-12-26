@@ -1,0 +1,102 @@
+{
+  "sosa": 1216,
+  "generation": 10,
+  "nom": "Bouché",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 2432,
+  "mere": 2433,
+  "naissance": {
+    "date": "1679",
+    "lieu": "arcis-le-ponsart-51",
+    "lieu_texte": "Arcis le Ponsart, Marne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BP63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "24 NOV 1705",
+    "lieu": "aougny-51",
+    "lieu_texte": "Aougny, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BS63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 13/1 (BMS 1673-1753)",
+        "vue": "142",
+        "url": "https://archives.marne.fr/ark:/86869/47h6fdqm983p/3f49ec89-da9a-4cce-9f80-1d7bfde8d70f",
+        "transcription": "Le vingt quatriesme jour du mesme mois […] entre Jean Bouché fils de Michel Bouché laboureur et de Cecile Prevost de la paroisse de Nostre Dame d'Arcis le Ponsart d'une part […] et de Marguerite Thibault fille de feu Lié Thibault laboureur et de Liesse Louis [?] de cette paroisse d'autre part. Signatures : Jean Bouché, An[toine ?] Thibaut, Jean Hutin.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 1217
+  },
+  "deces": {
+    "date": "5 APR 1729",
+    "lieu": "aougny-51",
+    "lieu_texte": "Aougny, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BP63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 13/1 (BMS 1673-1753)",
+        "vue": "198",
+        "url": "https://archives.marne.fr/ark:/86869/47h6fdqm983p/4eb3ba35-18cb-4074-a2b5-c36d474cd2ae",
+        "transcription": "Ce jourd'huy cinquiesme jour du mois d'apvril mil sept cent vingt neuf est mort Jean Bouché aagé de cinquante ans ou environ et a esté enterré le lendemain sixiesme […] dans le cimetiere de Saint Remy d'Ogny sa parroisse, en presence des tesmoings soussignés Hubert Gallé et Estienne Coutellet.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOUCHÉ Jean » (2026-12-22)",
+    "Mort avant le 16 FEB 1745 (mariage de son fils), dit « vivant laboureur ». (2026-12-24)",
+    "Une fille posthume baptisée à Aougny le 27 APR 1729 (média 198), de « deffunt Jean Bouché et de Margueritte Thibault ». (2026-12-24) (2026-12-24)",
+    "Baptême non trouvé à Arcis-le-Ponsart (2 E 14/1) : médias 62-77, 80-82, 91, 94-97 parcourus (1678-1683) ; non vus 55-61, 78-79, 83-90, 92-93, 98 et suivants. Sœur Marie baptisée le 28 MAY 1681 (média 82), mêmes parents. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

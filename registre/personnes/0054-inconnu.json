@@ -35,9 +35,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Aucun père nommé dans l'acte de baptême de Marie Alice (sosa 27) : naissance illégitime. Laissé vide (décision de Clément, 2026-12-20). (2026-12-20)",
+    "Père inconnu de sosa 27 (naissance hors mariage, Villeret 17/09/1875, père non nommé). Tradition : bourgeois suisse (St-Imier / Villeret) qui voulait reconnaître l'enfant. Pistes : 1) parrain Fritz Aeschlimann « à Berne » [?] et sa femme Constance (baptême, K St-Imier 13, vue 26) : un Fritz Aeschlimann, épicerie-mercerie à Saint-Imier, figure à la Feuille officielle du commerce en 1883 (index de la Chronologie jurassienne) ; famille d'épiciers Aeschlimann à Villeret et St-Imier ; identité avec le parrain NON établie ; 2) acte de naissance dans K St-Imier 16, non trouvé ; 3) employeur de Cécile Elisa en 1873-1874 (registres de population Villeret / St-Imier) ; 4) ADN. (2026-12-20)",
+    "Relecture de l'acte de baptême (K St-Imier 13, vue 26, acte n° 347, image zoomée, 2026-12-20) : « Le 2 novembre a été baptisée à Villeret Marie Alice, née le 17 septembre, fille illégitime de Cécile Elise Jeanneret, fille de feu Jules Albert, [… mot illisible …] à Villeret. Parrain : Fritz Aeschlimann, à Berne. Marraine : Constance, sa femme. » Marge : Marie Alice Jeanneret, illégitime. Le lieu du parrain se lit « Berne » (assez net) : le parrain n'habite pas Villeret/St-Imier, donc pas forcément le Fritz Aeschlimann épicier de St-Imier (1883). La mère est domiciliée à Villeret en 1875. (2026-12-20)",
+    "Précision (2026-12-20, remarque de Clément) : « à Berne » dans l'acte de baptême peut désigner le canton de Berne (dont St-Imier fait partie) autant que la ville : le parrain Fritz Aeschlimann peut donc très bien être le Fritz Aeschlimann épicier de St-Imier (1883) ; ne pas écarter cette piste. Recherches sans résultat : Geneanet (aucun relevé « Fritz Aeschlimann, conjoint Constance »), e-newspaperarchives.ch (bloqué par un contrôle anti-robot, non contourné). (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500301"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

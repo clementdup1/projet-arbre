@@ -1,0 +1,39 @@
+{
+  "sosa": 649,
+  "generation": 9,
+  "nom": "De Merlier",
+  "prenoms": "Maria Francisca",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "melden-be",
+    "lieu_texte": "Melden, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia non convertie : //1 (2026-12-20)",
+    "Prosapia p=483360 : https://www.prosapia.be/codigav2.php?p=483360 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

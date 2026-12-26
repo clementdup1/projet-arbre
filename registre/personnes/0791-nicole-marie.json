@@ -1,0 +1,40 @@
+{
+  "sosa": 791,
+  "generation": 9,
+  "nom": "Nicole",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 1582,
+  "mere": 1583,
+  "naissance": {
+    "date": "ABT 1737",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 790
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "31 ans, de Besançon Ste-Madeleine, illettrée : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

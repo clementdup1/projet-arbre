@@ -1,0 +1,67 @@
+{
+  "sosa": 332,
+  "generation": 8,
+  "nom": "Van Lancker",
+  "prenoms": "Petrus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1748",
+    "lieu": "zingem-be",
+    "lieu_texte": "Zingem, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 NOV 1771",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p698, b1a-p698-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p698.htm#b1a-p698-i3",
+        "transcription": "trouw-akte, 26/11/1771, Dikkelvenne, p *** ; b1a-p698-i3, bruidegom, Petrus Joannes Van Lancker ; bruid, Anna Kellens ; tekst, factis tribus proclamationibus ; getuige, Josephus Kellens ; getuige, Maria Alfaene ; registrator, L. Van Hamme, minister pastor loci | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0698",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "20 SEP 1801",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre oa09, a09-n23",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oa09.htm#a09-n23",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=96279 : https://www.prosapia.be/codigav2.php?p=96279 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+  "sosa": 4883,
+  "generation": 12,
+  "nom": "Dehut",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 4882
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Épouse de Jacques Ferrand (Fresnes, 19 OCT 1677, 5Mi1175 vue 66) : « Marie Dehur », 19 ans, veuve de Guillaume Duflos, tailleur d'habits à Fresnes ; parents non nommés, oncle Simon Dehut. Mère citée au baptême de Marie Ferrand (2 MAR 1679, vue 73). Piste Geneanet (lourdeaux1) : 1658-1736. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

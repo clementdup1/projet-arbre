@@ -1,0 +1,70 @@
+{
+  "sosa": 1512,
+  "generation": 10,
+  "nom": "Delsaux",
+  "prenoms": "Jean Charles",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "JUL 1715",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "106",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/31dbe37a-d3f8-40e8-9daa-d812f128540a",
+        "transcription": "Joannes Carolus Delesaux et Maria Catharina Copin, juillet 1715 (jour douteux). Témoins : Adrien Delaquoquerie [?], Antoine Delesaux, Joseph […].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1513
+  },
+  "deces": {
+    "date": "19 JUN 1769",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "220",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/6d2ad0d7-cfaf-42a2-a081-4abf2ad244e8",
+        "transcription": "L'an mil sept cent soixant neuf le dix neuf juin est décédé vers les deux heures après midy et le lendemain son corps inhumé au cimetière de cette paroisse jean charle delsaux âgé de quatre vingt cinq ans ; furent présent ambroise delsaux fils, jean antoine dessaux fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de Jean Antoine Delsaux (Haynecourt, 16 DEC 1801, NMD 1793-1806 vue 103) et à son baptême (1 DEC 1719, 5 Mi 013 R 012 vue 48). (2026-12-25)",
+    "85 ans à son décès, donc né vers 1684. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

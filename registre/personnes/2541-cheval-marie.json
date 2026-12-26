@@ -1,0 +1,52 @@
+{
+  "sosa": 2541,
+  "generation": 11,
+  "nom": "Cheval",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "28 APR 1734",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "168",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/168",
+        "transcription": "Le vingt huit avril est décédé Marie Cheval veuve de Sébastien Charpentier charon âgée de soixante seze ans et trois mois et demy. Signent Sébastien, Philippe et L. Charpentier, Charles et Sébastien Cheval, Lallement.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Louis (Cierges, 23 NOV 1717, 5Mi1165 vue 110). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Cierges le 28 APR 1734 (168/258), née en 1658, fille de Jean Cheval (1629-1696) et de Marie Hubier (vers 1634-1689) (genea12018). (2026-12-25)",
+    "76 ans, trois mois et demi en avril 1734 : née vers janvier 1658. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,49 @@
+{
+  "sosa": 1385,
+  "generation": 10,
+  "nom": "Lauwaerts",
+  "prenoms": "Livina",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "19 OCT 1759",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b7-p136, b7-p136-i10",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b7-p136.htm#b7-p136-i10",
+        "transcription": "overlijdensakte, 19/10/1759, Oosterzele, p *** ; b7-p136-i10, overledene, Livina Lauwaerts, +19-10-1759 ; tekst, defuncta est vidua Egidy Van Waeyenberge | image : https://genealogie.arch.be/514/514_1075_000_02171_000/0_0137",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=199247 : https://www.prosapia.be/codigav2.php?p=199247 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

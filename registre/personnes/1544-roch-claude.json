@@ -1,0 +1,88 @@
+{
+  "sosa": 1544,
+  "generation": 10,
+  "nom": "Roch",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case GC63",
+        "note": "validation de Laurent : autre couleur",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "BEF 1692",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case FA63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 1545
+  },
+  "deces": {
+    "date": "15 SEP 1710",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case GC63",
+        "note": "validation de Laurent : autre couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1706-1737",
+        "vue": "51",
+        "url": "https://archives.doubs.fr/ark:/25993/72c6qkrpn3vs/d0e32874-4323-44df-8ee1-103b7ddd2554",
+        "transcription": "Claude Roch, muni des sacrements de l'Église, est mort le quinze septembre 1710 ; son corps a été inhumé dans la chapelle du Saint-Rosaire de l'église paroissiale de ce lieu ; âgé d'environ cinquante-cinq ans (acte en latin).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « ROCH Claude » (2026-12-22)",
+    "deces : date « BET 1709 AND 1711 » remplacée par « 15 SEP 1710 » (2026-12-24)",
+    "Seul Claude Roch inhumé à Provenchère de janvier 1710 à janvier 1714 (vues 50-53) : concorde avec la fourchette 1709-1711. Né vers 1655 d'après cet âge. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

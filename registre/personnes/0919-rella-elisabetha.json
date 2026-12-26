@@ -1,0 +1,68 @@
+{
+  "sosa": 919,
+  "generation": 9,
+  "nom": "Rella",
+  "prenoms": "Elisabetha",
+  "sexe": "F",
+  "pere": 1838,
+  "mere": 1839,
+  "naissance": {
+    "date": "12 OCT 1682",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMF",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMF",
+        "transcription": "Elisabetha Rella : naissance 12 OCT 1682. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "12 OCT 1682",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMF",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMF",
+        "transcription": "Elisabetha Rella : bapteme 12 OCT 1682. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 918
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche KN16-VMF), non prouvé, à justifier. Autres graphies : Elisabetha Ruella, Elisabetha Ruela. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

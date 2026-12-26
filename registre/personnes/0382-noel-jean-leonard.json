@@ -10,16 +10,40 @@
     "date": "14 OCT 1759",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "163",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/2f69c485-5acc-4646-a283-0bd11ad1cef1",
+        "transcription": "Deux jumeaux nés le 14 octobre 1759 à neuf heures du soir et baptisés le 15, fils de Pierre Noë et de Marie Rose d'Hordain : « Jean Noë » (parrain George Noë, marraine Magdelaine Norman) et « Pierre Noë » (parrain Léonard Teron, marraine Claire d'Hordain).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "25 OCT 1791",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "57",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/0b7e9ec8-710a-4aba-b88e-2c34bc56f231",
+        "transcription": "Mariage le mardi 25 octobre 1791 entre Léonard Noël, 32 ans, charpentier à Haynecourt, fils de Pierre Noël, journalier, et de Marie Rose Dordain, et Marie Josèphe Le Roy, 25 ans, fille d'André Le Roy, mulquinier à Haynecourt, de la paroisse de Gouzeaucourt, et de Marie [Hélène ?] Deny. Témoins Pierre Charles Noël, Pierre André Le Roy, frère de l'épouse, Honoré Deny, Pierre Le Roy, oncle de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 383
   },
   "deces": {
@@ -35,9 +59,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivant à Haynecourt le 8 NOV 1820, journalier, 66 [ou 61 ?] ans (mariage de sa fille Clémentine). (2026-12-24)",
+    "Né jumeau : le baptême ne dit pas « Léonard ». Jean ou Pierre (parrain Léonard Teron), on ne sait pas lequel des deux ; date et parents sont les mêmes. (2026-12-24)",
+    "Vivant le 8 NOV 1820. Non trouvé dans les tables de décès de Haynecourt 1813-1842 sous Léonard ou Jean Léonard (vues 22, 30, 38). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500490"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

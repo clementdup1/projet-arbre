@@ -1,0 +1,43 @@
+{
+  "sosa": 380,
+  "generation": 8,
+  "nom": "Lacroix",
+  "prenoms": "Nicolas Joseph",
+  "sexe": "M",
+  "pere": 760,
+  "mere": 761,
+  "naissance": {
+    "date": "18 NOV 1757",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 NOV 1784",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 381
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500430"
+  },
+  "maj_le": "2026-12-19"
+}

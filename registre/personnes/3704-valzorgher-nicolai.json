@@ -1,0 +1,84 @@
+{
+  "sosa": 3704,
+  "generation": 11,
+  "nom": "Valzorgher",
+  "prenoms": "Nicolai",
+  "sexe": "M",
+  "pere": 7408,
+  "mere": 7409,
+  "naissance": {
+    "date": "28 OCT 1643",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCG-V5S",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCG-V5S",
+        "transcription": "Nicolai Valzorgher : naissance 28 OCT 1643. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "28 OCT 1643",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCG-V5S",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCG-V5S",
+        "transcription": "Nicolai Valzorgher : bapteme 28 OCT 1643. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "20 FEB 1675",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCG-V5S",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCG-V5S",
+        "transcription": "Mariage Nicolai Valzorgher x Ursula Rech, 20 FEB 1675. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3705
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRCG-V5S), non prouvé, à justifier. Autres graphies : Nicolo Valzorger. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

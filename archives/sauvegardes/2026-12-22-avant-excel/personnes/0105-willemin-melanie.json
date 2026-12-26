@@ -1,0 +1,56 @@
+{
+  "sosa": 105,
+  "generation": 6,
+  "nom": "Willemin",
+  "prenoms": "Mélanie",
+  "sexe": "F",
+  "pere": 210,
+  "mere": 211,
+  "naissance": {
+    "date": "30 MAR 1792",
+    "lieu": "goumois-25",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 104
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=50973483-M&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Eugène Joseph MERCIER | Type de document : Décès | Nom : Eugène Joseph MERCIER | Naissance : 21 juin 1825 | Résidence : Environ 1905gt;Père : Louis MERCIER | Mère : Mélanie VUILLEMIN | famille_temoin : Victorin MAILLOT | famille_temoin : Paul MALFREGEOT | Conjoint : Nom :Justine CHOULETDécès :Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Acte de mariage 1814 : née à Goumois le 30/03/1792, 22 ans (conforme). Âgée de 57 ans en 1849 (mariage de son fils, Urtière) : écart de 3 ans avec 1792. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500312",
+    "ancien_projet": "P0054"
+  },
+  "maj_le": "2026-12-20"
+}

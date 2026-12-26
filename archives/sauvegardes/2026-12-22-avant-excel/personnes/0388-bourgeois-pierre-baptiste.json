@@ -1,0 +1,51 @@
+{
+  "sosa": 388,
+  "generation": 8,
+  "nom": "Bourgeois",
+  "prenoms": "Pierre Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 389
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jacques François BOURGEOIS | Type de document : Décès | Nom : Jacques François BOURGEOIS | Naissance : Environ 1766 | Résidence : Environ 1846-Comté, Francein Auguste Casimir BOURGEOIS | famille_temoin : Marcelin Charles NAPPEY | Conjoint : Thérèse FARINE | Reference Number : 113310014766920005 | Notes : ADD 5MI R79 (508) | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500542"
+  },
+  "maj_le": "2026-12-19"
+}

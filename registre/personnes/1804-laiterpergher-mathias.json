@@ -1,0 +1,84 @@
+{
+  "sosa": 1804,
+  "generation": 10,
+  "nom": "Laiterpergher",
+  "prenoms": "Mathias",
+  "sexe": "M",
+  "pere": 3608,
+  "mere": 3609,
+  "naissance": {
+    "date": "18 FEB 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2XH-WQG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2XH-WQG",
+        "transcription": "Mathias Laiterpergher : naissance 18 FEB 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "18 FEB 1620",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2XH-WQG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2XH-WQG",
+        "transcription": "Mathias Laiterpergher : bapteme 18 FEB 1620. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "24 JAN 1652",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2XH-WQG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2XH-WQG",
+        "transcription": "Mariage Mathias Laiterpergher x Elisabeth Cuel, 24 JAN 1652. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1805
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2XH-WQG), non prouvé, à justifier. Autres graphies : Mathias Laitterpergheri dicti Eckher. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

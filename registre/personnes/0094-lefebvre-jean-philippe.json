@@ -10,24 +10,58 @@
     "date": "24 JUL 1823",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "228",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/55f87cce-a2b1-4f8d-a1f0-cb7599ee7c52",
+        "transcription": "Le 24 juillet 1823, Albert Lefebvre, cultivateur, 46 ans, déclare la naissance de Jean Philippe, né le même jour à une heure du matin, de lui et d'Élisabeth Delsaux, 33 ans. Témoins Hilarion Copin, charron, 44 ans, et Auguste Lalotte, 41 ans.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "19 FEB 1851",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001",
+        "vue": "147-148",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/9cf33952-2054-49e3-92f1-0e01cc94cddf",
+        "transcription": "N° 7, 19 février 1851, 9 h du matin. Jean Philippe Lefebvre, 28 ans, domestique [?], né à Haynecourt le 24 juillet 1823, fils majeur d'Albert Lefebvre, décédé à Haynecourt le 15 [?] janvier 1838, et d'Élisabeth Delsaux, 61 ans, journalière, présente ; et Adélaïde Josèphe Lacroix, 25 [?] ans, lingère [?], née à Haynecourt le 24 janvier 1827, fille majeure de François Lacroix, 59 [?] ans, et de Clémentine Noël, 56 ans, journaliers, présents. Contrat du 9 février 1851 chez Me Leroy-Lallier [?], notaire à Cambrai. Témoins : François Lefebvre, 38 ans, et Jean Baptiste Lefebvre, 25 [?] ans, cordonnier [?] à Cambrai, frères de l'époux ; Philibert Lacroix, 26 ans, frère de l'épouse ; Philippe Lacroix, 66 ans, oncle de l'épouse, d'Épinoy [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 95
   },
   "deces": {
-    "date": null,
+    "date": "AFT 1879",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case PA84",
+        "note": "validation de Laurent : sans couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +69,16 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Écrit « Jean Baptiste Lefebvre », 49 ans, journalier, au décès de sa femme (Haynecourt, 21 MAR 1872, vue 403). Vivant à cette date. (2026-12-24)",
+    "Prénoms « Jean Philippe » confirmés par l'acte de naissance ; « Jean Baptiste » en 1872 est une erreur ou un prénom d'usage. (2026-12-24)",
+    "Vivant le 23 MAY 1869 (déclare la mort de sa belle-mère). Décès absent de la table décennale de Haynecourt 1873-1884 (vue 65) et de la table annuelle 1885 (1 Mi EC 294 R 001, vue 546) ; restent les tables 1886-1890 (vues ~557-598), puis 1891-1914 (3 E 6784). (2026-12-24)",
+    "Décès absent aussi des tables annuelles de Haynecourt 1886-1890 (1 Mi EC 294 R 001, vues 558, 565, 575, 583, 593) et 1891-1893 (3 E 6784, vues 7, 15, 20). (2026-12-24)",
+    "Décès absent aussi des tables annuelles de Haynecourt 1894-1898 (3 E 6784, vues 28, 37, 43, 54, 64). Reprendre à 1899, vers la vue 73. (2026-12-24)",
+    "Décès absent aussi des tables annuelles de Haynecourt 1899-1910 (3 E 6784, vues 72 à 156) : sans doute mort dans une autre commune. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500361"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

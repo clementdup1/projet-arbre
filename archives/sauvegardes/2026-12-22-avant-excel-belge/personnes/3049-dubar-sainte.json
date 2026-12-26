@@ -1,0 +1,38 @@
+{
+  "sosa": 3049,
+  "generation": 11,
+  "nom": "Dubar",
+  "prenoms": "Sainte",
+  "sexe": "F",
+  "pere": 6098,
+  "mere": 6099,
+  "naissance": {
+    "date": "ABT 1675",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3048
+  },
+  "deces": {
+    "date": null,
+    "lieu": "aubencheul-au-bac-59",
+    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500459"
+  },
+  "maj_le": "2026-12-19"
+}

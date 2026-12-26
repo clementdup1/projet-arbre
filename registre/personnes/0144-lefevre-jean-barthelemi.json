@@ -4,40 +4,179 @@
   "nom": "Lefèvre",
   "prenoms": "Jean Barthelemi",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 288,
+  "mere": 289,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "18 MAY 1774",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case U78",
+        "note": "validation de Laurent : autre couleur",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "31",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/31",
+        "transcription": "L'an mil sept cent soixante quatorze le dix huit May est né & le même jour a été baptisé Jean Barthelemy fils légitime de Berthelemy le Febvre manouvrier & de Marie Marguerite Carouge les pere & mere de cette paroisse le parain Jean Joseph Carouge manouvrier de la paroisse de Cierge, la maraine Marie Marie Magdeleine Harpon de cette paroisse.",
+        "personnes_citees": [
+          {
+            "nom": "Berthelemy le Febvre",
+            "role": "père",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Marguerite Carouge",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Joseph Carouge",
+            "role": "parrain",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Magdeleine Harpon",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "24 JUL 1805",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case S78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1793-1812)",
+        "vue": "153",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaaf6c2124030a319b/daogrp/0/153",
+        "transcription": "Du cinq thermidor an treize… Jean Barthelemy Lefèvre, manouvrier, âgé de trente un ans, né à Villers-sur-Fère le dix huit may 1774, fils de Barthelemy Lefèvre, manouvrier, et de Marie Marguerite Carouge ; Marie Thérèse Petit, fille, âgée de dix huit ans, née à Villers le trente janvier 1787, fille de défunt Pierre Petit et de défunte Marie Thérèse Angélique Drapier ; tous domiciliés dans cette commune. (orthographe en partie modernisée)",
+        "personnes_citees": [
+          {
+            "nom": "Barthelemy Lefèvre",
+            "role": "père de l'époux, présent",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Marguerite Carouge",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Pierre Petit",
+            "role": "père de l'épouse, décédé"
+          },
+          {
+            "nom": "Marie Thérèse Angélique Drapier",
+            "role": "mère de l'épouse, décédée"
+          },
+          {
+            "nom": "Joseph Carouge",
+            "role": "témoin, oncle de l'époux",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Guillaume Joseph Petit",
+            "role": "tuteur et oncle de l'épouse",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Antoine Balthazar Dodement",
+            "role": "témoin, oncle de l'épouse",
+            "metier": "maçon"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 145
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "20 MAR 1843",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190 (1840-1859)",
+        "vue": "85",
+        "url": "https://archives.aisne.fr/ark:/63271/vta990777258d9237b2/daogrp/0/85",
+        "transcription": "[acte n° 14, du « vingt & unième » [?] mars 1843, 10 h du matin] Jean Baptiste Lefebvre âgé de vingt huit ans manouvr[ier] & Ferdinand Lefebvre âgé de vingt trois ans manouvri[er], tous deux demeurant à Villers sur Fère […] Jean Barthelemi Lefebvre âgé de soixante neuf ans, garde champêtre, domicilié à Villers sur Fère, né audit Villers, fils de défunt Barthelemi Lefebvre & de défunte Marie Marguerite Carrouge, marié à Marie Thérèse Josephe Petit […] est décédé en sa demeure hier à neuf heures du soir ; les déclarants, tous deux enfants de la personne décédée.",
+        "personnes_citees": [
+          {
+            "nom": "Barthelemi Lefebvre",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Marguerite Carrouge",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Marie Thérèse Josephe Petit",
+            "role": "épouse"
+          },
+          {
+            "nom": "Jean Baptiste Lefebvre",
+            "role": "déclarant, fils",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Ferdinand Lefebvre",
+            "role": "déclarant, fils",
+            "metier": "manouvrier"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "garde champêtre"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "manouvrier (acte de naissance de son fils sosa 72, Villers-sur-Fère 1817) puis garde champêtre (mariage de 1843). (2026-12-21)",
+    "Naissance du 18 mai 1774 à Villers-sur-Fère citée dans son acte de mariage (5Mi1189 vue 153). Acte de baptême à voir. (2026-12-22)",
+    "Jour du décès à confirmer : le quantième de l'acte est ajouté en interligne et lu « vingt & unième » [?] ; la table décennale (5Mi0006 vue 11) a été lue « 24 ou 26 mars ». Le 20 mars 1843 est aussi le jour du mariage de son fils sosa 72 à Beuvardes, où il avait consenti par acte notarié la veille. (2026-12-22)",
+    "Table décennale relue à fort zoom : « 24 mars » [1843] (5Mi0006 vue 11, n° 120), contre le 20 mars d'après l'acte. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500524"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

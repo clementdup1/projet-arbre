@@ -9,25 +9,129 @@
   "naissance": {
     "date": "15 FEB 1801",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, N 1793-1845 (an IX)",
+        "vue": "27/165",
+        "url": "https://archives.doubs.fr/ark:/25993/84kpmcj6wb05/1cb38eec-54f9-4298-b1c0-fd3272a3b38d",
+        "transcription": "Du vingt six du mois de pluviôse l'an neuf de la République. Acte de naissance de Claude Ligier Louis Roch, né le vingt six à quatre heures du matin, fils de Désiré Roch et de Généreuse Roch, profession de laboureur, demeurant à Provenchère, mariés, présenté par Désiré Roch père ; le sexe de l'enfant a été reconnu être mâle. Premier témoin, Ligier Honoré [?] Jeannin, âgé de trente ans, domicilié à [Liviron ?]. Second témoin, Marie Thérèse Migaud, âgée de vingt deux ans, domiciliée à Provenchère … Constaté par moi Modeste Augustin Boniface Roch, maire de Provenchère …",
+        "personnes_citees": [
+          {
+            "nom": "Désiré Roch",
+            "role": "père, déclarant",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Généreuse Roch",
+            "role": "mère"
+          },
+          {
+            "nom": "Ligier Honoré [?] Jeannin",
+            "role": "témoin",
+            "age": "30 ans"
+          },
+          {
+            "nom": "Marie Thérèse Migaud",
+            "role": "témoin",
+            "age": "22 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": "16 JAN 1837",
+    "date": "11 JAN 1837",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1793-1842",
+        "vue": "223-224/263",
+        "url": "https://archives.doubs.fr/ark:/25993/hcrs3ltxf8wd/c53f8dbb-543c-4764-8339-24f41f8c7ef5",
+        "transcription": "L'an mil huit cent trente sept, le onze du mois de jeanvier après midi … le sieur Roch Claude Ligier Louis, né à Provencher le vingt six pluviôse an neuf (15 jeanvier 1801) [sic, 26 pluviôse an IX = 15 février 1801], préposé des Douanes royales résidant à Fournet de cette commune, fils majeur de feu Désiré Roch, décédé à Provencher le dix huit février dix huit cent dix neuf, et de Anne Généreuse Roch, âgée de soixante quatorze ans, cultivatrice résidant à Provencher, présente et consentante ; et demoiselle Marie Julie Mélitinne Bourgeois, née à Damprichard le trois messidor an douze (22 juin 1804), cultivatrice résidante à la Combe au Faivre de Damprichard, fille majeure de Jacque François Bourgeois, âgé de soixante douze ans, cultivateur, et de Marie Thérèse Eléonore Farine, âgée de soixante dix ans, consentants …",
+        "personnes_citees": [
+          {
+            "nom": "Désiré Roch",
+            "role": "père de l'époux, décédé à Provenchère le 18 février 1819"
+          },
+          {
+            "nom": "Anne Généreuse Roch",
+            "role": "mère de l'époux, présente",
+            "age": "74 ans",
+            "metier": "cultivatrice"
+          },
+          {
+            "nom": "Jacques François Bourgeois",
+            "role": "père de l'épouse, présent",
+            "age": "72 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Thérèse Eléonore Farine",
+            "role": "mère de l'épouse",
+            "age": "70 ans"
+          },
+          {
+            "nom": "François Léonard Racine",
+            "role": "témoin",
+            "age": "34 ans",
+            "metier": "préposé des douanes"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 97
   },
   "deces": {
     "date": "20 MAY 1852",
     "lieu": "luisans-25",
     "lieu_texte": "Luisans, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Luisans, NMD 1833-1852, décès n° 3 de 1852",
+        "vue": "182/183",
+        "url": "https://archives.doubs.fr/ark:/25993/fv8234tmdprl/a819cbe3-a709-4672-a8cf-b487c144c4ee",
+        "transcription": "L'an dix huit cent cinquante deux, le vingtième jour du mois de mai, à dix heures du matin, pardevant nous Millot, Ferréol, maire … de Luisans … sont comparus Jacquet, Théophile, âgé de quarante deux ans, cultivateur domicilié au Tartot, territoire de la commune de Luisans, et Claude François Querry, âgé de quarante neuf ans, instituteur à Luisans, lesquels nous ont déclaré que le présent jour à cinq heures du matin Roch, Claude Ligier Louis, âgé de cinquante et un ans, retraité des douanes, fils de feu Pierre Simon en son vivant demeurant à Provenchère, est décédé en son domicile au Tartot, commune de Luisans …",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Simon [Roch]",
+            "role": "père selon l'acte (Désiré selon la naissance et le mariage)"
+          },
+          {
+            "nom": "Théophile Jacquet",
+            "role": "déclarant",
+            "age": "42 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Claude François Querry",
+            "role": "déclarant",
+            "age": "49 ans",
+            "metier": "instituteur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -162,10 +266,15 @@
       "note": "cite la personne (deces BEF 16 APR 1859)"
     }
   ],
-  "notes": [],
+  "notes": [
+    "mariage : date « 16 JAN 1837 » remplacée par « 11 JAN 1837 » (2026-12-22)",
+    "Mariage 1837 : né le 26 pluviôse an IX = 15 février 1801 ; l'acte convertit à tort « 15 janvier 1801 ». Acte de naissance à voir. (2026-12-22)",
+    "Naissance 1801 : page de gauche, acte du haut ; confirme que le « 15 janvier 1801 » de l'acte de mariage est une erreur de conversion. (2026-12-22)",
+    "Décès 1852 : mort chez lui au Tartot, hameau de Luisans. Identité retenue sur les trois prénoms, l'âge exact (51 ans), les douanes et Provenchère ; l'acte ne cite ni épouse ni mère et dit le père « Pierre Simon », nom du grand-père selon MyHeritage (sosa 384). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500168",
     "ancien_projet": "P0043"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

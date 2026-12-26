@@ -1,0 +1,50 @@
+{
+  "sosa": 643,
+  "generation": 9,
+  "nom": "Eeckhout",
+  "prenoms": "Maria Anna",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1703",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "26 JAN 1783",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, registre b1-p104, b1-p104-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/b1-p104.htm#b1-p104-i1",
+        "transcription": "overlijdensakte, 28/01/1783, Meilegem, p *** ; b1-p104-i1, overledene, Marianna Eekhout, +26-01-1783 ; tekst, circa 10mam vespertinam obiit et 28a hujusdem sepulta in caemiterio est vidua Joannis Willecom anno aetatis suae circiter octogesimo ; registrator, C. P. De Leener, ita testor deservitor in Meyleghem | image : http://search.arch.be/nl/zoeken-naar-archieven/zoekresultaat/inventaris/rabscan/eadid/BE-A0517_109887_108684_DUT/inventarisnr/I109887108684515/level/file/scan-index/56/foto/517_0900_000_00270_000_0_0001",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=185674 : https://www.prosapia.be/codigav2.php?p=185674 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

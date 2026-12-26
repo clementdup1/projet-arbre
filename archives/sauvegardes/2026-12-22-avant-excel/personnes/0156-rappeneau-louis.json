@@ -1,0 +1,45 @@
+{
+  "sosa": 156,
+  "generation": 7,
+  "nom": "Rappeneau",
+  "prenoms": "Louis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 157
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "vivant le 2 oct 1831 (consentement notarié au mariage de son fils Jean), propriétaire, domicilié à Sérée, commune de Saint-André (Nièvre) ; acte de mariage de sosa 78, AD Aisne 5Mi1165 vue 352 (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500536"
+  },
+  "maj_le": "2026-12-21"
+}

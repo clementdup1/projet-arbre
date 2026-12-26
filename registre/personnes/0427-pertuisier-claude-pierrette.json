@@ -1,0 +1,51 @@
+{
+  "sosa": 427,
+  "generation": 8,
+  "nom": "Pertuisier",
+  "prenoms": "Claude Pierrette",
+  "sexe": "F",
+  "pere": 854,
+  "mere": 855,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "30 JUN 1804",
+    "lieu": "noel-cerneux-25",
+    "lieu_texte": "Noël-Cerneux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D an V-1912 (an XII)",
+        "vue": "24",
+        "url": "https://archives.doubs.fr/ark:/25993/6qvgztpljxmd/69bd8580-f128-4c95-b506-86a67aa5b9eb",
+        "transcription": "11 messidor an XII, Claude Pierrette Pertuisier, veuve de feu Jean Claude Tournier, âgée de quatre-vingt-quatre ans, cultivatrice au Noël-Cerneux, fille de feu Jean Baptiste Pertuisier et de Barbe Jacquot, décédée le même jour à sept heures du soir. Déclarant Pierre Joseph Tournier, son fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de Marie Antoine Tournier (Noël-Cerneux, 31 AUG 1773). « Jeanne Pierrette Pertuisier » au mariage de son fils Pierre Joseph (31 MAY 1768, vue 128). Prénom « Claude Pierrette » aussi au baptême de Pierre Joseph (7 NOV 1745, vue 38). (2026-12-24)",
+    "La table 1803-1812 donne à tort « 24 nivôse an 12 » (wjvq6n4t9zdx, vue 4). Née vers 1720, pas à Noël-Cerneux d'après le nom ; mariage avec Jean Claude Tournier absent de Noël-Cerneux en 1737-1745. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

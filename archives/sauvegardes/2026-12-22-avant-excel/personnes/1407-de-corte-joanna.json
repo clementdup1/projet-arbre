@@ -1,0 +1,49 @@
+{
+  "sosa": 1407,
+  "generation": 10,
+  "nom": "De Corte",
+  "prenoms": "Joanna",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "29 APR 1768",
+    "lieu": "paulatem-be",
+    "lieu_texte": "Paulatem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Paulatem, registre b1-p94, b1-p94-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Paulatem8/b1-p94.htm#b1-p94-i5",
+        "transcription": "overlijdensakte, 29/04/1768, Paulatem, p *** ; b1-p94-i5, overledene, Joanna De Corte, +29-04-1768 ; tekst, sacramentaliter confessa et extrema unctione praemunita obijt uxor Melchioris Van de Velde | image : https://genealogie.arch.be/517/517_0900_000_00405_000/0_0094",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=184450 : https://www.prosapia.be/codigav2.php?p=184450 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

@@ -1,0 +1,52 @@
+{
+  "sosa": 596,
+  "generation": 9,
+  "nom": "Mansart",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "13 JAN 1797",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1183 (an IV-1812)",
+        "vue": "22-23",
+        "url": "https://archives.aisne.fr/ark:/63271/vta8ddba9b9118a7cb6/daogrp/0/22",
+        "transcription": "Acte du 25 nivôse an V, décès le jour d'hier neuf heures du matin, de Jean Baptiste Mansart père […] avait exercé la profession de charron dans cette commune […] était veuf de Marie Madeleine Germain, âgé de quatre vingt quatre ans environ, natif de cette commune. Déclarants : Louis Jean Baptiste Mansart, charron, 45 ans et demi, et Pierre Martin Mansart, marchand à Beuvardes, 42 ans et demi, ses enfants ; Jean Boursin, bourrelier à Dravegny, beau-fils ; Pierre Joseph Boivin, cultivateur, neveu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Pierre Martin (Beuvardes, 9 JAN 1786, 5Mi1159 (1771-1787) vue 240) : charron à Sergy, présent. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né vers 1713, fils de Jacques Mansart et de Marguerite Catherine Leclerc (georgesdurand). (2026-12-25)",
+    "84 ans à son décès, né à Sergy vers 1712-1713 ; charron. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

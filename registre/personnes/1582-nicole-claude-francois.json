@@ -1,0 +1,40 @@
+{
+  "sosa": 1582,
+  "generation": 10,
+  "nom": "Nicole",
+  "prenoms": "Claude François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "maître tailleur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Maître tailleur, vivant et témoin : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). Piste Geneanet (niveau C, non vérifiée) : 1700-1775, marié en 1735 (arbre de rfricot1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

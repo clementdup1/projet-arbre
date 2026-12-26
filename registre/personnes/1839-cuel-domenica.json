@@ -1,0 +1,68 @@
+{
+  "sosa": 1839,
+  "generation": 10,
+  "nom": "Cuel",
+  "prenoms": "Domenica",
+  "sexe": "F",
+  "pere": 3678,
+  "mere": 3679,
+  "naissance": {
+    "date": "19 MAY 1656",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMX",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMX",
+        "transcription": "Domenica Cuel : naissance 19 MAY 1656. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "19 MAY 1656",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMX",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMX",
+        "transcription": "Domenica Cuel : bapteme 19 MAY 1656. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 1838
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche KN16-VMX), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

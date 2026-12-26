@@ -1,0 +1,114 @@
+{
+  "sosa": 592,
+  "generation": 9,
+  "nom": "Cellier",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 1184,
+  "mere": 1185,
+  "naissance": {
+    "date": "31 OCT 1711",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case G68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "252",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/252",
+        "transcription": "Le premier jour de novembre mil sept cent onze a été baptisé Pierre né d'un jour, fils de Jacques Cellier et de Marie Le Vasseur sa femme, de légitime mariage ; le parrain Pierre Levasseur, la marraine Nicolle Chobert [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 MAR 1745",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case I68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "206",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/206",
+        "transcription": "Pierre Cellier manouvrier, habitant de cette paroisse, âgé d'environ trente deux ans, veuf de Marie Marguerite Moutonnet, et Marie Anne Le Bocq, fille mineure d'Alexandre Le Bocq maître d'école audit Beuvardes et de Marie Anne Guyart, âgée d'environ vingt trois ans ; présents les père et mère de l'épouse, Pierre Cellier neveu paternel de l'époux, Alexandre Le Bocq maréchal.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 593
+  },
+  "deces": {
+    "date": "9 AUG 1763",
+    "lieu": "mont-saint-pere-02",
+    "lieu_texte": "Mont-Saint-Père, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case G68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1106 (1751-1773)",
+        "vue": "109",
+        "url": "https://archives.aisne.fr/ark:/63271/vta579f5fbce4f3bbd9/daogrp/0/109",
+        "transcription": "L'an mil sept cent soixante trois le dix aoust a été inhumé dans le cimetière de cette paroisse Pierre Cellier barbeton [?] de la paroisse de Beuvarde epoux de Marie Anne le Boc decedé de la veille agé de cinquante un an au convoy du quel ont assisté Pierre Cellier, Antoine Cellier ses enfants manouvriers et Louis Guiart oncle charron tous trois de la paroisse de Beuvarde.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « CELLIER Pierre » (2026-12-22)",
+    "Veuf de Marie Marguerite Moutonnet en 1745 ; environ 32 ans, soit né vers 1713 (arbre Excel : 31 OCT 1711). L'acte de 1745 ne nomme pas ses parents : son premier mariage devrait les nommer. (2026-12-24)",
+    "Mort avant le 8 JUN 1773 (mariage de son fils). « Femme en secondes noces de feu Pierre Cellier » au décès de sa femme en 1775. (2026-12-24)",
+    "Le lien avec ce baptême repose sur le nom, le lieu et l'âge (environ 32 ans en mars 1745) ; son premier mariage, avec Marie Marguerite Moutonnet (Beuvardes, vers 1733-1744), devrait nommer ses parents. (2026-12-24)",
+    "51 ans à son décès, donc né vers 1712, ce qui concorde avec le baptême du 31 OCT 1711. Fils Pierre et Antoine présents. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

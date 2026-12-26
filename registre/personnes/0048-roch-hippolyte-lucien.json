@@ -104,9 +104,35 @@
   "deces": {
     "date": "26 APR 1887",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1873-1912",
+        "vue": "103/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/42599ba5-f3c1-4e42-82af-d0de407bc112",
+        "transcription": "N° 7, Décès de Roch Lucien. L'an 1887, le vingt-six du mois d'avril, à cinq heures du soir, devant nous Pierre Ernest, maire de Charquemont … sont comparus Roch Jules, âgé de vingt-quatre ans, et Régnier Louis, âgé de quarante-sept ans, les horlogers domiciliés à Charquemont, le premier fils et le second voisin du défunt ; lesquels ont déclaré que Roch Lucien, âgé de cinquante ans, horloger, domicilié à Charquemont, époux de Poncot [?] Herminie, est décédé en son domicile ce présent jour à onze heures du matin ; ajoutant que le défunt était né à Charquemont le vingt-trois février 1837 et qu'il était fils de feu Roch Louis et de feue Bourgeois Marie Julie.",
+        "personnes_citees": [
+          {
+            "nom": "Jules Roch",
+            "role": "déclarant, fils",
+            "age": "24 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Louis Régnier",
+            "role": "déclarant, voisin",
+            "age": "47 ans",
+            "metier": "horloger"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -151,10 +177,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décès le 26 avril 1887 à 11 h, acte dressé à 17 h (n° 7, page de droite, bas). Fils Jules Roch, 24 ans (né vers 1863). Parents « feu Roch Louis » et « feue Bourgeois Marie Julie » : donc déjà décédés en 1887. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500165",
     "ancien_projet": "P0011"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

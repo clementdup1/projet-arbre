@@ -1,0 +1,82 @@
+{
+  "sosa": 2394,
+  "generation": 11,
+  "nom": "Bouché",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": 4788,
+  "mere": 4789,
+  "naissance": {
+    "date": "1 JUL 1667",
+    "lieu": "coulonges-cohan-02",
+    "lieu_texte": "Coulonges-Cohan, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1170 (1588-1718)",
+        "vue": "128",
+        "url": "https://archives.aisne.fr/ark:/63271/vta71e76300bbf9a924/daogrp/0/128",
+        "transcription": "Le premier jour du mois de juil[let] a esté baptisé Anthoine filz de Nicolas Boucher et de Marie Thibaut ses père et mère. Le parin Anthoine Boucher, sa marine Jehanne De hie [?]. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "21 FEB 1702",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "152",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/152",
+        "transcription": "Antoine Bouché, de la paroisse de Coulonge, fils de Nicolas Bouché, marchand, et de Marie Thibaut ; Louise Chapron, de cette paroisse, fille de Jacque Chapron, aussi marchand, et de Marie Margrite [?] Blanchet. Présents : Antoine Bouché, Jacques, Gille, Nicolas et Claude Chapron.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2395
+  },
+  "deces": {
+    "date": "1 FEB 1721",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "310",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/310",
+        "transcription": "1er février 1721, est décédé Antoine Bouché agé environ de cinquante ans. Présents : Hubert Lefebvre, Grégoire Blanzy, Toussaint Levasseur. (Femme non citée.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de sa fille Marie Catherine (Beuvardes, 24 JAN 1707, 5Mi1159 vue 192). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Beuvardes le 21 FEB 1702, né à Coulonges le 1 JUN 1667, laboureur, mort à Beuvardes le 1 FEB 1721, fils de Nicolas Bouché et Marie Thibault (dvaudois). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

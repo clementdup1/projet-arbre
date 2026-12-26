@@ -1,0 +1,43 @@
+{
+  "sosa": 406,
+  "generation": 8,
+  "nom": "Riot",
+  "prenoms": "Jean Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "24 NOV 1734",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 APR 1774",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 407
+  },
+  "deces": {
+    "date": "3 MAR 1808",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500578"
+  },
+  "maj_le": "2026-12-19"
+}

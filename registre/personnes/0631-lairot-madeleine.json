@@ -1,0 +1,67 @@
+{
+  "sosa": 631,
+  "generation": 9,
+  "nom": "Lairot",
+  "prenoms": "Madeleine",
+  "sexe": "F",
+  "pere": 1262,
+  "mere": 1263,
+  "naissance": {
+    "date": "3 APR 1701",
+    "lieu": "menades-89",
+    "lieu_texte": "Menades, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 248/1",
+        "vue": "27",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490c99f0739/daogrp/0/27",
+        "transcription": "Le six avril 1701 a été baptisée Magdelaine, fille née depuis trois jours du légitime mariage de Lazare Lairot laboureur à Menade et de Jeanne Rappeneaux. Parrain noble Jean Le Tors, conseiller au bailliage d'Avallon, marraine Marie Magdelaine Lebrun.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 630
+  },
+  "deces": {
+    "date": "26 MAR 1771",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 203/E 7",
+        "vue": "27",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346685995a72/daogrp/0/27",
+        "transcription": "Le vingt sept mars mil sept cent soixante et onze le corps de Marie [sic] Lairot, âgée d'environ soixante et dix ans, veuve de Sébastien Courcelle laboureur, morte la veille, a été inhumée en présence de Nicolas Chatelin son gendre et Marie Courcelle sa fille, de Pierre Courcelle son beau-fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie (Island, 9 JUN 1744, 2 E 203/1 vue 266) : présente ; un frère Jean, manouvrier à Menade. (2026-12-24)",
+    "Née vers 1701-1702 d'après son âge au mariage. Piste Geneanet : 1701-1771. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Menades le 3 APR 1701 (2 E 248/1, 27/305), morte à Island le 26 MAR 1771 (4E203/E7, 27/43) (dlhermitte1). (2026-12-25)",
+    "L'acte de décès l'appelle « Marie » ; identité sûre par le mari, l'âge, le gendre Nicolas Chatelain et la fille Marie Courcelle (sosas 314/315). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

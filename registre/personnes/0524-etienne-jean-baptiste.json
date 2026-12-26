@@ -1,0 +1,51 @@
+{
+  "sosa": 524,
+  "generation": 9,
+  "nom": "Etienne",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 FEB 1772",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/1",
+        "vue": "290",
+        "url": "https://archives.marne.fr/ark:/86869/90r68nzfv3td/81aa4435-3fe7-4533-b02d-c1e392a2ba52",
+        "transcription": "L'an de grace mil sept cent soixante et douze le 2e [?] jour de fevrier, est décédé Jean Baptiste Estienne laboureur, âgé de soixante treize ans environ, inhumé le lendemain. Présents : Jean Baptiste Estienne son fils, François [?] et Pierre Estienne ses frères, Nicolas, Jean et François Estienne ses neveux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Jean Baptiste (Virginy, 27 JAN 1777, 2 E 767/1 vue 315) : laboureur à Virginy, mort avant cette date. Piste Geneanet : vers 1699-1772. (2026-12-24)",
+    "73 ans à son décès, donc né vers 1699. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

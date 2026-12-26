@@ -1,0 +1,50 @@
+[
+ {
+  "sosa": 779,
+  "evenement": "naissance",
+  "date": "23 AUG 1703",
+  "lieu": "Les Hôpitaux-Vieux, Doubs, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Doubs",
+   "cote": "Les Hôpitaux, BMS 1694-1727",
+   "vue": "31",
+   "url": "https://archives.doubs.fr/ark:/25993/1nt82fjzcgs5/f2ef97bd-c141-4402-831a-2d624d7f7694",
+   "transcription": "Anne Huguette, fille de Denis Vincent Gresset, d'Entre-les-Fourgs, demeurant aux Hôpitaux-Neufs, cloutier, et de Simonne Cannelle, sa femme, est née et a été baptisée le vingt-trois d'août de l'an 1703 ; parrain Hugues Maire, des Hôpitaux, marraine Anne Cannelle."
+  }
+ },
+ {
+  "sosa": 1558,
+  "personne": {
+   "nom": "Gresset",
+   "prenoms": "Denis Vincent",
+   "sexe": "M"
+  },
+  "note": "D'Entre-les-Fourgs, cloutier aux Hôpitaux-Neufs ; père cité au baptême d'Anne Huguette, 23 AUG 1703."
+ },
+ {
+  "sosa": 1559,
+  "personne": {
+   "nom": "Cannelle",
+   "prenoms": "Simonne",
+   "sexe": "F"
+  },
+  "note": "Mère citée au baptême d'Anne Huguette, 23 AUG 1703."
+ },
+ {
+  "sosa": 1558,
+  "evenement": "mariage",
+  "date": "29 JAN 1701",
+  "lieu": "Jougne, Doubs, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Doubs",
+   "cote": "Jougne, BM 1688-1718",
+   "vue": "85",
+   "url": "https://archives.doubs.fr/ark:/25993/4wmxz18btn9q/3a85acf9-fdc4-4019-8045-8193626df32c",
+   "transcription": "Denis Vincent Gresset, d'Entre-les-Fourgs, et Simonne Cannelle, des Hôpitaux, après publication des bans dans les deux paroisses, ont contracté mariage, ayant obtenu dispense du troisième et quatrième degré de consanguinité, en présence de Claude François Maire (en marge : le vingt-neuf de janvier 1701)."
+  }
+ }
+]

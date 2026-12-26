@@ -1,0 +1,38 @@
+{
+  "sosa": 1583,
+  "generation": 10,
+  "nom": "Laude",
+  "prenoms": "Jeanne Louise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "BEF 26 JAN 1768",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dite décédée : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). Relevé CEGFC d'un décès de 1763 lié au couple, à ouvrir. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

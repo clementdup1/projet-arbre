@@ -1,0 +1,49 @@
+{
+  "sosa": 14832,
+  "generation": 13,
+  "nom": "Cramer",
+  "prenoms": "Andrea",
+  "sexe": "M",
+  "pere": 29664,
+  "mere": 29665,
+  "naissance": {
+    "date": "ABT 1584",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PQ1S-JKY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PQ1S-JKY",
+        "transcription": "Andrea Cramer : naissance ABT 1584. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PQ1S-JKY), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

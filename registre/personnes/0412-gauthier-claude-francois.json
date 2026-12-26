@@ -43,9 +43,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Ages cités : 70 ans en janvier 1798 (acte de décès de son épouse, sosa 413) → né vers 1728 ; 73 ans en septembre 1809 (mariage de son fils, sosa 206) → né vers 1736 ; cités ABT 1728 (MyHeritage) et ~1738 (hypothèse de Clément) à départager. Dit « de Morteau, négociant, résidant à la Grand'Combe-des-Bois » dans le baptême de son fils en 1777. Décédé avant 1816 (fils dit fils de « défunt »). (2026-12-21)",
+    "Mariage du 9 MAY 1774 : absent de la Grand'Combe-des-Bois (BMS 1737-1790, vues 261-264, année 1774 jusqu'à la clôture). (2026-12-24)",
+    "Mariage du 9 MAY 1774 : l'index MyHeritage le place à la Grand'Combe-des-Bois, mais la numérisation (d42tgch6s3jp) saute la double page qui le porte : la vue 261 finit au feuillet 2 (9 avril 1774), la vue 262 commence au feuillet 3 verso (23 juin), feuillet 4 en face. Image manquante à demander aux AD Doubs. Absent de Morteau (BMS 1769-1780, qv08g76k1bmn, vues 176-184). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500559"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

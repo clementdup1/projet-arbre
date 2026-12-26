@@ -1,0 +1,67 @@
+{
+  "sosa": 752,
+  "generation": 9,
+  "nom": "Lefebvre",
+  "prenoms": "Albert",
+  "sexe": "M",
+  "pere": 1504,
+  "mere": 1505,
+  "naissance": {
+    "date": "12 AUG 1720",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 001 (Abancourt, baptêmes 1610-1740)",
+        "vue": "94",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/2bz94fh6jdq0/78cc6a1a-5258-4963-89a6-4a42ab8e63ab",
+        "transcription": "Le 12 daoust 1720 est né et baptisé par la sage femme albert françois le fêure, et les cérémonies faictes à leglise le 13, fils de simon et marie dehez conjoincts : mesnagers. Parrain Nicolas Le Tellier, censier ; marraine Jeanne Colaux.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "18 DEC 1751",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 001 (Abancourt, BMS 1737-1792)",
+        "vue": "118",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/m8lfwp4t0cjx/201df7c0-d089-43bc-8afa-acfcf388d292",
+        "transcription": "Le dix huit de décembre est décédé albert lefebvre mena[ger], agé de 36 [?] ans environ epoux de marie barbe plateau […] inhumé le lendemain au cimetiere dabancourt. Témoins : J. Baptiste Delesaulx, Jean Jacques Momal.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de Henri Lefebvre (Haynecourt, 12 DEC 1803) : mort avant cette date, demeurait à Abancourt (Nord). (2026-12-24)",
+    "Mort avant le 18 JUL 1769 (mariage de son fils Henry, Haynecourt). (2026-12-24) (2026-12-24)",
+    "Écrit « lefeure », suivi d'un mot lu « iauliet [?] », au baptême de son fils Henri (Abancourt, 29 JAN 1747, vue 82). Mariage avant 1747 et sépulture à chercher à Abancourt (BMS 1737-1792). (2026-12-24)",
+    "Mariage cherché à Abancourt (BMS 1737-1792), vues 63-80 (mars 1744 à décembre 1746), sans succès. Reste 1-62 (1737-1744). (2026-12-24)",
+    "Mariage absent d'Abancourt de 1733 à 1740 (mariages 1610-1740, cl6q47wtjh83, vues 41-44) ; BMS 1737-1792 : vues 46, 48, 54, 61 et 63-80 lues. Reste 47, 49-53, 55-60, 62 (1741-1744). (2026-12-24)",
+    "Mariage avec Anne Barbe Plateau : piste Geneanet (arbre mimie83 et relevé), 29 ou 24 NOV 1744 à Sains-lès-Marquion (Pas-de-Calais, site bloqué). Environ 36 ans [?] déclarés à son décès, pour 31 d'après son baptême. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

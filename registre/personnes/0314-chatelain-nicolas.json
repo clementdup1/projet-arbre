@@ -1,0 +1,87 @@
+{
+  "sosa": 314,
+  "generation": 8,
+  "nom": "Chatelain",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 628,
+  "mere": 629,
+  "naissance": {
+    "date": "3 FEB 1724",
+    "lieu": "saint-andre-en-terre-plaine-89",
+    "lieu_texte": "Saint-André-en-Terre-Plaine, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 333/E 1 (1674-1746)",
+        "vue": "110",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490cb30c645/daogrp/0/110",
+        "transcription": "Baptême du 4 février 1724 : Nicolas Chatelin né [du jour précédent] et fils légitime de Claude Chatelin et de Françoise Soilly ; parrain Me Nicolas Teurdat [Teuvreau ?], marraine demoiselle Marie Françoise Angely.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 JUN 1744",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 203/1 (1691-1744)",
+        "vue": "266",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346685949a49/daogrp/0/266",
+        "transcription": "Nicolas Chatelin âgé de vingt ans, fils de feu Claude Chatelin vivant manouvrier aud. St André et de Françoise Soilly, et Marie Courcelle âgée de quinze ans, fille de feu Sébastien Courcelle vivant laboureur à […], paroisse d'Island, et de Madeleine Lairot. Présents : les deux mères ; François Chatellin, laboureur, oncle de l'époux ; Me Nicolas Teuvreau [?], marchand à St André, son parrain ; Edme Courcelle, laboureur, et Jean Lairot, manouvrier à Menade, oncles de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 315
+  },
+  "deces": {
+    "date": "19 NOV 1793",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 203/3 (1789-an IX)",
+        "vue": "57-58",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53466859b6361/daogrp/0/57",
+        "transcription": "Nicolas Chatelain laboureur demeurant à l'huis Bazin, natif de […] St André en terre pleine, âgé de soixante et douze [?] ans, mari de défunte Marie Courcel, et fils de Nicolas [?] Chatelain et de Françoise Sailly, de son vivant manouvrier à St André, est décédé aujourd'hui à six heures du matin. Déclarants : Lazare Magdelenat [?], laboureur, et Bernard Orbichon, manouvrier, à l'huis Bazin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur",
+    "métayer"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Nommé, défunt, dans l'acte de décès de sa fille sosa 157 (Saint-André-en-Morvan, 1819, 5Mi17 812 vue 549). Piste (arbre Geneanet joffroyp, niveau C) : 1724-1793, Island (Yonne). (2026-12-22)",
+    "Vivant le 17 septembre 1792, laboureur, au mariage de sa fille sosa 157 (Island, AD Yonne 4 E 203/E 8, vue 92). (2026-12-22)",
+    "Métayer à « l'huis Babin [?] », Island, au baptême de sosa 157 (4 mai 1770, 5 Mi 468/1 vue 141). (2026-12-22)",
+    "deces : date « BEF 6 SEP 1819 » remplacée par « 19 NOV 1793 » (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

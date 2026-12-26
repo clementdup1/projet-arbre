@@ -1,0 +1,51 @@
+{
+  "sosa": 198,
+  "generation": 7,
+  "nom": "Boichot",
+  "prenoms": "Antoine François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 199
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Joseph Delphine BOICHOTSIMONNIN",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=107392016&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500328"
+  },
+  "maj_le": "2026-12-19"
+}

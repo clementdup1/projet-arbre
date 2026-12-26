@@ -1,0 +1,59 @@
+{
+  "sosa": 626,
+  "generation": 9,
+  "nom": "Bussy",
+  "prenoms": "Léonard",
+  "sexe": "M",
+  "pere": 1252,
+  "mere": 1253,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "30 JUN 1738",
+    "lieu": "marigny-l-eglise-58",
+    "lieu_texte": "Marigny-l'Église, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 157/2 (1736-1760)",
+        "vue": "15",
+        "url": "https://archives.nievre.fr/ark:/60877/l5293sdcjrv6/ce683f51-7185-4e87-9f20-1b673a669056",
+        "transcription": "Le dernier juin 1738 […] mariage a été célébré entre Léonard Bussy fils majeur de feu Jaque Bussy et de peirrette C[…] de la paroisse de Quarrée, et gabrielle Bourdilliat fille de Damase Bourdilliat et de marguerite [Finot] de cette paroisse […] en présence de pierre gabon beau frère dudit marié, de damase Bourdilliat père de ladite mariée et de philippe [?] beau frère, et de Me Jean Dupard recteur d'école.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 627
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie (Quarré-les-Tombes, 29 JAN 1760, 4 E 318/E 5 vue 76) : manouvrier, mort avant cette date. (2026-12-24)",
+    "Piste Geneanet (joffroyp) : marié le 30 JUN 1738 à Marigny-l'Église (Nièvre) ; né vers 1715, fils de Jacques Bussy et Pierrette Cevesler. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort avant le 14 MAY 1745 (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

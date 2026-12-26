@@ -4,25 +4,68 @@
   "nom": "Glavier",
   "prenoms": "Marie Augustine Rosalie",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 318,
+  "mere": 319,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "13 APR 1777",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1753-1779)",
+        "vue": "155",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1c31040b2e2296a9/daogrp/0/155",
+        "transcription": "L'an mil sept cent soixante dix sept le treize avril est née en cette paroisse et le quatorze fut baptisée par moi prêtre soussigné chanoine régulier prémontré de l'abbaye de Chartreuve […] une fille issue du légitime mariage de Jean Baptiste Glavier meunier et de Marie Augustine Blin habitans de cette paroisse […] Marie Augustine Rosalie. Parrain Pierre Louis Charpentier ; marraine Marie Jeanne Glavier, fille mineure de Jean Glavier, laboureur à Sergy.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Glavier",
+            "role": "père",
+            "metier": "meunier"
+          },
+          {
+            "nom": "Marie Augustine Blin",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre Louis Charpentier",
+            "role": "parrain"
+          },
+          {
+            "nom": "Marie Jeanne Glavier",
+            "role": "marraine, fille de Jean Glavier, laboureur à Sergy"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 158
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "18 APR 1815",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "5Mi0004 (table décennale des décès, Cierges, 1813-1822)",
+        "vue": "5",
+        "url": "https://archives.aisne.fr/ark:/63271/vta966d402c0c97be0e/daogrp/0/5",
+        "transcription": "Glavier / Augustine Rosalie / 18 avril 1815",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +81,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "décédée avant le 28 déc 1831 ; acte de mariage de sa fille sosa 79 (2026-12-21)",
+    "Âge (27 ans) et naissance à Cierges cités dans son acte de mariage (15 janvier 1805, 5Mi1165 vue 19) ; domiciliée à Sergy à cette date. Les deux mères s'appellent Blin : parenté possible des époux, non dite dans l'acte. (2026-12-22)",
+    "naissance : date « ABT 1777 » remplacée par « 13 APR 1777 » (2026-12-22)",
+    "Décès du 18 avril 1815 d'après la table décennale (ni âge ni mari cités) ; trois semaines plus tôt, le 25 mars 1815, naît sa fille Marie Florentine Mercier (5Mi1165 an XII-1835, vue 158 ; morte le 19 juin 1815, vue 161). Acte non localisé après 2 essais : dans 5Mi1165, vues 157 à 161 lues, la page qui suit la vue 158 (14 avril) n'est pas à sa place. Prochaine piste : vues 162 à 179, puis 150 à 156. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500539"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

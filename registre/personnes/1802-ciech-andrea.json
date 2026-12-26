@@ -1,0 +1,84 @@
+{
+  "sosa": 1802,
+  "generation": 10,
+  "nom": "Ciech",
+  "prenoms": "Andrea",
+  "sexe": "M",
+  "pere": 3604,
+  "mere": 3605,
+  "naissance": {
+    "date": "30 APR 1628",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LJH7-ZSM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LJH7-ZSM",
+        "transcription": "Andrea Ciech : naissance 30 APR 1628. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "30 APR 1628",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LJH7-ZSM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LJH7-ZSM",
+        "transcription": "Andrea Ciech : bapteme 30 APR 1628. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "4 JUL 1656",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LJH7-ZSM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LJH7-ZSM",
+        "transcription": "Mariage Andrea Ciech x Magdalena Mittempergher, 4 JUL 1656. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1803
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LJH7-ZSM), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

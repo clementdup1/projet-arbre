@@ -1,0 +1,52 @@
+{
+  "sosa": 624,
+  "generation": 9,
+  "nom": "Rappeneau",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "26 JUL 1767",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 229/3",
+        "vue": "75",
+        "url": "https://archives.nievre.fr/ark:/60877/8nstwgp0fv27",
+        "transcription": "Le vingt six juillet mil sept cent soixante sept a été inhumé Antoine Rappeneau mort a Serée agé d'environ 80 ans, en presence de Marie Rosier sa femme, de Jean et françois Rappeneau ses enfants. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Jean (Quarré-les-Tombes, 29 JAN 1760, 4 E 318/E 5 vue 76) : manouvrier à Sérée (Saint-André-en-Morvan). (2026-12-24)",
+    "Piste Geneanet (joffroyp) : 1695 [?]-1783, fils de Vincent Rappeneau et Jeanne Marion. (2026-12-24)",
+    "Environ 80 ans en juillet 1767, donc né vers 1687 ; la piste « mort en 1783 » est écartée. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

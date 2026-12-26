@@ -1,0 +1,49 @@
+{
+  "sosa": 118488,
+  "generation": 16,
+  "nom": "Perpruner",
+  "prenoms": "Marco",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1506",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GL7S-JBV",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GL7S-JBV",
+        "transcription": "Marco Perpruner : naissance ABT 1506. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GL7S-JBV), non prouvé, à justifier. Même personne que sosa 57856 ; ascendants rangés sous 57856. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

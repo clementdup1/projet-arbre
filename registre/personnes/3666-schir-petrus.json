@@ -1,0 +1,67 @@
+{
+  "sosa": 3666,
+  "generation": 11,
+  "nom": "Schir",
+  "prenoms": "Petrus",
+  "sexe": "M",
+  "pere": 7332,
+  "mere": 7333,
+  "naissance": {
+    "date": "ABT 1599",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2JJ-WMS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2JJ-WMS",
+        "transcription": "Petrus Schir : naissance ABT 1599. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 JUN 1621",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2JJ-WMS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2JJ-WMS",
+        "transcription": "Mariage Petrus Schir x Cristina Ruela, 14 JUN 1621. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3667
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2JJ-WMS), non prouvé, à justifier. Autres graphies : Petrus Sgini. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,102 @@
+{
+  "sosa": 304,
+  "generation": 8,
+  "nom": "Bouchez",
+  "prenoms": "Charles Antoine",
+  "sexe": "M",
+  "pere": 608,
+  "mere": 609,
+  "naissance": {
+    "date": "7 FEB 1750",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BS73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "221",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/221",
+        "transcription": "Le sept février mil sept cent cinquante est né de légitime mariage de Nicolas Bouché manouvrier et de Jeanne Crapart un enfant mâle lequel a été baptisé le même jour sous les noms de Charles Antoine Christophe ; parrain Antoine De Lorme garçon, marraine Marie Catherine Crapart fille.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "13 DEC 1779",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "66",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/66",
+        "transcription": "L'an mil sept cent soixante dix neuf, le treize du mois de Décembre […] Charles Antoine Boucher, scieur de long, 29 ans, fils de défunt Liez Boucher, manouvrier, et de Jeanne Crapart, de la paroisse de Fer[e] [?], et Marie Charlotte Cheval, 28 ans, fille de Jean Baptiste Cheval, manouvrier, et de Marie Jeanne Dehut [?], de cette paroisse. Présents : Jeanne Crapart, mère et tutrice de l'époux ; père et mère de l'épouse ; Joseph Lequeux, manouvrier, beau-frère ; Remy Cuié [?], cousin germain paternel ; Nicolas Duflot [?], maçon à Sergy, cousin ; François Cheval, manouvrier, oncle paternel de l'épouse ; Adrien Legros, charbonnier, et Antoine Poret, vigneron, cousins issus de germains.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 305
+  },
+  "deces": {
+    "date": "18 JAN 1831",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BS73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1825-1840)",
+        "vue": "75",
+        "url": "https://archives.aisne.fr/ark:/63271/vta6baa142facedaa15/daogrp/0/75",
+        "transcription": "Acte n° 4, 18 janvier 1831 : Charles Antoine Bouchez, âgé de quatre-vingt-un ans, veuf de défunte Marie Charlotte Cheval, domicilié au susdit Fresnes, né à Sergy, fils de défunt Pierre Bouchez et de défunte Jeanne Crapart, décédé ce jour à deux heures en sa demeure ; déclarants Louis Joseph Bouchez, 46 ans, scieur de long [?], son fils, et Jean Jacques Moittié, 57 ans, lieutenant de dragons retraité, voisin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "maire de Fresnes en tardenois de 1808 à 1815"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOUCHEZ Charles Antoine » (2026-12-22)",
+    "Le prénom du père varie selon les actes : Nicolas (baptême 1750), Pierre (décès 1831), Liez ou Lié (mariage 1745, baptême d'une sœur Jeanne Françoise le 19 JAN 1746, vue 202). La mère est toujours Jeanne Crapart. Fils Louis Joseph Bouchez, né vers 1784-1785. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

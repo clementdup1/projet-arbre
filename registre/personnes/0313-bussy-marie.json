@@ -1,0 +1,65 @@
+{
+  "sosa": 313,
+  "generation": 8,
+  "nom": "Bussy",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 626,
+  "mere": 627,
+  "naissance": {
+    "date": "13 AUG 1739",
+    "lieu": "quarre-les-tombes-89",
+    "lieu_texte": "Quarré-les-Tombes, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 318/E 4 (1738-1752)",
+        "vue": "18",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346599de0e66/daogrp/0/18",
+        "transcription": "Le treize aoust est née et a été baptizée le quinze [?] marie fille de Gabriel[le] Bourdiliat sa mère et de Leonard Bussy son père de Menemois [?] ; le parrain a été françois Roulot et la marraine pierrette Gadon.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 312
+  },
+  "deces": {
+    "date": "10 APR 1806",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "5Mi17 812 (1800-1841)",
+        "vue": "306",
+        "url": "https://archives.nievre.fr/ark:/60877/mt17fwjpc93r/5fe37c30-b835-42db-8009-6656ccea33c8",
+        "transcription": "Acte n° 25, le dix[?] du mois d'avril 1806 : à huit heures du matin est décédée marie Bussy de Serée âgée de soixante cinq ans, fille [?] de [laissé en blanc]. Témoins : Nicolas Billiard, 45 ans, et Jean Magdelenat, 22 ans, propriétaires à Saint-André.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de sosa 156 (baptême du 17 septembre 1770, Saint-André-en-Morvan, 4 E 229/3 vue 100). Piste (arbre Geneanet joffroyp, niveau C) : 1739-1806, fille de Léonard Bussy et Gabrielle Bourdillat. (2026-12-22)",
+    "Baptême : l'année n'est pas écrite dans l'acte ; 1739 vient de la place dans le registre et d'un arbre Geneanet. Décès : ni mari ni parents nommés, quantième abîmé (le 10 d'après l'arbre) ; identité par le nom, le hameau de Sérée et l'âge (65 ans pour 66). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

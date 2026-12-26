@@ -18,11 +18,23 @@
     "voir": 830
   },
   "deces": {
-    "date": "8 NOV 1804",
+    "date": "7 NOV 1804",
     "lieu": "le-barboux-25",
-    "lieu_texte": "Le Barboux - 25210 - Doubs, Région Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Le Barboux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Le Barboux, D 1791-1852",
+        "vue": "38",
+        "url": "https://archives.doubs.fr/ark:/25993/75xhtj9dmszk/f862861a-ab9a-4742-a564-91aec1925267",
+        "transcription": "17 brumaire an XIII. Antoine Joseph Godot et François Xavier Roy, fils et beau-fils de la défunte, déclarent que Claude Françoise Henriet, 85 ans, cultivatrice, veuve de Jean Pierre Godot, est décédée le jour d'hier à dix heures du soir en la maison des frères Roy Daguet, partie de Bise du Barboux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +42,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 8 NOV 1804 » remplacée par « 7 NOV 1804 » (2026-12-24)",
+    "Décès le 16 brumaire an XIII = 7 novembre 1804, acte du 17 (= 8 novembre, date de MyHeritage). Née vers 1719 d'après son âge, au Noël-Cerneux d'après le baptême de sa fille (1753). (2026-12-24)",
+    "Naissance : aucune Henriet au Noël-Cerneux de 1718 à 1721 (B 1686-1736, vues 26-29). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500571"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

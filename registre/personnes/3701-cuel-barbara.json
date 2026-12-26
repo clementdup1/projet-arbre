@@ -1,0 +1,68 @@
+{
+  "sosa": 3701,
+  "generation": 11,
+  "nom": "Cuel",
+  "prenoms": "Barbara",
+  "sexe": "F",
+  "pere": 7402,
+  "mere": 7403,
+  "naissance": {
+    "date": "31 AUG 1626",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GKLY-5KJ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GKLY-5KJ",
+        "transcription": "Barbara Cuel : naissance 31 AUG 1626. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "31 AUG 1626",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GKLY-5KJ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GKLY-5KJ",
+        "transcription": "Barbara Cuel : bapteme 31 AUG 1626. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 3700
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GKLY-5KJ), non prouvé, à justifier. Autres graphies : Barbara Guel, Barbara Coilÿ. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

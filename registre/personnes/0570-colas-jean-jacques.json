@@ -1,0 +1,39 @@
+{
+  "sosa": 570,
+  "generation": 9,
+  "nom": "Colas",
+  "prenoms": "Jean Jacques",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Joseph (Les Hautes-Rivières (Failloué), 23 APR 1781, EDEPOT/HAUTES-RIVIERES/E 13 vue 44) : manouvrier, présent, signe ; paroisse de Nafraiture de droit. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Nafraiture le 25 JUL 1728, mort à Nafraiture le 13 AUG 1794, fils d'Henry Colas et Marie Ponsard ; remarié à Louette-Saint-Denis le 2 JUL 1761 (michdenoncin). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

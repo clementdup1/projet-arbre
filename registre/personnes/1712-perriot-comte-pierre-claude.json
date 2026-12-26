@@ -1,0 +1,38 @@
+{
+  "sosa": 1712,
+  "generation": 10,
+  "nom": "Perriot Comte",
+  "prenoms": "Pierre Claude",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de son fils Étienne Marc (Maîche, 3 AUG 1675, BMS 1644-1691, vue 60), sous le nom de « Petrus Claudius Perriot de Maiche ». (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

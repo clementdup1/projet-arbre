@@ -1,0 +1,75 @@
+{
+  "sosa": 563,
+  "generation": 9,
+  "nom": "Excoffier",
+  "prenoms": "Raymondine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "22 APR 1723",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case FY68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 562
+  },
+  "deces": {
+    "date": "15 JAN 1786",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case FY68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "4 E 206 (sépultures 1784-1787)",
+        "vue": "349",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/f981b1162b54812ee35083ec16844b65/daogrp/0/349",
+        "transcription": "L'an mil sept cent quatre vingt six et le quinze janvier est décédée vers les quatre heures après midi Raimondine Escoffier femme de Jean Claude Adam munie de tous les sacrements agée d'environ soixante deux ans et le lendemain elle a été ensépulturée dans le cimetière de Talloires.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « EXCOFFIER Raymondine » (2026-12-22)",
+    "Baptême cherché à Talloires (GG 1, 1430683) : rien au 22 AVR 1723 ; vues 43-45 (mars-mai 1722) et 49-51 (févr.-juil. 1723) lues ; restent 46-48 et 1724 et après. (2026-12-24) (2026-12-24)",
+    "Sépulture de 1786 : table de 4 E 206 (sépultures, f981b1162b54812ee35083ec16844b65, vue 2), Talloires : 1785 f° 189 [?], 1786 f° 225 [?], 1787 f° 313 [?] ; la vue 340 = Balmont, fin 1786. (2026-12-24)",
+    "Sépulture du 15 JAN 1786 : 4 E 206, Talloires 1786 = f° 225 d'après la table ; f° 214 = vue 331, f° 260 = vue 400 : essayer les vues 340-375. (2026-12-24)",
+    "Environ 62 ans à son décès (JAN 1786) : compatible avec le 22 APR 1723 de l'arbre Excel. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

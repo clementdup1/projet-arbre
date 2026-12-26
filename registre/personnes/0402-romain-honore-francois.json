@@ -1,0 +1,52 @@
+{
+  "sosa": 402,
+  "generation": 8,
+  "nom": "Romain",
+  "prenoms": "Honoré François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "22 JUN 1764",
+    "lieu": "trevillers-25",
+    "lieu_texte": "Trévillers, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Courtefontaine, S 1694-1792",
+        "vue": "55",
+        "url": "https://archives.doubs.fr/ark:/25993/mgns5f7b9wv4/a965c429-7458-43da-9d27-028587ac48ba",
+        "transcription": "Honoré François Romain, des Plains de Courtefontaine, totalement privé d'esprit et de raison, a fini sa vie, c'est-à-dire a été trouvé mort dans le bas de la tour du clocher de l'église de Trévillers, le 22 juin 1764, âgé de trente-quatre ans ; inhumé le lendemain au cimetière de Courtefontaine (acte en latin).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Des Plains-et-Grands-Essarts ; père cité au baptême (Chamesol, 1761, vue 139 ; enfant dite illégitime) et au décès (1820) de sa fille Anne Marie (sosa 201). (2026-12-24)",
+    "Né vers 1730 d'après son décès. (2026-12-24)",
+    "Pas de mariage avec Marie Anne Tournoux (enfant illégitime) : une fille posthume, Marie Josèphe, née à Chamesol en JUL 1764, a pour mère Anne Françoise Poupeney, son épouse (vue 151). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

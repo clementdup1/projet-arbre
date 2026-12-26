@@ -1,0 +1,65 @@
+{
+  "sosa": 148,
+  "generation": 7,
+  "nom": "Cellier",
+  "prenoms": "François Alexandre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 149
+  },
+  "deces": {
+    "date": "28 AUG 1833",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "autre",
+        "niveau": "C",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160",
+        "vue": "232",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf8c82d404a65d13f/daogrp/0/232",
+        "transcription": "Mention dans l'acte de mariage n°58 de 1844 de son fils (sosa 74) : « défunt François Alexandre Cellier, décédé en cette commune le vingt-huit août [1833 ?] ».",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Alexandre CELLIER & Marguerite Euphrasie LOURDEZ | Type de document : Wedding | Époux : Nom :Jean Baptiste Alexandre CELLIERNaissance :13 déc 1820issance :6 mar 181639;Aisne | Information supplémentaire : CAMUS",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "PISTE, pas une preuve : mention dans le mariage de son fils (1844) ; année 1833 à vérifier ; mort avant le 7 NOV 1844 en tout cas. Chercher l'acte de décès à Beuvardes. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500528"
+  },
+  "maj_le": "2026-12-21"
+}

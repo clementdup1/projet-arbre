@@ -1,0 +1,43 @@
+{
+  "sosa": 758,
+  "generation": 9,
+  "nom": "Hocquet",
+  "prenoms": "Jean Pierre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Béatrice (Raillencourt, 24 FEB 1789, 5 Mi 013 R 020 vues 219-220, « pierre hocquet ») : maçon à Raillencourt, vivant ; « jean pierre » au baptême de 1765 (vue 118). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort à Raillencourt le 1 APR 1801, né peut-être en 1730, fils de Pierre Hocquet et Magdeleine Delacroix (biloute620) ; enfants de 1756 à 1772 (mimie83). (2026-12-25)",
+    "À confirmer : décès de Pierre Hocquet, 72 ans, né à Raillencourt, fils de Pierre Hocquet et de Magdelaine Lacroix, le 31 MAR 1801 à Raillencourt (NMD 1800-1853, 5 Mi 013 R 021 vue 23), déclaré par son fils Pierre Joseph ; femme et métier non cités. Son mariage (vers 1750-1756) trancherait. (2026-12-25)",
+    "Journalier au baptême de ses enfants Catherine Josèphe (2 JUL 1756, vue 80) et Béatrice (8 DEC 1758, vue 91) à Raillencourt. Un Robert Hocquet, 27 ans, fils de Pierre et de Magdelaine Lacroix, s'y marie le 10 FEB 1756 (vue 79) : frère possible. Mariage avec Béatrice Bezet non vu en 1753, 1754 et 1756 ; 1755 incomplet ; 1748-1752 à lire (vues avant 72). (2026-12-25)",
+    "Mariage non trouvé à Raillencourt de février 1749 à fin 1752 (vues 56-67) ; à chercher à Sailly-lez-Cambrai. Un Pierre Hocquet, « jeune homme », est parrain et oncle à Raillencourt le 1 JUN 1749. Un Pierre Hocquet, journalier, 62 ans, meurt à Raillencourt le 5 MAY 1754 (vue 76) : père possible. (2026-12-25)",
+    "Sailly-lez-Cambrai n'a aucun registre en ligne avant 1812 : mariage introuvable par cette voie. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

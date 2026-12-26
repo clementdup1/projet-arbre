@@ -1,0 +1,48 @@
+{
+  "sosa": 29,
+  "generation": 4,
+  "nom": "Trojer",
+  "prenoms": "Giuseppina",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "arbre FamilySearch consulté par Clément (2026-12-21)",
+        "transcription": "Nom de la mère d'Olderico Filz : Giuseppina Trojer (graphies Troier / Trair). Non prouvé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère présumée de sosa 14 (arbre tiers, niveau C). Graphies Trojer / Troier / Trair. (2026-12-21)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-21"
+}

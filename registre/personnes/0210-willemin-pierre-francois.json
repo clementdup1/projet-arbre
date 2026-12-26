@@ -4,14 +4,24 @@
   "nom": "Willemin",
   "prenoms": "Pierre François",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 420,
+  "mere": 421,
   "naissance": {
-    "date": null,
+    "date": "1754",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case PM78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -23,11 +33,32 @@
     "conjoint": 211
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "27 JUN 1828",
+    "lieu": "goumois-25",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case PM78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1822-1912 (1828, 5e acte)",
+        "vue": "14",
+        "url": "https://archives.doubs.fr/ark:/25993/c0j2fnq3tzlw/bc9a80da-a53d-491d-b722-06687ec9a082",
+        "transcription": "Willemin Pierre François, âgé de quatre-vingt-deux ans, cultivateur domicilié à Montbaron, hameau de cette commune, veuf, fils de Jean Baptiste Willemin et de Marguerite Renaud, tous décédés en cette commune, est décédé ledit jour vingt-sept juin à huit heures en sa maison audit Montbaron. Déclarants Louis Mercier, son gendre, et Casimire Willemin, son neveu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +66,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 1828 » remplacée par « 27 JUN 1828 » (2026-12-24)",
+    "Âge dit 82 ans en 1828, soit une naissance vers 1746 (l'Excel dit 1754). « Pierre François Willemin, laboureur, 50 ans » témoin à Goumois en frimaire an VII (1798) : peut-être lui, né alors vers 1748. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500356"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

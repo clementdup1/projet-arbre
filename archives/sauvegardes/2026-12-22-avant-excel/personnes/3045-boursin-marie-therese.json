@@ -1,0 +1,38 @@
+{
+  "sosa": 3045,
+  "generation": 11,
+  "nom": "Boursin",
+  "prenoms": "Marie Thérèse",
+  "sexe": "F",
+  "pere": 6090,
+  "mere": 6091,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3044
+  },
+  "deces": {
+    "date": "10 SEP 1731",
+    "lieu": "graincourt-les-havrincourt-62",
+    "lieu_texte": "Graincourt-lès-Havrincourt, Pas-de-Calais,France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500449"
+  },
+  "maj_le": "2026-12-19"
+}

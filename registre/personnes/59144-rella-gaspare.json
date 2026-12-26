@@ -1,0 +1,49 @@
+{
+  "sosa": 59144,
+  "generation": 15,
+  "nom": "Rella",
+  "prenoms": "Gaspare",
+  "sexe": "M",
+  "pere": 118288,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1500",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5PY-RK4",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5PY-RK4",
+        "transcription": "Gaspare Rella : naissance ABT 1500. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G5PY-RK4), non prouvé, à justifier. Autres graphies : Gaspare Roele / Ruella. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,67 @@
+{
+  "sosa": 639,
+  "generation": 9,
+  "nom": "Prot",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": 1278,
+  "mere": 1279,
+  "naissance": {
+    "date": "23 DEC 1727",
+    "lieu": "trelou-sur-marne-02",
+    "lieu_texte": "Trélou-sur-Marne, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1146 (1668-1729)",
+        "vue": "691",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa34eb9cdaf0d9160/daogrp/0/691",
+        "transcription": "L'an 1727 le 23e decembre a eté baptizée une fille a Nicolas Prat et Marie Anne Dorgemont ses pere et mere mariez ensemble et habitans de cette paroisse, Marie Anne. Parein Louis Dorgemont, mareine Nicolle Petit. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 638
+  },
+  "deces": {
+    "date": "5 OCT 1807",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (an XII-1835)",
+        "vue": "45-46",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0f3e7c4f1ce382a5/daogrp/0/45",
+        "transcription": "5 octobre 1807 : Marie Anne Prast, âgée d'environ quatre vingt ans, veuve de Nicolas Blin laboureur, née en la commune de Trélou, est décédée en la maison de Pierre Charpentier menuisier à trois heures du matin. Déclarants : Jean Baptiste Blin, charron, fils, et Charles Mercier, maçon, beau-fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Augustine (Cierges, 5Mi1165 (1753-1779) vues 132-133, 10 JAN 1774) : de Cierges, vivante et présente. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : baptisée à Trélou-sur-Marne le 23 DEC 1727 (5Mi1146 1668-1729, 691/725), morte à Cierges le 5 OCT 1807 (1803-1835, 45-46/410), sage-femme (genea12018, sous « Prat »). (2026-12-25)",
+    "« Prast » à son décès ; l'acte ne nomme pas ses parents mais confirme la naissance à Trélou. (2026-12-25)",
+    "« Prat » à son baptême, « Prast » à son décès. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -7,31 +7,129 @@
   "pere": 156,
   "mere": 157,
   "naissance": {
-    "date": "ABT 1799",
-    "lieu": "saint-andree-58",
-    "lieu_texte": "Saint-Andrée, Nièvre, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "5 NOV 1798",
+    "lieu": "saint-andre-en-morvan-58",
+    "lieu_texte": "Saint-André-en-Morvan, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "5Mi17 811",
+        "vue": "70",
+        "url": "https://archives.nievre.fr/ark:/60877/7tp8g1wnbz5s/29eac0e3-cd3b-4a25-b951-71a29ed7a057",
+        "transcription": "Cejourd'hui quinze Brumaire an sept de la république française à sept heures du matin en ma maison faute de maison commune ont comparu pardevant moi Claude François Meunier agent municipal de la commune de saint André canton de Lormes département de la Nièvre … Louis Rappeneau propriétaire à Serée commune dudit saint André, assisté de Jean Jolly dudit Serée âgé de trente ans et de Marie Jeanne Traîné [?] aussi de Serée âgée de vingt deux ans, a déclaré à moi dit agent que Marguerite Chastelin sa femme est accouchée d'aujourd'hui environ les quatre heures du matin d'un garçon qu'il m'a représenté, [auquel il] a donné le prénom de Jean … père de l'enfant ainsi que les témoins ont déclaré ne savoir signer",
+        "personnes_citees": [
+          {
+            "nom": "Louis Rappeneau",
+            "role": "père, déclarant",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Marguerite Chastelin",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Jolly",
+            "role": "témoin",
+            "age": "30 ans"
+          },
+          {
+            "nom": "Marie Jeanne Traîné [?]",
+            "role": "témoin",
+            "age": "22 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "28 DEC 1831",
     "lieu": "cierges-02",
-    "lieu_texte": "Cierges, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165",
+        "vue": "352-353",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0f3e7c4f1ce382a5/daogrp/0/352",
+        "transcription": "Acte n° 17. L'an 1831, le 28 décembre, devant Gandon Nicolas Claude, maire de Cierges, ont comparu Jean Rappeneau, âgé de 32 ans, domestique, natif de Sérée, commune de Sainte-André [Saint-André], canton de Lormes, Nièvre, fils majeur de Louis Rappeneau, propriétaire, domicilié à Sérée, et de défunte Marguerite Chatelin, en son vivant domiciliée à Sérée (consentement du père par acte notarié du 2 octobre 1831) ; et Marie Florinne Mercier, âgée de 22 ans, chez son père, née et domiciliée à Cierges, fille majeure d'Antoine Mercier, maçon, né et domicilié à Cierges, ici présent et consentant, et de défunte Marie Augustine Rosalie Glavier. Publications à Cierges les 13 et 20 novembre 1831 et à Saint-André les 20 et 27 novembre. Témoins : Jean Baptiste Blin, 77 ans, propriétaire, ami de l'époux ; Hubert Blin, 67 ans, cultivateur, ami de l'époux ; Charles Herblin, 52 ans, cultivateur, oncle paternel de l'épouse ; Jean Louis Pognant, 34 ans, charron, cousin germain paternel de l'épouse. Les époux ont déclaré ne savoir signer.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Rappeneau",
+            "role": "père de l'époux",
+            "metier": "propriétaire"
+          },
+          {
+            "nom": "Marguerite Chatelin",
+            "role": "mère de l'époux (défunte)"
+          },
+          {
+            "nom": "Antoine Mercier",
+            "role": "père de l'épouse",
+            "metier": "maçon"
+          },
+          {
+            "nom": "Marie Augustine Rosalie Glavier",
+            "role": "mère de l'épouse (défunte)"
+          },
+          {
+            "nom": "Charles Herblin",
+            "role": "témoin, oncle paternel de l'épouse",
+            "age": "52 ans"
+          },
+          {
+            "nom": "Jean Louis Pognant",
+            "role": "témoin, cousin germain de l'épouse",
+            "age": "34 ans"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
     "conjoint": 79
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "7 MAY 1869",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DS84",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190 (1860-1882)",
+        "vue": "101",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaaec590be0f03fada/daogrp/0/101",
+        "transcription": "Acte n° 6 du 8 mai 1869 : hier sept mai à dix heures du soir, Jean Rappeneau, manouvrier, 69 ans et six mois, né à Saint-André (Nièvre) le 28 octobre 1799, fils des défunts Louis Rappeneau et Marguerite Chatelain, décédés à Saint-André, marié à Florine Mercier, 60 ans, est décédé en sa demeure à Fresnes. Déclarants : Louis Charles Guidet, 37 ans, manouvrier à Courmont, gendre ; Louis Arsène Rappeneau, 27 ans, employé au chemin de fer, second fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "domestique"
+  ],
   "residences": [],
   "indices": [
     {
@@ -43,9 +141,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 1799 » remplacée par « ABT 1801 » (2026-12-21)",
+    "âge (52 ans) cité dans l'acte de naissance de sa fille sosa 39, 4 mars 1853 (2026-12-21)",
+    "naissance : date « ABT 1801 » remplacée par « ABT 1799 » (2026-12-21)",
+    "âge (32 ans) et lieu (Sérée, commune de Saint-André, canton de Lormes) cités dans son acte de mariage du 28 déc 1831 ; l'acte de 1853 donnait 52 ans (2026-12-21)",
+    "naissance : date « ABT 1799 » remplacée par « 5 NOV 1798 » (2026-12-21)",
+    "né à Sérée (15 brumaire an VII) ; parents domiciliés à Sérée, ne signent pas ; mère écrite « Chastelin » (registre : Chatelin) (2026-12-21)",
+    "L'acte de décès le dit né le 28 octobre 1799 ; l'acte de naissance vu (5 NOV 1798) est gardé. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500395"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

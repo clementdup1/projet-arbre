@@ -1,0 +1,82 @@
+{
+  "sosa": 2404,
+  "generation": 11,
+  "nom": "Braale",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 4808,
+  "mere": 4809,
+  "naissance": {
+    "date": "11 OCT 1665",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1235 (1607-1679)",
+        "vue": "229",
+        "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/229",
+        "transcription": "Le 11 octob 1665 fut baptisé pierre, filz de nicolas bralle et de nicolle de may, le parin nicolas chapron, la marine henriette [?] marie bossin [?]. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 NOV 1691",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "109",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/109",
+        "transcription": "entre Pierre Brasle et Marie Levasseur, tous deux de cette paroisse. Témoins : Toussaint Levasseur père, Pierre Fleuret, Laurens Lhermitte, Jacques Hiraux [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2405
+  },
+  "deces": {
+    "date": "16 AUG 1694",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "128",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/128",
+        "transcription": "Le 16e août 1694 a esté inhumé Pierre Brasle âgé de vingt-huit ans ou environ. Témoins : Toussaint Levasseur, Pierre Dembreine. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Braale x Philippon (Beuvardes, 8 OCT 1715, 5Mi1159 1669-1721 vue 274) : « feu Pierre Brale ». Piste Geneanet (levistrejp) : 1665-1694. (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : né le 11 OCT 1665 (229/303 antérieur), mariage 20 NOV 1691 (109/314), mort le 16 AUG 1694 (128/314), fils de Nicolas Braslé et de Nicole de May ; veuf de Françoise Marguerite Guillaume. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

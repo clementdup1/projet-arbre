@@ -1,0 +1,77 @@
+{
+  "sosa": 140,
+  "generation": 7,
+  "nom": "Favre",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": 280,
+  "mere": 281,
+  "naissance": {
+    "date": "1782",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint Jorioz, Haute-Savoie, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GS78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1805",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GW78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 141
+  },
+  "deces": {
+    "date": "20 JUL 1840",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Ardennes (acte de mariage Favre×Barbason, 3 DEC 1844, n° 11)",
+        "cote": "2E402 3",
+        "vue": "55",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "fils majeur de défunt François Favre, décédé marchand colporteur audit Saint-Jorioz le vingt juillet mil huit cent quarante, comme il est constaté par l'extrait de son acte de décès délivré audit lieu le vingt huit août 1844 par M. Besson curé recteur …",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "marchand colporteur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500398"
+  },
+  "maj_le": "2026-12-22"
+}

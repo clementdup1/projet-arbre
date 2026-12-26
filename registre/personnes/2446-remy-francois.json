@@ -1,0 +1,82 @@
+{
+  "sosa": 2446,
+  "generation": 11,
+  "nom": "Remy",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": 4892,
+  "mere": 4893,
+  "naissance": {
+    "date": "14 MAR 1660",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190 (1645-1670)",
+        "vue": "35",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1d1d725c86ad8b2e/daogrp/0/35",
+        "transcription": "Le dimanche 14 mars 1660 fut baptizé francois fils de Antoine remy et de marie bouet, le parain francois quillart la maraine Jeanne le grand. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 MAY 1685",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "91",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/91",
+        "transcription": "françois Remy tisserand aagé de vingt cinq ans fils d'Anthoine Remy aussy tisserand et de Marie Bouet [?], et Marie Blin aagée de dix neuf ans fille de Nicolas Blin manouvrier et de Marguerite Aubert. Présents : les deux pères ; Louis Remy, frère ; Michel Aubert, Hubert Lamé, Pierre Guyart, Pierre Dayart [?], oncles de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2447
+  },
+  "deces": {
+    "date": "28 APR 1730",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "204",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/204",
+        "transcription": "Le vingt huitième Avril 1730 a été enterré françois Remy tixerend agé de soixante et dix ans. Signent Demoulin, André Petrus [?]. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Jeanne (Fresnes, 27 NOV 1714, 5Mi1175 vue 156) : tisserand [?], présent. Piste Geneanet (dlhermitte1) : 1660-1730. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Fresnes le 14 MAR 1660 (5Mi1190, 35/83), mort à Fresnes le 28 APR 1730 (204/271), mariage à Fresnes le 14 MAY 1685 (91/271), fils d'Anthoine Remy, tisserand (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

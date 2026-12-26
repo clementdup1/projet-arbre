@@ -1,0 +1,48 @@
+{
+  "sosa": 154,
+  "generation": 7,
+  "nom": "David",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1775",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 155
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "charpentier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "vivant et consentant au mariage de sa fille sosa 77 (27 janvier 1830), charpentier à Fresnes (2026-12-21)",
+    "âge (34 ans) cité dans l'acte de naissance de sa fille sosa 77 (21 février 1809), charpentier à Fresnes (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500534"
+  },
+  "maj_le": "2026-12-21"
+}

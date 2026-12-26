@@ -9,30 +9,156 @@
   "naissance": {
     "date": "30 OCT 1846",
     "lieu": "fresnes-en-tardenois-02",
-    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1176",
+        "vue": "63",
+        "url": "https://archives.aisne.fr/ark:/63271/vta4d34321e035654c1/daogrp/0/63",
+        "transcription": "Naissance n° 16, 30 octobre 1846 à midi : enfant mâle de Henry Jean-Baptiste Bouchez, 45 ans, tisserand, et de David Marie Josephine Alexandrine, 37 ans, son épouse, à Fresnes. Marge : Bouchez Henri Jean-Baptiste, enfant légitime. Prénoms et témoins sur la vue 64, non lus.",
+        "personnes_citees": [
+          {
+            "nom": "Henry Jean-Baptiste Bouchez",
+            "role": "père",
+            "age": "45 ans",
+            "metier": "tisserand"
+          },
+          {
+            "nom": "Marie Josephine Alexandrine David",
+            "role": "mère",
+            "age": "37 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "28 NOV 1871",
     "lieu": "fresnes-en-tardenois-02",
-    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190",
+        "vue": "142-143",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaaec590be0f03fada/daogrp/0/142",
+        "transcription": "N° 20, Mariage de Bouchez Henri Jean Baptiste, âgé de 25 ans un mois, et de Rappeneau Joséphine Clarisse, âgée de 18 ans 9 mois. L'an 1871, le vingt-huitième jour de novembre, à onze heures du matin, en la mairie, devant Henry Petrus, adjoint délégué, officier de l'état civil de Fresnes (canton de Fère-en-Tardenois) : est comparu Henry Jean Baptiste Bouchez, âgé de vingt-cinq ans un mois, manouvrier, domicilié à Fresnes, né en cette commune le trente octobre 1846 (registres), fils majeur de Henry Jean Baptiste Bouchez, âgé de soixante-dix [?] ans, [journalier ?], et de Marie Joséphine Alexandrine David, âgée de soixante-deux ans, sans profession, tous deux domiciliés à Fresnes, présents et consentants ; et Joséphine Clarisse Rappeneau, âgée de dix-huit ans huit mois, sans profession, née à Fresnes le quatre mars 1853, fille mineure de défunt Jean Rappeneau et de Marie Florine Mercier, âgée de soixante et un ans, sans profession, tous deux domiciliés à Fresnes, présente et consentante. Publications les dimanches 12 et 19 novembre 1871. Pas d'opposition ; pas de contrat. Témoins : Célestin Bouchez, 35 ans, sabotier, à Fresnes, frère de l'époux ; David [Baptiste ?] Debergue, 37 ans, cultivateur à Villeneuve-sur-Fère, beau-frère de l'époux ; Louis Arsène Rappeneau, 21 ans, employé au chemin de fer de l'Est, rue de Metz n° 4 à Paris, frère de l'épouse ; Louis Guedet, 39 ans, [maréchal ?], à Courmont, beau-frère de l'épouse. Signatures : Bouchez Henry, Joséphine Rappeneau, Marie David, A. Rappeneau, Debergue, Bouchez, Guedet, Mottié (maire). Copie du greffe (Vu au parquet).",
+        "personnes_citees": [
+          {
+            "nom": "Henry Jean Baptiste Bouchez",
+            "role": "époux",
+            "age": "25 ans 1 mois",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Joséphine Clarisse Rappeneau",
+            "role": "épouse",
+            "age": "18 ans 8-9 mois",
+            "metier": "sans profession"
+          },
+          {
+            "nom": "Henry Jean Baptiste Bouchez",
+            "role": "père de l'époux",
+            "age": "70 ans [?]"
+          },
+          {
+            "nom": "Marie Joséphine Alexandrine David",
+            "role": "mère de l'époux",
+            "age": "62 ans",
+            "metier": "sans profession"
+          },
+          {
+            "nom": "Jean Rappeneau",
+            "role": "père de l'épouse (défunt)"
+          },
+          {
+            "nom": "Marie Florine Mercier",
+            "role": "mère de l'épouse",
+            "age": "61 ans",
+            "metier": "sans profession"
+          },
+          {
+            "nom": "Célestin Bouchez",
+            "role": "témoin, frère de l'époux",
+            "age": "35 ans",
+            "metier": "sabotier"
+          },
+          {
+            "nom": "Debergue",
+            "role": "témoin, beau-frère de l'époux",
+            "age": "37 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Louis Arsène Rappeneau",
+            "role": "témoin, frère de l'épouse",
+            "age": "21 ans",
+            "metier": "employé chemin de fer de l'Est"
+          },
+          {
+            "nom": "Louis Guedet",
+            "role": "témoin, beau-frère de l'épouse",
+            "age": "39 ans"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
     "conjoint": 39
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "15 JAN 1914",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "1 E 355/10_9",
+        "vue": "1",
+        "url": "https://archives.aisne.fr/ark:/63271/2283640/daogrp/0/1",
+        "transcription": "N° 1. Décès de Henri Jean Baptiste Bouchez, 67 ans, marié. Du 15 janvier. — Le quinze janvier mil neuf cent quatorze, six heures du matin, Henri Jean Baptiste Bouchez, né à Fresnes le trente octobre mil huit cent quarante-six, propriétaire, fils de Henry Jean Baptiste Bouchez et de Marie Joséphine Alexandrine David, décédés, époux de Joséphine Clarisse Rapeneau, est décédé en son domicile, rue Jeannet. Dressé le quinze janvier mil neuf cent quatorze, neuf heures du matin, sur la déclaration de Albert Ernest Bouchez, quarante et un ans, cultivateur, domicilié en cette commune, fils du défunt, et de Ernest Alphonse Lefèvre, trente-cinq ans, cultivateur, domicilié en cette commune, gendre du défunt. Maire : Antoine Isidore Chatelin.",
+        "personnes_citees": [
+          {
+            "nom": "Albert Ernest Bouchez",
+            "role": "fils, déclarant",
+            "age": "41 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Ernest Alphonse Lefèvre",
+            "role": "gendre, déclarant",
+            "age": "35 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Joséphine Clarisse Rapeneau",
+            "role": "épouse"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
   "metiers": [
-    "cultivateur"
+    "cultivateur",
+    "propriétaire"
   ],
   "residences": [],
   "indices": [
@@ -45,10 +171,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte lu sur la copie 5Mi1190 (vues 142 droite - 143). Même acte dans l'autre copie 5Mi1435 vues 136 (fin seulement lisible ; le début manque entre les vues 135 et 136). Âges cités : père de l'époux ~70 ans (né ABT 1801), mère de l'époux 62 ans (ABT 1809), mère de l'épouse 61 ans (ABT 1810). (2026-12-21)",
+    "décès : acte n° 1 de 1914 (table alphabétique en vue 7) (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500274",
     "ancien_projet": "P0035"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

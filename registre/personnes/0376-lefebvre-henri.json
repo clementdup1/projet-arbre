@@ -1,0 +1,102 @@
+{
+  "sosa": 376,
+  "generation": 8,
+  "nom": "Lefebvre",
+  "prenoms": "Henri",
+  "sexe": "M",
+  "pere": 752,
+  "mere": 753,
+  "naissance": {
+    "date": "29 JAN 1747",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case OS73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 001 (Abancourt, BMS 1737-1792)",
+        "vue": "82",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/m8lfwp4t0cjx/fb335586-564b-4450-abf9-a64653fb5c6a",
+        "transcription": "Le vingt noeuvieme de Janvier dix sept cent et quarante sept a été batisé henri lefeure fils d'albert iauliet [?] et d'anne barbe platiau sa femme, parein gery platiau, mareine Jeanne rose platiau qui avec le pere avons signez.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "18 JUL 1769",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "220",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/6d2ad0d7-cfaf-42a2-a081-4abf2ad244e8",
+        "transcription": "Henry Lefebvre âgé de vingt-deux ans tonnellier de son stil fils légitime de défunts Albert Lefebvre et Anne Barbe Plateaux [?], et Marie Florence Bleusez âgée de vingt-six ans fille légitime de Jean Bleusez fermier et d'Agnès Chatelain [Chatelin], ses père et mère, tous deux de cette paroisse. Témoins : Josué Bleusez, Lazare Boutrouille, Barthélemy Copin, Jacques Philippe Dubois. Les époux signent.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 377
+  },
+  "deces": {
+    "date": "12 DEC 1803",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case OS73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1793-1806)",
+        "vue": "152",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/5gd2t8fnhr7m/4e4bb7de-1e91-443e-9a3d-861b2d60f28b",
+        "transcription": "Acte du 21 frimaire an XII : Henry Lefebvre, mort la veille à neuf heures du matin, 57 ans, né à Abancourt, fils de feu Albert Lefebvre et de feue Barbe Plattiau, qui demeuraient à Abancourt. Déclarants François Lefebvre, 25 ans, fils du défunt, et Claude Lalotte, cultivateur, 46 ans, voisin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « Henri LEFEBVRE (LEFEVRE) ° 29/01/1747 à Abancourt (Fr-59) † le 12/12/1803 à Haynecourt (Fr-59)(tonnelier, cabaretier) » (2026-12-22)",
+    "Mariage avec sosa 377 cherché à Haynecourt (BMS 1658-1780) : vues 249, 253, 255 lues sans succès. Un Henry Lefebvre signe comme parrain en janvier 1774, peut-être dit « homme marié » [?] (vue 249). Reste 225-248, 250-252, 254, 256-258. (2026-12-24) (2026-12-24)",
+    "Mariage avec sosa 377 antérieur au 12 JUN 1770 : baptême de leur fille Marie Philippe Joseph (Haynecourt, vue 227). Reste à lire les vues 220-221, puis de 218 vers 200 (1766). (2026-12-24) (2026-12-24)",
+    "22 ans à son mariage (JUL 1769) : né vers 1747 ; tonnelier. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

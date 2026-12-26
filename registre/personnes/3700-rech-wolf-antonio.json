@@ -1,0 +1,84 @@
+{
+  "sosa": 3700,
+  "generation": 11,
+  "nom": "Rech Wolf",
+  "prenoms": "Antonio",
+  "sexe": "M",
+  "pere": 7400,
+  "mere": 7401,
+  "naissance": {
+    "date": "8 MAR 1623",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G231-3BW",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G231-3BW",
+        "transcription": "Antonio Rech Wolf : naissance 8 MAR 1623. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "8 MAR 1623",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G231-3BW",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G231-3BW",
+        "transcription": "Antonio Rech Wolf : bapteme 8 MAR 1623. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "9 JAN 1661",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G231-3BW",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G231-3BW",
+        "transcription": "Mariage Antonio Rech Wolf x Barbara Cuel, 9 JAN 1661. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3701
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G231-3BW), non prouvé, à justifier. Autres graphies : Antony Rech Bolf. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

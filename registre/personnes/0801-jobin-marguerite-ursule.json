@@ -1,0 +1,53 @@
+{
+  "sosa": 801,
+  "generation": 9,
+  "nom": "Jobin",
+  "prenoms": "Marguerite Ursule",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 800
+  },
+  "deces": {
+    "date": "6 SEP 1742",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "36",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/332e1921-d175-4607-adcc-1e8fe405ed03",
+        "transcription": "Margareta Ursula Jobin, uxor Claudii Stephani Curtil, annum agens quadragesimum primum [?], munita sacramentis ecclesiae, obiit die sexta mensis septembris anno quo supra [1742] et sequenti die ejus corpus fuit sepultum in coemeterio ecclesiae de Chamesol, praesentibus infrascriptis testibus C. E. Curtil, J. A. Racine, C. F. Lajanne.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de son fils Pierre Joseph Curtil (sosa 400), Chamesol, 13 JAN 1726. (2026-12-24)",
+    "Née vers 1702 d'après son décès (41 ans [?] en 1742) ; les baptêmes de Chamesol manquent de 1693 à 1712. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

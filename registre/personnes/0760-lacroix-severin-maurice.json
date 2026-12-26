@@ -23,11 +23,21 @@
     "conjoint": 761
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "AFT 1789",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case OY68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +45,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivant le 6 MAY 1803 à Haynecourt, 77 ans, valet de charrue, déclare le décès de son fils Nicolas (NMD 1793-1806, vue 109) : né vers 1726. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500432"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

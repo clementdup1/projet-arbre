@@ -1,0 +1,49 @@
+{
+  "sosa": 1333,
+  "generation": 10,
+  "nom": "De Ridder",
+  "prenoms": "Anna",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "28 MAY 1730",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p732, b1a-p732-i19",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p732.htm#b1a-p732-i19",
+        "transcription": "overlijdensakte, 28/05/1730, Dikkelvenne, p *** ; b1a-p732-i19, overledene, Anna De Ridder, +28-05-1730 ; tekst, obyt uxor Judoci Kellens, Dikkelvenne parochie-registers b1a-p732 | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0732",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=125322 : https://www.prosapia.be/codigav2.php?p=125322 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

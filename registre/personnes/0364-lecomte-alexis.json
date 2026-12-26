@@ -1,0 +1,39 @@
+{
+  "sosa": 364,
+  "generation": 8,
+  "nom": "Lecomte",
+  "prenoms": "Alexis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Jean Baptiste (sosa 182), Épinoy, 21 APR 1807 (relevé Geneanet). (2026-12-24)",
+    "Piste Geneanet (arbre dmdoyen, actes transcrits par l'auteur ; Pas-de-Calais, site bloqué) : né le 14 DEC 1738 à Épinoy (vue 15/321), tonnelier, marié le 24 JAN 1769 à Épinoy (vue 497/806), mort le 2 NOV 1815 (vue 507/1124), fils de Jean Jacques Lecomte (1705-1776) et Marie Thérèse Carlier. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

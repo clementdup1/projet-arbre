@@ -1,0 +1,71 @@
+{
+  "sosa": 817,
+  "generation": 9,
+  "nom": "Folletête",
+  "prenoms": "Élisabeth",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1699",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NO68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 816
+  },
+  "deces": {
+    "date": "5 APR 1763",
+    "lieu": "courtefontaine-25",
+    "lieu_texte": "Courtefontaine, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NO68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Courtefontaine, S 1694-1792",
+        "vue": "54",
+        "url": "https://archives.doubs.fr/ark:/25993/mgns5f7b9wv4/b8976314-d732-4a7c-aba2-5ba9f3b1610d",
+        "transcription": "Élisabeth Folletête, veuve de Barthélemy Peiche, âgée d'environ soixante-quatre ans, est morte aux nones d'avril [5 avril] 1763 ; inhumée le lendemain au cimetière de Courtefontaine ; elle demeurait à Grandessert (acte en latin).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « FOLLETÊTE Élisabeth » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

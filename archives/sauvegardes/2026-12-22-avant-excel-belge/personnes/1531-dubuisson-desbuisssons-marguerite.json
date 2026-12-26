@@ -1,0 +1,38 @@
+{
+  "sosa": 1531,
+  "generation": 10,
+  "nom": "Dubuisson Desbuisssons",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": 3062,
+  "mere": 3063,
+  "naissance": {
+    "date": "JUL 1668",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1530
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500507"
+  },
+  "maj_le": "2026-12-19"
+}

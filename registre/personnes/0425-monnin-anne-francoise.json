@@ -1,0 +1,51 @@
+{
+  "sosa": 425,
+  "generation": 8,
+  "nom": "Monnin",
+  "prenoms": "Anne Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 MAR 1772",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1770-1790 (1772)",
+        "vue": "30",
+        "url": "https://archives.doubs.fr/ark:/25993/xv186gkzwr52/93cec97c-9611-450b-9cca-5ee4c3cead85",
+        "transcription": "Jeanne Françoise Monnin, épouse de Claude Choulet, laboureur, âgée de soixante ans ou environ, étant munie des sacrements, a rendu son âme à Dieu le deuxième jour du mois de mars mil sept cent soixante et douze ; le jour suivant son corps fut enterré dans le cimetière de Maîche, présents les sieurs Voisard et Maillot, prêtres vicaires, et plusieurs autres.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Citée morte (« feue ») au mariage de son fils Jean Baptiste Choulet (Noël-Cerneux, 31 AUG 1773). (2026-12-24)",
+    "Prénommée « Jeanne Françoise » à son décès et son mari « Claude Choulet » tout court ; ailleurs Anne Françoise, épouse de Claude François. Née vers 1712. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

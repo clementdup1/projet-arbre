@@ -1,0 +1,66 @@
+{
+  "sosa": 637,
+  "generation": 9,
+  "nom": "Legros",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": 1274,
+  "mere": 1275,
+  "naissance": {
+    "date": "14 FEB 1729",
+    "lieu": "seringes-et-nesles-02",
+    "lieu_texte": "Seringes-et-Nesles, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1183 (1668-1742)",
+        "vue": "230",
+        "url": "https://archives.aisne.fr/ark:/63271/vtac8e14669a700f1d1/daogrp/0/230",
+        "transcription": "L'an de grâce 1729 le 14 février a été baptisée la fille de Nicolas Le Gros laboureur et de Jeanne Eutrope Brâle de cette paroisse, mariés ensemble : Jeanne. Parrain François Jama [?], marraine Jeanne Rouleau [?]. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 636
+  },
+  "deces": {
+    "date": "12 APR 1787",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1776-an III)",
+        "vue": "120-121",
+        "url": "https://archives.aisne.fr/ark:/63271/vtae223bc02566f3635/daogrp/0/120",
+        "transcription": "Inhumée le 15 avril 1787, décédée le douze de ce mois : Jeanne Le Gros veuve de Jean François Glavier laboureur, âgée de 60 ans. Présents : Jean Glavier, meunier, et Michel Glavier, garçon, ses enfants ; Nicolas Brice Le Gros, de la paroisse de Seringes, son frère.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean Baptiste (Cierges, 5Mi1165 (1753-1779) vues 132-133, 10 JAN 1774), vivante ; 23 ans à son mariage, donc née vers 1728. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Seringes-et-Nesles le 14 FEB 1729 (5Mi1183 1668-1742, vue 230/322), morte à Sergy le 12 APR 1787 (5Mi1182 1776-an III, vues 120-121) (dlhermitte1). (2026-12-25)",
+    "60 ans déclarés en 1787, 58 d'après le baptême de 1729 ; le frère Nicolas Brice Legros, de Seringes, confirme l'identité. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

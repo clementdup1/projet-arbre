@@ -1,0 +1,68 @@
+{
+  "sosa": 309,
+  "generation": 8,
+  "nom": "Legros",
+  "prenoms": "Marie Louise",
+  "sexe": "F",
+  "pere": 618,
+  "mere": 619,
+  "naissance": {
+    "date": "17 JAN 1749",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1747-1770)",
+        "vue": "13",
+        "url": "https://archives.aisne.fr/ark:/63271/vta79c768cdd72b0858/daogrp/0/13",
+        "transcription": "Baptisée le 18 janvier 1749 : Marie Louise, fille de Nicolas Legros marchand de charbon et de Marie Louise le Gendre. Parrain Pierre Mercier, maçon à Cierges ; marraine Marie Jeanne Cheval, femme de deffunt Nicolas Legros.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 308
+  },
+  "deces": {
+    "date": "28 DEC 1788",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "124",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/124",
+        "transcription": "Le vingt-neuf du mois de décembre [1788] a été inhumé le corps de Marie Louise Le Gro, femme de Nicolas David, charpentier de cette paroisse, décédée d'hier, âgée de quarante et un ans ; présents son époux, Joseph Le Gros, frère, de Fresnes, Claude Le Gendre, de Cierges, oncle, Pierre Claude Mercier, maçon de Cierges.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Décès cité au mariage de son fils sosa 154 (5Mi1175 vue 106), nom écrit « le Gros ». Acte de sépulture à voir. (2026-12-22)",
+    "Âge lu 22 ans et demi [?] à son mariage (Fresnes-en-Tardenois, 5 novembre 1771, 5Mi1175 vue 78). (2026-12-22)",
+    "deces : date « 9 DEC 1788 » remplacée par « 28 DEC 1788 » (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Fresnes le 16 janvier 1749, 5Mi1175 1747-1770 vue 13/152 (genea12018). (2026-12-25)",
+    "naissance : date « ABT 1749 » remplacée par « 17 JAN 1749 » (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

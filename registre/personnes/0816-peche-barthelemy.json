@@ -1,0 +1,76 @@
+{
+  "sosa": 816,
+  "generation": 9,
+  "nom": "Pêche",
+  "prenoms": "Barthélémy",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1689",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NM68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 817
+  },
+  "deces": {
+    "date": "30 AUG 1724",
+    "lieu": "courtefontaine-25",
+    "lieu_texte": "Courtefontaine, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NM68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Courtefontaine, S 1694-1792",
+        "vue": "20",
+        "url": "https://archives.doubs.fr/ark:/25993/mgns5f7b9wv4/09df9cf6-dedf-419e-9f7c-33d551ccdf3a",
+        "transcription": "Barthélemy Peiche, dans sa trente-cinquième année environ, est mort le 30 août 1724 ; son corps a été inhumé le 1er septembre au cimetière de Courtefontaine (acte en latin, inscrit deux fois ; le second dit « l'avant-dernier jour d'août »).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « PÊCHE Barthélémy » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

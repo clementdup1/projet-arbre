@@ -1,0 +1,39 @@
+{
+  "sosa": 568,
+  "generation": 9,
+  "nom": "Barbason",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Jean (Les Hautes-Rivières (Failloué), 23 APR 1781, EDEPOT/HAUTES-RIVIERES/E 13 vue 44) : manouvrier à Gros-Fays, consentant. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Gros-Fays le 29 SEP 1705, fils de Nicolas Barbason et Anne Lefront (michdenoncin). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

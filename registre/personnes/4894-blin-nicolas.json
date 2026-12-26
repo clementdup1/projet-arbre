@@ -1,0 +1,62 @@
+{
+  "sosa": 4894,
+  "generation": 12,
+  "nom": "Blin",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "26 AUG 1649",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190 (1645-1670)",
+        "vue": "20",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1d1d725c86ad8b2e/daogrp/0/20",
+        "transcription": "Le vendredy 26e jour d'aoust [1649] a esté baptizé Nicolas fils de Simon Blain [marge : Blin] et de Marie Martel, le parrin Nicolas Brabant la marreine Marguerite Bouet. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "13 JAN 1704",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "88",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/88",
+        "transcription": "La nuit du 12 au 13 de janvier mil sept cent quatre est décédé Nicolas blin manouvrier agé de soixante ans ou environ, inhumé le 13. Présents : ses enfans. Signent Louis Blin, Jean blain, Pierre Michaux [?].",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père présent au mariage de sa fille Marie (Fresnes, 14 MAY 1685, 5Mi1175 vue 91) : manouvrier. Même homme que sosa 2536 (implexe). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

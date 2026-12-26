@@ -1,0 +1,68 @@
+{
+  "sosa": 3697,
+  "generation": 11,
+  "nom": "Valle",
+  "prenoms": "Barbara",
+  "sexe": "F",
+  "pere": 7394,
+  "mere": 7395,
+  "naissance": {
+    "date": "22 FEB 1627",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P4-3B3",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P4-3B3",
+        "transcription": "Barbara Valle : naissance 22 FEB 1627. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "22 FEB 1627",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2P4-3B3",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2P4-3B3",
+        "transcription": "Barbara Valle : bapteme 22 FEB 1627. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 3696
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2P4-3B3), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,43 @@
+{
+  "sosa": 180,
+  "generation": 7,
+  "nom": "Cuvellier",
+  "prenoms": "Francois Xavier",
+  "sexe": "M",
+  "pere": 360,
+  "mere": 361,
+  "naissance": {
+    "date": "ABT 3 DEC 1809",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 181
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500414"
+  },
+  "maj_le": "2026-12-19"
+}

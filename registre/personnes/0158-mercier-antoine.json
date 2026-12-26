@@ -4,34 +4,161 @@
   "nom": "Mercier",
   "prenoms": "Antoine",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 316,
+  "mere": 317,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "3 AUG 1778",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1753-1779)",
+        "vue": "161",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1c31040b2e2296a9/daogrp/0/161",
+        "transcription": "L'an mil sept cent soixante-dix huit le trois aoû[t] est né en cette paroisse et le même jour fut baptisé par moy curé soussigné un garçon issu de légitime mariage de Pierre Claude Mercier maçon […] et de Marie Madelaine Blin ses père et mère habitans de cette paroisse, on a imposé au dit enfant le nom de Antoine. Parrain Pierre Legros, maréchal ; marraine Marie Madelaine Remy [?], femme de Claude Legendre.",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Claude Mercier",
+            "role": "père",
+            "metier": "maçon"
+          },
+          {
+            "nom": "Marie Madelaine Blin",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre Legros",
+            "role": "parrain",
+            "metier": "maréchal"
+          },
+          {
+            "nom": "Marie Madelaine Remy [?]",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "15 JAN 1805",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (an XII-1835)",
+        "vue": "19-20",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0f3e7c4f1ce382a5/daogrp/0/19",
+        "transcription": "25 nivôse an XIII. Antoine Mercier, maçon, âgé de vingt six ans, né et domicilié en cette commune, fils majeur, assisté de Pierre Claude Mercier, maçon, et de Marie Madeleine Blin, ses père et mère ; Marie Augustine Rosalie Glavier, âgée de vingt sept ans, née aussi en la dite commune et domiciliée à Sergy, fille majeure de Jean Baptiste Glavier, meunier, consentant par procuration (La Ferté-Milon, 5 nivôse an XIII), et de [...] Marie Augustine Blin, décédée à Ste Gemme le dix sept juillet 1782.",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Claude Mercier",
+            "role": "père de l'époux",
+            "metier": "maçon"
+          },
+          {
+            "nom": "Marie Madeleine Blin",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Jean Baptiste Glavier",
+            "role": "père de l'épouse",
+            "metier": "meunier"
+          },
+          {
+            "nom": "Marie Augustine Blin",
+            "role": "mère de l'épouse, décédée"
+          },
+          {
+            "nom": "Charles Bonaventure Mercier",
+            "role": "témoin, frère de l'époux",
+            "metier": "maçon"
+          },
+          {
+            "nom": "Charles Bonaventure Mercier",
+            "role": "témoin, oncle paternel de l'époux",
+            "metier": "maçon"
+          },
+          {
+            "nom": "Hubert Blin",
+            "role": "témoin, oncle maternel de l'épouse",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 159
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "18 OCT 1834",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case DX78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (an XII-1835)",
+        "vue": "390",
+        "url": "https://archives.aisne.fr/ark:/63271/vta0f3e7c4f1ce382a5/daogrp/0/390",
+        "transcription": "[résumé de lecture] Acte n° 21 du 19 octobre 1834. Antoine Mercier, âgé de cinquante-six ans, ancien maçon, veuf en premières noces de Marie Augustine Rosalie Glavier, domicilié à Cierges, né au même lieu, fils des défunts Pierre Claude Mercier, ancien maçon, décédé audit Fère-en-Tardenois [?], et de Marie Madelaine Blin, décédé en sa demeure le jour d'hier à dix heures du matin. Déclarants, voisins : Jean François Gautier, instituteur ; Rémy Nicolas Froux ou Proux [?], garde champêtre.",
+        "personnes_citees": [
+          {
+            "nom": "Marie Augustine Rosalie Glavier",
+            "role": "épouse, décédée"
+          },
+          {
+            "nom": "Pierre Claude Mercier",
+            "role": "père, décédé",
+            "metier": "ancien maçon"
+          },
+          {
+            "nom": "Marie Madelaine Blin",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Jean François Gautier",
+            "role": "déclarant, voisin",
+            "metier": "instituteur"
+          },
+          {
+            "nom": "Rémy Nicolas Froux ou Proux [?]",
+            "role": "déclarant, voisin",
+            "metier": "garde champêtre"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "maçon"
+  ],
   "residences": [],
   "indices": [
     {
@@ -43,9 +170,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "vivant et présent au mariage de sa fille le 28 déc 1831, maçon, né et domicilié à Cierges ; AD Aisne 5Mi1165 vue 352 (2026-12-21)",
+    "âge (32 ans) cité dans l'acte de naissance de sa fille sosa 79 (9 janv. 1810) ; « né à Cierges » d'après l'acte de mariage de celle-ci (1831) (2026-12-21)",
+    "naissance : date « ABT 1778 » remplacée par « 3 AUG 1778 » (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500538"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

@@ -1,0 +1,84 @@
+{
+  "sosa": 3706,
+  "generation": 11,
+  "nom": "Cuel",
+  "prenoms": "Christoforo",
+  "sexe": "M",
+  "pere": 7412,
+  "mere": 7413,
+  "naissance": {
+    "date": "5 DEC 1651",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GR6D-5FN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GR6D-5FN",
+        "transcription": "Christoforo Cuel : naissance 5 DEC 1651. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "6 DEC 1651",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GR6D-5FN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GR6D-5FN",
+        "transcription": "Christoforo Cuel : bapteme 6 DEC 1651. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "16 JAN 1673",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GR6D-5FN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GR6D-5FN",
+        "transcription": "Mariage Christoforo Cuel x Maria Marzari, 16 JAN 1673. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3707
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GR6D-5FN), non prouvé, à justifier. Autres graphies : Cristoforo Col dicti Grasar. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

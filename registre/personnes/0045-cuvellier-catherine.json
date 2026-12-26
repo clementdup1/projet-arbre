@@ -9,9 +9,20 @@
   "naissance": {
     "date": "12 OCT 1854",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34100?nom=&prenom=Cuvellier&only_individu_principal=0&page=5",
+        "transcription": "13/10/54, née le 12 octobre. Cuvellier Catherine, fille de Cuvellier Henri et de Lecomte Albertine. Témoins : Lemoine Pierre Joseph, Cattiaux François.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +31,20 @@
   "deces": {
     "date": "1 JUL 1881",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/1856",
+        "transcription": "1er juillet 1881. Catherine Cuvellier, 27 ans, née à Épinoy, ménagère, mari cabaretier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -49,5 +71,5 @@
   "origine": {
     "myheritage": "I500320"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

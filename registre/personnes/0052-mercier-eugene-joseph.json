@@ -7,11 +7,45 @@
   "pere": 104,
   "mere": 105,
   "naissance": {
-    "date": "21 JUN 1825",
-    "lieu": "charmauvillers-25",
-    "lieu_texte": "Charmauvillers, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "19 JUN 1825",
+    "lieu": "goumois-25",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Goumois, ND 1793-1842 (257 vues), registre de 1825",
+        "vue": "202/257",
+        "url": "https://archives.doubs.fr/ark:/25993/hn46j1lr0bwz/8fad1f69-28b7-419d-99a5-133ebc776576",
+        "transcription": "L'an mil huit cent vingt cinq le vingt du mois de juin, par devant nous Simon Brice Tardy, maire et officier de l'état civil de la commune de Goumois, canton de Maîche, est comparu le sieur Louis Mercier, âgé de quarante cinq ans, profession de cultivateur, domicilié à Montbaron, hameau dépendant de cette commune, lequel nous a présenté un enfant du sexe masculin né le dix neuf dudit mois de juin à dix heures avant midi, de lui déclarant et de Mélanie Willemin son épouse, et auquel il a déclaré vouloir donner les prénoms de Jean Joseph Auguste [lecture des prénoms à confirmer] ; en présence de Jean Joseph Tardy, âgé de soixante et dix ans, et de Victor Tardy, âgé de quarante ans, tous deux propriétaires cultivateurs domiciliés audit lieu.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Mercier",
+            "role": "père",
+            "age": "45 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Mélanie Willemin",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Joseph Tardy",
+            "role": "témoin",
+            "age": "70 ans"
+          },
+          {
+            "nom": "Victor Tardy",
+            "role": "témoin",
+            "age": "40 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -72,9 +106,35 @@
   "deces": {
     "date": "16 APR 1905",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1873-1912 (303 vues), registre 1905, acte n° 14, vue 229/303",
+        "vue": "229",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/cb67389d-6474-4b9d-b44f-4fb0e82012b4",
+        "transcription": "L'an 1905, le 17 avril à 11 h du matin … Victorin Maillot, 53 ans, horloger, et Paul Malfreyot [?], 43 ans, buraliste, voisins … déclarent que Mercier Eugène Joseph, 80 ans, sans profession, domicilié à Charquemont, veuf de feu Justine Choulet, décédée au Prélot de Maîche, est décédé en son domicile le jour d'hier à 11 h du matin ; né à Charmauvillers le 21 juin 1825, fils de feu Louis Mercier et de feue Mélanie Vuillemin [?], les deux époux décédés.",
+        "personnes_citees": [
+          {
+            "nom": "Victorin Maillot",
+            "role": "déclarant, voisin",
+            "age": "53 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Paul Malfreyot [?]",
+            "role": "déclarant, voisin",
+            "age": "43 ans",
+            "metier": "buraliste"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -170,10 +230,14 @@
       "note": "cite la personne (naissance BET 1824 AND 1825)"
     }
   ],
-  "notes": [],
+  "notes": [
+    "naissance : date « 21 JUN 1825 » remplacée par « 19 JUN 1825 » (2026-12-20)",
+    "Acte de Goumois (hameau de Montbaron), pas Charmauvillers : MyHeritage donnait Charmauvillers et le 21 juin. Naissance le 19 juin, déclaration le 20 juin. Registre de Charmauvillers 1825 (N 1792-1862, vues 130-131, table annuelle) vérifié : aucun Mercier. Louis Mercier a 45 ans en 1825 (né vers 1780). Numéro de l'acte non relevé (2e acte de la page de gauche, vue 202). (2026-12-20)",
+    "Décès le 16 avril 1905 à 11 h, déclaré le 17. L'acte dit né à Charmauvillers le 21 juin 1825 (déclaration des voisins) ; on garde l'acte de naissance vu (Goumois, 19 juin 1825). Parents décédés en 1905 : Louis Mercier (sosa 104) et Mélanie Vuillemin/Willemin (sosa 105). Registre : vue 232 = août 1905, vue 236 = décembre 1905. (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500278",
     "ancien_projet": "P0026"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

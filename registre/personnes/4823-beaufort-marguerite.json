@@ -1,0 +1,39 @@
+{
+  "sosa": 4823,
+  "generation": 12,
+  "nom": "Beaufort",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marguerite Eveloy (Beuvardes, 5 MAR 1685, 5Mi1159 vue 65), présente. Piste Geneanet (levistrejp) : 1635-1695. (2026-12-25)",
+    "Baptême non trouvé à Coulonges entre juin 1634 et mars 1636 (5Mi1170 vues 40-44, en partie lues) ; restent 39 et 45-47. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,77 @@
+{
+  "sosa": 1386,
+  "generation": 10,
+  "nom": "Gillis",
+  "prenoms": "Rochus",
+  "sexe": "M",
+  "pere": 2772,
+  "mere": 2773,
+  "naissance": {
+    "date": "16 AUG 1700",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b3-p279, b3-p279-i8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b3-p279.htm#b3-p279-i8",
+        "transcription": "doop-akte, 16/08/1700, Oosterzele, p *** ; b3-p279-i8, doopkind, Rochus Gillis ; vader, Joannes Gillis ; moeder, Anna De Zuttere, coniuges ; getuige, Joannes Van Lierde ; getuige, Livina Caeckebeeck, Oosterzele parochie-registers b3-p279 | image : https://genealogie.arch.be/514/514_1075_000_02169_000/0_0280",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "18 APR 1725",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b6-p66, b6-p66-i8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b6-p66.htm#b6-p66-i8",
+        "transcription": "trouw-akte, 18/04/1725, Oosterzele, p *** ; b6-p66-i8, bruidegom, Rochus Gillis ; bruid, Petronilla De Smet ; getuige, Egidius De Sutter ; getuige, Andrea De Smet | image : https://genealogie.arch.be/514/514_1075_000_02170_000/0_0067",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "4 MAR 1768",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b7-p146, b7-p146-i8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b7-p146.htm#b7-p146-i8",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=204057 : https://www.prosapia.be/codigav2.php?p=204057 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

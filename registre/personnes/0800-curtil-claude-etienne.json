@@ -1,0 +1,72 @@
+{
+  "sosa": 800,
+  "generation": 9,
+  "nom": "Curtil",
+  "prenoms": "Claude Étienne",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 APR 1721",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, M 1646-1736 (f. 148 v°)",
+        "vue": "22",
+        "url": "https://archives.doubs.fr/ark:/25993/8mb1rnh47dsk/2e6ef00e-7e86-4bdc-87e7-4edcbcf1bbe6",
+        "transcription": "Praemissa prima bannorum proclamatione et obtenta duorum caeterorum bannorum cum dispensatione quarti consanguinitatis gradus, in hac ecclesia die vigesima sexta mensis aprilis anno quo supra [1721], coram me infrascripto fuit celebratum matrimonium inter Claudium Stephanum Curtil et Margaretam Ursulam Jobin ex hac parochia, praesentibus Josepho Pillot et Baptista du Sauley.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 801
+  },
+  "deces": {
+    "date": "22 JAN 1758",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "121",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/afd0ba83-0e93-4921-80c9-d53109157857",
+        "transcription": "Claudius Stephanus Curtil, aetatis sexaginta annorum, munitus sacramentis ecclesiae, obiit die vigesima secunda mensis januarii anno quo supra [1758] et die sequenti ejus corpus fuit sepultum in coemeterio ecclesiae de Chamesol, praesentibus testibus infrascriptis J. Dusaulcy, H. F. Romain.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême (1726) et au décès (1778, déjà mort) de son fils Pierre Joseph (sosa 400), Chamesol. (2026-12-24)",
+    "Année 1721 déduite de la place de l'acte (entre le 18 JUN 1720 et le 3 FEB 1722, après le visa du doyen d'avril 1721). (2026-12-24)",
+    "Remarié à Chamesol le 5 NOV 1743 avec Anne Marguerite Coinson, de Damvant (BMS 1737-1790, vue 43). Mort entre 1746 et 1778. (2026-12-24)",
+    "Né vers 1698 (60 ans en 1758). Dit défunt le 3 NOV 1762 (décès de son fils Jean Baptiste, né de Marguerite Coinson, BMS vue 144). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

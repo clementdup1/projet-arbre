@@ -4,14 +4,26 @@
   "nom": "Romain",
   "prenoms": "Anne Marie",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 402,
+  "mere": 403,
   "naissance": {
     "date": "8 SEP 1761",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "139",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/f4d6513e-1838-4aff-9ca5-9219ea3e0b9b",
+        "transcription": "Anna Maria filia illegitima Honorii Francisci Romain des Plains-et-Grands-Essarts et Mariae Annae Tournoux de Chamesol, née le 8 et baptisée le 9 septembre 1761 ; parrain Jacques Joseph Jobin, marraine Marie Ursule Tournoux.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +32,21 @@
   "deces": {
     "date": "28 MAY 1820",
     "lieu": "chamesol-25",
-    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, D 1793-1852",
+        "vue": "141",
+        "url": "https://archives.doubs.fr/ark:/25993/z82thfwdr5cx/8c97563e-782c-4d3e-bbbe-46e568b7119c",
+        "transcription": "Claude Joseph Curtit, 55 ans, mari de la défunte, déclare qu'Anne Marie Romain, 60 ans, son épouse, fille de feu Honoré François Romain et de feue Marianne Tournoux, est décédée ce 28 mai 1820 à une heure du matin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "L'acte de mariage de son fils (Chamesol, 23 DEC 1830, vue 122) la dit décédée à Chamesol le 28 mai 1820 : conforme à MyHeritage, acte de décès à voir. (2026-12-22)",
+    "Nommée « Marie Joseph Roman » dans l'acte de naissance de son fils (Chamesol, 4 DEC 1805, vue 95), « Anne Marie Romain » dans son acte de mariage (1830, vue 122). (2026-12-22)",
+    "Nommée « Marie Joseph Romain », décédée à Chamesol, dans l'acte de décès de son fils (22 DEC 1857, vue 22), comme à la naissance de celui-ci ; seul l'acte de mariage de 1830 dit « Anne Marie ». (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500332"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

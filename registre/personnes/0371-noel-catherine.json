@@ -4,25 +4,49 @@
   "nom": "Noël",
   "prenoms": "Catherine",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 742,
+  "mere": 743,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "25 NOV 1751",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "72",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/bca33df0-4876-45c9-a047-5619324244d2",
+        "transcription": "Die vigesima quinta novembris 1751 baptisata fuit Catharina Amelia Josepha Noé filia legitima Petri Josephi et Margaritae Herbert. Parrain Guillelmus Lievecquin ; marraine Catharina Villain.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 370
   },
   "deces": {
-    "date": null,
+    "date": "9 FEB 1836",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "397",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/a3c387f3-d0e0-4467-8692-70a115a89482",
+        "transcription": "Acte n° 2 du 9 février 1836 : ce jourd'hui à cinq heures du matin, en sa maison rue de Sauchy Lestrée, Noël Catherine Amélie, âgée de quatre vingt cinq ans, journalière, née [?] et domiciliée en la commune, veuve de Copin Cornil. Témoins voisins : Wagon Philippe, cultivateur ; Herbert Constant, 35 ans, charron.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivante le 7 NOV 1817, 66 ans (décès de son mari) : née vers 1751. (2026-12-24)",
+    "Prénoms « Catherinne Amélie Joseph » à son mariage ; 22 ans, donc née vers 1751-1752. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500423"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

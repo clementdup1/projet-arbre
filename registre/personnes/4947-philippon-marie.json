@@ -1,0 +1,51 @@
+{
+  "sosa": 4947,
+  "generation": 12,
+  "nom": "Philippon",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "15 DEC 1701",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "150",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/150",
+        "transcription": "Le 15e decembre 1701 est decedée marie phlippon veuve de Louis Louvet agée environ de soixante et quinze ans. Présents : antoinne Louvet son filz, gille chapron, Toussaint Levasseur.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême de sa fille Anne (Beuvardes, 15 JAN 1673, 5Mi1159 vue 11). Piste Geneanet (lourdeaux1) : 1634-1701. (2026-12-25)",
+    "Même femme que sosa 4797 (implexe). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

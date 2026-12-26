@@ -1,0 +1,95 @@
+{
+  "sosa": 3604,
+  "generation": 11,
+  "nom": "Ciech",
+  "prenoms": "Michele",
+  "sexe": "M",
+  "pere": 7208,
+  "mere": 7209,
+  "naissance": {
+    "date": "ABT 1595",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DBM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DBM",
+        "transcription": "Michele Ciech : naissance ABT 1595. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 JUL 1621",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DBM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DBM",
+        "transcription": "Mariage Michele Ciech x Margharita Senspergher, 14 JUL 1621. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3605
+  },
+  "deces": {
+    "date": "27 DEC 1636",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DBM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DBM",
+        "transcription": "Michele Ciech : deces 27 DEC 1636. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": {
+    "date": "27 DEC 1636",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DBM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DBM",
+        "transcription": "Michele Ciech : inhumation 27 DEC 1636. Donnée d'arbre, non prouvée.",
+        "type_acte": "inhumation",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVM4-DBM), non prouvé, à justifier. Autres graphies : Michel Ciech, Michaelis Ciech. FamilySearch cite : Folgaria, morts, p. 161, 27 DEC 1636 : Michele d'Antonio Ciech. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

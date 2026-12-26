@@ -59,17 +59,66 @@
   "mariage": {
     "date": "16 JUN 1869",
     "lieu": "charquemont-25",
-    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, M 1843-1872, acte n° 3 de 1869",
+        "vue": "203/233",
+        "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/d47f0b07-d6dc-4a04-8479-7695d9c8d213",
+        "transcription": "L'an 1869 le 16 juin à 7 h du matin … Curtis Lucien Pierre Laurent, 24 ans, horloger, né à Chamesol le 10 août 1844, fils légitime de feu Curtit Pierre Joseph Xavier, en son vivant cultivateur, décédé à Chamesol le 21 décembre 1857, et de Dussaulcy Jeanne Scholastique, 59 ans, sans profession, présente et consentante ; et Pêche Reine Elisa, 23 ans, horlogère, née à Charquemont le 3 février 1846, fille majeure et légitime de Pêche Fortuné, cordonnier, et de Gauthier Victorine, 55 ans, horlogère, présents et consentants. Témoins : Curtit Charles Xavier, frère de l'époux, 22 ans ; Prenet [?] Charles Auguste, beau-frère de l'époux, 37 ans ; Jeannotot Charles, 22 ans ; Petit [?] Charles Octave, 22 ans, tous horlogers à Charquemont.",
+        "personnes_citees": [
+          {
+            "nom": "Lucien Pierre Laurent Curtit",
+            "role": "époux",
+            "age": "24 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Reine Elisa Pêche",
+            "role": "épouse",
+            "age": "23 ans",
+            "metier": "horlogère"
+          },
+          {
+            "nom": "Jeanne Scholastique Dussaulcy",
+            "role": "mère de l'époux",
+            "age": "59 ans"
+          },
+          {
+            "nom": "Victorine Gauthier",
+            "role": "mère de l'épouse",
+            "age": "55 ans",
+            "metier": "horlogère"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
     "conjoint": 51
   },
   "deces": {
     "date": "22 APR 1921",
     "lieu": "les-ecorces-25",
-    "lieu_texte": "Ecorces, Les Écorces, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Les Écorces, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Doubs",
+        "cote": "6ETD Tables décennales, Écorces (Les) 1913-1922",
+        "vue": "5/7",
+        "url": "https://archives.doubs.fr/ark:/25993/gr9nt6xh3fv7/8a7f6180-9823-4b4a-9d51-94dca1a2722c",
+        "transcription": "Décès : Curtit, Lucien Pierre Laurent, 22 Avril 1921",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -102,10 +151,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte n° 3 (et non n° 7, qui est le mariage Curtis x Pêche du 8 sept. cité à tort dans une autre source : à revoir). Père de l'époux (sosa 100) décédé à Chamesol le 21 déc. 1857, mère âgée de 59 ans (née ~1810, sosa 101) ; mère de l'épouse (sosa 103) âgée de 55 ans (née ~1814). Fortuné Pêche cordonnier. (2026-12-21)",
+    "Acte de 1921 non en ligne (registres D en ligne jusqu'en 1912) : copie à demander à la mairie des Écorces si besoin du n° d'acte, de l'âge et des déclarants. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500167",
     "ancien_projet": "P0014"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

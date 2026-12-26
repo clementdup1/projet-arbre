@@ -1,0 +1,112 @@
+{
+  "sosa": 296,
+  "generation": 8,
+  "nom": "Cellier",
+  "prenoms": "Alexandre",
+  "sexe": "M",
+  "pere": 592,
+  "mere": 593,
+  "naissance": {
+    "date": "22 FEB 1746",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case G73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "216",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/216",
+        "transcription": "L'an 1746 le vingt troisième février a été baptisé un garçon nommé Alexandre né le jour précédent du mariage légitime de Pierre Cellier manouvrier à Beuvardes et de Marie Anne Le Bocq ; parrain Alexandre Le Bocq maître d'école, marraine Anne Secguelle [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JUN 1773",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case E73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1771-1787)",
+        "vue": "36",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa6836dee9e28678b/daogrp/0/36",
+        "transcription": "Le huitième jour [de juin 1773], Alexandre Cellier âgé de vingt cinq ans, soldat provincial au bataillon de Soissons, fils de feu Pierre Cellier de son vivant manouvrier et de Marie Anne Le Bocq, et Marie Madeleine Ferrand âgée de vingt un ans, fille de Joseph Ferrand aussi manouvrier et de feue Marie Jeanne Fleuret, tous deux de cette paroisse ; présents la mère de l'époux, Pierre et Antoine Cellier ses frères, le père de l'épouse, Antoine Fleuret son oncle maternel.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 297
+  },
+  "deces": {
+    "date": "16 JAN 1827",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case G73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160 (1825-1835), acte n° 4",
+        "vue": "63",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf05af89086b71009/daogrp/0/63",
+        "transcription": "Alexandre Cellier, âgé de quatre vingt un ans, manouvrier, domicilié à Beuvardes, marié à Marie Madeleine Ferrand, âgée de soixante dix sept ans, né à Beuvardes le vingt six [?] février 1746, est décédé en sa demeure le seize janvier à cinq heures du soir ; déclarants Pierre Nicolas Beaune, 42 ans, instituteur, et Antoine Plateau, 48 ans, propriétaire. (Parents non nommés.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « CELLIER Alexandre » (2026-12-22)",
+    "naissance : date « 15 FEB 1746 » remplacée par « 22 FEB 1746 » (2026-12-24)",
+    "mariage : date « 7 JUN 1773 » remplacée par « 8 JUN 1773 » (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

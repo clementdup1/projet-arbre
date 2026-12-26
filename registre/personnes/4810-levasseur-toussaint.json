@@ -1,0 +1,38 @@
+{
+  "sosa": 4810,
+  "generation": 12,
+  "nom": "Levasseur",
+  "prenoms": "Toussaint",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "« Toussaint Levasseur père », témoin au mariage de Marie Levasseur (Beuvardes, 20 NOV 1691, 5Mi1159 vue 109). Piste Geneanet (levistrejp) : vers 1646-1716, maître d'école, mari de Nicolle Piroux. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

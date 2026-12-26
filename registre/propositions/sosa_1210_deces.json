@@ -1,0 +1,17 @@
+[
+ {
+  "sosa": 1210,
+  "evenement": "deces",
+  "date": "21 SEP 1733",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1159 (1722-1753)",
+   "vue": "84",
+   "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/84",
+   "transcription": "Jaque Levasseur âgé d'environ trente ans, inhumé le lendemain. Présents : Nicolas Chaperon [?], Hubert Turlure, Jean Mouflet. (Femme et métier non cités.)"
+  }
+ }
+]

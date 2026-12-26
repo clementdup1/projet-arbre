@@ -1,0 +1,67 @@
+{
+  "sosa": 1237,
+  "generation": 10,
+  "nom": "Cheval",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 2474,
+  "mere": 2475,
+  "naissance": {
+    "date": "16 FEB 1701",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "77-78",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/77",
+        "transcription": "Le 16 de fév. 1701 est née et a été baptisée le 17 dudit mois Marie Jeanne fille de Charles Cheval laboureur en cette paroisse et de Marie Ferand mariez ensemble. Le parrain Sébastien Charpentier âgé de 17 ans, la marraine Anne Ferand fille de Jacques Ferand laboureur à Frene.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1236
+  },
+  "deces": {
+    "date": "18 DEC 1781",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "78",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/78",
+        "transcription": "19 décembre 1781 : inhumé le Corps de Marie Jeanne Cheval décédée d'hier, agée de quatre vingt deux ans, veuve de Nicolas Le Gros vivant Charbonnier. Présents : Joseph Le Gros, petit-fils ; Nicolas David, charpentier, et Jean-Pierre Huyart, bourlier à Sergy, maris de petites-filles ; François Cheval, frère de la défunte.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage Legros x Legendre (Cierges, 26 FEB 1748, 5Mi1165 vues 234-235), de Fresnes, vivante ; marraine de sa petite-fille Marie Louise Legros (309) en janvier 1749. Lien avec les Cheval de Fresnes (610) non établi. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Cierges le 26 FEB 1701 (77-78/258), morte à Fresnes le 18 DEC 1781 (1771-an IV, 78/218), fille de Charles Cheval et de Marie Ferrand (lourdeaux1). (2026-12-25)",
+    "82 ans déclarés en 1781 ; baptême donné à Cierges le 26 FEB 1701 : acte commencé vue 77 (5Mi1165 1676-1752), noms à lire vue 78. (2026-12-25)",
+    "L'acte dit le 16 février 1701, et non le 26 comme l'arbre lourdeaux1. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

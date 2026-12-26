@@ -1,0 +1,82 @@
+{
+  "sosa": 2424,
+  "generation": 11,
+  "nom": "Levistre",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 4848,
+  "mere": 4849,
+  "naissance": {
+    "date": "23 APR 1659",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1235 (1607-1679)",
+        "vue": "210",
+        "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/210",
+        "transcription": "Le 23 Apvril 1659 A esté baptisé Pierre filz de Jehan Le Vistre et de Prothée Levent, le parin Pierre Le Jeune [?], la marine Anne Rivier. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 AUG 1689",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "101",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/101",
+        "transcription": "entre Pierre Levistre et Anne Hannier, tous deux de cette paroisse. Témoins : Jean Levistre père, Hubert Lefebure, Jacques Levent, Toussaint Levasseur.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2425
+  },
+  "deces": {
+    "date": "18 FEB 1731",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "67",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/67",
+        "transcription": "Le 18eme Fevrier 1731 est decedé Pierre LeVistre agé de soixante et quatorze ans. Présents : Jean Mouflet, Hubert Turlure, Pierre Lenclume [?].",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Levistre x Baudin (Beuvardes, 18 OCT 1718, 5Mi1159 1669-1721 vue 295). Piste Geneanet (levistrejp) : né le 23 APR 1659, marié le 8 AUG 1689 à Beuvardes (vue 101/314), mort le 18 FEB 1731 (1722-1753, vue 67/303). (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : né le 23 APR 1659 (210/303 antérieur), mariage 8 AUG 1689 (101/314), mort le 18 FEB 1731 (67/303), fils de Jehan Levistre (1633-1690) et de Prothée Levant (?-1712). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

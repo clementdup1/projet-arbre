@@ -1,0 +1,38 @@
+{
+  "sosa": 814,
+  "generation": 9,
+  "nom": "Miget",
+  "prenoms": "Pierre Ligier",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Laboureur de Fleurey ; père cité au mariage (Chamesol, 26 APR 1774, déjà décédé) et au décès (1807) de sa fille Claude Françoise (sosa 407). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

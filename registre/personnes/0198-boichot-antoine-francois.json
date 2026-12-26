@@ -4,30 +4,73 @@
   "nom": "Boichot",
   "prenoms": "Antoine François",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 396,
+  "mere": 397,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "5 JAN 1774",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case JI78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "12 JAN 1802",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HX78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, M 1793-1912",
+        "vue": "13-14",
+        "url": "https://archives.doubs.fr/ark:/25993/wdhq7rjtpzgc/3bb481bf-2511-4c1b-a3ad-9ea8cfd59e1f",
+        "transcription": "22 nivôse an X. Antoine François Boichot, 27 ans (extrait de baptême du 5 janvier), demeurant à Dampjoux, fils de feu Claude Joseph Boichot, demeurant à Bief, et de Jeanne Françoise Richard ; et Généreuse Simonin de Pozet, 27 ans, née le [?] février 1774, fille de feu François Simonin dudit Pozet et de Dorothée du Saini [?]. Témoins : Jean François Boichot, François Xavier Boichot, frère de l'époux, Antoine Joseph Perronne et Antoine Benoît Simonin, frères de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 199
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "30 JAN 1847",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, D 1793-1912",
+        "vue": "96",
+        "url": "https://archives.doubs.fr/ark:/25993/m72z4gd8xlnr/8bf6f191-bdf3-4561-a245-176878566c55",
+        "transcription": "N° 1. Prosper Boichot, 38 ans, potier de terre, et Louis Auguste Morel déclarent qu'Antoine François Boichot, septante-trois ans, cultivateur, veuf de Généreuse Simonin, est décédé le 30 janvier 1847 à onze heures du matin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -43,9 +86,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Présent et témoin au mariage de sa fille (Dampjoux, 27 DEC 1836, vues 64-65), cultivateur à Dampjoux, 62 ans (né vers 1774) ; écrit « François Antoine » dans le texte et « Antoine François » parmi les témoins. (2026-12-22)",
+    "Dit décédé dans l'acte de décès de sa fille (Dampjoux, 20 MAR 1849) : mort entre le 27 DEC 1836 et le 19 MAR 1849, sans doute après le 6 JUN 1840 (déclarant probable de la naissance d'Honorine). (2026-12-22)",
+    "mariage : date « 13 MAR 1802 » remplacée par « 12 JAN 1802 » (2026-12-24)",
+    "22 nivôse an X = 12 janvier 1802 (Excel : 13 MAR 1802). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500328"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

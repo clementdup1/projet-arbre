@@ -1,0 +1,38 @@
+{
+  "sosa": 6111,
+  "generation": 12,
+  "nom": "Delavigne",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "graincourt-les-havrincourt-62",
+    "lieu_texte": "Graincourt-lès-Havrincourt, Pas-de-Calais,France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 6110
+  },
+  "deces": {
+    "date": "29 NOV 1701",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500487"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,49 @@
+{
+  "sosa": 14790,
+  "generation": 13,
+  "nom": "Pras",
+  "prenoms": "Adami",
+  "sexe": "M",
+  "pere": 29580,
+  "mere": 29581,
+  "naissance": {
+    "date": "ABT 1574",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Erspameri, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2PW-71G",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2PW-71G",
+        "transcription": "Adami Pras : naissance ABT 1574. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2PW-71G), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

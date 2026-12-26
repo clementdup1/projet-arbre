@@ -1,0 +1,84 @@
+{
+  "sosa": 114,
+  "generation": 6,
+  "nom": "Filz",
+  "prenoms": "Giovanni",
+  "sexe": "M",
+  "pere": 228,
+  "mere": 229,
+  "naissance": {
+    "date": "9 MAY 1795",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZ3V-GVS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZ3V-GVS",
+        "transcription": "Giovanni Filz : naissance 9 MAY 1795. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "10 MAY 1795",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Santa Cristina, Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZ3V-GVS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZ3V-GVS",
+        "transcription": "Giovanni Filz : bapteme 10 MAY 1795. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "ABT 1823",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZ3V-GVS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZ3V-GVS",
+        "transcription": "Mariage Giovanni Filz x Maria Pergher, ABT 1823. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 115
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GZ3V-GVS), non prouvé, à justifier. Autres graphies : Giovanni Vito Filz Dossi. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

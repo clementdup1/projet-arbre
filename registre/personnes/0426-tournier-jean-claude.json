@@ -1,0 +1,44 @@
+{
+  "sosa": 426,
+  "generation": 8,
+  "nom": "Tournier",
+  "prenoms": "Jean Claude",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité et témoin au mariage de Marie Antoine (Noël-Cerneux, 31 AUG 1773) : 57 ans, donc né vers 1716. Laboureur au Noël-Cerneux en 1768. (2026-12-24)",
+    "Mort avant le 30 JUN 1804 (veuvage de sa femme) et absent des tables de Noël-Cerneux 1793-1812 : décès à chercher entre 1773 et 1792 (lp4nvzrx09qs, vues 143-211 ; 1pcmw72skbzj). Baptême non vu en 1713-1721 (7tvq31g4j0ds, vues 22-29) ; un couple Jean Claude Tournier x Barbe Parrot y a des enfants en 1714, 1716, 1718 et 1721 : parents possibles. (2026-12-24)",
+    "Noël-Cerneux n'a pas de sépultures dans ses registres (chapelle dépendant de la paroisse du Bizot) : son enterrement est au Bizot, BMS 1760-1790 (2vwm40cktdnz ; 110 = 1773, 113 = 1774, 120 = 1775, 127 = 1776, 135 = 1777, 148 = 1778, 160 = 1779, 200 = 1784, 240 = 1788) ou BMS 1791-1792 (mv0d7pwchgrj). Vues 112-151 survolées sans le repérer, écriture très fine : à relire en grand. (2026-12-24)",
+    "Parents possibles : Jean Claude Tournier (fils de feu Richard [?]) et Barbe Perrot (fille de feu Hugues), tous deux du Noël-Cerneux, mariés au Bizot le 23 NOV 1713 (M 1640-1734, 9xf2z15ht7w4, vue 39). Son propre mariage est absent du Bizot (vues 42-45, 1719-1734 lues). (2026-12-24)",
+    "Le Bizot, BMS 1760-1790 : vues 152-239 (mai 1778 à mars 1788) lues, pas de sépulture à son nom. Un Jean Baptiste Tournier [?] du Noël-Cerneux, environ 85 ans, est enterré en mars 1780 (vue 168) : autre personne. (2026-12-24)",
+    "Le Bizot, BMS 1760-1790 et 1791-1792 : avril 1788 à 1792 lus sur planches (vues 240-262 ; mv0d7pwchgrj vues 1-12), pas de sépulture à son nom. (2026-12-24)",
+    "Le Bizot : vues 112-151 (1773 à avril 1778) relues en grand, pas de sépulture à son nom (un François Tournier, laboureur au Noël-Cerneux, environ 84 ans, y est enterré en janvier 1778, vue 149). Le registre 1773-1792 est donc entièrement parcouru sans succès. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

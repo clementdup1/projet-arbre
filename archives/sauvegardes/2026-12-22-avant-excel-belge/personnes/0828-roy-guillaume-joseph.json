@@ -1,0 +1,53 @@
+{
+  "sosa": 828,
+  "generation": 9,
+  "nom": "Roy",
+  "prenoms": "Guillaume Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "6 FEB 1712",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 APR 1739",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case OB68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 829
+  },
+  "deces": {
+    "date": "8 JUL 1777",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500568"
+  },
+  "maj_le": "2026-12-22"
+}

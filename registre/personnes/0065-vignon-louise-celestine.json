@@ -9,9 +9,43 @@
   "naissance": {
     "date": "24 AUG 1813",
     "lieu": "virginy-51",
-    "lieu_texte": "Virginy, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/2",
+        "vue": "156",
+        "url": "https://archives.marne.fr/ark:/86869/75sml32xf6cg/197a715a-1fc4-47c1-bf3e-6e8bbcf5f7e4",
+        "transcription": "24 août 1813, 1 h du matin : Sébastien Léandre Vignon Liabé, 32 ans, présente un enfant féminin né ce jour de lui et de Marie Marguerite Étienne, prénom Louise Célestine. Témoins : Jean Étienne (cousin) et Jean Baptiste Varoquier, cultivateur, 33 ans (ami). Acte non numéroté.",
+        "personnes_citees": [
+          {
+            "nom": "Sébastien Léandre Vignon Liabé",
+            "role": "père",
+            "age": "32 ans"
+          },
+          {
+            "nom": "Marie Marguerite Étienne",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Marne",
+        "cote": "125 M 30",
+        "vue": "5",
+        "url": "https://archives.marne.fr/ark:/86869/8zsl56hnmk2t",
+        "transcription": "Vignon, Louise Célestine — 24 août 1813",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +54,55 @@
   "deces": {
     "date": "25 JUL 1897",
     "lieu": "sainte-menehould-51",
-    "lieu_texte": "Sainte-Menehould, Marne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "La Grange-aux-Bois, Sainte-Menehould, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé Centre Généalogique et Héraldique de la Marne)",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcghmarned/559392",
+        "transcription": "Décès VIGNON Louise-Celestine, 1897.07.25, lieu de l'acte : La-Grange-aux-Bois, observation « TD » (table décennale).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 315/5",
+        "vue": "3",
+        "url": "https://archives.marne.fr/ark:/86869/c05wx289hztd/f5bc573f-7076-4ff2-923d-ce1515fc56c9",
+        "transcription": "Acte n° 3 (Sainte-Menehould, section de la Grange-aux-Bois, Décès 1897-1909). L'an 1897, le 26 juillet [date de rédaction à confirmer], devant Édouard Nicolas Guinard, adjoint spécial délégué, ont comparu Louis Dupin, 51 ans, [curé ?], et Alcinthe Wayère, 48 ans, cultivateur, tous deux domiciliés à la Grange-aux-Bois, le premier fils et le second ami de la défunte, lesquels ont déclaré qu'aujourd'hui, 25 juillet, à trois heures du soir, est décédée au domicile du premier comparant, à la Grange-aux-Bois, Louise Célestine Vignon, âgée de 83 ans, sans profession, domiciliée audit lieu, née à Virginy [lecture Pergny/Perigny], Marne, le 24 août 1813, veuve de Joseph Alcindor Dupin, décédé à Virginy le 24 décembre 1887, fille de Sébastien Léandre Vignon et de Marie Marguerite Étienne, tous décédés au même lieu.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Dupin",
+            "role": "déclarant, fils",
+            "age": "51 ans"
+          },
+          {
+            "nom": "Alcinthe Wayère",
+            "role": "déclarant, ami",
+            "age": "48 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Joseph Alcindor Dupin",
+            "role": "époux, décédé à Virginy le 24 déc 1887"
+          },
+          {
+            "nom": "Sébastien Léandre Vignon",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Marguerite Étienne",
+            "role": "mère, décédée"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -87,9 +167,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Âge du père (32 ans) ≠ naissance 1780 de la fiche sosa 130 : à comparer. Âges et profession du père à reconfirmer. (2026-12-21)",
+    "2026-12-21 : AD Marne, Sainte-Menehould Décès 1892-1900 (2 E 563/55), médias 254-255 : aucun acte au 25/07/1897 (actes des 22, 28 et 29 juillet, aucun nom Vignon/Dupin). Non vérifié : table alphabétique 1897 (médias ~272-275) et table décennale 125 M 158. (2026-12-21)",
+    "2026-12-21 : table alphabétique 1897 de Sainte-Menehould (2 E 563/55, médias 270-271) vérifiée : aucun Vignon Louise Célestine ni Dupin. Elle n'est pas décédée à Sainte-Menehould en 1897 : date/lieu MyHeritage douteux. À chercher : indice MyHeritage itemId 48683077, Geneanet, autres communes. (2026-12-21)",
+    "Le décès est à La Grange-aux-Bois (hameau de Sainte-Menehould, registre propre 2 E 315/5 Décès 1897-1909, 71 médias), pas dans le registre de Sainte-Menehould. Acte à lire. (2026-12-21)",
+    "Acte : décédée à 83 ans au domicile de son fils Louis Dupin (51 ans, né vers 1846), née le 24 août 1813 (concorde avec l'acte de naissance). Mention : son mari Joseph Alcindor Dupin serait décédé à Virginy le 24 déc 1887 (à vérifier par son acte). Père nommé « Sébastien Léandre » Vignon. (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500134"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

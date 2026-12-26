@@ -8,26 +8,62 @@
   "mere": 3097,
   "naissance": {
     "date": "8 FEB 1641",
-    "lieu": "peseux-25",
-    "lieu_texte": "Péseux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, B 1629-1663",
+        "vue": "33",
+        "url": "https://archives.doubs.fr/ark:/25993/ms52gn8hzqjf/0cca4603-10bc-4ed3-a25d-cf0fd4a4dfdb",
+        "transcription": "Nicolas, fils de Blaise Huguenot, de Peseux, et de Françoise Vuillemenot, sa femme, baptisé le 8 février 1641 ; parrain Nicolas Malacheux [?], marraine Anne Rebillot (acte en latin).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "14 NOV 1677",
-    "lieu": "les-terre-de-chaux-25",
-    "lieu_texte": "Les Terre-de-Chaux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, MS 1630-1705",
+        "vue": "21",
+        "url": "https://archives.doubs.fr/ark:/25993/v6m7cxp3nzbk/1814c32e-dcff-4b64-95fa-5867ae303007",
+        "transcription": "Nicolas Huguenot, de Peseux, a épousé Catherine Bouhelier, de Blancheroche, le 14 novembre 1677, après trois publications ; présents Claude Borrelet, de Peseux, et Claude Dauxiron, de Valoreille (acte en latin).",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 1549
   },
   "deces": {
     "date": "2 MAY 1701",
-    "lieu": "peseux-25",
-    "lieu_texte": "Péseux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, MS 1630-1705",
+        "vue": "49",
+        "url": "https://archives.doubs.fr/ark:/25993/v6m7cxp3nzbk/7d72c99f-6b8e-42fc-813a-8df708e13639",
+        "transcription": "Nicolas Huguenot, de Peseux, âgé d'environ soixante ans, est mort le 2 mai 1701, muni des sacrements ; inhumé le lendemain au cimetière de Chaux ; présents Claude François Borrelet, de Peseux, et Jacques Cheval, maître d'école (acte en latin).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Fille Anne Élisabeth, née de Nicolas Huguenot de Peseux et Catherine Bouhelier, baptisée le 21 AUG 1678 à Chaux-lès-Châtillon (B 1663-1698, vue 22). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500546"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

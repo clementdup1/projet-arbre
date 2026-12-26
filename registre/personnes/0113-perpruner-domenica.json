@@ -1,0 +1,68 @@
+{
+  "sosa": 113,
+  "generation": 6,
+  "nom": "Perpruner",
+  "prenoms": "Domenica",
+  "sexe": "F",
+  "pere": 226,
+  "mere": 227,
+  "naissance": {
+    "date": "26 JUN 1795",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VFC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VFC",
+        "transcription": "Domenica Perpruner : naissance 26 JUN 1795. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "26 JUN 1795",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VFC",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VFC",
+        "transcription": "Domenica Perpruner : bapteme 26 JUN 1795. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 112
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche KN16-VFC), non prouvé, à justifier. Autres graphies : Maria Domenica Perpruner, Dominica. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -21,8 +21,20 @@
     "date": "2 NOV 1695",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "44",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/909e7821-274d-4b8e-a672-bb313e5125f8",
+        "transcription": "Le 2 Novembre est décédée de ce monde Laurence d'Hordain vefve de Jean No[é] (1695).",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -34,5 +46,5 @@
   "origine": {
     "myheritage": "I500497"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

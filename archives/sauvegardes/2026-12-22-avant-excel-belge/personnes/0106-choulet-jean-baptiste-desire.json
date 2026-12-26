@@ -1,0 +1,187 @@
+{
+  "sosa": 106,
+  "generation": 6,
+  "nom": "Choulet",
+  "prenoms": "Jean Baptiste Désiré",
+  "sexe": "M",
+  "pere": 212,
+  "mere": 213,
+  "naissance": {
+    "date": "20 MAY 1781",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1770-1790",
+        "vue": "168",
+        "url": "https://archives.doubs.fr/ark:/25993/xv186gkzwr52/8ed63d58-0599-4891-bcf9-958466ae6924",
+        "transcription": "Jean Baptiste Désiré fils de Jean Baptiste Choulet laboureur et de Marie Antoine Tournier son épouse est né et a été baptisé le vingt [mois raturé, « + may » en renvoi] mil sept cent quatre vingt un ; parrain François Désiré [Parrey ?] de Rombo [?], marraine Jeanne Agnès Choulet femme de Modeste Curty, illettrée ; enquis le père absent.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Choulet",
+            "role": "père",
+            "metier": "laboureur"
+          },
+          {
+            "nom": "Marie Antoine Tournier",
+            "role": "mère"
+          },
+          {
+            "nom": "François Désiré [Parrey ?]",
+            "role": "parrain"
+          },
+          {
+            "nom": "Jeanne Agnès Choulet",
+            "role": "marraine",
+            "metier": "femme de Modeste Curty"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 SEP 1807",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, M 1807-1813",
+        "vue": "1-2",
+        "url": "https://archives.doubs.fr/ark:/25993/p48zs31grldf/bcca8f66-3b86-4e40-8c8e-8f32b217792f",
+        "transcription": "L'an 1807 le neuvième jour de septembre, devant Joseph Xavier Cartier adjoint remplaçant le maire absent, sont comparus Jean Baptiste Désiré Choulet âgé de 26 ans, né à Maîche le 20 mai 1781, cultivateur, fils majeur de Jean Baptiste Choulet cultivateur et de Marie Antoine Tournier, domiciliés à Maîche, présents et autorisant ; et Reine Joseph Marceline Perriot Conte âgée de 20 ans, née à Maîche le 9 mars 1787, assistée de François Joseph Perriot Conte, 56 ans, et de Jeanne Ursule Théodore Guyot, ses père et mère, cultivateurs à Maîche ; publications les 30 août et 6 septembre ; témoins : François Joseph [?] 66 ans oncle paternel de l'épouse, Claude Antoine Simonin 47 ans aubergiste, Félix Modeste Dard 37 ans manouvrier, Louis Maximin Choulet 24 ans cultivateur frère de l'époux ; l'épouse et sa mère ne savent signer.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Désiré Choulet",
+            "role": "époux",
+            "age": "26 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Reine Joseph Marceline Perriot Conte",
+            "role": "épouse",
+            "age": "20 ans"
+          },
+          {
+            "nom": "Jean Baptiste Choulet",
+            "role": "père de l'époux",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Antoine Tournier",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "François Joseph Perriot Conte",
+            "role": "père de l'épouse",
+            "age": "56 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Jeanne Ursule Théodore Guyot",
+            "role": "mère de l'épouse"
+          },
+          {
+            "nom": "Louis Maximin Choulet",
+            "role": "témoin, frère de l'époux",
+            "age": "24 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 107
+  },
+  "deces": {
+    "date": "1 APR 1847",
+    "lieu": "urtiere-25",
+    "lieu_texte": "Urtière, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Urtière, D an II-1912 (registre 1847, acte n° 1)",
+        "vue": "76",
+        "url": "https://archives.doubs.fr/ark:/25993/0qch62bxdptj/31e11b0a-e3ba-4141-b363-8f66104e86b6",
+        "transcription": "L'an mil huit cent quarante sept le premier du mois d'avril à quatre heures du soir, par devant nous Louis Célestin Chardon maire officier de l'état civil de la commune d'Urtière, canton de Maîche, sont comparus Claude Auguste Clémence âgé de trente deux ans horloger demeurant à Urtière et Aristide Ligier âgé de trente six ans fermier cultivateur domicilié à Urtière, les deux voisins du défunt, lesquels nous ont déclaré que ce jour d'hui à huit heures du matin Jean Baptiste Désiré Choulet âgé de soixante six ans fermier cultivateur domicilié à Urtière dessous, marié à Reine Josephte Marceline Perriot-Comte, est décédé en son domicile…",
+        "personnes_citees": [
+          {
+            "nom": "Claude Auguste Clémence",
+            "role": "déclarant, voisin",
+            "age": "32 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Aristide Ligier",
+            "role": "déclarant, voisin",
+            "age": "36 ans",
+            "metier": "fermier cultivateur"
+          },
+          {
+            "nom": "Reine Josephte Marceline Perriot-Comte",
+            "role": "épouse"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Cultivateur",
+    "cultivateur",
+    "fermier cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Marie Justine CHOULET | Type de document : Décès | Nom : Marie Justine CHOULET | Naissance : 6 déc 1825 | Résidence : Environ 1866 Maiche, Maîche, Doubs, Bourgogne-Franche-Comté, Franceère : Désiré CHOULET | Mère : Reine Josephte Marceline PERRIOT COMTE | Mari : | Nom : Eugène MERCIER | Profession : Cultivateur | Profession : Cultivatrice | famille_temoin : Aristide LIGIER | famille_temoin : Eugène MERCIER | Reference Number : 113310024844920005 | Notes : EC Mairie 3938 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jean Baptiste Désiré CHOULET & Reine Josèphe Marceline PERRIOT COMTE | Type de document : Mariage | Mariage : 9 sept 1807 - Maîche (EC), Maîche, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Jean Baptiste Désiré CHOULETNaissance :20 mai 1781Résidence :Environ 1807ce :9 mar 1787Résidence :Environ 1807eanne Ursule Théodore GUIOT | famille_temoin : | Nom : Félix Modeste DARD | Naissance : Environ 1770 | famille_temoin : | Nom : Louis Maximin CHOULET | Naissance : Environ 1783 | famille_temoin : | Nom : François Joseph CHOULET | Naissance : Environ 1741 | famille_temoin : | Nom : Claude Antoine SIMONIN | Naissance : Environ 1760 | Reference Number : 113320011518419107 | Notes : Mairie ph 3284 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Jean Baptiste Désiré CHOULET & Marie Joseph Marceline PERRIOT COMTE | Type de document : Wedding | Épouse 1 : Jean Baptiste Désiré CHOULET | Conjoint 2 : Marie Joseph Marceline PERRIOT COMTE | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "naissance : date « ABT 20 MAY 1781 » remplacée par « 20 MAY 1781 » (2026-12-20)",
+    "Né et baptisé le même jour. Le mois est raturé dans l'acte (probablement « avril ») ; le renvoi « + may » donne mai, d'où le 20 mai, cohérent avec l'ordre du registre (16 mars en vue 165, 9 juin en vue 168). La marraine Jeanne Agnès Choulet est probablement une parente paternelle (tante ?). (2026-12-20)",
+    "Mariage le même jour que celui de Louis Maximin Choulet (frère de l'époux, 24 ans) avec Marie Thérèse Éléonor Perriot Conte (sœur de l'épouse, née le 14 septembre 1783). Les deux frères ont épousé deux sœurs. (2026-12-20)",
+    "Décès à 8 h du matin à son domicile d'Urtière dessous ; acte dressé à 16 h. Âge 66 ans (né en 1781, cohérent). Son fils Victor Eugène Choulet (31 ans, célibataire) meurt à Urtière le 22 juin 1847 (acte n° 2, même registre, vue 76), l'acte le dit fils de Jean Baptiste Désiré Choulet (défunt) et de Reine Josephte Marceline Perriot-Comte. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500296",
+    "ancien_projet": "P0057"
+  },
+  "maj_le": "2026-12-20"
+}

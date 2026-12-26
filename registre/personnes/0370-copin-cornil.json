@@ -4,30 +4,66 @@
   "nom": "Copin",
   "prenoms": "Cornil",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 740,
+  "mere": 741,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "10 MAR 1747",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "128",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/6d2df9aa-eb07-400b-95c1-f5172abb39e6",
+        "transcription": "Cornil Copin né le même jour à quatre heures du matin fils de Jean Noël Copin et de Madelene Boubay son épouse legitime. Parrain Albert Laurent ; marraine Marie Florence Truy [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "14 FEB 1774",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "250",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/d8eb1d0b-9343-4402-ad77-61bdb7d9c9d1",
+        "transcription": "L'an mil sept cent soixante quatorze, le quatorze février […] Cornil Copin âgé de vingt sept ans, charon de son stil, fils de Jean Noel Copin et de Défunte Marie Madeleine Boubaix [?], et Catherinne Amélie Joseph Noel agée de vingt deux ans, fille de Défunt Pierre Noel et de vivante Marguerite Herbert [?], en présence […] le père de l'Époux et ses trois frères maçons de leurs stil. Signatures : cornil copin, jean noel copin, mathias copin, juvenal copin, barthelemy copin.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 371
   },
   "deces": {
-    "date": null,
+    "date": "7 NOV 1817",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "147",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/742dc539-85ff-4a55-8bf6-d37aaaa6a520",
+        "transcription": "Acte du 7 novembre 1817 : Cornil Copin, âgé de septante trois ans, époux de Catherine Noël, âgée de soixante six ans, mort le jour même à cinq heures et demie du matin. Déclarant Hilarion Copin, journalier, son fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +71,13 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivant à Haynecourt le 9 OCT 1811 (mariage de sa fille Désirée). (2026-12-24)",
+    "Né vers 1744 d'après son décès (73 ans en 1817). (2026-12-24)",
+    "27 ans à son mariage (FEB 1774), donc né vers 1746-1747 ; charron. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500422"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,38 @@
+{
+  "sosa": 381,
+  "generation": 8,
+  "nom": "Paul",
+  "prenoms": "Saturine Joseph",
+  "sexe": "F",
+  "pere": 762,
+  "mere": 763,
+  "naissance": {
+    "date": "18 SEP 1759",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 380
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500431"
+  },
+  "maj_le": "2026-12-19"
+}

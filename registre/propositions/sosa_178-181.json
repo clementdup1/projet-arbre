@@ -1,0 +1,194 @@
+[
+ {
+  "sosa": 178,
+  "personne": {
+   "nom": "Laurent",
+   "prenoms": "Jean Baptiste",
+   "sexe": "M"
+  },
+  "note": "Père de Marie Joseph Laurent (sosa 89) d'après son baptême civil (1823) et son mariage (1847)."
+ },
+ {
+  "sosa": 179,
+  "personne": {
+   "nom": "Gilleron",
+   "prenoms": "Marie Caroline",
+   "sexe": "F"
+  },
+  "note": "Mère de Marie Joseph Laurent (sosa 89) d'après sa naissance (1823) et son mariage (1847)."
+ },
+ {
+  "sosa": 180,
+  "personne": {
+   "nom": "Cuvellier",
+   "prenoms": "Alexandre",
+   "sexe": "M"
+  },
+  "note": "Père d'Henri Joseph Cuvellier (sosa 90) d'après sa naissance (1825) et son mariage (1853)."
+ },
+ {
+  "sosa": 181,
+  "personne": {
+   "nom": "Vigneron",
+   "prenoms": "Séraphine",
+   "sexe": "F"
+  },
+  "note": "Mère d'Henri Joseph Cuvellier (sosa 90) d'après sa naissance (1825) et son mariage (1853)."
+ },
+ {
+  "sosa": 356,
+  "personne": {
+   "nom": "Laurent",
+   "prenoms": "Jean François",
+   "sexe": "M"
+  },
+  "note": "Père cité au mariage (1803) et au décès (1856, « François ») de son fils Jean Baptiste (sosa 178)."
+ },
+ {
+  "sosa": 357,
+  "personne": {
+   "nom": "Herlin",
+   "prenoms": "Marie Joseph",
+   "sexe": "F"
+  },
+  "note": "Mère citée au mariage (1803) et au décès (1856) de son fils Jean Baptiste Laurent (sosa 178)."
+ },
+ {
+  "sosa": 358,
+  "personne": {
+   "nom": "Gilleron",
+   "prenoms": "Pierre Antoine",
+   "sexe": "M"
+  },
+  "note": "Père cité au mariage (1803) et au décès (1854) de sa fille Marie Caroline (sosa 179)."
+ },
+ {
+  "sosa": 359,
+  "personne": {
+   "nom": "Segard",
+   "prenoms": "Caroline",
+   "sexe": "F"
+  },
+  "note": "Mère citée au mariage (1803) et au décès (1854, « Marie Caroline ») de sa fille Marie Caroline Gilleron (sosa 179)."
+ },
+ {
+  "sosa": 360,
+  "personne": {
+   "nom": "Cuvellier",
+   "prenoms": "Alexandre",
+   "sexe": "M"
+  },
+  "note": "Père cité au décès (1844) de son fils Alexandre (sosa 180), avec la mention « époux dit fils illégitime »."
+ },
+ {
+  "sosa": 361,
+  "personne": {
+   "nom": "Preuvot",
+   "prenoms": "Marie Thérèse",
+   "sexe": "F"
+  },
+  "note": "Mère citée au décès (1844) de son fils Alexandre Cuvellier (sosa 180)."
+ },
+ {
+  "sosa": 362,
+  "personne": {
+   "nom": "Vigneron",
+   "prenoms": "Pierre Joseph",
+   "sexe": "M"
+  },
+  "note": "Père cité au décès (1845) de sa fille Séraphine (sosa 181)."
+ },
+ {
+  "sosa": 363,
+  "personne": {
+   "nom": "Lecomte",
+   "prenoms": "Marie Lucie",
+   "sexe": "F"
+  },
+  "note": "Mère citée au décès (1845) de sa fille Séraphine Vigneron (sosa 181)."
+ },
+ {
+  "sosa": 178,
+  "evenement": "mariage",
+  "date": "18 OCT 1803",
+  "lieu": "Épinoy, Pas-de-Calais, France",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+   "cote": "AD Pas-de-Calais, 5 MIR 298/2, p. 1158",
+   "url": "https://www.geneanet.org/releves-collaboratifs/view/33277/56",
+   "transcription": "25 vendémiaire an XII. Jean Baptiste Laurent, 23 ans, fils de Jean François et de Marie Joseph Herlin, et Marie Caroline Gilleron, 21 ans, fille de Pierre Antoine et de Caroline Segard."
+  }
+ },
+ {
+  "sosa": 178,
+  "evenement": "deces",
+  "date": "19 SEP 1856",
+  "lieu": "Épinoy, Pas-de-Calais, France",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+   "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+   "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Laurent&prenom=Jean+Baptiste&only_individu_principal=1&page=1",
+   "transcription": "19/09/1856. Laurent Jean Baptiste, 75 ans, né à Épinoy, cultivateur, conjointe Gilleron Marie Caroline, fils de Laurent François et de Herlin Marie Josèphe."
+  }
+ },
+ {
+  "sosa": 179,
+  "evenement": "deces",
+  "date": "6 AUG 1854",
+  "lieu": "Épinoy, Pas-de-Calais, France",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+   "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+   "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Gilleron&prenom=Marie+Caroline&only_individu_principal=1&page=2",
+   "transcription": "06/08/1854. Gilleron Marie Caroline, 72 ans, née à Épinoy, cultivatrice, conjoint Laurent Jean Baptiste, fille de Gilleron Pierre Antoine et de Ségard Marie Caroline."
+  }
+ },
+ {
+  "sosa": 180,
+  "evenement": "mariage",
+  "date": "28 FEB 1823",
+  "lieu": "Épinoy, Pas-de-Calais, France",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+   "cote": "AD Pas-de-Calais, 5 MIR 298/2, p. 1306",
+   "url": "https://www.geneanet.org/releves-collaboratifs/view/33277/209",
+   "transcription": "Alexandre Cuvellier et Séraphine Vigneron."
+  }
+ },
+ {
+  "sosa": 180,
+  "evenement": "deces",
+  "date": "16 OCT 1844",
+  "lieu": "Épinoy, Pas-de-Calais, France",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+   "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+   "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/1099",
+   "transcription": "Alexandre Cuvellier, 43 ans, né à Cambrai, faubourg Saint-Roch, fils d'Alexandre et de Marie Thérèse Preuvot ; « époux dit fils illégitime »."
+  }
+ },
+ {
+  "sosa": 181,
+  "evenement": "deces",
+  "date": "24 JUN 1845",
+  "lieu": "Épinoy, Pas-de-Calais, France",
+  "source": {
+   "type": "releve",
+   "niveau": "B",
+   "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+   "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+   "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/1127",
+   "transcription": "Séraphine Vigneron, 45 ans, fille de Pierre Joseph et de Marie Lucie Lecomte."
+  }
+ }
+]

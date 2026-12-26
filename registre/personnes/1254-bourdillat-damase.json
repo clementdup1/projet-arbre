@@ -1,0 +1,63 @@
+{
+  "sosa": 1254,
+  "generation": 10,
+  "nom": "Bourdillat",
+  "prenoms": "Damase",
+  "sexe": "M",
+  "pere": 2508,
+  "mere": 2509,
+  "naissance": {
+    "date": "12 DEC 1673",
+    "lieu": "marigny-l-eglise-58",
+    "lieu_texte": "Marigny-l'Église, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 157/1",
+        "vue": "92",
+        "url": "https://archives.nievre.fr/ark:/60877/rd19j87h54vb",
+        "transcription": "Le douze décembre a été baptisé Damase fils de Luc Bourdillat laboureur et de Léonarde Bernard son épouse, né le même jour, parrain François Chauvin [?] marguillier, marraine Léonarde Girard femme de Jean Bourdillat laboureur. (Année non vue sur la page.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "30 APR 1740",
+    "lieu": "marigny-l-eglise-58",
+    "lieu_texte": "Marigny-l'Église, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 157/2",
+        "vue": "27",
+        "url": "https://archives.nievre.fr/ark:/60877/l5293sdcjrv6",
+        "transcription": "Le trentiesme avril 1740 Damase Bourdillat laboureur, de son vivant à la Tronçois, est décédé et a été inhumé en présence de Michel Bourdillat son fils, de Claude Dupont, de Philippe Laquereau ses voisins.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Bussy x Bourdillat (Marigny-l'Église, 30 JUN 1738, 4 E 157/2 vue 15) : de Marigny-l'Église, présent. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Marigny le 12 DEC 1673 (4 E 157 art. 1, 92/230), mort à Marigny le 30 APR 1740 (art. 2, 27/211), fils de Luc Bourdillat et Léonarde Bernard (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

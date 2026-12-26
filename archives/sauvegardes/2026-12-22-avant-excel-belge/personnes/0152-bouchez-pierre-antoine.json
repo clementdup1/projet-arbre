@@ -1,0 +1,55 @@
+{
+  "sosa": 152,
+  "generation": 7,
+  "nom": "Bouchez",
+  "prenoms": "Pierre Antoine",
+  "sexe": "M",
+  "pere": 304,
+  "mere": 305,
+  "naissance": {
+    "date": "16 NOV 1780",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 153
+  },
+  "deces": {
+    "date": "4 JUN 1861",
+    "lieu": "goussancourt-02",
+    "lieu_texte": "Goussancourt, Aisne, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "scieur de long"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Pierre Antoine BOUCHEZ | Naissance : 30 mar 1801 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Décès : 4 juin 1884 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Femme : Marie Jeanne MIDOCQ | Source : Etat civil - Archives de l'Aisne | Information supplémentaire : 9244-0000000421",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "scieur de long à Fresnes, présent et déclarant à la naissance de son fils sosa 76 (10 germinal an IX) (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500532"
+  },
+  "maj_le": "2026-12-22"
+}

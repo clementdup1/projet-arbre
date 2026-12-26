@@ -1,0 +1,84 @@
+{
+  "sosa": 922,
+  "generation": 9,
+  "nom": "Birti",
+  "prenoms": "Giovanni",
+  "sexe": "M",
+  "pere": 1844,
+  "mere": 1845,
+  "naissance": {
+    "date": "4 AUG 1679",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5FB-VD2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5FB-VD2",
+        "transcription": "Giovanni Birti : naissance 4 AUG 1679. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "4 AUG 1679",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5FB-VD2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5FB-VD2",
+        "transcription": "Giovanni Birti : bapteme 4 AUG 1679. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "9 FEB 1705",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5FB-VD2",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5FB-VD2",
+        "transcription": "Mariage Giovanni Birti x Catharina Piccinini, 9 FEB 1705. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 923
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G5FB-VD2), non prouvé, à justifier. Autres graphies : Joannes Birt, Joannes Birti dicti Caresa. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

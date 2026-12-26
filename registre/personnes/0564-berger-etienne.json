@@ -1,0 +1,71 @@
+{
+  "sosa": 564,
+  "generation": 9,
+  "nom": "Berger",
+  "prenoms": "Étienne",
+  "sexe": "M",
+  "pere": 1128,
+  "mere": 1129,
+  "naissance": {
+    "date": "19 SEP 1708",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 36 GG 3",
+        "vue": "16",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/a0114839706414R7IzPFRAN/daogrp/0/16",
+        "transcription": "Le dixneuf de septembre [1708] est né et le lendemain baptisé Estienne fils de Claude Berger de Bluffy et de la Simonde Delean de la Balme sa femme, parrain Estienne de la Grand maison d'Alex, marreine Elisabeth Berger de Bluffy.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 NOV 1726",
+    "lieu": "talloires-74",
+    "lieu_texte": "Talloires, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 275 GG 5",
+        "vue": "19",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1430712/daogrp/0/19",
+        "transcription": "En marge « Les Granges et Bluffy ». Le dix neuf novembre mille sept cent vint six Estiene fils de Claude Berger et de Symonde Delean mariés de la parroisse de Bluffy, et la Louïse fille de feu François Adam et de feüe Antoine Janin de cette parroisse ont contractés mariage. Présents : Jean Claude Corduriel, George Valet.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 565
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Joseph (Les Villards-sur-Thônes, 12 JUL 1763, EDEPOT 302 GG 2 vue 70) : de Bluffy, mort avant cette date. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Bluffy le 19 SEP 1708, fils de Claude Berger et Symonde Delean ; mariage à Talloires le 28 NOV 1726 ; mort à Paris, Hôtel-Dieu, le 25 NOV 1749 (christine492). (2026-12-25)",
+    "Mort avant le 14 MAR 1759 (sa femme est dite veuve). Marié à 18 ans avec une femme d'environ 33 ans : âge à surveiller, mais les parents nommés concordent. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

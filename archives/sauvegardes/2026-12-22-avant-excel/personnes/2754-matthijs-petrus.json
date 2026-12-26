@@ -1,0 +1,67 @@
+{
+  "sosa": 2754,
+  "generation": 11,
+  "nom": "Matthijs",
+  "prenoms": "Petrus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1692",
+    "lieu": "semmerzake-be",
+    "lieu_texte": "Semmerzake, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "13 JUN 1711",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p224, b2-p224-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p224.htm#b2-p224-i1",
+        "transcription": "trouw-akte, 13/06/1711, Bottelare, p *** ; b2-p224-i1, bruidegom, Petrus Mattys ; bruid, Magdalena Den Haese ; getuige, Petrus Den Haese ; getuige, Maria Den Haese ; registrator, M. Vanderzee, pbr ; Opmerking, klapperlink: huw. p12 lijn 2 huw. p28 lijn 6 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0225",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "9 FEB 1763",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b3-p248, b3-p248-i8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b3-p248.htm#b3-p248-i8",
+        "transcription": "overlijdensakte, 09/02/1763, Bottelare, p *** ; b3-p248-i8, overledene, Petrus Mattijs, +09-02-1763 ; tekst, maritus Magdalenae De Nase in aetate ; Opmerking, klapperlink: overl. p34 lijn 10 | image : https://genealogie.arch.be/514/514_1075_000_01514_000/0_0248",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=55340 : https://www.prosapia.be/codigav2.php?p=55340 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

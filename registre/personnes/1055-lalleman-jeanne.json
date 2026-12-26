@@ -1,0 +1,39 @@
+{
+  "sosa": 1055,
+  "generation": 10,
+  "nom": "Lalleman",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Élisabeth (Montcornet, 7 JAN 1749, EDEPOT/MONTCORNET/E 3 vue 26), non dite défunte. Piste Geneanet (grabuge) : vers 1681-1751. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte le 26 MAY 1751, sans doute à Montcornet (registre 1751, p. 67) (grabuge). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

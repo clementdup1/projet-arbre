@@ -1,0 +1,65 @@
+{
+  "sosa": 144,
+  "generation": 7,
+  "nom": "Lefèvre",
+  "prenoms": "Jean Barthelemi",
+  "sexe": "M",
+  "pere": 288,
+  "mere": 289,
+  "naissance": {
+    "date": "18 MAY 1774",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers sur Fère, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case U78",
+        "note": "validation de Laurent : autre couleur",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "24 JUL 1805",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers sur Fère, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case S78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 145
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "manouvrier (acte de naissance de son fils sosa 72, Villers-sur-Fère 1817) puis garde champêtre (mariage de 1843). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500524"
+  },
+  "maj_le": "2026-12-22"
+}

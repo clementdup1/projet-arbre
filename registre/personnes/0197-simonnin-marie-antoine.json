@@ -4,12 +4,12 @@
   "nom": "Simonnin",
   "prenoms": "Marie Antoine",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 394,
+  "mere": 395,
   "naissance": {
-    "date": "ABT 1791",
-    "lieu": null,
-    "lieu_texte": null,
+    "date": "23 FEB 1791",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
     "statut": "a_verifier",
     "sources": []
   },
@@ -18,15 +18,29 @@
     "voir": 196
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "21 DEC 1859",
+    "lieu": "bouverans-25",
+    "lieu_texte": "Bouverans, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "NMD 1841-1860 (décès 1859, acte n° 12)",
+        "vue": "246",
+        "url": "https://archives.doubs.fr/ark:/25993/078nl5xr1mhg/3a2bac34-336e-4685-a343-ae496e397158",
+        "transcription": "Hier vingt et un à dix heures du matin Simonnin Marie, âgée de soixante-douze ans, retraitée des douanes, demeurant à Bouverans, est décédée en la maison de Barthelet Anatasie à Bouverans, née à Besançon, le nom de ses père et mère ne nous est pas connu, veuve de Ponssot François.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "couseuse en linge"
+  ],
   "residences": [],
   "indices": [
     {
@@ -38,9 +52,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Née à Besançon d'après son acte de décès : entre 1787 et 1792 (44 ans en 1836, 59 ans en 1850, 72 ans en 1859). « Marie Antoine Simonnin, veuve Ponsot, pensionnée des douanes » au mariage de sa fille Marie Eugénie (Bouverans, 8 JAN 1850, vue 121). (2026-12-24)",
+    "naissance : date « ABT 1791 » remplacée par « 23 FEB 1791 » (2026-12-25)",
+    "Date et lieu donnés par l'acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587), d'après son extrait de naissance. Baptême à lire à Besançon. (2026-12-25)"
+  ],
   "origine": {
     "myheritage": "I500316"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-25"
 }

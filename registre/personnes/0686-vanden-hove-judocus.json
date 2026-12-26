@@ -1,0 +1,77 @@
+{
+  "sosa": 686,
+  "generation": 9,
+  "nom": "Vanden Hove",
+  "prenoms": "Judocus",
+  "sexe": "M",
+  "pere": 1372,
+  "mere": 1373,
+  "naissance": {
+    "date": "14 JAN 1668",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1-p208, b1-p208-i8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1-p208.htm#b1-p208-i8",
+        "transcription": "doop-akte, 14/01/1668, Dikkelvenne, p *** ; b1-p208-i8, doopkind, Judocus Uytenhoven ; vader, Judocus Uytenhoven ; moeder, Judoca Paye, coniu. ; getuige, Judocus Serbruynts ; getuige, Margareta Uytenhoven | image : https://genealogie.arch.be/514/514_1075_000_01584_000/0_0209",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "24 AUG 1688",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1-p346, b1-p346-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1-p346.htm#b1-p346-i1",
+        "transcription": "trouw-akte, 24/08/1688, Dikkelvenne, p *** ; b1-p346-i1, bruidegom, Judocus Uytdenhove ; bruid, Adriana De Clerck ; tekst, Juncti s[un]t matr[imon]io ; getuige, Adrianus De Clerck ; getuige, Livinus Van Wettere, etc. | image : https://genealogie.arch.be/514/514_1075_000_01584_000/0_0346",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "10 NOV 1740",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, registre b6-p77a, b6-p77a-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/b6-p77a.htm#b6-p77a-i5",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=186802 : https://www.prosapia.be/codigav2.php?p=186802 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

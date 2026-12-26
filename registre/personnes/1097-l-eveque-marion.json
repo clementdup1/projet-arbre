@@ -1,0 +1,38 @@
+{
+  "sosa": 1097,
+  "generation": 10,
+  "nom": "L'Evêque",
+  "prenoms": "Marion",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Thomas Macquart (Auboncourt-Vauzelles, 17 NOV 1756, E 2 vue 25) : morte avant cette date ; nom lu « L'Evêque [?] », « Lambin » dans un arbre Geneanet : à relire. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

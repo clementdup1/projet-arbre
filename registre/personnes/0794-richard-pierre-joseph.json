@@ -1,0 +1,110 @@
+{
+  "sosa": 794,
+  "generation": 9,
+  "nom": "Richard",
+  "prenoms": "Pierre-Joseph",
+  "sexe": "M",
+  "pere": 1588,
+  "mere": 1589,
+  "naissance": {
+    "date": "28 APR 1699",
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case KC68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, BMS 1691-1705",
+        "vue": "28",
+        "url": "https://archives.doubs.fr/ark:/25993/gkjq6nbm9c32/88c948ce-ceee-4b09-8dff-65a6e7add84b",
+        "transcription": "Pierre Joseph, fils de Claude François Richard, de Cour, et de la Claudine Noirot, sa femme, né et baptisé le 28 avril 1699 ; parrain Pierre Martin Girard, de la Sommette [?], marraine Thiennette Sansepey, femme de Jacques Richard, de Cour.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "22 NOV 1718",
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case LH68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, MS 1710-1737",
+        "vue": "20",
+        "url": "https://archives.doubs.fr/ark:/25993/vkmrn65dh4wz/7f994589-d8af-4dad-9a36-c0898729d42e",
+        "transcription": "Pierre Joseph Richard, de Cour, et Jeanne Françoise Bailly, de Droitfontaine, ont été unis le 22 novembre 1718, présents les parents des deux parties et plusieurs autres. Le même jour : François, fils de Claude Bailly de Droitfontaine, et Jeanne Ursule Richard de Cour (acte en latin).",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 795
+  },
+  "deces": {
+    "date": "20 DEC 1741",
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case KC68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, BMS 1737-1759",
+        "vue": "76",
+        "url": "https://archives.doubs.fr/ark:/25993/2sqfc6r4k103/58886016-f5aa-46f5-b220-78a661c85022",
+        "transcription": "Pierre Joseph Richard, de Cour, âgé d'environ 45 ans, muni des sacrements, est mort le 20 et enterré le 21 décembre 1741, en présence de Mr Receveur, diacre, de Fremondans, et de Philippe Ignace Quartier, de Cour.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « RICHARD Pierre-Joseph » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

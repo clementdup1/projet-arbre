@@ -1,0 +1,55 @@
+{
+  "sosa": 629,
+  "generation": 9,
+  "nom": "Soilly",
+  "prenoms": "Françoise",
+  "sexe": "F",
+  "pere": 1258,
+  "mere": 1259,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 628
+  },
+  "deces": {
+    "date": "22 AUG 1764",
+    "lieu": "avallon-89",
+    "lieu_texte": "Avallon, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 25/GG 39 (5 Mi 248/3)",
+        "vue": "139",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346dce7dc072/daogrp/0/139",
+        "transcription": "Le vingt deux Aoust mil sept cent soixante quatre est decedée Françoise Soilly agée d'environ quatre vingt deux ans, veuve de Claude Chatelain en son vivant fendeur a Saint andré en terre pleine.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Nicolas (Island, 9 JUN 1744, 2 E 203/1 vue 266) : présente. (2026-12-24)",
+    "Piste Geneanet (joffroyp) : 1691-1764, fille de François Soilly et Sébastienne Barbu. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née en 1682, morte à Avallon le 22 AUG 1764, fille de François Soilly et Sébastienne Barbu (pierreferriere). (2026-12-25)",
+    "Environ 82 ans en août 1764, donc née vers 1682. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

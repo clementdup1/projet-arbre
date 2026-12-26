@@ -52,19 +52,41 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "16 APR 1932",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "1 E 355/10_7",
+        "vue": "1",
+        "url": "https://archives.aisne.fr/ark:/63271/2283638/daogrp/0/1",
+        "transcription": "Mention marginale sur l'acte de naissance n° 1 de 1912 (Albertine Yvonne Lefèvre) : « Mariage … Mairie de Reuves(?) le 16-4-1932 avec Dupin Pierre. Pour mention … » (commune lue avec doute)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 9
   },
   "deces": {
     "date": "14 SEP 1999",
     "lieu": "chalons-en-champagne-51",
     "lieu_texte": "Châlons-En-Champagne, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -88,11 +110,14 @@
   ],
   "autres_sources": [],
   "notes": [
-    "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19"
+    "ACQUIS : lien avec Michel Dupin accepté par Clément sans preuve (connu de la famille, confirmé par Clément le 2026-12-19), 2026-12-19",
+    "Absent de la table de mariages 1932 de Châlons-sur-Marne (2 E 119/538, médias 24-25 et 112-113). Commune à confirmer. (2026-12-20)",
+    "Recherche AD Marne 2026-12-20 : Reuves, état civil en ligne seulement jusqu'à 1929 (mariages 2 E 539/11), pas de table décennale 1923-1932 : acte 1932 non consultable en ligne. Piste : mairie de Reuves, ou relevé Geneanet / FamilySearch, ou mention marginale de l'acte de naissance de Pierre Fernand (Châlons 1910, 2 E 119/478, média 12) qui doit citer la commune. (2026-12-20)",
+    "Mariage à Fresnes-en-Tardenois (information familiale sûre, Clément) et non à Reuves : la commune de la mention marginale (1 E 355/10_7) se lit difficilement, « Reuves » était une lecture douteuse. La piste « Reuves » des notes précédentes est abandonnée (2026-12-21)"
   ],
   "origine": {
     "myheritage": "I500125",
     "ancien_projet": "P0018"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

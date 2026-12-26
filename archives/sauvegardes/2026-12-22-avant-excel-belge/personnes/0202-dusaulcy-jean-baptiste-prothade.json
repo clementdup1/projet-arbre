@@ -1,0 +1,51 @@
+{
+  "sosa": 202,
+  "generation": 7,
+  "nom": "Dusaulcy",
+  "prenoms": "Jean Baptiste Prothade",
+  "sexe": "M",
+  "pere": 404,
+  "mere": 405,
+  "naissance": {
+    "date": "ABT 17 MAY 1778",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "4 OCT 1808",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 203
+  },
+  "deces": {
+    "date": "8 FEB 1845",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jeanne Scholastique DU SAULCYe : Jeanne Antoine RIOT",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=93349418&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500335"
+  },
+  "maj_le": "2026-12-19"
+}

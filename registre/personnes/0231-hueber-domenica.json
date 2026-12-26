@@ -1,0 +1,68 @@
+{
+  "sosa": 231,
+  "generation": 7,
+  "nom": "Hueber",
+  "prenoms": "Domenica",
+  "sexe": "F",
+  "pere": 462,
+  "mere": 463,
+  "naissance": {
+    "date": "9 APR 1765",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nocchi, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVZD-J4T",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVZD-J4T",
+        "transcription": "Domenica Hueber : naissance 9 APR 1765. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "9 APR 1765",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVZD-J4T",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVZD-J4T",
+        "transcription": "Domenica Hueber : bapteme 9 APR 1765. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 230
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVZD-J4T), non prouvé, à justifier. Autres graphies : Dominica Ueber, Domenica Kueber, Maria Dominica Hueber. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

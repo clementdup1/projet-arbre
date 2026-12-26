@@ -1,0 +1,52 @@
+{
+  "sosa": 354,
+  "generation": 8,
+  "nom": "Delsaux",
+  "prenoms": "Pierre Louis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "19 AUG 1824",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Delsaux&prenom=Pierre+Francois&only_individu_principal=1&page=1",
+        "transcription": "19/08/1824. Delsaux Pierre Louis, 70 ans, maçon, conjoint Defontaine Marie Élisabeth. Témoins : Cousin Charles François Joseph, Richard Jean Pierre.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "maçon"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Amélie (sosa 177), Épinoy, 14 FEB 1811 (relevé Geneanet). (2026-12-24)",
+    "Piste Geneanet (arbre mimie83 ; Pas-de-Calais, site bloqué) : né le 11 OCT 1754 à Épinoy, maçon, marié le 18 FEB 1783 à Épinoy (contrat du 1 FEB 1783, AD Nord J 1175-3), fils de Théodore Delsaux et Marie Louise Théron (1728-1768). (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

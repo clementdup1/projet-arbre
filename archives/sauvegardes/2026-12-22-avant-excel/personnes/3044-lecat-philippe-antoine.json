@@ -1,0 +1,43 @@
+{
+  "sosa": 3044,
+  "generation": 11,
+  "nom": "Lecat",
+  "prenoms": "Philippe Antoine",
+  "sexe": "M",
+  "pere": 6088,
+  "mere": 6089,
+  "naissance": {
+    "date": "1669",
+    "lieu": "graincourt-les-havrincourt-62",
+    "lieu_texte": "Graincourt-lès-Havrincourt, Pas-de-Calais,France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": "graincourt-les-havrincourt-62",
+    "lieu_texte": "Graincourt-lès-Havrincourt, Pas-de-Calais,France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 3045
+  },
+  "deces": {
+    "date": "12 MAR 1743",
+    "lieu": "bourlon-62",
+    "lieu_texte": "Bourlon, Pas-de-Calais, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500448"
+  },
+  "maj_le": "2026-12-19"
+}

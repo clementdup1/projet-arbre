@@ -10,7 +10,7 @@
     "date": "27 FEB 1880",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,23 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1880.htm#j15",
         "transcription": "Isidore De Groote, ° 27-02-1880, père Franciscus Xaverius De Groote, mère Philomena Van Huffel | image : Agatha (arch.be), connexion requise",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, naissances 1871-1880, acte n° 15",
+        "vue": "134",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_035/0_0134",
+        "transcription": "Acte en haut de la page gauche : marge « …root / Isidore », texte nommant Franciscus Xaverius De Groote (lecture partielle à l'écran ; date et numéro en marge coupés par la visionneuse, numéro 15 et date de naissance repris du relevé Prosapia)",
+        "personnes_citees": [
+          {
+            "nom": "Franciscus Xaverius De Groote",
+            "role": "père"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -29,7 +46,7 @@
     "date": "19 FEB 1902",
     "lieu": "meilegem-be",
     "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,15 +57,47 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/tj1902.htm#j6",
         "transcription": "Isidore De Groote × Marie Emma Leyman ; parents du marié Francies Xaverius De Groote et Philomena Van Huffel ; parents de la mariée Augustinus Leyman et Pelagie Verbeken | image : https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q1-722?i=46&cat=1482040",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, registres paroissiaux et état civil 1541-1920)",
+        "cote": "Microfilm 005891524, image 47/108, mariages 1902, acte n° 6 (n° repris de Prosapia)",
+        "vue": "47",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q1-722?i=46&cat=1482040",
+        "transcription": "« Akten van huwelijken en echtscheidingen » 1902, premier acte de la page gauche, marge « De Groote / Leyman », mois de février ; le texte donne le marié Isidore De Groote, landbouwer, né à Dikkelvenne, et la mariée Leyman. Jour et numéro non lisibles sur l'image (repris du relevé Prosapia : 19/02/1902, n° 6).",
+        "personnes_citees": [
+          {
+            "nom": "Isidore De Groote",
+            "role": "marié"
+          },
+          {
+            "nom": "Marie Emma Leyman",
+            "role": "mariée"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
       }
-    ]
+    ],
+    "conjoint": 21
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "12 APR 1953",
+    "lieu": "monceau-le-neuf-et-faucouzy-02",
+    "lieu_texte": "Monceau-le-Neuf-et-Faucouzy, Aisne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case DB97",
+        "note": "validation de Laurent : autre couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -56,9 +105,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Prosapia p=164251 : https://www.prosapia.be/codigav2.php?p=164251 (2026-12-20)"
+  ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-22"
 }

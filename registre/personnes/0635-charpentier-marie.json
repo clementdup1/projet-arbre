@@ -1,0 +1,66 @@
+{
+  "sosa": 635,
+  "generation": 9,
+  "nom": "Charpentier",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 1270,
+  "mere": 1271,
+  "naissance": {
+    "date": "22 JAN 1719",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "114",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/114",
+        "transcription": "Le dimanche vingt deux de ianvier mil sept cent dix neuf est née et baptisée ledit jour Marie fille de Louis Charpentier laboureur et de Magdeleine Robert mariez ensemble, le parein Sébastien Charpentier, la mareine Marie Robert.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 634
+  },
+  "deces": {
+    "date": "17 APR 1748",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "236",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/236",
+        "transcription": "Mil sept cent quarante huit le dix sept averil est décédée Marie Charpentier âgée de vingt neuf ans femme de Nicolas Blin charon de Cierge. Présents : Nicolas Blin son mari, André Petrus charron de Fresnes, Michel Charles Cailliot, Pierre Roseaux maréchal de Cierges.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Madeleine (Cierges, 5Mi1165 (1753-1779) vue 71, 14 NOV 1768), alors défunte ; morte avant le 3 FEB 1750 (remariage de son mari). 24 ans moins trois mois à son mariage, donc née vers janvier 1718. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Cierges le 22 DEC 1719 (114/258) [ne colle pas avec l'âge au mariage], morte à Cierges le 17 APR 1748 (236/258) (genea12018). (2026-12-25)",
+    "Baptême du 22 janvier 1719 (l'arbre disait décembre 1719) : concorde avec ses 29 ans au décès. Au mariage elle est dite de « 24 ans moins trois mois », soit un an de trop ; aucune autre fille du couple vue en 1717-1718 (survol des vues 111-113). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

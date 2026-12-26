@@ -1,0 +1,79 @@
+{
+  "sosa": 294,
+  "generation": 8,
+  "nom": "Lecossois",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 588,
+  "mere": 589,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "19 NOV 1782",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1155 (1775-1789)",
+        "vue": "233",
+        "url": "https://archives.aisne.fr/ark:/63271/vta06460e46d113d64f/daogrp/0/233",
+        "transcription": "Nicolas Lecossois, domestique, fils mineur de Rémi Lecossois manouvrier et de Nicole Lapique, de Maast de droit et de Saponay de fait, et Marie Jeanne Lefèvre, fille mineure de Barthélemi Lefèvre aussi manouvrier et de Marie Jeanne Le Vasseur, de Fère. Présents et consentants les pères [et mères ?] des parties. Témoins : Nicolas Lebrun, organiste ; Gilles Le Bègue, cordonnier.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 295
+  },
+  "deces": {
+    "date": "10 JUL 1846",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1157 (1841-1848)",
+        "vue": "281",
+        "url": "https://archives.aisne.fr/ark:/63271/vta6ffd99e1f6a3dd4d/daogrp/0/281",
+        "transcription": "Acte n° 70, […] mois de juillet : […] Lécossois Nicolas, âgé de quatre vingt neuf ans, […] domicilié audit Villemoyenne, né à Saponay en mil sept cent cinquante sept, veuf de Marie Jeanne Lefèvre, fils de défunt Remi Lécossois et de Nicole Lassienne [?]. Déclarants : Henri, 24 ans, et François Lécossois, 22 ans, journaliers à Villemoyenne, petits-fils du défunt.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Manouvrier à Villemoyenne (Fère), présent au mariage de sa fille sosa 147 (Fère-en-Tardenois, 9 mai 1813, 5Mi1156 vue 180) ; signe « Lecosoit ». (2026-12-22)",
+    "Manouvrier au hameau de Villemoyenne (Fère-en-Tardenois) en 1790, signe « nicolas lecosois » (5Mi1155 1790-1800, vue 10). (2026-12-22)",
+    "Mineur à son mariage (NOV 1782), de Maast. Pistes Geneanet : né le 28 APR 1757, mort le 10 JUL 1846 à Fère. (2026-12-24)",
+    "Décès du 10 JUL 1846 (piste Geneanet) cherché à Fère-en-Tardenois, 5Mi1157 (1841-1848, vta6ffd99e1f6a3dd4d), vues 278 et 283-286, 289 : non vu. Restent les vues 279-282 et la table annuelle 1846. (2026-12-24)",
+    "Table annuelle 1846 de Fère : attendue vue 303 ou 304 de 5Mi1157 (302 = derniers décès de 1846, 305 = janvier 1847). (2026-12-24)",
+    "Né à Saponay en 1757 d'après son décès : baptême à y chercher. Le « 28 APR 1757 à Fère » de l'arbre Geneanet est la naissance de sa femme. Quantième du décès : table annuelle de 1846 (vue 302). (2026-12-25)",
+    "Baptême cherché à Saponay (5Mi1181 1725-1793, vtaa8af81742b3c0451) en 1757 (vues 106-109) : non vu ; restent la vue 109 à relire, 1756 et 1758. (2026-12-25)",
+    "Saponay 1757 : vue 109, un acte pâle illisible ; restent 109 au zoom, 110-113 (1758) et 1756. (2026-12-25)",
+    "Baptême non repéré à Saponay en 1758, 1759 et 1760 (5Mi1181, vues 110-122, lecture en pleine page ; 110-111 pâles). Reste 1761 et après (dès la vue 123). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

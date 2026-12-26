@@ -1,0 +1,38 @@
+{
+  "sosa": 1484,
+  "generation": 10,
+  "nom": "Noël",
+  "prenoms": "Pierre Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Noël x Herbert (Haynecourt, 3 FEB 1746, 5 Mi 013 R 012 vue 122) : « Pierre Antoine Noé », déjà mort. Même homme que sosa 1528 (à confirmer : même couple Noël x Cuvelier, à Haynecourt). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

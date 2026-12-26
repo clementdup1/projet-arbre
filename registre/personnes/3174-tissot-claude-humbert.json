@@ -1,0 +1,38 @@
+{
+  "sosa": 3174,
+  "generation": 11,
+  "nom": "Tissot",
+  "prenoms": "Claude Humbert",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "De Trévillers, qualifié « honorable » et « chirurgien » ; père cité au baptême de sa fille Jeanne Catherine (sosa 1587), Trévillers, 21 JUN 1673, B 1672-1751, vue 2 ; autres enfants vues 2, 5, 22. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

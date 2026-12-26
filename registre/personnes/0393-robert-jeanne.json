@@ -1,0 +1,53 @@
+{
+  "sosa": 393,
+  "generation": 8,
+  "nom": "Robert",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1753",
+    "lieu": "godoncourt-88",
+    "lieu_texte": "Godoncourt, Vosges, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "19 APR 1831",
+    "lieu": "godoncourt-88",
+    "lieu_texte": "Godoncourt, Vosges, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Vosges, Godoncourt",
+        "cote": "4E211/6-35595 (1831), acte n° 14",
+        "vue": "9/29",
+        "url": "https://recherche-archives.vosges.fr/ark:/50275/vta528b616649bf0/daogrp/0/9",
+        "transcription": "L'an mil huit cent trente un, le dix neuf avril, à quatre heures du soir […] sont comparus Jean Ponsot, âgé de cinquante trois ans, vigneron, fils par alliance à la défunte, et François Villet, âgé de trente sept ans, cultivateur et ami de la défunte […] que ledit jour dix neuf avril, à sept heures du matin, Jeanne Robert, âgée de soixante dix huit ans, marchande et épouse de Charles Ponsot, propriétaire âgé de quatre vingt quatre ans, native de cette commune, y demeurante rue cornée du Bois [?], les père et mère de la défunte prédécédés, les déclarants nous ayant affirmé qu'ils ne pouvaient pas se rappeler de leurs noms, est décédée en leur maison.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "marchande"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Citée sans être dite décédée : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). (2026-12-25)",
+    "Naissance : 78 ans et native de Godoncourt selon son acte de décès (1831), qui ne donne pas ses parents. Piste Geneanet (niveau C, non vérifiée) : née à Godoncourt le 4 APR 1757, fille de Joseph Robert (1724) et de Jeanne Feverey (1724), fille de Jean Claude Feverey et d'Anne Barthelemy (arbre de sylvainf88). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

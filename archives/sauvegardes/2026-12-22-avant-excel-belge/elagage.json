@@ -1,0 +1,21 @@
+{
+  "branches_coupees": {
+    "10": "ascendance MyHeritage erronée (Clément, 2026-12-20) ; remplacée par Prosapia",
+    "14": "branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
+    "30": "branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées",
+    "31": "branche italienne incertaine (Clément, 2026-12-20) : seules les données confirmées par le projet sont gardées"
+  },
+  "sans_myheritage": {
+    "10": [
+      "naissance"
+    ],
+    "14": "tout",
+    "30": "tout",
+    "31": "tout",
+    "15": "tout"
+  },
+  "sans_excel": {
+    "14": "branche italienne laissée de côté (Clément, 2026-12-22)",
+    "15": "branche italienne laissée de côté (Clément, 2026-12-22)"
+  }
+}

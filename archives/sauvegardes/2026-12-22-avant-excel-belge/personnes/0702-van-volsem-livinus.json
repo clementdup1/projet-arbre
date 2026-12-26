@@ -1,0 +1,77 @@
+{
+  "sosa": 702,
+  "generation": 9,
+  "nom": "Van Volsem",
+  "prenoms": "Livinus",
+  "sexe": "M",
+  "pere": 1404,
+  "mere": 1405,
+  "naissance": {
+    "date": "9 JUN 1748",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1-p563, b1-p563-i6",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1-p563.htm#b1-p563-i6",
+        "transcription": "doop-akte, 09/06/1748, Dikkelvenne, p *** ; b1-p563-i6, doopkind, Livinus Van Volsem ; vader, Egidius Van Volsem ; moeder, Joanna Wijmeers, conj. ; getuige, Benedictus Van Volsem ; getuige, Livina Wymeers | image : https://genealogie.arch.be/514/514_1075_000_01586_000/A_0563",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 APR 1771",
+    "lieu": "paulatem-be",
+    "lieu_texte": "Paulatem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Paulatem, registre b1-p136, b1-p136-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Paulatem8/b1-p136.htm#b1-p136-i2",
+        "transcription": "trouw-akte, 28/04/1771, Paulatem, p *** ; b1-p136-i2, bruidegom, Livinus Van Volshem, parochianus de Dickelvenne ; bruid, Maria Magdalena Van de Velde ; getuige, Joannes Franciscus Van de Velde ; getuige, Joanna Van Volshem ; tekst, praevijs sponsalibus ac tribus sine obice bannis contraxerunt matrimonium coram me infrascripto ex commissione Rdi. Domini pastoris de Dickelvenne ob dubium Domicilium sponsae ; registrator, H. Peterbroeck, ita testor pastor in Berlegem et Paulathem | image : https://genealogie.arch.be/517/517_0900_000_00405_000/0_0136",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "21 NOV 1813",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, état civil, décès 1813, acte n° 18",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/oj1813.htm#j18",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=215150 : https://www.prosapia.be/codigav2.php?p=215150 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

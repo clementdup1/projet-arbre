@@ -1,0 +1,84 @@
+{
+  "sosa": 632,
+  "generation": 9,
+  "nom": "Mercier",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 1264,
+  "mere": 1265,
+  "naissance": {
+    "date": "14 OCT 1714",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "70",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/70",
+        "transcription": "Le 14 octobre 1714 est né et a été baptisé Pierre fils de Pierre Mercier, masson, et de Magdelaine Rousseau sa femme. Parrain Laurent Charlot, marraine Magdelaine Rousseau, jeune fille.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 JAN 1744",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "214-215",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/214",
+        "transcription": "Pierre Mercié agé de trente ans, fils majeur de Pierre Mercié Masson et de Marie Magdelaine Rousseaux de la paroisse de Sergy [?], et Marie Simone le Gendre, fille majeure agée de trente ans fille de Claude le Gendre manouvrier et de Marie le Clerc de cette paroisse. Présents : Pierre Mercié père, Claude le Gendre père, Charles Boivin maître d'école de Sergy, Pierre Mercié frère du marié, Pierre le Gros, Pierre d'Arvile [?], Michel et Laurent le Clerc.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 633
+  },
+  "deces": {
+    "date": "28 DEC 1785",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1779-an XI)",
+        "vue": "49",
+        "url": "https://archives.aisne.fr/ark:/63271/vtac83035d2422f1c65/daogrp/0/49",
+        "transcription": "Sépulture du 29 décembre 1785 : le corps de Pierre Mercier maçon de cette paroisse, âgé d'environ soixante treize ans, [décédé d'hier], inhumé dans le cimetière en présence de Pierre Claude Mercier aussi maçon et de Nicolas Blin laboureur, tous deux de cette paroisse qui ont signé.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Pierre Claude (Cierges, 5Mi1165 (1753-1779) vue 71, 14 NOV 1768) : maçon, de Cierges, vivant et présent. (2026-12-24)",
+    "Âgé de 30 ans en janvier 1744, donc né vers 1714. Sépulture en 1785 (piste Geneanet) : Cierges 1779-an XI, vues 47-50. (2026-12-24) (2026-12-24)",
+    "L'acte de sépulture ne nomme pas sa femme ; l'identité s'appuie sur le métier, la paroisse et les témoins Pierre Claude Mercier et Nicolas Blin. (2026-12-24) (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Sergy le 14 OCT 1714 (5Mi1182 1675-1753, vue 70/243) (genea12018). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

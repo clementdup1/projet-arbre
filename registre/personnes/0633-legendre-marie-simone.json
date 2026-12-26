@@ -1,0 +1,67 @@
+{
+  "sosa": 633,
+  "generation": 9,
+  "nom": "Legendre",
+  "prenoms": "Marie Simone",
+  "sexe": "F",
+  "pere": 1266,
+  "mere": 1267,
+  "naissance": {
+    "date": "26 OCT 1713",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "99",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/99",
+        "transcription": "Le vingt six d'octobre est née et baptisée le vingt huit Marie Simonne fille de Claude Legendre et de Marie Leclerc ses père et mère mariez ensemble, le parrein Denis Balhan [?], la maraine Magdelaine Prevot.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 632
+  },
+  "deces": {
+    "date": "1 JUN 1779",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1779-an XI)",
+        "vue": "8",
+        "url": "https://archives.aisne.fr/ark:/63271/vtac83035d2422f1c65/daogrp/0/8",
+        "transcription": "Décédée le 1er juin 1779 vers deux heures après minuit, Marie Simone […] agée de soixante cinq [?] ans ou environ femme de [Pierre] Mercier maçon habitant de cette paroisse. Présents : son mari, Pierre Claude Me[rcier], ses enfans, Messire Pierre d'Arv[illers ?]. Signatures : Devillers [?] prêtre, Legendre, Mercier, Mercier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Pierre Claude (Cierges, 5Mi1165 (1753-1779) vue 71, 14 NOV 1768) : de Cierges, vivante et présente. (2026-12-24)",
+    "Patronyme non lu dans le corps de l'acte de décès ; identité par le mari, le fils Pierre Claude et la signature Legendre. Piste Geneanet (genea12018) : née le 26 OCT 1713. (2026-12-24) (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Cierges le 26 OCT 1713 (5Mi1165 1676-1752, vue 99/258) (genea12018). (2026-12-25)",
+    "L'année 1713 n'est pas écrite dans l'acte de baptême : elle vient de la place de la vue dans le registre et de l'arbre genea12018. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

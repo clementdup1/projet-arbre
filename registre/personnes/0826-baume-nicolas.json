@@ -23,11 +23,21 @@
     "conjoint": 827
   },
   "deces": {
-    "date": null,
+    "date": "BEF 1774",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NT68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -47,5 +57,5 @@
   "origine": {
     "myheritage": "I500563"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

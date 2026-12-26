@@ -1,0 +1,43 @@
+{
+  "sosa": 6114,
+  "generation": 12,
+  "nom": "De Hordain",
+  "prenoms": "Robert",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1600",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 FEB 1627",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 6115
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500498"
+  },
+  "maj_le": "2026-12-19"
+}

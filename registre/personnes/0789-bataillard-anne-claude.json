@@ -1,0 +1,38 @@
+{
+  "sosa": 789,
+  "generation": 9,
+  "nom": "Bataillard",
+  "prenoms": "Anne Claude",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Nommée dans le relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine) ; « Jeanne Claude » dans d'autres relevés et arbres. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

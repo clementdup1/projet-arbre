@@ -1,0 +1,40 @@
+{
+  "sosa": 209,
+  "generation": 7,
+  "nom": "Moris",
+  "prenoms": "Marie Barbe",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 208
+  },
+  "deces": {
+    "date": "17 JUN 1811",
+    "lieu": "saignelegier-ch",
+    "lieu_texte": "Vatenalvre, Saignelégier, Canton du Jura, Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Décédée à Vautenaivre le 17 juin 1811 (mention dans l'acte de mariage de son fils sosa 104, Goumois 1814) : pas l'acte de décès. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500355"
+  },
+  "maj_le": "2026-12-20"
+}

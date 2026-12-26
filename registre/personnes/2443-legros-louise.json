@@ -1,0 +1,65 @@
+{
+  "sosa": 2443,
+  "generation": 11,
+  "nom": "Legros",
+  "prenoms": "Louise",
+  "sexe": "F",
+  "pere": 4886,
+  "mere": 4887,
+  "naissance": {
+    "date": "6 JAN 1663",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190 (1645-1670)",
+        "vue": "39",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1d1d725c86ad8b2e/daogrp/0/39",
+        "transcription": "Le samedy 6 Janvier 1663 fut baptizée Louise fille de Vin[cent ?] Le gros et de marguerite Heloin, le parrain pierre benart [?]. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 2442
+  },
+  "deces": {
+    "date": "31 MAY 1739",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "236",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/236",
+        "transcription": "Décédée le 31 mai, inhumée le lendemain : Louise Legros veuve de Louis Drapier vivant manouvrier, agée de soixante et quinze ans. Présents : Pierre Drapier, manouvrier, son fils ; François Huyart [?], son gendre ; François Huyart, petit-fils, du Charmel.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Anne (Fresnes, 15 FEB 1724, 5Mi1175 vue 184). Piste Geneanet (lourdeaux1) : 1663-1739. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Fresnes le 6 JAN 1663 (5Mi1190, 39/83), morte à Fresnes le 30 MAY 1739 (236/271), fille de Vincent Legros et Marguerite Héloin (lourdeaux1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

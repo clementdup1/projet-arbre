@@ -1,0 +1,77 @@
+{
+  "sosa": 84,
+  "generation": 6,
+  "nom": "Leyman",
+  "prenoms": "Judocus",
+  "sexe": "M",
+  "pere": 168,
+  "mere": 169,
+  "naissance": {
+    "date": "12 MAR 1796",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b3-p1082, b3-p1082-i1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b3-p1082.htm#b3-p1082-i1",
+        "transcription": "doop-akte, 12/03/1796, Dikkelvenne, p *** ; b3-p1082-i1, doopkind, Judocus Leyman ; vader, Brixius Leyman, ex Berlegem ; moeder, Philippina Van der Meersch, ex Melsene conjuges hic habitantes ; getuige, Egidius Franciscus Van der Meersch ; getuige, Joanna Carolina Leyman ; registrator, P. J. Van Cauter, pastor | image : https://genealogie.arch.be/514/514_1075_000_01588_000/0_1083",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "10 OCT 1822",
+    "lieu": "gavere-be",
+    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Gavere, état civil, mariages 1822, acte n° 10",
+        "url": "https://www.prosapia.be/Ra_ftxt_Gavere8/tj1822.htm#j10",
+        "transcription": "trouw-akte, 10/10/1822, Gavere ; j1822-n10, bruidegom, Judocus Leyman, dagloner wonende_te_Dikkelvenne °Dikkelvenne_op_12/03/1796 ; bruid, Anna Van de Velde, landbouwer hier-wonende °Gavere_op_15/06/1792 | image : https://www.familysearch.org/ark:/61903/3:1:S7WX-9FN9-W9?i=179&wc=Q82R-Z8B%3A1068854801%2C1068846601&cc=2138513",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "23 OCT 1874",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1874, acte n° 12",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1874.htm#j12",
+        "transcription": "overlijdensakte, 24/10/1874, Baaigem ; j1874-n12, overledene, Judocus Leyman, +23-10-1874 leeftijd:78j beschrijving: landbouwer ; echtgenote, Anna Van de Velde ; vader, Brixius Leyman, +Dikkelvenne ; moeder, Philippina Vermeirsch, +Dikkelvnne | image : https://genealogie.arch.be/514/514_9997_997_44020_031/0_0021",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=142062 : https://www.prosapia.be/codigav2.php?p=142062 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

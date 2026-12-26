@@ -1,0 +1,54 @@
+{
+  "sosa": 1199,
+  "generation": 10,
+  "nom": "Louvet",
+  "prenoms": "Françoise",
+  "sexe": "F",
+  "pere": 2398,
+  "mere": 2399,
+  "naissance": {
+    "date": "29 SEP 1696",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "134",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/134",
+        "transcription": "Le 2e octobre 1696 a esté baptisée francoisse née de trois jours fille d'antoinne Louvet et de catherinne alexandre sa femme, le parein françois […] chirurgien, la mareine françoisse bannecvin.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1198
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Françoise (Beuvardes, 13 JAN 1756, 5Mi1159 (1754-1770) vue 32). Parenté avec les Louvet des sosas 604 et 1208 possible, non établie. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : 1696-1767, fille d'Antoine Louvet (1662-1716) et de Catherine Alexandre (elonex2). (2026-12-25)",
+    "Piste Geneanet (elonex2, niveau C, non vérifiée) : née le 30 SEP 1696, morte le 11 SEP 1767. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

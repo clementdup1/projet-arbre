@@ -10,19 +10,43 @@
     "date": "18 SEP 1759",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "163",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/2f69c485-5acc-4646-a283-0bd11ad1cef1",
+        "transcription": "Le dix-huit de septembre 1759 a été baptisée Saturnine Pol, née à trois heures du matin, fille de Nicolas Pol et de Constance Boutrouille. Parrain Henry le Febvre, marraine Angélique Herbert. Sœur jumelle : Marie Martine.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 380
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 NOV 1829",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "312",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/4339ba0a-8461-48f3-968b-ce5ae32dc145",
+        "transcription": "Acte n° 24 du 24 novembre 1829 : Saturline [sic] Paul, âgée de soixante douze ans [?], veuve de Nicolas Lacroix, morte le même jour à midi en sa maison. Déclarants voisins Auguste Lalotte, 46 ans, et Benoît Bocquet, 42 ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivante à Haynecourt le 8 NOV 1820, 63 ans, journalière (mariage de son fils François). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500431"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

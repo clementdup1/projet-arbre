@@ -1,0 +1,51 @@
+{
+  "sosa": 1266,
+  "generation": 10,
+  "nom": "Legendre",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "23 AUG 1746",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "224",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/224",
+        "transcription": "est decedé Claude le Gendre manouvrier marié avec Marie le Clerc, agé d'environs soixant six ans. Présents : Claude le Gendre, fils ; Pierre Mercié, maçon, gendre du défunt.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Simone (Cierges, 5Mi1165 (1676-1752) vues 214-215, 15 JAN 1744) : manouvrier à Cierges, présent. Mort avant le 7 OCT 1747 (baptême de Pierre Claude Mercier, vue 229). (2026-12-24)",
+    "Même homme que sosa 1238 (implexe) : son gendre Pierre Mercier, maçon (sosa 632), et Nicolas Legros (sosa 618) figurent aux décès de Claude Legendre et de Marie Leclerc. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,110 @@
+{
+  "sosa": 282,
+  "generation": 8,
+  "nom": "Berger",
+  "prenoms": "Joseph",
+  "sexe": "M",
+  "pere": 564,
+  "mere": 565,
+  "naissance": {
+    "date": "1 OCT 1733",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GW73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 36 GG 3",
+        "vue": "52",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/a0114839706414R7IzPFRAN/daogrp/0/52",
+        "transcription": "Le premier 8bre 1733 est né avant midy, et au soir a été baptisé Joseph fils d'Etienne Berger, et de Louise Adam mariés. Parrein Joseph fils de Louïs Gavard, Marreine Jeanne Chatellet femme dudit Louïs Gavard. Ils sont tous de Bluffy.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "12 JUL 1763",
+    "lieu": "les-villards-sur-thones-74",
+    "lieu_texte": "Les Villards-sur-Thônes, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 302 GG 2 (1695-1793)",
+        "vue": "70",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/a011483973557gqsuI8jui/daogrp/0/70",
+        "transcription": "Le douze juillet mille sept cent soixante trois ont reçu […] la bénédiction nuptiale Joseph fils des feux Etienne Berger, et de Louise Adam de la paroisse de Bluffy, et Marie fille de Jean François Maître Bazin et de feüe Perrine Mermilliod de cette paroisse. Présents : Jean François, et Laurent Maître Bazin, Claude Barrucand et François Vittoz.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 283
+  },
+  "deces": {
+    "date": "24 DEC 1796",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GW73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 36 1E 4",
+        "vue": "16",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1049c9cbee14a20cd0f79dd1ad505b13/daogrp/0/16",
+        "transcription": "L'an mil sept cent quatre vingt et seize et le vingt quatre decembre sur dix heures du soir et décédé, et le lendemain a été inhumé Joseph fils d'étiene Bergé et de louison adan de la parroisse de Bluffy, agé de environs soixante ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BERGER Joseph » (2026-12-22)",
+    "Dit défunt au mariage de sa fille sosa 141 (Bluffy, 8 février 1803, 1 J 3102 vue 7). (2026-12-22)",
+    "Sépulture non trouvée à Saint-Jorioz : GG 15 (1786-1802) vue 8 passe du 27 JAN au 2 MAR 1788 ; rien non plus au 1er février 1787 et 1789 (vues 6 et 13). Bluffy GG 5 : dernière sépulture 8 DEC 1787 (vue 73). La date du 1er FEB 1788 de l'arbre Excel est donc douteuse. Mariage à chercher : Bluffy GG 5, vues 75-88. (2026-12-24) (2026-12-24)",
+    "Mariage absent de Bluffy (GG 5) aux vues 77-85, soit 1765-1785 (rien pour 1774). Si la fille née en avril 1776 est la sienne, il est antérieur : chercher la paroisse de l'épouse (Menthon, Alex, Talloires, Saint-Jorioz). (2026-12-24)",
+    "Relevé Geneanet (colgnecac73n/742729) : baptême de Jean François Berger, 20 FEB 1765, « Savoie », fils de Joseph et de Marie Maître Basin : si c'est ce couple, le mariage est antérieur à 1765. Autre enfant (arbre jdodorico) : Marie Joseph Berger, né en 1768, mort le 3 AUG 1847 à Bluffy. Mariage absent de Bluffy GG 5 (1762-1785) ; reste GG 4 (1734-1761, 106 vues), mariages non localisés (vues 2-47 non lues). (2026-12-24)",
+    "Mort avant le 12 FEB 1801 (sa femme est dite veuve). Mariage à chercher aux Villards-sur-Thônes, paroisse de l'épouse, vers 1757-1765, puis Bluffy GG 4. (2026-12-24)",
+    "Marié en 1763 : la naissance vers 1752 (arbre Excel) est donc impossible ; elle est sans doute antérieure à 1743. (2026-12-24)",
+    "Relevé Geneanet (niveau B, colgnecac73n/743214) : baptême d'un Joseph Berger, fils d'Étienne et de Louise Adam, le 1 OCT 1733 (« Savoie », commune non donnée : Bluffy ou Talloires ?). Acte à voir ; d'autres arbres disent 1736-1796. (2026-12-25)",
+    "naissance : date « ABT 1752 » remplacée par « 1 OCT 1733 » (2026-12-25)",
+    "L'arbre Excel (vers 1752) était faux : né en 1733, trente ans avant son mariage de 1763. (2026-12-25)",
+    "deces : date « 1 FEB 1788 » remplacée par « 24 DEC 1796 » (2026-12-25)",
+    "La date Excel de décès (1 FEB 1788, Saint-Jorioz) était fausse. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

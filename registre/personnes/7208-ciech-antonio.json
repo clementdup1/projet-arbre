@@ -1,0 +1,94 @@
+{
+  "sosa": 7208,
+  "generation": 12,
+  "nom": "Ciech",
+  "prenoms": "Antonio",
+  "sexe": "M",
+  "pere": 14416,
+  "mere": 14417,
+  "naissance": {
+    "date": "15 JAN 1568",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-63Q",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-63Q",
+        "transcription": "Antonio Ciech : naissance 15 JAN 1568. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "15 JAN 1568",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-63Q",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-63Q",
+        "transcription": "Antonio Ciech : bapteme 15 JAN 1568. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": null,
+  "deces": {
+    "date": "25 JUL 1634",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-63Q",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-63Q",
+        "transcription": "Antonio Ciech : deces 25 JUL 1634. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": {
+    "date": "25 JUL 1634",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-63Q",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-63Q",
+        "transcription": "Antonio Ciech : inhumation 25 JUL 1634. Donnée d'arbre, non prouvée.",
+        "type_acte": "inhumation",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVM4-63Q), non prouvé, à justifier. Autres graphies : Antonÿ Ciech. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

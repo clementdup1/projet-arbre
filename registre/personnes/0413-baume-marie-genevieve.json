@@ -18,11 +18,42 @@
     "voir": 412
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "19 JAN 1798",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Grand'Combe-des-Bois, D 1793-1912 (registre an VI, acte du 1er pluviôse an VI)",
+        "vue": "20/304",
+        "url": "https://archives.doubs.fr/ark:/25993/lbc47vsp35fd/661f1377-a0ef-4b7c-a4ce-2da375389774",
+        "transcription": "Aujourd'hui premier jour du mois de pluviôse l'an six de la République [20 janvier 1798], à 9 h du matin, devant moi Jean François Jobin, agent municipal de la Grand'Combe-des-Bois … sont comparus Claude François Gauthier, cultivateur âgé de septante ans, et Claude Alexis Gauthier, cultivateur âgé de vingt [un ?] ans, le premier époux et le second fils de Marie Geneviève Baume, cultivatrice âgée de soixante [?] ans, domiciliés à la Grand'Combe-des-Bois, lesquels m'ont déclaré que ladite Marie Geneviève Baume est morte hier à quatre heures du soir en son domicile … Claude François Gauthier et Claude Alexis Gauthier ont signé avec moi.",
+        "personnes_citees": [
+          {
+            "nom": "Claude François Gauthier",
+            "role": "époux",
+            "age": "70 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Claude Alexis Gauthier",
+            "role": "fils",
+            "age": "21 ans [?]",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Geneviève Baume",
+            "role": "défunte",
+            "age": "60 ans [?]"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -45,9 +76,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décès le 30 nivôse an VI = 19 janvier 1798 (déclaré le 20). Le « 15 février 1798 » du relevé de Clément correspond à l'acte suivant du registre (27 pluviôse an VI, décès de François Joseph Xavier Bouverot, 1 an et demi), qui n'est pas celui de Marie Geneviève Baume. Âge de la défunte : « soixante » suivi d'un mot illisible (naissance MyHeritage 1736-1737 compatible). (2026-12-21)",
+    "Piste Excel (feuille ROCH - FILZ, case NT73), naissance : ABT 1738, lieu ? (2026-12-22)",
+    "Marraine à la Grand'Combe-des-Bois le 25 DEC 1773 (vue 259), dite fille d'un coupeur de bois résidant à la Grand'Combe ; le parrain est Claude François Gauthier, journalier, son futur mari. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500560"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

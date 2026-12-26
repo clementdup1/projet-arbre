@@ -10,28 +10,139 @@
     "date": "11 MAY 1809",
     "lieu": "liart-08",
     "lieu_texte": "Liart, Ardennes, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Geneanet (image du registre des naissances de Liart, état civil des Ardennes)",
+        "cote": "Naissances (Ardennes) – Page 799/1310 (cote AD08 non relevée)",
+        "url": "https://www.geneanet.org/cercles/ancestry/view/colgnecac08n/62008_B946835/799?from_releve=1",
+        "transcription": "Du onze may dix huit cent neuf, acte de naissance de Joseph Alcindor, né [le même jour] à cinq heures du soir, commune de Liart, fils de Marie Catherine Dupin, fille majeure, manouvrière … Témoins : Jean Nicolas Bonnaire, marchand, 59 ans ; Louis Bonnaire, marchand, 45 ans. Déclaration faite par [Rigobert ?] Dupin, grand-père de l'enfant. [lecture partielle ; père non nommé]",
+        "personnes_citees": [
+          {
+            "nom": "Marie Catherine Dupin",
+            "role": "mère",
+            "metier": "manouvrière"
+          },
+          {
+            "nom": "[Rigobert ?] Dupin",
+            "role": "déclarant, grand-père"
+          },
+          {
+            "nom": "Jean Nicolas Bonnaire",
+            "role": "témoin",
+            "age": "59 ans",
+            "metier": "marchand"
+          },
+          {
+            "nom": "Louis Bonnaire",
+            "role": "témoin",
+            "age": "45 ans",
+            "metier": "marchand"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": "9 FEB 1840",
+    "date": "25 FEB 1840",
     "lieu": "virginy-51",
-    "lieu_texte": "Virginy, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/4",
+        "vue": "223",
+        "url": "https://archives.marne.fr/ark:/86869/6mncvks9tfdp/bc6d4003-3e4b-4b75-a8b4-06c30ad56f73",
+        "transcription": "Virginy, Mariages 1793-1870, année 1840, acte n° 2 (le n° 1 est du 17 février 1840, le n° 3 du 1er juin 1840). Marge : « Mariage de Joseph Alcindor Dupin et Louise Célestine Vignon ». [Lecture partielle] L'an 1840, le [vingt-cinq] février, devant Henri Chapiteau, maire de Virginy, sont comparus Joseph Alcindor Dupin, né à Liart, arrondissement de Rocroy (Ardennes), le onze mai 1809, fils naturel et majeur de défunte Marie Catherine Dupin ; et demoiselle Louise Célestine Vignon, 26 ans, née à Virginy le vingt-quatre août 1813, fille majeure de Sébastien Léandre Vignon [présent et consentant ?] et de défunte Marie Marguerite Étienne [décédée à Virginy en septembre 1834 ?]. Signatures : Joseph Alcindor [Dupin], Célestine Vignon, Dupin, Vignon, Houtier [?], Chapiteau.",
+        "personnes_citees": [
+          {
+            "nom": "Joseph Alcindor Dupin",
+            "role": "époux",
+            "age": "30 ans (né le 11 mai 1809)"
+          },
+          {
+            "nom": "Louise Célestine Vignon",
+            "role": "épouse",
+            "age": "26 ans"
+          },
+          {
+            "nom": "Marie Catherine Dupin",
+            "role": "mère de l'époux, décédée"
+          },
+          {
+            "nom": "Sébastien Léandre Vignon",
+            "role": "père de l'épouse"
+          },
+          {
+            "nom": "Marie Marguerite Étienne",
+            "role": "mère de l'épouse, décédée"
+          },
+          {
+            "nom": "Henri Chapiteau",
+            "role": "maire"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
     "conjoint": 65
   },
   "deces": {
-    "date": "ABT 25 DEC 1887",
-    "lieu": "sermiers-51",
-    "lieu_texte": "Virginy, Sermiers, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "24 DEC 1887",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/7",
+        "vue": "67",
+        "url": "https://archives.marne.fr/ark:/86869/zqxm93sc76tv/56045d3a-4333-487c-9678-5593fb20e82e",
+        "transcription": "Virginy, Décès 1871-1891, acte n° 6 [numéro à confirmer], marge « Dupin Joseph Alcindor, 24 décembre 1887 ». L'an 1887, le 25 décembre, à 8 h du matin, devant Jean Baptiste Warcollier, maire de Virginy, ont comparu Bussy Désiré, 54 ans, cultivateur, et Chappat Joseph Auguste, 47 ans, épicier, domiciliés à Virginy, le premier cousin germain et le second ami du défunt, lesquels ont déclaré qu'hier à 5 h du soir est décédé en son domicile Dupin Joseph Alcindor, 77 ans, tonnelier [profession selon relevé Geneanet], domicilié à Virginy, né à Liart, arrondissement de Rocroy, Ardennes, de défunte Dupin Marie Catherine, époux de Vignon Louise Célestine, 73 ans, sans profession, domiciliée avec lui.",
+        "personnes_citees": [
+          {
+            "nom": "Bussy Désiré",
+            "role": "déclarant, cousin germain du défunt",
+            "age": "54 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Chappat Joseph Auguste",
+            "role": "déclarant, ami",
+            "age": "47 ans",
+            "metier": "épicier"
+          },
+          {
+            "nom": "Louise Célestine Vignon",
+            "role": "épouse",
+            "age": "73 ans"
+          },
+          {
+            "nom": "Marie Catherine Dupin",
+            "role": "mère, décédée"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "tonnelier"
+  ],
   "residences": [
     {
       "date": "BET 1839 AND 1840",
@@ -97,9 +208,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Prénom dans l'acte : Alcindor. Père non nommé (naissance de père inconnu). ÉTRANGETÉ À ÉLUCIDER : la mère de l'acte est une fille majeure ; la sosa 129 (née 1746, mariée 1786 à Jean Guenard, décédée le 17 FEB 1809) est incompatible par l'âge et la date de décès. Garder en tête, recherche approfondie plus tard. (2026-12-20)",
+    "Mention dans l'acte de décès de sa veuve (sosa 65, 2 E 315/5 vue 3) : décédé à Virginy le 24 décembre 1887. Acte à chercher (Virginy ou Liart ?). (2026-12-21)",
+    "deces : date « ABT 25 DEC 1887 » remplacée par « 24 DEC 1887 » (2026-12-21)",
+    "Décès à Virginy (domicile), le 24 déc 1887 à 17 h, acte dressé le 25 (le relevé Geneanet CGHM 1125372 donne la date de l'acte). Remplace « Sermiers » de MyHeritage. Âge 77 ans (né 1809, acte de Liart 11 mai 1809). Père non nommé, mère « défunte Dupin Marie Catherine ». Déclarant Bussy Désiré = cousin germain. (2026-12-21)",
+    "mariage : date « 9 FEB 1840 » remplacée par « 25 FEB 1840 » (2026-12-21)",
+    "Acte lu en image (écriture serrée, lecture partielle). Date : 25 février 1840 et non 9 février (MyHeritage) : l'acte n° 1 est déjà du 17 février. Époux fils naturel de Marie Catherine Dupin (père non nommé). À relire pour confirmer jour exact, âge et décès de la mère de l'épouse. (2026-12-21)",
+    "2026-12-21 : Clément confirme la lecture du 25 février 1840 (acte n° 2, 2 E 767/4 vue 223). (2026-12-21)"
+  ],
   "origine": {
     "myheritage": "I500133"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

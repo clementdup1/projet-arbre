@@ -1,0 +1,38 @@
+{
+  "sosa": 831,
+  "generation": 9,
+  "nom": "Henriet",
+  "prenoms": "Claude Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 830
+  },
+  "deces": {
+    "date": "8 NOV 1804",
+    "lieu": "le-barboux-25",
+    "lieu_texte": "Le Barboux - 25210 - Doubs, Région Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500571"
+  },
+  "maj_le": "2026-12-19"
+}

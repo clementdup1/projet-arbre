@@ -1,0 +1,51 @@
+{
+  "sosa": 2434,
+  "generation": 11,
+  "nom": "Thibault",
+  "prenoms": "Lié",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "FEB 1705",
+    "lieu": "aougny-51",
+    "lieu_texte": "Aougny, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 13/1 (BMS 1673-1753)",
+        "vue": "139",
+        "url": "https://archives.marne.fr/ark:/86869/47h6fdqm983p/2793c22f-9013-4408-8e3e-e964e05cbcb5",
+        "transcription": "Le [dix- ou vingt-?]huictiesme [jour] du mesme mois est mort [Li]é Thibault aagé de soixante et trois [?] ans et a esté enterré le mesme jour dans le cimetiere de la paroisse. Signatures : […] Blois [?], Jean Coutien ; Legentil, curé.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marguerite (Aougny, 24 NOV 1705, 2 E 13/1 média 142) : « feu », laboureur, d'Aougny. (2026-12-24)",
+    "Début du prénom caché par la reliure et mois déduit de la page (févr. 1705) ; l'identité s'appuie aussi sur le mariage de sa fille, où il est dit « feu » le 24 NOV 1705. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

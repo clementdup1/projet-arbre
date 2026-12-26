@@ -1,0 +1,49 @@
+{
+  "sosa": 236864,
+  "generation": 17,
+  "nom": "Cuel",
+  "prenoms": "Lorenzo",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1475",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GR6G-R66",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GR6G-R66",
+        "transcription": "Lorenzo Cuel : naissance ABT 1475. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GR6G-R66), non prouvé, à justifier. Autres graphies : Laurentius Cuel. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

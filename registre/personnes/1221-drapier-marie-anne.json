@@ -1,0 +1,53 @@
+{
+  "sosa": 1221,
+  "generation": 10,
+  "nom": "Drapier",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": 2442,
+  "mere": 2443,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1220
+  },
+  "deces": {
+    "date": "10 MAR 1761",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1747-1770)",
+        "vue": "90",
+        "url": "https://archives.aisne.fr/ark:/63271/vta79c768cdd72b0858/daogrp/0/90",
+        "transcription": "11 mars 1761 : inhumé le corps de Marie anne drapier épouse de jean cheval manouvrier ; décédée d'hier, agée de soixante quatre ans. Présents : Jean Baptiste Cheval, fils ; François Cheval, beau-frère ; Charles Huyart, bourlier, neveu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean Baptiste (Fresnes-en-Tardenois, 28 OCT 1749, 5Mi1175 (1747-1770) vue 16) ; nom lu « [Marie-]anne Drapier [?] ». (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Fresnes le 10 MAR 1761 (1747-1770, 90/152), fille de Louis Drappier (1661-1733) et de Louise Legros (1663-1739) (lourdeaux1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

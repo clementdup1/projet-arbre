@@ -1,0 +1,49 @@
+{
+  "sosa": 29680,
+  "generation": 14,
+  "nom": "Pergher",
+  "prenoms": "Michaelis",
+  "sexe": "M",
+  "pere": 59360,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1567",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GL98-141",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GL98-141",
+        "transcription": "Michaelis Pergher : naissance ABT 1567. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GL98-141), non prouvé, à justifier. Autres graphies : Michele Perger. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -18,16 +18,51 @@
     "date": "3 NOV 1784",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "25-26",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/c331c777-3ba5-4fcf-bedf-ad58cc9341b3",
+        "transcription": "Mariage le mercredi 3 novembre 1784 (bans aussi à Bourlon) entre Nicolas Joseph Lacroix, 27 ans, domestique de charrue à Haynecourt, fils de Maurice Lacroix et d'Anne Josèphe [Le]cat, de la paroisse de Bourlon, et Saturnine Josèphe Paul, 25 ans, fille de Nicolas Paul et de Constance Boutrouille, manouvriers de Haynecourt. Témoins Claude Paul, vitrier, frère de l'épouse, Nicolas Joseph Noël, Léonard Noël, Lazare Boutrouille.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 381
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "5 MAY 1803",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Nord",
+        "cote": "TD Haynecourt 1803-1812 (5 Mi 013 R 013)",
+        "vue": "15",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/rw6gzd4lxc2q/",
+        "transcription": "Lacroix Nicolas, 16 floréal an XI.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1793-1806)",
+        "vue": "109",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/5gd2t8fnhr7m/9181e693-baf1-4695-af1e-6ecc8476b9a4",
+        "transcription": "Du seizième jour du mois de floréal l'an onzième […] Acte de Décès de Nicolas Lacroix, décédé le quinze du dit mois à sept heure du jour, profession de vallet charue, âgé de quarante cinq ans, né à Bourlon département du pas de Calais, demeurant à haÿnecourt, fils de maurisse Lacroix et de feu anne joseph Cate [?] son épouse. Déclarants : maurisse Lacroix âgé de soixante dix sept ans, vallet charue, père du défunt ; Louis Legrue, 36 ans, cultivateur, ami.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +70,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mort avant le 8 NOV 1820 (mariage de son fils François, Haynecourt). (2026-12-24)",
+    "Décès pris dans la table (16 floréal an XI) ; acte à voir dans le NMD 1793-1806 (5gd2t8fnhr7m, entre les vues 100 et 152). (2026-12-24)",
+    "deces : date « 6 MAY 1803 » remplacée par « 5 MAY 1803 » (2026-12-24)",
+    "Décès le 15 floréal an XI (5 MAY 1803) ; le 16 (6 MAY) de la table est la date de l'acte. Sa femme n'est pas citée. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500430"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

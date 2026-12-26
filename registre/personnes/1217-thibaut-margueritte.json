@@ -1,0 +1,63 @@
+{
+  "sosa": 1217,
+  "generation": 10,
+  "nom": "Thibaut",
+  "prenoms": "Margueritte",
+  "sexe": "F",
+  "pere": 2434,
+  "mere": 2435,
+  "naissance": {
+    "date": "16 NOV 1688",
+    "lieu": "aougny-51",
+    "lieu_texte": "Aougny, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BS63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 13/1 (BMS 1673-1753)",
+        "vue": "66",
+        "url": "https://archives.marne.fr/ark:/86869/47h6fdqm983p/7679e096-3423-4043-95a0-d127f7c41425",
+        "transcription": "Le dix huictiesme jour du mois de Novembre […] je f. Remy Legentil […] curé de la parroisse du village de St Remy d'Ogny […] ay baptisé la fille de Lié Thibaut laboureur, et de Liesse Louis ses pere et mere mariez ensemble […] [âgée de deux jours] imposé le nom de Marguerite. Parrain Jean de la Planche [?], marraine Claudine Michelet, de la paroisse St Jean de Tramery.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1216
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « THIBAUT Margueritte » (2026-12-22)",
+    "Vivante le 16 FEB 1745 (mariage de son fils Liez à Sergy), veuve, demeurant au hameau de Beauregard, paroisse de Fleury-la-Rivière (Marne). (2026-12-24)",
+    "Baptisée le 18 NOV 1688, âgée de deux jours ; l'année est déduite de la place dans le registre (1689 commence au média suivant). (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,51 @@
+{
+  "sosa": 1845,
+  "generation": 10,
+  "nom": "Birti",
+  "prenoms": "Dominica",
+  "sexe": "F",
+  "pere": 3690,
+  "mere": 3691,
+  "naissance": {
+    "date": "ABT 1646",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche P755-G1S",
+        "url": "https://www.familysearch.org/fr/tree/person/details/P755-G1S",
+        "transcription": "Dominica Birti : naissance ABT 1646. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1844
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche P755-G1S), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

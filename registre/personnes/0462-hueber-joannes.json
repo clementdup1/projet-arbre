@@ -1,0 +1,84 @@
+{
+  "sosa": 462,
+  "generation": 8,
+  "nom": "Hueber",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": 924,
+  "mere": 925,
+  "naissance": {
+    "date": "26 AUG 1729",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Costa, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1SH-ZHR",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1SH-ZHR",
+        "transcription": "Joannes Hueber : naissance 26 AUG 1729. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "26 SEP 1729",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1SH-ZHR",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1SH-ZHR",
+        "transcription": "Joannes Hueber : bapteme 26 SEP 1729. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "18 FEB 1762",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1SH-ZHR",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1SH-ZHR",
+        "transcription": "Mariage Joannes Hueber x Ursula Valzolgher, 18 FEB 1762. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 463
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G1SH-ZHR), non prouvé, à justifier. Autres graphies : Joanes Huber. FamilySearch : naissance le 26 AUG 1729 mais baptême le 26 SEP 1729, un des deux mois est sans doute faux. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -4,25 +4,49 @@
   "nom": "Besancon",
   "prenoms": "Oudette",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 3078,
+  "mere": 3079,
   "naissance": {
-    "date": "ABT 1672",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "1 JUL 1675",
+    "lieu": "vaucluse-25",
+    "lieu_texte": "Vaucluse, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1631-1737 (1675, p. 114)",
+        "vue": "58",
+        "url": "https://archives.doubs.fr/ark:/25993/0ldj2m4zhrkv/e55c55a2-54a3-4978-a3cb-aa2fe174865c",
+        "transcription": "Oudetta filia Petri Besançon de la Grange et Claudiae Laval conjugum, baptisata est prima julii anno millesimo sexcentesimo septuagesimo quinto ; fuerunt susceptores Claudius Jeannin de Belleherbe et Oudetta Mabille.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 1538
   },
   "deces": {
-    "date": "6 JAN 1742",
-    "lieu": "doubs-84",
-    "lieu_texte": "Vaucluse (RP), Vaucluse, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "6 FEB 1742",
+    "lieu": "vaucluse-25",
+    "lieu_texte": "Vaucluse, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1744 (1742, f. 2 v.)",
+        "vue": "148",
+        "url": "https://archives.doubs.fr/ark:/25993/cd3kz5m1h0rj/0dea032a-b1d0-433e-8fbb-371fd387b657",
+        "transcription": "Oudette Besançon de la Grange, veuve de Pierre Claude Mounin de la Grange, âgée d'environ soixante et d[ix ou douze] ans, munie des sacrements de l'église, est morte le six février, enterrée le sept de l'an [1742] dans notre église prieurale et paroissiale de Saint-Pierre de Vaucluse.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -43,9 +67,13 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 6 JAN 1742 » remplacée par « 6 FEB 1742 » (2026-12-24)",
+    "naissance : date « ABT 1672 » remplacée par « 1 JUL 1675 » (2026-12-24)",
+    "Seule Oudette Besançon baptisée à Vaucluse de mai 1666 à juillet 1676 (vues 47-59). Dite d'environ 70 ans à son décès en 1742 (66 réels). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500187"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

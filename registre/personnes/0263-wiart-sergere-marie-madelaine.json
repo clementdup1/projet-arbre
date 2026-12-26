@@ -4,25 +4,49 @@
   "nom": "Wiart (Sergere)",
   "prenoms": "Marie Madelaine",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 526,
+  "mere": 527,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "30 JAN 1750",
+    "lieu": "montcornet-08",
+    "lieu_texte": "Montcornet, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/MONTCORNET/E 3",
+        "vue": "33",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Le trentième jour du mois de janvier a été baptisée la fille de julien wiart et d'elisabeth petit mariez ensemble et habitans de cette paroisse, marie magdeleine. Parrain François Petit, marraine Marie Magdeleine Wiart. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 262
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "26 OCT 1780",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/1",
+        "vue": "331",
+        "url": "https://archives.marne.fr/ark:/86869/90r68nzfv3td/e3747ec7-8316-42b0-9f58-2f9ebe51068a",
+        "transcription": "L'an de grace 1780 le vingt sixième octobre est décédée en cette paroisse Magdelaine Wiart femme de Jean Baptiste Etienne laboureur âgée de trente deux ans environ, inhumée le vingt huit avec l'agrément de M. Ponce Wiart curé, en presence de Jean Baptiste Etienne son mari, [Nicolas ?] Wiart son frere.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivante le 5 JAN 1778. Piste Geneanet : morte avant 1781. Aucun acte ne porte « Sergère ». (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Montcornet le 30 JAN 1750 (p. 54), morte à Virginy le 26 OCT 1780 (p. 332), « femme de J.B. Estienne » (grabuge). (2026-12-25)"
+  ],
   "origine": {
     "myheritage": "I500366"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-25"
 }

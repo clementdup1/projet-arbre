@@ -1,0 +1,50 @@
+{
+  "sosa": 103,
+  "generation": 6,
+  "nom": "Gauthier",
+  "prenoms": "Victorine",
+  "sexe": "F",
+  "pere": 206,
+  "mere": 207,
+  "naissance": {
+    "date": "3 NOV 1810",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand’Combe-des-Bois, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 102
+  },
+  "deces": {
+    "date": "26 JAN 1885",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Horlogère",
+    "horlogère"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Reine Elisa PECHE | Type de document : Décès | Nom : Reine Elisa PECHE | Naissance : 3 févr 1846 | Résidence : Environ 1884uemont, Doubs, Bourgogne-Franche-Comté, Francet;br>Père : | Nom : Fortunat PECHE | Naissance : Environ 1809 | Profession : Cordonnier | Mère : | Nom : Victorine GAUTHIER | Naissance : Environ 1816 | Profession : Horlogère | famille_temoin : Alcide GUILLEREY | Conjoint : Lucien CURTIT | Reference Number : 113310085438920364 | Notes : E C 6416 N°20 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500307",
+    "ancien_projet": "P0052"
+  },
+  "maj_le": "2026-12-19"
+}

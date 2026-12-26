@@ -1,0 +1,17 @@
+[
+ {
+  "sosa": 4819,
+  "evenement": "deces",
+  "date": "12 OCT 1694",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1159 (1669-1721)",
+   "vue": "129",
+   "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/129",
+   "transcription": "Le 12e octobre 1694 est decedée marie chapron agée de cinquante ans ou environ. Présents : claude, nicolas, et Jacque chaprons ses freres. (Conjoint non cité.)"
+  }
+ }
+]

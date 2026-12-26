@@ -8,10 +8,22 @@
   "mere": 3077,
   "naissance": {
     "date": "2 MAR 1663",
-    "lieu": "doubs-84",
-    "lieu_texte": "Vaucluse (RP), Vaucluse, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "vaucluse-25",
+    "lieu_texte": "Vaucluse, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1631-1737 (1663, p. 83)",
+        "vue": "42",
+        "url": "https://archives.doubs.fr/ark:/25993/0ldj2m4zhrkv/a83bc304-05f8-442c-b232-f6b2baef5708",
+        "transcription": "Petrus Claudius filius Richardi Monnin et Margaritae Cagnon conjugum, de la Grange, baptisatus est secunda martii anno millesimo sexcentesimo sexagesimo tertio ; fuerunt susceptores Petrus Boillon et Claudia Devaux [?] de la Grange.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -50,9 +62,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mort avant le 6 FEB 1742 (sa femme est dite veuve). De La Grange, paroisse de Vaucluse. (2026-12-24)",
+    "Sépulture non trouvée à Vaucluse en 1737-1739 (cd3kz5m1h0rj, vues 29-41, 64-74, 94-107) ; pas de registre de sépultures avant 1737 dans la partie lue. Sœur probable : Claude Françoise Monnin, femme de Jacques Devaux, de La Grange, morte en décembre 1737 à environ 75 ans (vue 38). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500186"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

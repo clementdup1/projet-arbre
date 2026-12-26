@@ -18,9 +18,20 @@
   "deces": {
     "date": "6 DEC 1856",
     "lieu": "sint-maria-horebeke-be",
-    "lieu_texte": "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Sint-Maria-Horebeke, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia",
+        "cote": "relevé d'un acte qui cite cette date",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1862.htm#j4",
+        "transcription": "Mariage, Dikkelvenne, 14/05/1862 : Romanus Van Huffel, né à Sint-Maria-Horebeke le 22/11/1822 ; père Pieter Josephus Van Huffel, mort à Sint-Maria-Horebeke le 10-02-1847 ; mère Josepha Kindt, morte à Sint-Maria-Horebeke le 06-12-1856.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -29,10 +40,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "mère de Romanus Van Huffel ; décès cité dans le mariage de son fils (Dikkelvenne 1862 n° 4, Prosapia), acte non vu (2026-12-20)"
+    "mère de Romanus Van Huffel ; décès cité dans le mariage de son fils (Dikkelvenne 1862 n° 4, Prosapia), acte non vu (2026-12-20)",
+    "Prosapia p=324966 : https://www.prosapia.be/codigav2.php?p=324966 (2026-12-20)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-24"
 }

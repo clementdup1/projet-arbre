@@ -1,0 +1,65 @@
+{
+  "sosa": 756,
+  "generation": 9,
+  "nom": "Delsaux",
+  "prenoms": "Jean Antoine",
+  "sexe": "M",
+  "pere": 1512,
+  "mere": 1513,
+  "naissance": {
+    "date": "1 DEC 1719",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "48",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/659940d4-92c1-4666-a2ed-abd35114270f",
+        "transcription": "hac die prima Decembris 1719 baptisatus fuit Joannes Antonius Delesaulx filius legitimus Joannis Caroli et Mariae Catharinae Copin quem susceperunt Antonius et Regina Delesaulx ambo ex Hainnecourt. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "16 DEC 1801",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1793-1806)",
+        "vue": "103",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/5gd2t8fnhr7m/c9bf6c95-b31a-4d2d-8a3b-5e88cae77829",
+        "transcription": "Acte du 26 frimaire an X, mort le 25 : jean antoine delseaux […] profession de maçon, âgé de quatre vingt deux ans, né à Haÿnecourt […] fils de jean charle delseaux et de marie catherine Copin son épouse. Déclarants : Jean Baptiste Lemaire [?], journalier, beau fils ; Louis Legrue, cultivateur, ami.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de son fils Pierre (Haynecourt, 21 NOV 1837, NMD 1804-1840 vue 416) : journalier, mort à Haynecourt avant cette date. (2026-12-24)",
+    "Maçon, vivant et présent à Haynecourt le 8 JAN 1785 (premier mariage de son fils Pierre Joseph). Autre fils : Séraphin, maçon. (2026-12-24)",
+    "Mariage avec Ursule Lacoquerie (vers NOV 1752 selon Geneanet) : les mariages de Haynecourt manquent de 1749 à 1752. Maçon, nommé avec « Ursule de la Coquerie » au baptême d'une fille le 20 JUL 1757 (5 Mi 013 R 012 vue 152). Piste : né le 1 DEC 1719, fils de Jean Charles Delsaux et Marie Catherine Copin. (2026-12-24)",
+    "Baptême possible vu : Joannes Antonius, fils légitime de Jean Charles Delesaulx et de Marie Catherine Copin, Haynecourt, 1 DEC 1719 (5 Mi 013 R 012 vue 48, nvtsbkrc3m54/659940d4-92c1-4666-a2ed-abd35114270f). Non inscrit : aucun acte lu ne donne son âge ni ses parents. À confirmer par sa sépulture (après janvier 1785). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

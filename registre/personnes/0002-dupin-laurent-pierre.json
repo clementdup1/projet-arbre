@@ -9,17 +9,37 @@
   "naissance": {
     "date": "12 SEP 1971",
     "lieu": "chalons-en-champagne-51",
-    "lieu_texte": "Chalon sur marne",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Châlons-en-Champagne, Marne, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "8 SEP 2001",
+    "lieu": "vieux-charmont-25",
+    "lieu_texte": "Vieux-Charmont, Doubs, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 3
   },
   "deces": {
@@ -42,5 +62,5 @@
     "myheritage": "I500002",
     "ancien_projet": "P0002"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

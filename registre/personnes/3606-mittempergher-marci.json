@@ -1,0 +1,67 @@
+{
+  "sosa": 3606,
+  "generation": 11,
+  "nom": "Mittempergher",
+  "prenoms": "Marci",
+  "sexe": "M",
+  "pere": 7212,
+  "mere": 7213,
+  "naissance": {
+    "date": "ABT 1592",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Mezzomonte, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DLS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DLS",
+        "transcription": "Marci Mittempergher : naissance ABT 1592. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 NOV 1617",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVM4-DLS",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVM4-DLS",
+        "transcription": "Mariage Marci Mittempergher x Margarita Cappelletti, 8 NOV 1617. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 3607
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVM4-DLS), non prouvé, à justifier. Autres graphies : Marci Molitori Mezzamonte, Marci Molinaro. Fiche FamilySearch : naissance vers 1592 ou 1597 selon la page. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

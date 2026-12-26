@@ -1,0 +1,38 @@
+{
+  "sosa": 763,
+  "generation": 9,
+  "nom": "Boutrouille",
+  "prenoms": "Constance",
+  "sexe": "F",
+  "pere": 1526,
+  "mere": 1527,
+  "naissance": {
+    "date": "26 APR 1728",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 762
+  },
+  "deces": {
+    "date": "23 JAN 1799",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500435"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -10,8 +10,20 @@
     "date": "27 MAY 1768",
     "lieu": "damprichard-25",
     "lieu_texte": "Damprichard, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, BMS 1758-1790",
+        "vue": "97",
+        "url": "https://archives.doubs.fr/ark:/25993/vfwmhsr45l2c/17a94686-4efe-43e6-b143-611800696b21",
+        "transcription": "Maria Theresia Eleonora filia Jacobi Ignatii Farinne et Mariae Agnetis Franciscae Parent de Damrichard conjugum nata et baptisata est die vigesima septima maii 1768 ; parrain Jean Baptiste Choulet de Maîche, marraine Marie Thérèse Faivre de Charmauvillers.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,20 @@
     "date": "21 DEC 1842",
     "lieu": "damprichard-25",
     "lieu_texte": "Damprichard, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, D an XII-1862",
+        "vue": "196-197",
+        "url": "https://archives.doubs.fr/ark:/25993/vc2hwlpgd17x/a3e0d728-2f0c-49b8-8762-f54e607fe8af",
+        "transcription": "N° 18, 21 décembre 1842. Marcelin Bourgeois, 41 ans, cultivateur à la Combe, et Lucien Bourgeois, 26 ans, [praticien ?] à Baume-les-Dames, fils de la décédée, déclarent que ce jour à dix heures du matin Marie Thérèse Farine, 74 ans, cultivatrice, épouse de Jacques François Bourgeois, fille de feu Jacques Farine et de feue Agnès Parent, native de Damprichard, est décédée à la Combe.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +62,11 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Vivante au mariage de sa fille (Charquemont, 11 JAN 1837, vue 223), dite âgée de 70 ans (née vers 1767). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500171"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

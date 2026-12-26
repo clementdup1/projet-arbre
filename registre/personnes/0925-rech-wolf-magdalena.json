@@ -1,0 +1,68 @@
+{
+  "sosa": 925,
+  "generation": 9,
+  "nom": "Rech Wolf",
+  "prenoms": "Magdalena",
+  "sexe": "F",
+  "pere": 1850,
+  "mere": 1851,
+  "naissance": {
+    "date": "15 SEP 1702",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5LQ-6BD",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5LQ-6BD",
+        "transcription": "Magdalena Rech Wolf : naissance 15 SEP 1702. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "15 SEP 1702",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G5LQ-6BD",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G5LQ-6BD",
+        "transcription": "Magdalena Rech Wolf : bapteme 15 SEP 1702. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 924
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G5LQ-6BD), non prouvé, à justifier. Autres graphies : Madalena Rech. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

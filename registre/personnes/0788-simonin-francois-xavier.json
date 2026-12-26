@@ -1,0 +1,40 @@
+{
+  "sosa": 788,
+  "generation": 9,
+  "nom": "Simonin",
+  "prenoms": "François Xavier",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "BEF 18 MAY 1790",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cabaretier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Cabaretier, décédé avant le 18 MAY 1790 : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Autres relevés CEGFC repérés dans l'index Geneanet, à ouvrir : mariage 1765 (né vers 1745), décès 1787, Besançon Ste-Madeleine. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

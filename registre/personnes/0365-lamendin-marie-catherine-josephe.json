@@ -1,0 +1,39 @@
+{
+  "sosa": 365,
+  "generation": 8,
+  "nom": "Lamendin",
+  "prenoms": "Marie Catherine Josèphe",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean Baptiste Lecomte (sosa 182), Épinoy, 21 APR 1807 (relevé Geneanet). (2026-12-24)",
+    "Piste Geneanet (arbre dmdoyen, actes transcrits par l'auteur ; Pas-de-Calais, site bloqué) : « Marie Élisabeth » Lamendin, 1738-1817 : prénom différent de la fiche, à vérifier. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

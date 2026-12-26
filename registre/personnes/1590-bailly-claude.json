@@ -1,0 +1,78 @@
+{
+  "sosa": 1590,
+  "generation": 10,
+  "nom": "Bailly",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1650",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case LJ63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 1591
+  },
+  "deces": {
+    "date": "11 APR 1743",
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case LJ63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, BMS 1737-1759",
+        "vue": "96",
+        "url": "https://archives.doubs.fr/ark:/25993/2sqfc6r4k103/71d40dac-6329-4141-a95b-4dadeae58b43",
+        "transcription": "Claude Bailly, de Droitfontaine, âgé de 93 ans, muni des sacrements, est mort le 11 et enterré le 13 d'avril 1743, en présence de Mr l'abbé Receveur et de Jean Joseph Nappel, de Saint-Maurice.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur et marchand à Droitfontaine"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BAILLY Claude » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

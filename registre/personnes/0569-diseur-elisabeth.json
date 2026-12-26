@@ -1,0 +1,39 @@
+{
+  "sosa": 569,
+  "generation": 9,
+  "nom": "Diseur",
+  "prenoms": "Élisabeth",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean (Les Hautes-Rivières (Failloué), 23 APR 1781, EDEPOT/HAUTES-RIVIERES/E 13 vue 44) : morte avant cette date ; nom lu « Dyseuve [?] », « Diseur » dans un arbre Geneanet. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : 1716-1761 (michdenoncin). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

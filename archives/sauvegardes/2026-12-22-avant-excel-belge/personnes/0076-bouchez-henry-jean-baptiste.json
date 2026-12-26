@@ -1,0 +1,157 @@
+{
+  "sosa": 76,
+  "generation": 6,
+  "nom": "Bouchez",
+  "prenoms": "Henry Jean Baptiste",
+  "sexe": "M",
+  "pere": 152,
+  "mere": 153,
+  "naissance": {
+    "date": "31 MAR 1801",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175",
+        "vue": "65",
+        "url": "https://archives.aisne.fr/ark:/63271/vta95faa15babeb1262/daogrp/0/65",
+        "transcription": "Du dixième jour du mois de Germinal l'an neuf de la République française. Acte de naissance de Henry Jean Baptiste Bouchéz, né le dix [?] de ce mois à neuf heure du matin, fils de Pierre Antoine Bouchet, scieur de long, demeurant en cette commune, et Marie Jeanne Midocq son épouse. Sexe masculin. Premier témoin Augustin Bochet, garçon charron de la commune du Charmel ; second témoin Françoise Midocq, fille, tante de l'enfant, demeurant en cette commune, tous deux majeurs, sur la réquisition à nous faite par le père de l'enfant. Signé [?], Midocq, Bochet, Bouché ; Gérard Simon Forzy, maire.",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Antoine Bouchet",
+            "role": "père",
+            "metier": "scieur de long"
+          },
+          {
+            "nom": "Marie Jeanne Midocq",
+            "role": "mère"
+          },
+          {
+            "nom": "Augustin Bochet",
+            "role": "témoin",
+            "metier": "charron"
+          },
+          {
+            "nom": "Françoise Midocq",
+            "role": "témoin, tante de l'enfant"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 JAN 1830",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175",
+        "vue": "64-65",
+        "url": "https://archives.aisne.fr/ark:/63271/vta6baa142facedaa15/daogrp/0/64",
+        "transcription": "N° 3. L'an 1830 le 27 janvier à midi [...] Henry Jean Baptiste Bouchez, tisserand, âgé de 29 ans, né à Fresnes le dix germinal an neuf, domicilié à Fresnes, fils majeur de Pierre Antoine Bouchez, scieur de long, domicilié à Fresnes, ici présent et consentant, et de défunte Marie Jeanne Midocq, décédée le quinze septembre 1827 ; et demoiselle Marie Joséphine Alexandrine David, propriétaire, âgée de 20 ans 11 mois 6 jours, née à Fresnes le 21 février 1809, fille mineure de Nicolas David, charpentier, domicilié à Fresnes, ici présent et consentant, et de défunte Marie Françoise Midocq, décédée le 26 février 1815. Publications les 10 et 17 janvier. Témoins : Henry Baptiste Midocq, 48 ans, garde forestier, oncle maternel de l'époux ; Jean Pierre Antoine Bouchez, 30 ans, sabotier à Villeneuve-sur-Fère, frère de l'époux ; Louis Antoine Midocq, 41 ans, garde champêtre, oncle maternel de l'épouse ; Nicolas David, 24 ans, charpentier, frère de l'épouse.",
+        "personnes_citees": [
+          {
+            "nom": "Pierre Antoine Bouchez",
+            "role": "père de l'époux",
+            "metier": "scieur de long"
+          },
+          {
+            "nom": "Marie Jeanne Midocq",
+            "role": "mère de l'époux, décédée"
+          },
+          {
+            "nom": "Nicolas David",
+            "role": "père de l'épouse",
+            "metier": "charpentier"
+          },
+          {
+            "nom": "Marie Françoise Midocq",
+            "role": "mère de l'épouse, décédée"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 77
+  },
+  "deces": {
+    "date": "3 JUN 1884",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1435",
+        "vue": "270-271",
+        "url": "https://archives.aisne.fr/ark:/63271/vta60b610c029bad1fb/daogrp/0/270",
+        "transcription": "Décès de Bouchez Henri Jean Baptiste, âgé de 83 ans (marié), 3 juin. L'an 1884 le 4 juin à huit heures du matin, en la mairie [...] de Fresnes, ont comparu Célestin Bouchez, 47 ans, et Alfred Bouchez, 38 ans, tous deux cultivateurs domiciliés à Fresnes, lesquels nous ont déclaré que Henry Jean Baptiste Bouchez, âgé de 83 ans, manouvrier, domicilié à Fresnes, marié à Marie Josephine Alexandrine David, âgée de 75 ans, sans profession, domiciliée à Fresnes, né à Fresnes le trente mars 1801, fils de Pierre Antoine Bouchez et de Marie Jeanne Midocq, tous deux décédés, est décédé en sa demeure [...] hier, trois juin à quatre heures et demie du soir [...] déclaration faite par les sieurs Bouchez, tous deux fils du défunt.",
+        "personnes_citees": [
+          {
+            "nom": "Marie Josephine Alexandrine David",
+            "role": "épouse",
+            "age": "75 ans"
+          },
+          {
+            "nom": "Célestin Bouchez",
+            "role": "fils, déclarant",
+            "age": "47 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Alfred Bouchez",
+            "role": "fils, déclarant",
+            "age": "38 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier",
+    "tisserand"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Henri Jean Baptiste BOUCHEZ | Naissance : 30 mar 1801 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Décès : 4 juin 1884 - Fresnes-en-Tardenois, Aisne, Hauts-de-France, France | Père : Pierre Antoine BOUCHEZ | Mère : Marie Jeanne MIDOCQ | Femme : Marie Josephine Alexandrine DAVID | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "âge (45 ans) cité dans l'acte de naissance de son fils sosa 38 (1846) ; tisserand (2026-12-21)",
+    "naissance : date « ABT 1801 » remplacée par « 31 MAR 1801 » (2026-12-21)",
+    "10 germinal an IX = 31 mars 1801 ; l'index MyHeritage donne 30 mars (9 germinal). Jour de naissance lu « dix », à relire si besoin. (2026-12-21)",
+    "deces : date « 4 JUN 1884 » remplacée par « 3 JUN 1884 » (2026-12-21)",
+    "MyHeritage donne le 4 juin : c'est la date de la déclaration, le décès est du 3 juin (2026-12-21)",
+    "naissance relue (5Mi1175 vue 65) : « né le dix » germinal an IX = 31 mars 1801, confirmé ; le « trente mars » de l’acte de décès (1884) est une déclaration tardive, écartée (2026-12-21)",
+    "les deux mères sont des Midocq (parenté possible des époux). Relevé Geneanet « Ravid, 1832 » (colgnecac02m 408539) : doublon erroné (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500393"
+  },
+  "maj_le": "2026-12-21"
+}

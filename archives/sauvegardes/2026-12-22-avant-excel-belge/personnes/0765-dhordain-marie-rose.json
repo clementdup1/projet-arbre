@@ -1,0 +1,38 @@
+{
+  "sosa": 765,
+  "generation": 9,
+  "nom": "Dhordain",
+  "prenoms": "Marie Rose",
+  "sexe": "F",
+  "pere": 1530,
+  "mere": 1531,
+  "naissance": {
+    "date": "8 JUL 1728",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 764
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500493"
+  },
+  "maj_le": "2026-12-19"
+}

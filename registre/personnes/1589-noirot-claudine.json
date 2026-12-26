@@ -1,0 +1,38 @@
+{
+  "sosa": 1589,
+  "generation": 10,
+  "nom": "Noirot",
+  "prenoms": "Claudine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée aux baptêmes de ses enfants, dont Pierre Joseph Richard (sosa 794, 28 APR 1699), Cour-Saint-Maurice, BMS 1691-1705, vue 28. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

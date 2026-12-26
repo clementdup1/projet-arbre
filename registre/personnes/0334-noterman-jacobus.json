@@ -1,0 +1,50 @@
+{
+  "sosa": 334,
+  "generation": 8,
+  "nom": "Noterman",
+  "prenoms": "Jacobus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "26 SEP 1804",
+    "lieu": "volkegem-be",
+    "lieu_texte": "Volkegem, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia",
+        "cote": "relevé d'un acte qui cite cette date",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1806.htm#j9",
+        "transcription": "Mariage, Dikkelvenne, 09/09/1806 : Maria Therese Nottermans, 27 ans, née à Volkegem ; père Jacque Nottermans, journalier, mort à Volkegem le 4 vendémiaire an 13 ; mère Marianne Vanderdonckt, présente et consentante.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "deces : donnée de l'arbre Prosapia (p=216520), sans acte lié (2026-12-20)",
+    "Prosapia p=216520 : https://www.prosapia.be/codigav2.php?p=216520 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

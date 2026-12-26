@@ -9,20 +9,51 @@
   "naissance": {
     "date": "29 JUL 1814",
     "lieu": "epinoy-62",
-    "lieu_texte": "Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34100?nom=&prenom=Lecomte&only_individu_principal=0&page=8",
+        "transcription": "30/07/14. Lecomte Albertine Josèphe, fille de Lecomte Jean Baptiste et de Théron Marie Catherine. Témoins : Théron Jean Antoine, Richard Jean Pierre.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 90
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "12 OCT 1893",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case UB84",
+        "note": "validation de Laurent : sans couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/2044",
+        "transcription": "12 octobre 1893. Albertine Josèphe Lecomte, 79 ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +69,11 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Naissance : relevé daté du 30 JUL 1814 (sans doute l'acte), MyHeritage donne le 29. Premier mariage probable à Épinoy le 15 JUL 1838 avec François Léopold Lacroix (relevé, mêmes parents). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500324"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

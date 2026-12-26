@@ -1,0 +1,46 @@
+{
+  "sosa": 195,
+  "generation": 7,
+  "nom": "Farine",
+  "prenoms": "Marie Thérèse Eleonore",
+  "sexe": "F",
+  "pere": 390,
+  "mere": 391,
+  "naissance": {
+    "date": "27 MAY 1768",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 194
+  },
+  "deces": {
+    "date": "21 DEC 1842",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Claude Ligier Louis ROCH & Marie Julie Mélitine BOURGEOIS | Type de document : Mariage | Épouse 1 : Nom :Claude Ligier Louis ROCHNaissance :15 févr 1801rquemont, Doubs, Bourgogne-Franche-Comté, Franceh :18 févr 1819mp;lt;br>Conjoint 2 : Nom :Marie Julie Mélitine BOURGEOISNaissance :22 juin 1804e-Franche-Comté, France Birth :Environ 1767 | famille_temoin : | Nom : François Léonard RACINE | Naissance : Environ 1803 | famille_temoin : | Nom : Hugues Joseph MOUGIN | Naissance : Environ 1761 | famille_temoin : | Nom : François Joseph CHATELAIN | Naissance : Environ 1781 | famille_temoin : | Nom : François Joseph LOMBARD | Naissance : Environ 1802 | Reference Number : 113320047355220364 | Notes : EC ph 4887;259 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500171"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,43 @@
+{
+  "sosa": 128,
+  "generation": 7,
+  "nom": "",
+  "prenoms": "",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "24 JAN 1786",
+    "lieu": "liart-08",
+    "lieu_texte": "Liart, Ardennes, Champagne-Ardenne, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 129
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500195"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,84 @@
+{
+  "sosa": 1848,
+  "generation": 10,
+  "nom": "Hueber",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": 3696,
+  "mere": 3697,
+  "naissance": {
+    "date": "6 APR 1649",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GLQ4-XGY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GLQ4-XGY",
+        "transcription": "Joannes Hueber : naissance 6 APR 1649. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "6 APR 1649",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GLQ4-XGY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GLQ4-XGY",
+        "transcription": "Joannes Hueber : bapteme 6 APR 1649. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "28 APR 1677",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GLQ4-XGY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GLQ4-XGY",
+        "transcription": "Mariage Joannes Hueber x Dorothea Larcher, 28 APR 1677. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1849
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GLQ4-XGY), non prouvé, à justifier. Autres graphies : Joannes Nocher. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

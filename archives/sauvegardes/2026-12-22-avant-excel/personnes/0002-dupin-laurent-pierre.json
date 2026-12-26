@@ -1,0 +1,66 @@
+{
+  "sosa": 2,
+  "generation": 1,
+  "nom": "Dupin",
+  "prenoms": "Laurent Pierre",
+  "sexe": "M",
+  "pere": 4,
+  "mere": 5,
+  "naissance": {
+    "date": "12 SEP 1971",
+    "lieu": "chalons-en-champagne-51",
+    "lieu_texte": "Châlons-en-Champagne, Marne, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 SEP 2001",
+    "lieu": "vieux-charmont-25",
+    "lieu_texte": "Vieux-Charmont, Doubs, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 3
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+  ],
+  "origine": {
+    "myheritage": "I500002",
+    "ancien_projet": "P0002"
+  },
+  "maj_le": "2026-12-20"
+}

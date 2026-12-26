@@ -1,0 +1,75 @@
+{
+  "sosa": 289,
+  "generation": 8,
+  "nom": "Carrouge",
+  "prenoms": "Marie Marguerite",
+  "sexe": "F",
+  "pere": 578,
+  "mere": 579,
+  "naissance": {
+    "date": "24 SEP 1742",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case V73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1728-1751)",
+        "vue": "118",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa4636dbb3eff9f4e/daogrp/0/118",
+        "transcription": "Née le 24 et baptisée le 25 septembre 1742, Marie Marguerite, fille de François Carrouge, manouvrier, et de Marguerite Aubiot [?], mariés ensemble, habitants de cette paroisse. Parrain Nicolas Aubiot [?], frère de ladite Marguerite, garçon domestique ; marraine Marie Magdeleine Fond [?], fille domestique. Hennin, curé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 288
+  },
+  "deces": {
+    "date": "28 MAY 1818",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1810-1839)",
+        "vue": "132",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1a65245c5e8c2649/daogrp/0/132",
+        "transcription": "Acte du 28 mai 1818, dix heures du matin : Jean Barthelemy Lefèvre, domicilié à Villers, âgé de quarante ans, déclare que Marie Marguerite Carouge, âgée de 78 ans, est décédée à dix heures du matin en son domicile à Villers. Témoins : Noël Antoine Nicolas Remy, manouvrier, 53 ans ; François Douelle, manouvrier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « CARROUGE Marie Marguerite » (2026-12-22)",
+    "Piste (arbres Geneanet, niveau C) : épouse de Barthélemy Lefèvre en 1770 ; morte en 1818. (2026-12-24) (2026-12-24)",
+    "L'acte de décès ne nomme ni son mari ni ses parents ; identité par le nom complet, le lieu et le déclarant Jean Barthélemy Lefèvre, son fils (sosa 144). 78 ans déclarés pour 75. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

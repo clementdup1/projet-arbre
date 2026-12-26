@@ -4,22 +4,46 @@
   "nom": "Pêche",
   "prenoms": "Jacques Ignace",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 816,
+  "mere": 817,
   "naissance": {
     "date": "21 MAY 1724",
     "lieu": "courtefontaine-25",
-    "lieu_texte": "Courtefontaine, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Courtefontaine, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Courtefontaine, B 1693-1780",
+        "vue": "34",
+        "url": "https://archives.doubs.fr/ark:/25993/ptsq6f8x1nmc/7770bd43-7139-4f8f-b727-a69e0ac21978",
+        "transcription": "Jacobus Ignatius filius Bartholomei Peiche et Elisabethae Folletete de Grande Faire [?] conjugum natus et baptisatus est die vigesima prima maii 1724 ; parrain Jacques Ignace Romain, marraine Anne Crevoisier.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "1 MAR 1756",
     "lieu": "courtefontaine-25",
-    "lieu_texte": "Courtefontaine, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Courtefontaine, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Courtefontaine, BMS 1753-1762",
+        "vue": "27-28",
+        "url": "https://archives.doubs.fr/ark:/25993/bpv65g2q0437/2868120f-792c-4c75-a6fa-bfc1b2905441",
+        "transcription": "Le premier jour du mois de mars 1756, Jacques Ignace Peiche, laboureur, âgé de trente-deux ans, et Thérèse Ursule Ligier, âgée de trente et un ans, ont reçu la bénédiction nuptiale, du consentement de leurs parents, en présence de Jacques Ignace Romain, Pierre Antoine Crevoisier, Jean Baptiste Ligier et François Joseph Viotte.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 409
   },
   "deces": {
@@ -35,9 +59,15 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case NN73), deces : 1 FEB 1786, Les Plains-et-Grands-Essarts, Doubs, France (2026-12-22)",
+    "Décédé aux Plains-et-Grands-Essarts le 1er février 1785 d'après l'acte de mariage de son fils (Les Plains, 19 APR 1807, vue 34, extrait délivré le 14 avril 1807) : conforme à MyHeritage, l'Excel (1786) est à écarter. (2026-12-24)",
+    "Décès du 1 FEB 1785 : pas dans Courtefontaine BMS 1783-1792, vues 19-20 (février-avril 1785). (2026-12-24)",
+    "Décès du 1 FEB 1785 : pas non plus à Trévillers (BMS 1770-1790, vues 148-150). (2026-12-24)",
+    "Décès du 1 FEB 1785 : pas non plus à Fessevillers (BMS 1737-1790, vues 271-272, premier acte de 1785 en avril). Reste Indevillers (rien en ligne avant 1788). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500574"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

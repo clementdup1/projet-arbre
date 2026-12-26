@@ -1,0 +1,77 @@
+{
+  "sosa": 344,
+  "generation": 8,
+  "nom": "Verbeken",
+  "prenoms": "Livinus",
+  "sexe": "M",
+  "pere": 688,
+  "mere": 689,
+  "naissance": {
+    "date": "2 SEP 1761",
+    "lieu": "merelbeke-be",
+    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Merelbeke, registre b3-p96, b3-p96-i7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Merelbeke8/b3-p96.htm#b3-p96-i7",
+        "transcription": "doop-akte, 02/09/1761, Merelbeke, p *** ; b3-p96-i7, doopkind, Livinus Verbeken, sub conditione domi baptizatus ab obstetrice in necessitate ; vader, Dominicus Franciscus Verbeken ; moeder, Anna Livina Polsman ; getuige, Livinus De Vos ; getuige, Petronilla Matthijs ; Opmerking, klapperlink: kd1760-p22 lijn 13, Merelbeke parochie-registers b3-p96 | image : https://genealogie.arch.be/514/514_1075_000_02007_000/0_0097",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 MAY 1788",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b4-p1137, b4-p1137-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b4-p1137.htm#b4-p1137-i2",
+        "transcription": "trouw-akte, 20/05/1788, Dikkelvenne, p *** ; b4-p1137-i2, bruidegom, Livinus Van der Beken, ex Merlebeke majorennis cum consensu patris habitatione noster ; bruid, Maria Livina Arcus, vidua habitatione noster ; tekst, praeviis proclamationibus ; getuige, Joannes Baptista Piens ; getuige, Joanna Catharina Piens, nostri ; registrator, J. F. Van Espen, vicepastor ; registrator, P. J. Van Cauter, pastor loci | image : https://genealogie.arch.be/514/514_1075_000_01587_000/0_1138",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "3 JAN 1829",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1829, acte n° 2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1829.htm#j2",
+        "transcription": "overlijdensakte, 03/01/1829, Dikkelvenne ; j1829-n2, overledene, Livinus Verbeken, +03-01-1829 leeftijd:78j beschrijving: ex Merelbeke werkman alhier ; echtgenote, Marie Beekman, + ; echtgenote, Amelia Lampens ; vader, Frans Verbeken ; moeder, Marie Livine Pulsman | image : https://genealogie.arch.be/514/514_9999_999_761594_000/0_0376",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=22522 : https://www.prosapia.be/codigav2.php?p=22522 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

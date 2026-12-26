@@ -1,0 +1,188 @@
+{
+  "sosa": 48,
+  "generation": 5,
+  "nom": "Roch",
+  "prenoms": "Hippolyte Lucien",
+  "sexe": "M",
+  "pere": 96,
+  "mere": 97,
+  "naissance": {
+    "date": "23 FEB 1837",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "23 FEB 1837",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, N 1833-1864 (registre des naissances de 1837)",
+        "vue": "média 32/320, page de droite, premier acte (marge : « Roch, Hypolite Lucien, le 23 février »)",
+        "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/b7c3b5bc-3500-4052-90df-ad726d36daf0",
+        "transcription": "« L'an mil huit cent trente sept le vingt trois février à huit heures du matin par devant nous maire officier de l'état civil de la commune de Charquemont canton de Maiche département du Doubs est comparu Claude Léger [Leger] Louis Roch âgé de trente six ans préposé des douanes royales résident à Fournet de cette commune lequel nous a présenté un enfant du sexe masculin né ce présent jour à une heure du matin de lui déclarant en son domicile maison Chatelain et de Marie Julie Bourgeois âgée de trente quatre ans son épouse et auquel il a déclaré vouloir donner les prénoms de Hypolite [sic] Lucien. Les dites déclarations et présentations faites en présence de François Joseph Chatelain âgé de cinquante six ans et François Joseph Lombard âgé de trente cinq ans les deux cultivateurs résident en cette commune, et ont les père et témoins signé avec nous [signatures : Chatelain, Roch, Lombard, Mougin] ». Prénom de l'enfant écrit « Hypolite » dans l'acte (marge : « Hypolite Lucien »).",
+        "personnes_citees": [
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "enfant",
+            "age": null
+          },
+          {
+            "nom": "Roch Claude Léger Louis",
+            "role": "père, déclarant",
+            "age": "36 ans"
+          },
+          {
+            "nom": "Bourgeois Marie Julie",
+            "role": "mère",
+            "age": "34 ans"
+          },
+          {
+            "nom": "Chatelain François Joseph",
+            "role": "témoin",
+            "age": "56 ans"
+          },
+          {
+            "nom": "Lombard François Joseph",
+            "role": "témoin",
+            "age": "35 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0029, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "25 MAY 1859",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, Franche-Comté, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "25 MAY 1859",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, M 1843-1872, acte n° 6 de 1859",
+        "vue": "média 112/233, page de gauche, bas (acte n° 6, suite sur la page de droite)",
+        "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/2b6f617e-8e77-4515-ad49-fc9f8b002575",
+        "transcription": "Marge : « N° 6. Mariage entre Roch, Hippolyte Lucien et Ponçot, Honorine Erminie, 25 Mai ». « L'an mil huit cent cinquante neuf le vingt cinquième jour du mois de mai, à six heures du matin, par devant nous Petit, Michel Napoléon Joseph, Maire, Officier de l'état civil de la commune de Charquemont […] ont comparu publiquement en la maison commune Roch, Hippolyte Lucien, âgé de vingt deux ans, horloger, né en cette commune, domicilié à la Combe de Dampricard [Damprichard], né en cette commune le vingt trois février mil huit cent trente sept, comme il est constaté par son acte de naissance existant dans le registre des actes de naissances de cette commune, fils majeur de feu Roch, Claude Légier Louis, en son vivant retraité des douanes, domicilié et décédé au Cartot, commune de Luisans, comme il est constaté par son acte de décès délivré par le Greffier du tribunal civil séant à Baume [-les-Dames], homologué par le président du même tribunal le seize avril dernier, et de Bourgeois Marie Julie Métiline [Mélitine], sa veuve, âgée de cinquante six ans sans profession, domiciliée à ladite Combe de Dampricard, ici présente et consentante ; et Dlle Ponçot Honorine Erménie, âgée de dix huit ans, née à Dampjoux, horlogère, domiciliée au village de Charquemont, née à Dampjoux le cinq du mois de juin mil huit cent quarante […] fille mineure de feu Ponçot Adolphe, sous-brigadier des douanes […] et de feue Boichot Marie Joseph Delphine […]. » Témoins et signatures non relus. Signatures visibles dont « veuve Roch née Bourgeois ».",
+        "personnes_citees": [
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "époux",
+            "age": "22 ans"
+          },
+          {
+            "nom": "Roch Claude Légier Louis",
+            "role": "père de l'époux, décédé",
+            "age": null
+          },
+          {
+            "nom": "Bourgeois Marie Julie Mélitine",
+            "role": "mère de l'époux, veuve",
+            "age": "56 ans"
+          },
+          {
+            "nom": "Ponçot Honorine Erminie",
+            "role": "épouse",
+            "age": "18 ans"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0030, vérification : confirme"
+      }
+    ],
+    "conjoint": 49
+  },
+  "deces": {
+    "date": "26 APR 1887",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1873-1912",
+        "vue": "103/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/42599ba5-f3c1-4e42-82af-d0de407bc112",
+        "transcription": "N° 7, Décès de Roch Lucien. L'an 1887, le vingt-six du mois d'avril, à cinq heures du soir, devant nous Pierre Ernest, maire de Charquemont … sont comparus Roch Jules, âgé de vingt-quatre ans, et Régnier Louis, âgé de quarante-sept ans, les horlogers domiciliés à Charquemont, le premier fils et le second voisin du défunt ; lesquels ont déclaré que Roch Lucien, âgé de cinquante ans, horloger, domicilié à Charquemont, époux de Poncot [?] Herminie, est décédé en son domicile ce présent jour à onze heures du matin ; ajoutant que le défunt était né à Charquemont le vingt-trois février 1837 et qu'il était fils de feu Roch Louis et de feue Bourgeois Marie Julie.",
+        "personnes_citees": [
+          {
+            "nom": "Jules Roch",
+            "role": "déclarant, fils",
+            "age": "24 ans",
+            "metier": "horloger"
+          },
+          {
+            "nom": "Louis Régnier",
+            "role": "déclarant, voisin",
+            "age": "47 ans",
+            "metier": "horloger"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Horloger",
+    "horloger"
+  ],
+  "residences": [
+    {
+      "date": "ABT 1859",
+      "adresse": null
+    }
+  ],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Record Match",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=74516640-F&action=showRecord",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Hippolyte Lucien ROCH & Honorine Erminie PONCOT | Type de document : Mariage | Mariage : 25 mai 1859 - Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Hippolyte Lucien ROCHNaissance :23 févr 1837Résidence :Environ 1859n :HorlogerPère :Claude Ligier Louis ROCHFather's Death :20 mai 1852e BOURGEOISMother's Birth :Environ 1803 | Conjoint 2 : Nom :Honorine Erminie PONCOTNaissance :5 juin 1840Résidence :ion :HorlogèrePère :Adolphe PONCOTFather's Death :6 févr 1840BOICHOTMother's Death :19 mar 1849issance : Environ 1837 | famille_temoin : | Nom : Joseph MAUVAIS | Naissance : Environ 1822 | famille_temoin : | Nom : Séverin Marcel BOURGEOIS | Naissance : Environ 1806 | famille_temoin : | Nom : Charles Joseph CHOFFAT | Naissance : Environ 1816 | Widower : François PONCOT | Reference Number : 113320047468420364 | Notes : Honorine Erminie petite-fille de SIMONIN Marie Antoine 68a couturière présente et consentante dt à Bouverans veuve de PONCOT François douanier décédé à BouveransCM le 14/05/1859 devant Me BOUHELIER notaire dt à Maîche | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Lucien ROCH | Type de document : Décès | Nom : Lucien ROCH | Naissance : 23 févr 1837 | Résidence : Environ 1887bs, Bourgogne-Franche-Comté, Franceère : Louis ROCH | Mère : Marie Julie BOURGEOIS | Profession : Horloger | famille_temoin : Jules ROCH | famille_temoin : Louis REGNIER | Conjoint : Herminie PONCOT | Reference Number : 113310098864820364 | Notes : E C 6436 N°7 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Hippolyte Lucien ROCH & Honorine Herminie PONÇOT | Type de document : Wedding | Épouse 1 : Hippolyte Lucien ROCH | Conjoint 2 : Honorine Herminie PONÇOT | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Décès le 26 avril 1887 à 11 h, acte dressé à 17 h (n° 7, page de droite, bas). Fils Jules Roch, 24 ans (né vers 1863). Parents « feu Roch Louis » et « feue Bourgeois Marie Julie » : donc déjà décédés en 1887. (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500165",
+    "ancien_projet": "P0011"
+  },
+  "maj_le": "2026-12-21"
+}

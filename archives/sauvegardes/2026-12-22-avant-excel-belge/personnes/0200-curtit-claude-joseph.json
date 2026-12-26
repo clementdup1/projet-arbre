@@ -1,0 +1,51 @@
+{
+  "sosa": 200,
+  "generation": 7,
+  "nom": "Curtit",
+  "prenoms": "Claude Joseph",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "24 OCT 1765",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 201
+  },
+  "deces": {
+    "date": "25 APR 1820",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Sépultures et décès",
+      "type_probable": "deces",
+      "texte": "Claude Joseh CURTIT | Décès : 25 avr 1820 - Chamesol, Doubs, Bourgogne-Franche-Comté, France | Source : Archives du Doubs | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500331"
+  },
+  "maj_le": "2026-12-19"
+}

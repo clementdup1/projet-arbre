@@ -20,9 +20,21 @@
   "deces": {
     "date": "18 DEC 1748",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1740-1759",
+        "vue": "59",
+        "url": "https://archives.doubs.fr/ark:/25993/zkvhtr45jxm8/ff9ac87b-2af1-4108-bcb5-2cc49ac735c0",
+        "transcription": "Claude Françoise Huot, de Provenchère, est morte munie des sacrements le dix-huit décembre 1748 et a été inhumée au cimetière de Provenchère, de son âge la soixante-quatrième [année].",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -42,5 +54,5 @@
   "origine": {
     "myheritage": "I500345"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

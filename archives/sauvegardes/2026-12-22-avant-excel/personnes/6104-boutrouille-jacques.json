@@ -1,0 +1,43 @@
+{
+  "sosa": 6104,
+  "generation": 12,
+  "nom": "Boutrouille",
+  "prenoms": "Jacques",
+  "sexe": "M",
+  "pere": 12208,
+  "mere": 12209,
+  "naissance": {
+    "date": "ABT 1620",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 6105
+  },
+  "deces": {
+    "date": "17 JUL 1691",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500474"
+  },
+  "maj_le": "2026-12-19"
+}

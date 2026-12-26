@@ -9,25 +9,58 @@
   "naissance": {
     "date": "14 APR 1815",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34100?nom=&prenom=Delsaux&only_individu_principal=0&page=6",
+        "transcription": "16/04/15. Delsaux Édouard Joseph, fils de Delsaux Pierre Joseph et de Delsaux Amélie Joseph. Témoins : Delsaux Pierre Louis, Richard Jean Pierre.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "1 AUG 1847",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2, p. 1498",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/33277/408",
+        "transcription": "Édouard Joseph Delsaux, 32 ans, tisserand, fils de Pierre Joseph et de Marie Amélie Delsaux, et Marie Joseph Laurent, 24 ans, fille de Jean Baptiste Laurent et de Marie Caroline Gilleron.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 89
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "7 AUG 1895",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/2078",
+        "transcription": "7 août 1895. Édouard Joseph Delsaux, 80 ans, rentier.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -43,9 +76,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case SW84), naissance : 15 APR 1815, Epinoy, Pas-de-Calais, France (2026-12-22)",
+    "Naissance : le relevé Geneanet est daté du 16 APR 1815 (sans doute l'acte), MyHeritage donne le 14. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500321"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,39 @@
+{
+  "sosa": 2438,
+  "generation": 11,
+  "nom": "Priolet",
+  "prenoms": "Charles",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie (Sergy, 11 JAN 1718, 5Mi1182 (1675-1753) vue 79) : mort avant cette date. (2026-12-24)",
+    "Maréchal à Sergy au baptême de sa fille Marguerite (11 DEC 1691, 5Mi1182 1675-1753 vue 49). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,41 @@
+{
+  "sosa": 285,
+  "generation": 8,
+  "nom": "Collas",
+  "prenoms": "Marie Josèphe",
+  "sexe": "F",
+  "pere": 570,
+  "mere": 571,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 284
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de sosa 142, demeurant à Gros-Fays le 5 septembre 1812 (FamilySearch, groupe 004933832, image 536). (2026-12-22)",
+    "Mineure à son mariage (APR 1781) ; paroisse de Nafraiture (Belgique). Baptême cherché aux Hautes-Rivières en 1757 (E 8, vues 89-95) : non vu. Restent E 8 fin 1756 et E 9 (1758-1760), ou Nafraiture. Piste Geneanet : 1757-1837. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

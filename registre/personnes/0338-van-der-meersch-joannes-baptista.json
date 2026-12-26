@@ -1,0 +1,39 @@
+{
+  "sosa": 338,
+  "generation": 8,
+  "nom": "Van der Meersch",
+  "prenoms": "Joannes Baptista",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "zwijnaarde-be",
+    "lieu_texte": "Zwijnaarde, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia non convertie : //1 (2026-12-20)",
+    "Prosapia p=163556 : https://www.prosapia.be/codigav2.php?p=163556 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

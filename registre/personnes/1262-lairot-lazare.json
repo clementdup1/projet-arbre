@@ -1,0 +1,70 @@
+{
+  "sosa": 1262,
+  "generation": 10,
+  "nom": "Lairot",
+  "prenoms": "Lazare",
+  "sexe": "M",
+  "pere": 2524,
+  "mere": 2525,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 FEB 1700",
+    "lieu": "domecy-sur-cure-89",
+    "lieu_texte": "Domecy-sur-Cure, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 145/E (5 Mi 1359/1)",
+        "vue": "617-618",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346718ec21a9/daogrp/0/617",
+        "transcription": "Le premier février : Lazare Lairot, fils de Pierre Lairot laboureur et de défunte Marie Renaut de Menade, et Jeanne Rappeneau veuve de défunt Claude Auclerc, fille d'André Rapenau et de Anne Courcelle. Présents : Jean Baptiste Le neuve [?], Claude Le Jeune [?], André Rappeneau.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1263
+  },
+  "deces": {
+    "date": "22 JAN 1731",
+    "lieu": "menades-89",
+    "lieu_texte": "Menades, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 248/1",
+        "vue": "100",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490c99f0739/daogrp/0/100",
+        "transcription": "Le 22 janv. 1731 le corps de Lazare Lairot vivant laboureur à Menades annexe d'Island, âgé d'environ 70 ans, a été inhumé dans l'église en présence de sa femme, de Jean Lairot son fils, de Jean Lairot son frère et de Jacob Lairot son cousin [?]. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie Madeleine (Menades, 30 AUG 1728, 4 E 249/E 1 vue 119) : laboureur à Menades, présent. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort à Menades le 22 JAN 1731 (2 E 248/1, 100/305), né en 1661, fils de Pierre Lairot et Marie Renaut ; mariage à Domecy-sur-Cure le 1 FEB 1700 (5Mi1359/1, 617-618/1577) (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

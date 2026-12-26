@@ -1,0 +1,18 @@
+[
+ {
+  "sosa": 736,
+  "evenement": "deces",
+  "date": "30 JUL 1791",
+  "lieu": "Haynecourt, Nord, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Nord",
+   "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+   "vue": "56",
+   "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/9368a2d8-043c-470e-a869-3190af76163a",
+   "transcription": "L'an mil sept cent quatre vingt onze le Samedy trente juillet à trois heures du matin est décédé jean louis Copin Époux De Marie Madelaine Boubaix âgé de soixante dix neuf ans dont le corps fut inhumé au cimetière de cette Église en présence du peuple et des témoins soussignés."
+  },
+  "note": "L'acte dit « jean louis » au lieu de Jean Noël, et « époux » alors que sa femme est morte en 1757. Le nom de l'épouse est le bon. À appliquer aussi au sosa 740 (même homme)."
+ }
+]

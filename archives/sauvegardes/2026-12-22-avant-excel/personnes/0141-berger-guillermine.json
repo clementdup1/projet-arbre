@@ -1,0 +1,41 @@
+{
+  "sosa": 141,
+  "generation": 7,
+  "nom": "Berger",
+  "prenoms": "Guillermine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivatrice"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Nommée dans l'acte de décès de son fils sosa 70 (AD Ardennes, 2E402 9, vue 88). Pas de date, lieu supposé d'après le mariage avec François Favre. (2026-12-21)",
+    "Vivante et consentante au mariage de son fils sosa 70 (3 DEC 1844) : cultivatrice à Saint-Jorioz, procuration passée à Annecy le 27 août 1844 devant Me Jean Baptiste Fontaine, notaire (AD Ardennes 2E402 3 vue 55). (2026-12-21)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-21"
+}

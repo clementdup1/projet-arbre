@@ -1,0 +1,41 @@
+{
+  "sosa": 292,
+  "generation": 8,
+  "nom": "Coix",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "BEF 9 MAY 1813",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Écrit « Nicolas Couet », décédé, au mariage de son fils sosa 146 (Fère-en-Tardenois, 9 mai 1813, 5Mi1156 vue 179). (2026-12-22)",
+    "Mort à Billy-sur-Ourcq d'après l'acte de décès de sa veuve (Beuvardes, 23 MAR 1824, 5Mi1160 vue 316), avant le 9 MAY 1813. Rien en ligne à Billy avant 1813. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

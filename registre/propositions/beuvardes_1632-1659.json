@@ -1,0 +1,122 @@
+[
+ {
+  "sosa": 4822,
+  "evenement": "mariage",
+  "date": "27 NOV 1659",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "251",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/251",
+   "transcription": "Isaac Everlois [?], mon parroissien, et Margueritte Beaufort, de la paroisse de Coulonge, ont esté mariés à Buverde le 27 novemb. 1659."
+  }
+ },
+ {
+  "sosa": 4822,
+  "evenement": "naissance",
+  "date": "8 DEC 1636",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "115",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/115",
+   "transcription": "Le huictiesme jo. de Xbre mil six cent trente six a esté baptisé Alexandre fils de Martin Euloy et de Marthe Testar."
+  }
+ },
+ {
+  "sosa": 4797,
+  "evenement": "naissance",
+  "date": "30 MAR 1634",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "102",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/102",
+   "transcription": "Le 30 mars a esté baptizée Marie fille de Christofle Phelippon et de Marie de Lambour."
+  }
+ },
+ {
+  "sosa": 4848,
+  "evenement": "naissance",
+  "date": "OCT 1633",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "100",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/100",
+   "transcription": "Le 2[1 ou 2] d'octobre 1633 a esté baptizé Jean fils de Nicolas Le Vistres et d'Anne Le Lay."
+  }
+ },
+ {
+  "sosa": 4794,
+  "evenement": "naissance",
+  "date": "8 APR 1633",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "99",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/99",
+   "transcription": "Le 8 jour d'avril 1633 a esté baptizé Philippe fils de Jacq. Blansy et de Jehanne Ruelle."
+  }
+ },
+ {
+  "sosa": 4759,
+  "evenement": "naissance",
+  "date": "2 MAR 1633",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "97",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/97",
+   "transcription": "Le 2 jo. de mars 1633 a esté baptizée Nicolle fille de Hierosme Hirault et de Claude Bonnart."
+  }
+ },
+ {
+  "sosa": 4795,
+  "evenement": "naissance",
+  "date": "31 OCT 1632",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "94",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/94",
+   "transcription": "Le dernier jo. d'octobre 1632 a esté baptisée Marguerite fille de Philippe Prieur et de Marguerite [illisible]."
+  }
+ },
+ {
+  "sosa": 4821,
+  "evenement": "naissance",
+  "date": "SEP 1632",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "94",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/94",
+   "transcription": "Le [?] jo. de septembre 1632 a esté baptisée Marie fille de Isaac Doué et de [?] Bailleux [?]."
+  }
+ }
+]

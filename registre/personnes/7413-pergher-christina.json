@@ -1,0 +1,68 @@
+{
+  "sosa": 7413,
+  "generation": 12,
+  "nom": "Pergher",
+  "prenoms": "Christina",
+  "sexe": "F",
+  "pere": 14826,
+  "mere": 14827,
+  "naissance": {
+    "date": "17 APR 1627",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GLSF-9GJ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GLSF-9GJ",
+        "transcription": "Christina Pergher : naissance 17 APR 1627. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "17 APR 1627",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GLSF-9GJ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GLSF-9GJ",
+        "transcription": "Christina Pergher : bapteme 17 APR 1627. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 7412
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GLSF-9GJ), non prouvé, à justifier. Autres graphies : Christina Pergeri. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

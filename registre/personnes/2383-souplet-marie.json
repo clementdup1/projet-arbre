@@ -1,0 +1,51 @@
+{
+  "sosa": 2383,
+  "generation": 11,
+  "nom": "Souplet",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "29 NOV 1707",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "206",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/206",
+        "transcription": "29 novembre 1707, est décédée Marie Souplet agée de soixante ans ou environ. Présents : Toussaint Levasseur et Hubert Lefevre. (Mari non cité.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie (Beuvardes, 17 MAY 1707, 5Mi1159 vue 194). Piste Geneanet (cbellec1) : morte en 1707. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Beuvardes le 29 NOV 1707 (p. 206) (cbellec1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

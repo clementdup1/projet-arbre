@@ -1,0 +1,66 @@
+{
+  "sosa": 318,
+  "generation": 8,
+  "nom": "Glavier",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": 636,
+  "mere": 637,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "10 JAN 1774",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1753-1779)",
+        "vue": "132-133",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1c31040b2e2296a9/daogrp/0/132",
+        "transcription": "jean glavier meunier à [Caranda] de cette paroisse agé de vingt un an fils légitime de jean glavier Lb et de jeanne Legros ses père et mère habitans [à] sergy, et marie augustine Blin agée de vingt trois ans fille légitime de nicolas Blin Lb et de marie anne prot ses père et mère habitans [de] cette paroisse ; présents les père et mère des époux, nicolas glavier tisserand oncle de l'époux. Signatures : jean Baptiste glavie[r], marianne blin, Nicolas Blin, Nicolas Glavier, Prot, Legros ; Lemaire, curé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 319
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "meunier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Vivant, consent par procuration passée à La Ferté-Milon le 5 nivôse an XIII au mariage de sa fille sosa 159 (Cierges, 15 janvier 1805, 5Mi1165 vue 19). Piste (arbre Geneanet dlhermitte1, niveau C) : 1753-1816, marié en 1774. (2026-12-22)",
+    "Piste : Jean Glavier, laboureur à Sergy en 1777, père de la marraine de sosa 159 (Cierges, 5Mi1165 1753-1779, vue 155) ; parenté non dite. (2026-12-22)",
+    "Piste (arbre Geneanet fguiborat, niveau C) : né à Sergy le 8 AUG 1752, fils de Jean François Glavier et Jeanne Legros ; marié à Cierges le 10 JAN 1774 ; remarié à Villers-sur-Fère le 23 SEP 1782 avec Marie Charlotte Vaudron. Actes à voir. (2026-12-24) (2026-12-24)",
+    "L'enfant baptisé à Sergy le 8 AUG 1752 (vue 233) est un frère, Jean François, mort le lendemain (vue 235) : la date de naissance de l'arbre Geneanet est donc fausse. Âgé de 21 ans en janvier 1774 et parents mariés le 23 NOV 1751 : naissance probable à partir de mi-1753. Sergy juin-oct. 1753 parcouru (vues 239-240) sans succès ; restent Sergy fin 1753 et 1754-1775 (vtab0d7ee2fb96cbb5e), ou Cierges, greffe 1 E 211/2. (2026-12-24) (2026-12-24)",
+    "Baptême cherché à Sergy 1754-1775 (vtab0d7ee2fb96cbb5e) : 1754 = vues 3-5, rien repéré (vue 4 de gauche à relire) ; 1755 (vue 6 et suivantes) à lire. Baptêmes de fin 1753 non localisés (les vues 240-242 de 1675-1753 sont en partie des sépultures). (2026-12-24) (2026-12-24)",
+    "Sergy 1754-1775 : vue 4 de gauche relue au zoom (mars-juin 1754), pas de Glavier ; la vue 6 est le titre des sépultures 1754, les baptêmes de 1755 sont plus loin. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : remarié à Villers-sur-Fère le 23 SEP 1782 avec M. Ch. Vaudron (5Mi1189 1770-an VII, vues 98-99), mort à Mareuil-sur-Ourcq (Oise), hameau de Fulaines, le 6 MAY 1816 (AD Oise, NMD 1812-1825, vue 30/120) (dlhermitte1). (2026-12-25)",
+    "Décès dans l'Oise non lu : le site des AD de l'Oise demande d'accepter ses conditions de réutilisation (gratuit) ; à faire par Clément. Mareuil-sur-Ourcq, NMD 1812-1825, vue 30/120, 6 MAY 1816. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

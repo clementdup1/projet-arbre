@@ -1,0 +1,148 @@
+{
+  "sosa": 72,
+  "generation": 6,
+  "nom": "Lefèvre",
+  "prenoms": "Pierre Marie Antoine",
+  "sexe": "M",
+  "pere": 144,
+  "mere": 145,
+  "naissance": {
+    "date": "24 FEB 1817",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "autre",
+        "niveau": "B",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160 (1836-1847)",
+        "vue": "187",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf8c82d404a65d13f/daogrp/0/187",
+        "transcription": "Date de naissance citée dans son acte de mariage (n° 19 de 1843, Beuvardes) ; acte de naissance non encore vu.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1810-1839)",
+        "vue": "118",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1a65245c5e8c2649/daogrp/0/118",
+        "transcription": "« L'an mil huit cent dix sept le vingt cinq février, deux heures après midi, par devant nous Jean Baptiste Marcq [?], maire et officier de l'état civil de la commune de Villers-sur-Fère, est comparu Jean Barthelemy Lefèvre, manouvrier, domicilié en ladite commune, lequel nous a présenté un enfant du sexe masculin né d'hier vers les deux heures après midi en son domicile, provenant de lui déclarant et de Marie Thérèse Joseph Petit, son épouse, auquel enfant il a déclaré donner le prénom de Pierre Marie Antoine ; en présence de Pierre Marie [?] Petit, cultivateur, âgé de dix neuf ans, et de Marie Henriette Petit, âgée de dix sept ans, tous deux domiciliés en cette commune, qui ont signé avec nous après lecture. » Marge : Naissance de Pierre Marie Lefèvre. Signatures : Petit, Petit, Lefèvre, Marcq (maire). [lecture à confirmer pour les prénoms du témoin]",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barthelemy Lefèvre",
+            "role": "père, déclarant",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Thérèse Joseph Petit",
+            "role": "mère"
+          },
+          {
+            "nom": "Pierre Marie [?] Petit",
+            "role": "témoin",
+            "age": "19 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Marie Henriette Petit",
+            "role": "témoin",
+            "age": "17 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "20 MAR 1843",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160 (1836-1847)",
+        "vue": "187-188",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf8c82d404a65d13f/daogrp/0/187",
+        "transcription": "Acte n° 19 de 1843, mariage de Lefèvre Pierre Marie Antoine le 20 mars (marge). « L'an mil huit cent quarante trois le vingtième jour du mois de mars à trois heures du soir … a comparu Pierre Marie Antoine Lefèvre, âgé de vingt six ans, né à Villers-sur-Fère le vingt quatre février mil huit cent dix sept, ainsi qu'il résulte de son acte de naissance qu'il nous a représenté, demeurant à Villers-sur-Fère, fils majeur de Jean Barthelemi Lefèvre, garde champêtre, et de Marie Thérèse Joseph Petit, son épouse, demeurant aussi à Villers-sur-Fère, dont le consentement est donné par acte devant notaire à Fère-en-Tardenois (19 mars 1843) [lecture partielle]  … et Marie Marguerite Désirée Coix, sans profession, âgée de vingt deux ans, née en cette commune le … février mil huit cent vingt un, demeurant à Beuvardes, fille majeure de Antoine Coix, manouvrier, demeurant à Beuvardes, et de défunte Marie Marguerite Lecossois, son épouse, décédée en cette commune le vingt sept février mil huit cent trente sept … Témoins : Pierre Petit, 47 ans, [?] à Fère-en-Tardenois ; Jean Baptiste Stanislas Lefèvre, 28 ans, demeurant à Villers-sur-Fère, frère de l'époux ; Pierre Lecossois, 46 ans, manouvrier à [Villemoyenne ?], oncle de l'épouse ; un quatrième, 38 ans, propriétaire à Beuvardes, ami de l'épouse [noms à confirmer]. Signatures : Coix, Lefèvre, Petit, Plateau (maire).",
+        "personnes_citees": [
+          {
+            "nom": "Jean Barthelemi Lefèvre",
+            "role": "père de l'époux",
+            "metier": "garde champêtre"
+          },
+          {
+            "nom": "Marie Thérèse Joseph Petit",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Antoine Coix",
+            "role": "père de l'épouse",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Marguerite Lecossois",
+            "role": "mère de l'épouse, décédée le 27 févr. 1837"
+          },
+          {
+            "nom": "Jean Baptiste Stanislas Lefèvre",
+            "role": "témoin, frère de l'époux",
+            "age": "28 ans"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-21"
+      }
+    ],
+    "conjoint": 73
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Pierre Marie Antoine LÉFEVRE | Source : Etat civil - Archives de l'Aisne | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Pierre Antoine LEFÈVRE & Elodie Victorine CELLIER | Type de document : Wedding | Époux : Nom :Pierre Antoine LEFÈVRENaissance :16 sept 1847, Hauts-de-France, Francerance, France1873-M-004594-0000000171",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Recherche AD Aisne 2026-12-21 : Villers-sur-Fère 5Mi1189 (1793-1812, 232 vues) : vue 214 = début 1809, 230 = fin 1809 (clôture 31 déc.). Naissance 1810 non vue : à chercher en vues 231-232 ou au début de 5Mi1189 (1810-1839, 512 vues). (2026-12-21)",
+    "AD Aisne, Villers-sur-Fère 5Mi1189 (1810-1839), vues 8-10 : aucune naissance Lefèvre du 21 au 27 févr. 1810 (24 févr. = un décès). Date MyHeritage 24 févr. 1810 à revoir ; voir mariage 1843 (Beuvardes). (2026-12-21)",
+    "L'acte de mariage donne l'époux né à Villers-sur-Fère le 24 février 1817 (26 ans en 1843) : la date MyHeritage 24 FEB 1810 est fausse (année). À confirmer par l'acte de naissance 1817. (2026-12-21)",
+    "naissance : date « 24 FEB 1810 » remplacée par « 24 FEB 1817 » (2026-12-21)",
+    "né le 24 février, déclaré le 25 février 1817 ; témoins Petit (famille de la mère). Confirme l'année 1817 (et non 1810 de MyHeritage). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500270"
+  },
+  "maj_le": "2026-12-21"
+}

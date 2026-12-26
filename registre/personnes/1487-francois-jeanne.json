@@ -1,0 +1,43 @@
+{
+  "sosa": 1487,
+  "generation": 10,
+  "nom": "François",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1486
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage Noël x Herbert (Haynecourt, 3 FEB 1746, 5 Mi 013 R 012 vue 122) : déjà morte ; nom de famille illisible (bord de page). Piste Geneanet : Jeanne François. (2026-12-25)",
+    "nom corrigé : « [?] » → « François » (2026-12-25)",
+    "prenoms corrigé : « Anne Françoise » → « Jeanne » (2026-12-25)",
+    "« Joanna françois » à son mariage (Haynecourt, 5 FEB 1715, vue 106) et au baptême de sa fille (26 JUL 1716, vue 107) ; « Anne Françoi[…] » au mariage de celle-ci en 1746 : François est son nom de famille. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

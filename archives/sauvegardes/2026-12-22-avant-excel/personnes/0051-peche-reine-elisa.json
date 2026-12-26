@@ -1,0 +1,205 @@
+{
+  "sosa": 51,
+  "generation": 5,
+  "nom": "Pêche",
+  "prenoms": "Reine Elisa",
+  "sexe": "F",
+  "pere": 102,
+  "mere": 103,
+  "naissance": {
+    "date": "3 FEB 1846",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "naissance",
+        "date": "3 FEB 1846",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Naissances N 1833-1864, acte n° 4 de 1846",
+        "vue": "116/320",
+        "url": "https://archives.doubs.fr/ark:/25993/8c2b1fv0k6nj/308c45ac-3d9b-4796-9d6d-a41dcb356829",
+        "transcription": "Marge : « Pêche Reine Elisa le 3 février », n° 4. Texte : « L'an mil huit cent quarante six le trois février à dix heures du matin pardevant nous Ignace Joseph Mougin maire officier de l'état civil de la commune de Charquemont, canton de Maîche, département du Doubs, est comparu Fortuné Pêche âgé de trente huit ans, cordonnier résidant [au Mess…? lieu-dit, mot douteux] de cette commune, lequel nous a déclaré que ce présent jour à huit heures du matin il est né un enfant de sexe féminin, qu'il nous a présenté, et auquel il a déclaré vouloir donner les prénoms de Reine Elisa, le reconnaissant pour être le père de cet enfant et l'avoir eu de Marie Victorine Gauthier âgée de trente sept ans, horlogère résidante au même lieu, lequel enfant est né dans la maison Jacquin [?] au [lieu-dit] de cette commune » ; témoins François Xavier Mougin, 22 ans, et Alexandre Lombard, 42 ans, cultivateurs à Charquemont. Signatures : Pêche, Lombard, Mougin.",
+        "personnes_citees": [
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "enfant née",
+            "age": null
+          },
+          {
+            "nom": "Pêche Fortuné",
+            "role": "père (déclarant, reconnaît l'enfant)",
+            "age": "38"
+          },
+          {
+            "nom": "Gauthier Marie Victorine",
+            "role": "mère",
+            "age": "37"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0037, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "deces",
+        "date": "16 AUG 1884",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Décès D 1873-1912, acte n° 20 de 1884",
+        "vue": "82/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/ca88b428-f845-41db-85a6-1e0920881c39",
+        "transcription": "Marge : « Décès de Pêche Reine Elisa, le 16 août 1884 », n° 20. Texte : « L'an mil huit cent quatre vingt quatre, le seize du mois d'août, à dix heures du matin […] sont comparus Curtit Lucien, âgé de quarante ans, et Guillerey Aloïde [?], âgé de trente deux ans, les deux horlogers domiciliés à Charquemont, le premier époux et le second voisin de la défunte […] que la nommée Pêche Reine Elisa, âgée de trente huit ans, épouse du premier déclarant, mêmes profession et domicile que son mari, était décédée en son domicile ce présent jour à sept heures du matin ; ajoutant que la défunte était née à Charquemont le trois février mil huit cent quarante six, fille de Pêche Fortuné, âgé de soixante quinze ans, cordonnier domicilié à Trévillers, et de Gauthier Victorine, âgée de soixante huit ans, sans profession domiciliée à Charquemont. »",
+        "personnes_citees": [
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "défunte",
+            "age": "38"
+          },
+          {
+            "nom": "Curtit Lucien",
+            "role": "déclarant, époux",
+            "age": "40"
+          },
+          {
+            "nom": "Pêche Fortuné",
+            "role": "père de la défunte",
+            "age": "75"
+          },
+          {
+            "nom": "Gauthier Victorine",
+            "role": "mère de la défunte",
+            "age": "68"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0038, vérification : confirme"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 50
+  },
+  "deces": {
+    "date": "16 AUG 1884",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "16 DEC 1887",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Mariages M 1873-1900, acte n° 15 de 1887",
+        "vue": "131/249",
+        "url": "https://archives.doubs.fr/ark:/25993/321t0kwhnfc4/a1478e77-4781-43de-9a69-761a697398e1",
+        "transcription": "Marge : N°15 Mariage entre Roch Paul Léon Aimé et Curtit Marie Valentine Irma, le 16 décembre [lu : « 16 xbre »]. Corps de l'acte : « L'an mil huit cent quatre vingt sept, le seize du mois de Décembre, à sept heures du soir » devant Pierre Ernest [?], maire de Charquemont : comparu Roch Paul Léon Aimé, âgé de vingt-trois ans, horloger, domicilié à Charquemont où il est né le quatre octobre mil huit cent soixante-quatre, mineur, fils de feu Roch Hippolyte Lucien, décédé à Charquemont le vingt-six avril dernier, et de Poncot Herminie Honorine, âgée de quarante-huit ans, horlogère [domicile : Charquemont], d'une part ; et Demoiselle Curtit Marie Valentine Irma, âgée de dix-sept ans, horlogère, domiciliée à Charquemont où elle est née le seize septembre mil huit cent soixante-dix, mineure, fille de Curtit Lucien Pierre Laurent, âgé de quarante [?] ans, horloger, domicilié à Charquemont, ici présent et consentant, et de feue Pêche Reine Elisa, décédée dans cette commune le seize août mil huit cent quatre-vingt-quatre. […] [témoins et signatures non relus]",
+        "personnes_citees": [
+          {
+            "nom": "Roch Paul Léon Aimé",
+            "role": "époux",
+            "age": "23"
+          },
+          {
+            "nom": "Curtit Marie Valentine Irma",
+            "role": "épouse",
+            "age": "17"
+          },
+          {
+            "nom": "Curtit Lucien Pierre Laurent",
+            "role": "père de l'épouse",
+            "age": "40-43 [?]"
+          },
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "mère de l'épouse, décédée",
+            "age": null
+          },
+          {
+            "nom": "Roch Hippolyte Lucien",
+            "role": "père de l'époux, décédé",
+            "age": null
+          },
+          {
+            "nom": "Poncot Herminie Honorine",
+            "role": "mère de l'époux",
+            "age": "48"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0010, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "type_acte": "deces",
+        "date": "16 AUG 1884",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Décès D 1873-1912, acte n° 20 de 1884",
+        "vue": "82/303",
+        "url": "https://archives.doubs.fr/ark:/25993/7k09bqnv4tfr/ca88b428-f845-41db-85a6-1e0920881c39",
+        "transcription": "Marge : « Décès de Pêche Reine Elisa, le 16 août 1884 », n° 20. Texte : « L'an mil huit cent quatre vingt quatre, le seize du mois d'août, à dix heures du matin […] sont comparus Curtit Lucien, âgé de quarante ans, et Guillerey Aloïde [?], âgé de trente deux ans, les deux horlogers domiciliés à Charquemont, le premier époux et le second voisin de la défunte […] que la nommée Pêche Reine Elisa, âgée de trente huit ans, épouse du premier déclarant, mêmes profession et domicile que son mari, était décédée en son domicile ce présent jour à sept heures du matin ; ajoutant que la défunte était née à Charquemont le trois février mil huit cent quarante six, fille de Pêche Fortuné, âgé de soixante quinze ans, cordonnier domicilié à Trévillers, et de Gauthier Victorine, âgée de soixante huit ans, sans profession domiciliée à Charquemont. »",
+        "personnes_citees": [
+          {
+            "nom": "Pêche Reine Elisa",
+            "role": "défunte",
+            "age": "38"
+          },
+          {
+            "nom": "Curtit Lucien",
+            "role": "déclarant, époux",
+            "age": "40"
+          },
+          {
+            "nom": "Pêche Fortuné",
+            "role": "père de la défunte",
+            "age": "75"
+          },
+          {
+            "nom": "Gauthier Victorine",
+            "role": "mère de la défunte",
+            "age": "68"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0038, vérification : confirme"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Lucien Pierre Laurent CURTIT & Reine Elisa PECHE | Type de document : Mariage | Épouse 1 : Nom :Lucien Pierre Laurent CURTITNaissance :10 août 1844Résidence :Environ 1869gne-Franche-Comté, France1846Résidence :GAUTHIERMother's Birth :Environ 1814Profession de la mère :Horlogère | famille_temoin : | Nom : Charles JEANNOUTOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Octave TISSOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Auguste PRENEL | Naissance : Environ 1832 | famille_temoin : | Nom : Charles Xavier CURTIT | Naissance : Environ 1847 | Reference Number : 113320014997320364 | Notes : EC ph 5735 n°3;627 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Reine Elisa PECHE | Type de document : Décès | Nom : Reine Elisa PECHE | Naissance : 3 févr 1846 | Résidence : Environ 1884uemont, Doubs, Bourgogne-Franche-Comté, Francet;br>Père : | Nom : Fortunat PECHE | Naissance : Environ 1809 | Profession : Cordonnier | Mère : | Nom : Victorine GAUTHIER | Naissance : Environ 1816 | Profession : Horlogère | famille_temoin : Alcide GUILLEREY | Conjoint : Lucien CURTIT | Reference Number : 113310085438920364 | Notes : E C 6416 N°20 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500303",
+    "ancien_projet": "P0015"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -10,24 +10,67 @@
     "date": "6 OCT 1813",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "85",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/3a7e34f1-5f4b-4662-9b02-12a7d2a7ef6a",
+        "transcription": "Le 7 octobre 1813, Célestin Copin, menuisier, 33 ans, déclare la naissance de François Xavier Joseph, né le 6 octobre à onze heures du soir en sa maison, de lui et de Désirée Copin, son épouse. Témoins Aimé Rousseau, cultivateur, 49 ans, et Dona[t ?] Boutrouille, journalier, 35 ans.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "3 OCT 1849",
+    "lieu": "sauchy-lestree-62",
+    "lieu_texte": "Sauchy-Lestrée, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif Sauchy-Lestrée 1792-1942)",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/121384/293",
+        "transcription": "03/10/1849, COPIN François Exavier Joseph × SENEZ Césarine Aimée Scolastique",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 93
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "20 JUL 1893",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case PZ84",
+        "note": "validation de Laurent : sans couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "3 E 6784 (NMD 1891-1914)",
+        "vue": "19",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/mh947knpgjbx/8d09c573-82ba-4bd2-9172-3d4b5d3a5312",
+        "transcription": "Acte n° 7, 21 juillet 1893. Boniface Cambray, 63 ans, et François Bocquet, 47 ans, cultivateurs, amis du défunt, déclarent qu'hier à sept heures du soir François Xavier Joseph Copin, 80 ans, charron, né et domicilié en cette commune, fils des feus Célestin Copin et Désirée Copin, époux de Césarine Senez, 70 ans, journalière, est décédé en sa demeure rue de la Croix.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -50,10 +93,14 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "âge (41 ans) cité dans l'acte de naissance de son fils sosa 46 (6 août 1854) : cohérent avec 1813 (2026-12-20)",
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case PZ84), naissance : 7 OCT 1813, Haynecourt, Nord, France (2026-12-22)",
+    "Mariage à Sauchy-Lestrée (Pas-de-Calais), absent de la table décennale de Haynecourt (5 Mi 013 R 013, vue 43). L'acte, qui donnerait les parents de Sézarine Senez, est aux AD 62 (site bloqué). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500359",
     "ancien_projet": "P0067"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,49 @@
+{
+  "sosa": 118608,
+  "generation": 16,
+  "nom": "Pergher",
+  "prenoms": "Matteo",
+  "sexe": "M",
+  "pere": 237216,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1520",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRH3-3HQ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRH3-3HQ",
+        "transcription": "Matteo Pergher : naissance ABT 1520. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRH3-3HQ), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

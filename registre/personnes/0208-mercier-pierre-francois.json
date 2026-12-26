@@ -7,10 +7,10 @@
   "pere": null,
   "mere": null,
   "naissance": {
-    "date": null,
+    "date": "ABT 1746",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
+    "statut": "a_verifier",
     "sources": []
   },
   "bapteme": null,
@@ -23,11 +23,21 @@
     "conjoint": 209
   },
   "deces": {
-    "date": null,
+    "date": "1811",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case PK78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +45,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "âge (68 ans) cité dans l'acte de mariage de son fils sosa 104 (Goumois, 23/11/1814) ; cultivateur à Vautenaivre (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500354"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

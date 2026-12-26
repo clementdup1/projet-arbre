@@ -1,0 +1,89 @@
+{
+  "sosa": 300,
+  "generation": 8,
+  "nom": "Lourdez",
+  "prenoms": "Joseph Ambroise",
+  "sexe": "M",
+  "pere": 600,
+  "mere": 601,
+  "naissance": {
+    "date": "5 DEC 1757",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1754-1770)",
+        "vue": "53-54",
+        "url": "https://archives.aisne.fr/ark:/63271/vta88ad0d7555032397/daogrp/0/53",
+        "transcription": "L'an mil sept cens cinquante sept le cinquième jour du mois de Xbre est né et le même jour a été baptisé […] Joseph Ambroise fils de Martin Lourdé manouvrier et de Françoise Braale sa femme. Parrain Joseph Ferand, garçon ; marraine Catherine Montonot [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 FEB 1782",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1771-1787)",
+        "vue": "176",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa6836dee9e28678b/daogrp/0/176",
+        "transcription": "Joseph Ambroise Lourdé, fils mineur de Martin Lourdé, charbonnier, et de Françoise Draale [?], et Élisabeth Gertrude Turelure, fille mineure d'Antoine Turelure, plâtrier, et de Marie Anne Le Roux [?]. Les deux pères présents et consentants. Témoins : Louis et Martin Lourdé, frères de l'époux ; François Ferrand ; Antoine Lambert.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 301
+  },
+  "deces": {
+    "date": "23 APR 1806",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1160 (an X-1812)",
+        "vue": "110",
+        "url": "https://archives.aisne.fr/ark:/63271/vta2940794b37de41c6/daogrp/0/110",
+        "transcription": "[Joseph] ambroise Lourdez âgé de quarante six ans Epoux de Elizabeth Gertrude Turlure né à Beuvardes et y demeurant manouvrier. Témoins : Martin Lourdez, son frère ; Pierre Nicolas Cheron, neveu ; Ambroise Lourdez, fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dit décédé au mariage de son fils sosa 150 (Beuvardes, 2 juin 1813, 5Mi1160 vue 12). (2026-12-22)",
+    "Appelé « Ambroise Lourdez », cuiseur de charbon [?], au baptême de son fils sosa 150 (Beuvardes, 16 août 1787, 5Mi1159 vues 265-266) ; « Joseph Ambroise » au mariage de 1813. (2026-12-22)",
+    "Mort à Beuvardes d'après l'acte de décès de son fils sosa 150 (avril 1862, 1 E 98/11 vue 62). (2026-12-22)",
+    "Piste Geneanet : mort en 1806. (2026-12-24)",
+    "deces : date « BEF 2 JUN 1813 » remplacée par « 23 APR 1806 » (2026-12-24)",
+    "46 ans à son décès (APR 1806), né à Beuvardes, donc vers 1760. (2026-12-24)",
+    "Baptême cherché à Beuvardes (5Mi1159 1754-1770), vue 78 : non vu ; restent 1759 (72-81) et 1760-1761. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

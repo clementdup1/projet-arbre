@@ -1,0 +1,93 @@
+{
+  "sosa": 15,
+  "generation": 3,
+  "nom": "Bisoffi",
+  "prenoms": "Amelia",
+  "sexe": "F",
+  "pere": 30,
+  "mere": 31,
+  "naissance": {
+    "date": "6 août 1896 (baptême 7 août 1896)",
+    "lieu": "trambileno-it",
+    "lieu_texte": "San Mauro Abate, Trambileno, Trento, Italie",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "type_acte": "naissance",
+        "date": "6 août 1896 (baptême 7 août 1896)",
+        "lieu_texte": "San Mauro Abate, Trambileno, Trento, Italie",
+        "depot": "FamilySearch (index)",
+        "cote": "Italie, registres paroissiaux catholiques, diocèse de Trente, 1548-1937",
+        "vue": null,
+        "url": null,
+        "transcription": "enfant : Amelia Ermenegilda Bisoffi; pere : Francesco Bisoffi; mere : Maria Bisoffi",
+        "personnes_citees": [
+          {
+            "nom": "Amelia Ermenegilda Bisoffi",
+            "role": "enfant",
+            "age": null
+          },
+          {
+            "nom": "Francesco Bisoffi",
+            "role": "pere",
+            "age": null
+          },
+          {
+            "nom": "Maria Bisoffi",
+            "role": "mere",
+            "age": null
+          }
+        ],
+        "niveau": "B",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0050"
+      },
+      {
+        "type": "presse",
+        "niveau": "B",
+        "depot": "Gallica (Journal officiel, lois et décrets)",
+        "cote": "JO du 10 septembre 1933, p. 9607, 1re colonne",
+        "vue": "f19",
+        "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6546547h/f19.item.r=filz",
+        "transcription": "BISOFFI (Amelia), femme FILZ, née le 6 août 1896 à Vanza de Trambilleno (Italie), demeurant à Vieux-Charmont (Doubs).",
+        "personnes_citees": [
+          {
+            "nom": "Amelia Bisoffi",
+            "role": "naturalisée, épouse de Olderico Filz"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-21"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 14
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "ACQUIS : lien avec Claudine Pierrette Filz accepté par Clément sans preuve, 2026-12-19",
+    "Branche non française : données antérieures défaites (consigne de Clément 2026-12-19, ne pas se fonder sur son arbre).",
+    "MyHeritage (non fiable) donnait deces : 9 AUG 1989, ?",
+    "Naturalisation du 10 sept. 1933 (p. 9607) : date 6 août 1896 conforme au relevé FamilySearch ; lieu = Vanza, hameau de Trambileno. Clément : mère possible née Zencher/Zenker/Zencker (arbre FamilySearch, non prouvé). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500023",
+    "ancien_projet": "P0038"
+  },
+  "maj_le": "2026-12-21"
+}

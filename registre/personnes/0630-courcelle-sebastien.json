@@ -1,0 +1,71 @@
+{
+  "sosa": 630,
+  "generation": 9,
+  "nom": "Courcelle",
+  "prenoms": "Sébastien",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "30 AUG 1728",
+    "lieu": "menades-89",
+    "lieu_texte": "Menades, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 249/E 1 (1668-1750)",
+        "vue": "119",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490c99df9bc/daogrp/0/119",
+        "transcription": "Sébastien Courcelle, laboureur à l'huis Bazin, paroisse d'Island, veuf d'Etiennette Bobin, et Marie Madeleine Lairot, environ 26 à 27 ans, fille de Lazare Lairot, laboureur à Menades, et de Jeanne Rapeneau. Présents : Edme Courcelle, frère de l'époux ; François Bobin, beau-frère ; Jean Guérin, vigneron à Island, cousin ; le père de l'épouse, ses oncle et frères Lairot ; Jean Rapeneau, laboureur, son oncle maternel.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 631
+  },
+  "deces": {
+    "date": "8 APR 1741",
+    "lieu": "island-89",
+    "lieu_texte": "Island, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "2 E 203/1 (1691-1744)",
+        "vue": "249",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346685949a49/daogrp/0/249",
+        "transcription": "Le 8 avril 1741 le corps de Sébastien Courcelle laboureur à l'huis Ratin [?] âgé d'environ 55 ans, a esté inhumé dans l'église […] en présence de sa femme, de françois bobin, laboureur, de guillaume madelenat, manœuvre. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie (Island, 9 JUN 1744, 2 E 203/1 vue 266) : laboureur, paroisse d'Island, mort avant cette date. (2026-12-24)",
+    "Veuf d'Étiennette Bobin en 1728. Piste Geneanet (joffroyp) : né vers 1686, mort le 8 APR 1741 (Island, 5 Mi 467/15 vue 249), fils de François de Courcelle et Pierrette Guérin. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : né en 1686, fils de François Courcelle et de Pierrette Guérin (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

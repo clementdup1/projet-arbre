@@ -8,21 +8,45 @@
   "mere": 1551,
   "naissance": {
     "date": "19 MAY 1688",
-    "lieu": "mont-de-vougney-25",
-    "lieu_texte": "Mont-de-Vougney, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "cour-saint-maurice-25",
+    "lieu_texte": "Cour-Saint-Maurice, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cour-Saint-Maurice, BMS 1685-1691",
+        "vue": "41",
+        "url": "https://archives.doubs.fr/ark:/25993/fk1mts5vdxbn/3380ca04-53ae-4c97-90a9-001e08371456",
+        "transcription": "Jeanne Baptiste, fille de Claude Jacquot, du Friolois, y résidant, et de sa femme Anne Françoise Bouhelier, des Fontenelles, née environ les onze heures du matin le dix-neuvième jour du mois de mai de l'an 1688, a été baptisée ledit jour environ les trois heures du soir ; son parrain est Nicolas Romain, des Fontenelles, et la marraine Jeanne Baptiste Faivre, de Courcelles, résidant à Saint-Maurice.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 774
   },
   "deces": {
-    "date": "14 JAN 1757",
-    "lieu": "peseux-25",
-    "lieu_texte": "Péseux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "18 JAN 1757",
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, BMS 1739-1762",
+        "vue": "185",
+        "url": "https://archives.doubs.fr/ark:/25993/wh4flzrxkq6j/cb12960d-4877-470c-b335-0112b6816fe5",
+        "transcription": "Jeanne Baptiste Jacquot, épouse du Sr Nicolas Joseph Huguenot, de Peseux, âgée de soixante et dix ans, munie des sacrements, est morte le dix-huit et a été enterrée le dix-neuf janvier 1757 au cimetière de Chaux, en présence du Sr Jacque Joseph Huguenot, curé de Provenchère, et du Sr Jacque Félix Huguenot, chapelain de Peseux, ses deux fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,14 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 14 JAN 1757 » remplacée par « 18 JAN 1757 » (2026-12-24)",
+    "Décès lu le 18 JAN 1757 (MyHeritage : 14 JAN). (2026-12-24)",
+    "Un frère, Pierre Antoine, fils de Claude Jacquot, du Friolois, et d'Anne Françoise Bouhelier, est baptisé à Cour-Saint-Maurice le 2 AUG 1685 (BMS 1685-1691, vue 8) : c'est là qu'il faut chercher le baptême de 1688 (pas à Maîche, vues 13-16 lues). (2026-12-24)",
+    "Baptisée à Saint-Maurice (paroisse du Mont-de-Vougney et du Friolais). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500545"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,38 @@
+{
+  "sosa": 3057,
+  "generation": 11,
+  "nom": "Dhordain",
+  "prenoms": "Laurence",
+  "sexe": "F",
+  "pere": 6114,
+  "mere": 6115,
+  "naissance": {
+    "date": "30 MAY 1640",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3056
+  },
+  "deces": {
+    "date": "2 NOV 1695",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500497"
+  },
+  "maj_le": "2026-12-19"
+}

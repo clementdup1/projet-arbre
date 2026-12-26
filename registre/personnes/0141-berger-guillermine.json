@@ -1,0 +1,91 @@
+{
+  "sosa": 141,
+  "generation": 7,
+  "nom": "Berger",
+  "prenoms": "Guillermine",
+  "sexe": "F",
+  "pere": 282,
+  "mere": 283,
+  "naissance": {
+    "date": "ABT 1781",
+    "lieu": "bluffy-74",
+    "lieu_texte": "Bluffy, Haute-Savoie, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 140
+  },
+  "deces": {
+    "date": "6 MAY 1851",
+    "lieu": "saint-jorioz-74",
+    "lieu_texte": "Saint-Jorioz, Haute-Savoie, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GW78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "4 E 1534 (décès, 1851-1855)",
+        "vue": "14",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/2d2fec643a16c0d560e669da53036424",
+        "transcription": "N° 12 de 1851. Le jour six du mois de Mai à cinq heures du soir, dans cette Paroisse, Maison Favre, est morte Guillelmine Berger, âgée de soixante et dix ans, ménagère, native de Bluffy, demeurant à St Jorioz, veuve en premières noces de Nicolas Favre [sic], de feu Joseph Berger et de Défunte Marie Bosin. Inhumée le sept.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas Favre [sic]",
+            "role": "mari, décédé"
+          },
+          {
+            "nom": "Joseph Berger",
+            "role": "père, décédé"
+          },
+          {
+            "nom": "Marie Bosin",
+            "role": "mère, décédée"
+          },
+          {
+            "nom": "Michel Joseph Thomas",
+            "role": "déclarant"
+          },
+          {
+            "nom": "Jean Thomas",
+            "role": "déclarant",
+            "age": "30 ans"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivatrice"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Nommée dans l'acte de décès de son fils sosa 70 (AD Ardennes, 2E402 9, vue 88). Pas de date, lieu supposé d'après le mariage avec François Favre. (2026-12-21)",
+    "Vivante et consentante au mariage de son fils sosa 70 (3 DEC 1844) : cultivatrice à Saint-Jorioz, procuration passée à Annecy le 27 août 1844 devant Me Jean Baptiste Fontaine, notaire (AD Ardennes 2E402 3 vue 55). (2026-12-21)",
+    "Piste Excel (feuille MACQUART Laure, case GW78), naissance : ABT 1780, Bluffy, Haute-Savoie, France (2026-12-22)",
+    "Le mari est écrit « Nicolas Favre » : erreur probable (Nicolas est le père de François) ; parents, Bluffy et Saint-Jorioz concordent avec le mariage de 1803. (2026-12-22)",
+    "Native de Bluffy, 70 ans, d'après son acte de décès (6 mai 1851, 4 E 1534 vue 14). (2026-12-22)",
+    "Baptême probable, non retenu d'office : Guillelmine Bergé, née à Bluffy le 4 avril 1776, fille de Joseph Bergé et de Marion Bazin (AD74 EDEPOT 36 GG 5, vue 62, vu). Écart : 75 ans en 1851, l'acte de décès dit 70. Seconde Guillelmine cherchée : aucune dans les baptêmes de 1777 à sept. 1781 et de févr. 1783 à juin 1786 (vues 30-41) ; 1782 absent du registre (voir 4 E 205, 1780-1783) ; sépultures vues 64, 66, 69, 70 non lues. (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

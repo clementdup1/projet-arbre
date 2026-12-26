@@ -1,0 +1,54 @@
+{
+  "sosa": 581,
+  "generation": 9,
+  "nom": "Vielet",
+  "prenoms": "Marie Thérèse",
+  "sexe": "F",
+  "pere": 1162,
+  "mere": 1163,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 580
+  },
+  "deces": {
+    "date": "25 MAY 1779",
+    "lieu": "villers-sur-fere-02",
+    "lieu_texte": "Villers-sur-Fère, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1189 (1770-an VII)",
+        "vue": "269",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/269",
+        "transcription": "L'an mil sept cent soixante dix neuf le vingt cinq may est decedée & le lendemain a été inhumée […] Marie Therese Viellet agée de soixante cinq ans epouse d'Antoine Joseph Petit marechal & laboureur de cette paroisse en [sa] presence & aussy de Philipe Viellet frere de la defunte ancien maître d'ecole de la paroisse d'Epiez.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Pierre Petit (Villers-sur-Fère, 14 FEB 1786, 5Mi1189 (1770-an VII) vues 118-119) : morte avant cette date ; nom lu « Vielet [?] ». (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : « Vielet », née vers 1716-1717, morte en 1779, fille de Philippe Vielet (1674-1747) et de Michelle Dovillers (1678-1750) (gallet2, mlakjaa). (2026-12-25)",
+    "Baptême cherché à Épieds (5Mi1091 1668-1735, vtad69c2d8215c33708, 344 vues ; lacunes 1704-12 et 1714-17), vues 220, 231, 236, 260 : non vu. L'âge au décès (65 ans) renvoie à 1713-1714 et l'âge au mariage à 1717 : restent 1713 et 1718 (vues 232-235) ; l'acte tombe peut-être dans la lacune. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

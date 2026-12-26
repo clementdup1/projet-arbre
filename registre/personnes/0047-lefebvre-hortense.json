@@ -7,11 +7,37 @@
   "pere": 94,
   "mere": 95,
   "naissance": {
-    "date": "ABT 1 MAY 1854",
+    "date": "1 MAY 1854",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001",
+        "vue": "188-189",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/7210ad60-07ee-4c91-8a79-dc88ef5dc7c0",
+        "transcription": "Acte n°19 : l'an 1854 le 1er mai à huit heures du soir, comparu Lefebvre Jean Philippe, 31 ans, domestique, qui présente un enfant de sexe féminin né aujourd'hui à sept heures du soir, de lui et de Lacroix Adélaïde, 27 ans, lingère, son épouse ; prénom Hortense ; témoins deux cultivateurs de Haynecourt, 41 et 28 ans (noms [?]).",
+        "personnes_citees": [
+          {
+            "nom": "Jean Philippe Lefebvre",
+            "role": "père",
+            "age": "31 ans",
+            "metier": "domestique"
+          },
+          {
+            "nom": "Adélaïde Lacroix",
+            "role": "mère",
+            "age": "27 ans",
+            "metier": "lingère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -38,10 +64,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « ABT 1 MAY 1854 » remplacée par « 1 MAY 1854 » (2026-12-20)",
+    "Table décennale 1853-1863 (5 Mi 013 R 013, vue 49) : « Lefebvre Hortense 1er mai ». Témoins lus « Kiefquent Martial » et « Kiefquent Jean Baptiste » [?]. Âges des parents : père né vers 1823, mère vers 1827. (2026-12-20)",
+    "Recherche 2026-12-20 : aucun relevé Geneanet de décès. Même piste que sosa 46. (2026-12-20)",
+    "Décès absent des tables annuelles de Haynecourt 1885-1893 (1 Mi EC 294 R 001 et 3 E 6784). (2026-12-24)",
+    "Vivante le 23 OCT 1911 à Haynecourt, 57 ans, présente au mariage de sa fille Marie (3 E 6784, vue 163). Décès absent des tables 1899-1910 ; tables 1911-1914 à lire dès la vue 164 environ. (2026-12-24) (2026-12-24)",
+    "Absente aussi des tables des décès de Haynecourt 1911-1914 (3 E 6784, vues 167, 173, 178, 184). Aucun registre en ligne après 1914 pour la commune : décès après 1914, ou ailleurs. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500326",
     "ancien_projet": "P0066"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

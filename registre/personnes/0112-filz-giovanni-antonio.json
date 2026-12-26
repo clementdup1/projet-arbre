@@ -1,0 +1,95 @@
+{
+  "sosa": 112,
+  "generation": 6,
+  "nom": "Filz",
+  "prenoms": "Giovanni Antonio",
+  "sexe": "M",
+  "pere": 224,
+  "mere": 225,
+  "naissance": {
+    "date": "18 FEB 1793",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VFH",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VFH",
+        "transcription": "Giovanni Antonio Filz : naissance 18 FEB 1793. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "19 FEB 1793",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Santa Cristina, Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VFH",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VFH",
+        "transcription": "Giovanni Antonio Filz : bapteme 19 FEB 1793. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "18 FEB 1813",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Mezzomonte, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VFH",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VFH",
+        "transcription": "Mariage Giovanni Antonio Filz x Domenica Perpruner, 18 FEB 1813. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 113
+  },
+  "deces": {
+    "date": "31 AUG 1866",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VFH",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VFH",
+        "transcription": "Giovanni Antonio Filz : deces 31 AUG 1866. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche KN16-VFH), non prouvé, à justifier. Autres graphies : Antonio, Antonio Filz detto Rosso-bianco. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

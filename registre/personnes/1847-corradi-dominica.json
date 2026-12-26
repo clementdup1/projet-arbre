@@ -1,0 +1,68 @@
+{
+  "sosa": 1847,
+  "generation": 10,
+  "nom": "Corradi",
+  "prenoms": "Dominica",
+  "sexe": "F",
+  "pere": 3694,
+  "mere": 3695,
+  "naissance": {
+    "date": "16 OCT 1662",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Bertoldi, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHXD-RCY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHXD-RCY",
+        "transcription": "Dominica Corradi : naissance 16 OCT 1662. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "16 OCT 1662",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHXD-RCY",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHXD-RCY",
+        "transcription": "Dominica Corradi : bapteme 16 OCT 1662. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 1846
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PHXD-RCY), non prouvé, à justifier. Autres graphies : Dominica Corradi di Bertoldis, Dominica Bertoldi. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

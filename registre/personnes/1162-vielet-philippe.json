@@ -1,0 +1,50 @@
+{
+  "sosa": 1162,
+  "generation": 10,
+  "nom": "Vielet",
+  "prenoms": "Philippe",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "13 DEC 1747",
+    "lieu": "epieds-02",
+    "lieu_texte": "Épieds, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1091 (1730-1756)",
+        "vue": "96",
+        "url": "https://archives.aisne.fr/ark:/63271/vta90dac3dedd52808c/daogrp/0/96",
+        "transcription": "Le treizieme jour de Decembre est decedé Philippes Vielet dit Belle fleur Domestique de monsieur le Prieur, agé de soixante dix sept ans environ […] a été enterré le lendemain. (Année d'après la clôture du registre, 31 janvier 1748.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Petit x Vielet (Épieds, 26 JUN 1747, 5Mi1091 vue 92), d'Épieds, présent. Piste Geneanet : dit « Belle Fleur », 1674-1747 (gallet2). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

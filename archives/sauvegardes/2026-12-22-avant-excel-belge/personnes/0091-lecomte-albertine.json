@@ -1,0 +1,56 @@
+{
+  "sosa": 91,
+  "generation": 6,
+  "nom": "Lecomte",
+  "prenoms": "Albertine",
+  "sexe": "F",
+  "pere": 182,
+  "mere": 183,
+  "naissance": {
+    "date": "29 JUL 1814",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 90
+  },
+  "deces": {
+    "date": "12 OCT 1893",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DE GROOTE-DELSAUX Marie Cécile, case UB84",
+        "note": "validation de Laurent : sans couleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Recensement de 1872 en France",
+      "type_probable": "recensement",
+      "texte": "Albertine LECOMTE | Naissance : Environ 1814 - Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France | Résidence : 1872 - Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France | Âge : 58 | Recensement : de Calais",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500324"
+  },
+  "maj_le": "2026-12-22"
+}

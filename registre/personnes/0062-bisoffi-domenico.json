@@ -1,0 +1,49 @@
+{
+  "sosa": 62,
+  "generation": 5,
+  "nom": "Bisoffi",
+  "prenoms": "Domenico",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PQZX-826",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PQZX-826",
+        "transcription": "Domenico Bisoffi : naissance sans date. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PQZX-826), non prouvé, à justifier. La fiche FamilySearch lui donne aussi une autre épouse, Anna Maria Chiesa (née 1827) : deux homonymes possibles. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

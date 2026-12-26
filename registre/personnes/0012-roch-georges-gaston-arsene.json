@@ -222,9 +222,21 @@
   "deces": {
     "date": "11 APR 1959",
     "lieu": "montbeliard-25",
-    "lieu_texte": "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Montbéliard, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, N 1893-1912, acte n° 22",
+        "vue": "36/305",
+        "url": "https://archives.doubs.fr/ark:/25993/svbzl0qjdn49/96eed6db-ef78-4503-8054-23424de7e9b3",
+        "transcription": "Mention marginale de l'acte de naissance : décédé à Montbéliard le 11 avril 1959.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -291,7 +303,8 @@
   ],
   "autres_sources": [],
   "notes": [
-    "Né le 26 juin à 22 h, déclaré le 27 juin. Mention marginale : décédé à Montbéliard le 11 avril 1959 (mention seulement, le décès reste à vérifier dans son acte). (2026-12-20)"
+    "Né le 26 juin à 22 h, déclaré le 27 juin. Mention marginale : décédé à Montbéliard le 11 avril 1959 (mention seulement, le décès reste à vérifier dans son acte). (2026-12-20)",
+    "Décès validé partiellement : mention marginale de l'acte de naissance, pas l'acte de décès lui-même. (2026-12-20)"
   ],
   "origine": {
     "myheritage": "I500006",

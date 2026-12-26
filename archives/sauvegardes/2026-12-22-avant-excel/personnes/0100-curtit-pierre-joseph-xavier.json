@@ -1,0 +1,97 @@
+{
+  "sosa": 100,
+  "generation": 6,
+  "nom": "Curtit",
+  "prenoms": "Pierre Joseph Xavier",
+  "sexe": "M",
+  "pere": 200,
+  "mere": 201,
+  "naissance": {
+    "date": "3 DEC 1805",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "23 DEC 1830",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, 25114,  Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 101
+  },
+  "deces": {
+    "date": "21 DEC 1857",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "a_verifier",
+    "sources": [
+      {
+        "type": "acte",
+        "type_acte": "mariage",
+        "date": "8 SEP 1869",
+        "lieu_texte": "Charquemont, Doubs, France",
+        "depot": "Archives départementales du Doubs",
+        "cote": "Charquemont, Mariages M 1843-1872, acte n° 7 de 1869",
+        "vue": "205/233",
+        "url": "https://archives.doubs.fr/ark:/25993/lhvrd8k9c5gj/057602b4-7d8d-4699-914e-2e081d8bab3a",
+        "transcription": "Marge : « N° 7. Mariage entre Curtis Charles Xavier et Pêche Marie Alvina, le 8 7bre 1869 ». Corps : « L'an mil huit cent soixante neuf, le huit du mois de septembre, à neuf heures du matin, devant nous Petit Michel Napoléon Joseph, maire, officier de l'état civil de la commune de Charquemont, canton de Maîche, Doubs, ont comparu […] Curtis Charles Xavier âgé de vingt deux ans, horloger, domicilié au village de cette commune, né à Chamesol, canton de St Hippolyte, le quatre mars mil huit cent quarante sept […], majeur, fils légitime de feu Curtit Pierre Joseph Xavier, en son vivant cultivateur domicilié et décédé audit Chamesol le vingt et un décembre mil huit cent cinquante sept, comme il est constaté par son acte de décès, [et de] Dussaulay Jeanne Scholastique âgée de cinquante neuf ans sans profession domiciliée en cette commune, ici présente et consentante, d'une part ; et Delle Pêche Marie Alvina […] » Témoins : « 1° Curtit Lucien, frère de l'époux, âgé de vingt cinq ans, 2° de Prenel [?] Charles Auguste, beau-frère de l'époux, âgé de trente sept ans, 3° Jeannoutot Charles 22 ans, 4° Malfregeot Eugène Camille 21 ans, tous horlogers et domiciliés en cette commune. » Le début de la phrase de la mère (« et de ») est à la jonction des deux pages et n'a pas été relu mot à mot.",
+        "personnes_citees": [
+          {
+            "nom": "Curtis Charles Xavier",
+            "role": "époux",
+            "age": "22"
+          },
+          {
+            "nom": "Curtit Pierre Joseph Xavier",
+            "role": "père de l'époux, décédé",
+            "age": null
+          },
+          {
+            "nom": "Dussaulay Jeanne Scholastique",
+            "role": "mère de l'époux",
+            "age": "59"
+          },
+          {
+            "nom": "Pêche Marie Alvina",
+            "role": "épouse",
+            "age": "20"
+          },
+          {
+            "nom": "Curtit Lucien",
+            "role": "témoin, frère de l'époux",
+            "age": "25"
+          }
+        ],
+        "niveau": "A",
+        "consulte_le": "2026-12-19",
+        "origine": "ancien projet PR0036, vérification : confirme"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "Garde Champêtre",
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Lucien Pierre Laurent CURTIT & Reine Elisa PECHE | Type de document : Mariage | Mariage : 16 juin 1869 - Charquemont (EC), Charquemont, Doubs, Bourgogne-Franche-Comté, France | Épouse 1 : Nom :Lucien Pierre Laurent CURTITNaissance :10 août 1844Résidence :Environ 1869fession :HorlogerPère :Pierre Joseph Xavier CURTITFather's Death :21 déc 1857olastique DUSSAULCYMother's Birth :Environ 1810 | Conjoint 2 : Nom :Reine Elisa PECHENaissance :3 févr 1846Résidence :rofession :HorlogèrePère :Fortuna PECHEFather's Birth :Environ 1809Métier du père :CordonnierMère :Victorine GAUTHIERMother's Birth :Environ 1814Profession de la mère :Horlogère | famille_temoin : | Nom : Charles JEANNOUTOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Octave TISSOT | Naissance : Environ 1847 | famille_temoin : | Nom : Charles Auguste PRENEL | Naissance : Environ 1832 | famille_temoin : | Nom : Charles Xavier CURTIT | Naissance : Environ 1847 | Reference Number : 113320014997320364 | Notes : EC ph 5735 n°3;627 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500304",
+    "ancien_projet": "P0049"
+  },
+  "maj_le": "2026-12-19"
+}

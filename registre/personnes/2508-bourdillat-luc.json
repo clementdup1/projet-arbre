@@ -1,0 +1,40 @@
+{
+  "sosa": 2508,
+  "generation": 11,
+  "nom": "Bourdillat",
+  "prenoms": "Luc",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de son fils Damase (Marigny-l'Église, 12 DEC 1673, 4 E 157/1 vue 92) : laboureur. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Marigny le 20 JAN 1651, marié le 3 FEB 1671 (Marigny ou Saint-Brancher), mort après 1685, fils de Melchisédech Bourdillat et Simone Viagot (dlhermitte1, jpbourdillat2). (2026-12-25)",
+    "Mariage du 3 FEB 1671 non trouvé à Marigny : le cahier de 1671 semble manquer (4 E 157/1, vues 60-62). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,84 @@
+{
+  "sosa": 1838,
+  "generation": 10,
+  "nom": "Rella",
+  "prenoms": "Simon",
+  "sexe": "M",
+  "pere": 3676,
+  "mere": 3677,
+  "naissance": {
+    "date": "18 NOV 1649",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMZ",
+        "transcription": "Simon Rella : naissance 18 NOV 1649. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "18 NOV 1649",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMZ",
+        "transcription": "Simon Rella : bapteme 18 NOV 1649. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "4 JUL 1680",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche KN16-VMZ",
+        "url": "https://www.familysearch.org/fr/tree/person/details/KN16-VMZ",
+        "transcription": "Mariage Simon Rella x Domenica Cuel, 4 JUL 1680. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1839
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche KN16-VMZ), non prouvé, à justifier. Autres graphies : Simonys Ruela, Simonis Rella. FamilySearch cite : Folgaria, naissances vol. III (1620-1653), p. 334, 18 NOV 1649 (microfilm 1388734). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

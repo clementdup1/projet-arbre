@@ -1,0 +1,87 @@
+{
+  "sosa": 378,
+  "generation": 8,
+  "nom": "Delseau",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 756,
+  "mere": 757,
+  "naissance": {
+    "date": "24 NOV 1761",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "177",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/40dfe0de-f91f-4861-87bb-6fdf04da0063",
+        "transcription": "Le vingt cinq de novembre de l'année mil sept cent soixante un […] a été baptisé pierre joseph Delsaux né le vingt quatre à huit heures du soir fils légitime de jean Antoine Delsaux et d'ursule Lacoquerie son épouse légitime, le parain pierre pasqué, la maraine jeanne joseph laurent le père présent.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "24 FEB 1789",
+    "lieu": "raillencourt-sainte-olle-59",
+    "lieu_texte": "Raillencourt-Sainte-Olle, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 020 (Raillencourt, BMS 1737-1791)",
+        "vue": "219-220",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/qzsx38pl9j5h/f9bf206b-f7c6-47df-9d84-85e678e06f7a",
+        "transcription": "Pierre joseph delsaux, veuf d'anne marie Boutrouille, maçon âgé de trente ans, de la paroisse d'haynecourt, et Béatrice hocquet, âgée de vingt quatre ans, fille de pierre hocquet, maçon, et de Béatrice Bezet [?], son épouse consentants, de cette paroisse. Témoins : Ambroise Delsaux, Séraphin Joseph Delsaux, Jean Baptiste Villain, de Haynecourt ; Nicolas Louis Dievard, clerc de Raillencourt. L'épouse ne sait pas signer.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 379
+  },
+  "deces": {
+    "date": "21 NOV 1837",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, NMD 1804-1840)",
+        "vue": "416",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/xmqzhcnsfp48/a66cac31-59a2-43ea-831f-d4572ec1d3ab",
+        "transcription": "Acte n° 20 du 21 novembre 1837, décès le jour même à sept heures, en sa maison rue de Bourlon : Delsaux Pierre, âgé de [soixante] seize ans, propriétaire, né et domicilié à Haynecourt, veuf en premières noces de Anne Marie Boutrouille, fileuse, décédée audit Haynecourt, en seconde noces de Béatrice Hocquet, décédée propriétaire au même lieu, fils de Jean Antoine Delsaux et de Jeanne Ursule Brizaile [?], décédés tous deux journaliers audit lieu. Déclarants : Paul Pierre [?], 36 ans, beau-fils ; Lalotte, 55 ans, cultivateur, voisin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Cité comme père d'Elisabeth à son mariage (Haynecourt, 25 SEP 1811), présent ; signature « Pierre Delseaux ». (2026-12-24)",
+    "« Pierre Joseph Delseaux », maçon à Haynecourt en 1790 ; Pierre Joseph et Séraphin Delsaux, frères, maçons, témoins d'un mariage à Haynecourt en 1782 (BMS 1781-1792, vue 12). (2026-12-24)",
+    "Mariage non trouvé à Haynecourt de 1775 à 1780. Un « Pierre Joseph Delseaux », parrain en SEP 1781, y est peut-être dit garçon (BMS 1781-1792, vue 6) : chercher après cette date. (2026-12-24) (2026-12-24)",
+    "Vivant le 23 OCT 1833, 73 ans, cultivateur : né vers 1760. Encore garçon le 13 SEP 1781 (parrain, BMS 1781-1792, vue 6). Table des décès 1833-1842 (vue 38) : « Delsaux Pierre, 26 9bre 183? » et « Delsaux Pierre Jh, 23 août 183? » ; à ouvrir dans le NMD 1804-1840, vers les vues 418 (1837) et 438 (1839). (2026-12-24)",
+    "Veuf en premières noces d'Anne Marie Boutrouille, puis de Béatrice Hocquet (sosa 379). Mariages cherchés à Haynecourt (BMS 1781-1792, vues 34-50, survolées) sans succès ; reste les vues 7-33 (fin 1781 à 1786), sinon la paroisse de l'épouse. (2026-12-24)",
+    "Premier mariage le 8 JAN 1785 à Haynecourt (BMS 1781-1792, vues 27-28) avec Anne Marie Boutrouille, fille de Théodore et de Brigitte Herbert, avec dispense de parenté au troisième degré ; il est maçon, 23 ans, ses parents sont Jean Antoine Delsaux, maçon, présent, et Ursule Lacoquerie. Le mariage avec sosa 379 est donc entre 1785 et JUL 1790 : vues 35-46 à relire une à une, sinon la paroisse de l'épouse. (2026-12-24)",
+    "Première femme, Anne Marie Boutrouille, morte à Haynecourt en juin 1786, après le baptême d'un fils le 3 (BMS 1781-1792, vue 32). Remariage avec sosa 379 entre juin 1786 et le 22 JUL 1790, absent de Haynecourt (vues 32-51 lues une à une) : à chercher dans la paroisse de l'épouse. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

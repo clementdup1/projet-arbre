@@ -1,0 +1,84 @@
+{
+  "sosa": 1846,
+  "generation": 10,
+  "nom": "Piccinini",
+  "prenoms": "Gasparo",
+  "sexe": "M",
+  "pere": 3692,
+  "mere": 3693,
+  "naissance": {
+    "date": "6 FEB 1658",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZGS-JR3",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZGS-JR3",
+        "transcription": "Gasparo Piccinini : naissance 6 FEB 1658. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "7 FEB 1658",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZGS-JR3",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZGS-JR3",
+        "transcription": "Gasparo Piccinini : bapteme 7 FEB 1658. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "19 JUN 1684",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GZGS-JR3",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GZGS-JR3",
+        "transcription": "Mariage Gasparo Piccinini x Dominica Corradi, 19 JUN 1684. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1847
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GZGS-JR3), non prouvé, à justifier. Autres graphies : Gasparus Picinini, Casparo Piccinini. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

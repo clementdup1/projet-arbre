@@ -1,0 +1,66 @@
+{
+  "sosa": 2772,
+  "generation": 11,
+  "nom": "Gillis",
+  "prenoms": "Joannes",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 NOV 1695",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b6-p21, b6-p21-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b6-p21.htm#b6-p21-i4",
+        "transcription": "trouw-akte, 08/11/1695, Oosterzele, p *** ; b6-p21-i4, bruidegom, Joannes Gillis ; bruid, Anna De Zuttere ; getuige, Adrianus Coolens ; getuige, Livinus Maryus | image : https://genealogie.arch.be/514/514_1075_000_02170_000/0_0021",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "8 MAR 1701",
+    "lieu": "oosterzele-be",
+    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Oosterzele, registre b7-p48, b7-p48-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Oosterzele8/b7-p48.htm#b7-p48-i4",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=203269 : https://www.prosapia.be/codigav2.php?p=203269 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

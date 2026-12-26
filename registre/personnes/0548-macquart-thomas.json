@@ -1,0 +1,59 @@
+{
+  "sosa": 548,
+  "generation": 9,
+  "nom": "Macquart",
+  "prenoms": "Thomas",
+  "sexe": "M",
+  "pere": 1096,
+  "mere": 1097,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "17 NOV 1756",
+    "lieu": "auboncourt-vauzelles-08",
+    "lieu_texte": "Auboncourt-Vauzelles, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/AUBONCOURT-VAUZELLES/E 2 (1751-1792)",
+        "vue": "25",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Thomas Maquart fils de jean maquart et de deffunte Mar[y]on [?] L'Evêque [?] de la paroisse de Machéromainil, et Jeanne Nicolle Guillaume fille de feu pierre Guillaume et de simonne Richart [?] de cette parroisse. Signatures : Thomas Maquart, Ponce Guillaume, Claude Baudot [?].",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 549
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "berger"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père de sosa 274 d'après l'acte de décès de celui-ci (Faux, 10 nov. 1825) ; mort avant cette date. (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

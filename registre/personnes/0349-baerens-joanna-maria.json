@@ -1,0 +1,60 @@
+{
+  "sosa": 349,
+  "generation": 8,
+  "nom": "Baerens",
+  "prenoms": "Joanna Maria",
+  "sexe": "F",
+  "pere": 698,
+  "mere": 699,
+  "naissance": {
+    "date": "6 APR 1758",
+    "lieu": "merelbeke-be",
+    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Merelbeke, registre b3-p72, b3-p72-i7",
+        "url": "https://www.prosapia.be/Ra_ftxt_Merelbeke8/b3-p72.htm#b3-p72-i7",
+        "transcription": "doop-akte, 06/04/1758, Merelbeke, p *** ; b3-p72-i7, doopkind, Joanna Maria Baerens ; vader, Bartholomeus Baerens ; moeder, Joanna De Pape ; getuige, Egidius Baerens ; getuige, Joanna Van de Walle ; Opmerking, klapperlink: kd1750-p01 lijn 4 | image : https://genealogie.arch.be/514/514_1075_000_02007_000/0_0073",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "14 MAR 1829",
+    "lieu": "merelbeke-be",
+    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Merelbeke, état civil, décès 1829, acte n° 21",
+        "url": "https://www.prosapia.be/Ra_ftxt_Merelbeke8/oj1829.htm#j21",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=22319 : https://www.prosapia.be/codigav2.php?p=22319 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

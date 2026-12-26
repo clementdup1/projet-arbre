@@ -1,0 +1,53 @@
+{
+  "sosa": 1263,
+  "generation": 10,
+  "nom": "Rapeneau",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": 2526,
+  "mere": 2527,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1262
+  },
+  "deces": {
+    "date": "17 NOV 1736",
+    "lieu": "menades-89",
+    "lieu_texte": "Menades, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "4 E 249/E 1",
+        "vue": "150",
+        "url": "https://archives.yonne.fr/ark:/56431/vta53490c99df9bc/daogrp/0/150",
+        "transcription": "Le 17 9bre 1736 le corps de Jeanne Rappeneau âgée d'environ 70 ans, veuve de feu Lazare Lairot vivant laboureur à Menades, fut inhumée dans l'église en présence de Jean Auclerc son fils d'un premier mariage, de Jacob Lairot. (Date d'inhumation.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie Madeleine Lairot (Menades, 30 AUG 1728, 4 E 249/E 1 vue 119) ; un frère Jean Rapeneau, laboureur. Lien avec les Rappeneau de Sérée (sosa 624) non établi. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Menades le 17 NOV 1736 (5Mi562/8, 150/200), fille d'André Rappeneau et d'Anne Courcelle ; veuve de Claude Auclerc (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,77 @@
+{
+  "sosa": 688,
+  "generation": 9,
+  "nom": "Uvin",
+  "prenoms": "Dominicus Franciscus",
+  "sexe": "M",
+  "pere": 1376,
+  "mere": 1377,
+  "naissance": {
+    "date": "23 JAN 1737",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p167, b2-p167-i5",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p167.htm#b2-p167-i5",
+        "transcription": "doop-akte, 23/01/1737, Bottelare, p *** ; b2-p167-i5, doopkind, Dominicus Franciscus Uvin ; vader, Laurentius Josephus Uvin ; moeder, Petronella Matthijs ; getuige, Joannes Rykaert ; getuige, Maria De Naze ; Opmerking, klapperlink: dopen p77 lijn 25 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0167",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "15 FEB 1760",
+    "lieu": "munte-be",
+    "lieu_texte": "Munte, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Munte, registre b1-p286, b1-p286-i6",
+        "url": "https://www.prosapia.be/Ra_ftxt_Munte8/b1-p286.htm#b1-p286-i6",
+        "transcription": "trouw-akte, 15/02/1760, Munte, p *** ; b1-p286-i6, bruidegom, Dominicus Franciscus Verbeken ; bruid, Anna Livina Pelsmaeker ; getuige, Joannes Verbeken ; getuige, Dorethea Bockxstael | image : https://genealogie.arch.be/514/514_1075_000_02087_000/0_0286",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "13 APR 1809",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, état civil, décès 1809, acte n° 4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/oj1809.htm#j4",
+        "transcription": "overlijdensakte, 13/04/1809, Bottelare ; j1809-n4, overledene, Dominicus Franciscus Uvin, +13-04-1809 leeftijd:74j ; vader, Josephus Uvin ; moeder, Petronella Matthijs ; echtgenote, Maria Joanna Livina Van Hecke ; echtgenote, Maria Livina Pelsmaecker | image : https://genealogie.arch.be/514/514_9999_999_771686_000/0_0094",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=25542 : https://www.prosapia.be/codigav2.php?p=25542 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

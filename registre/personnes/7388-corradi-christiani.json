@@ -1,0 +1,49 @@
+{
+  "sosa": 7388,
+  "generation": 12,
+  "nom": "Corradi",
+  "prenoms": "Christiani",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1596",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Bertoldi, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G1TX-LKF",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G1TX-LKF",
+        "transcription": "Christiani Corradi : naissance ABT 1596. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G1TX-LKF), non prouvé, à justifier. Autres graphies : Christiani Corradi di Bertoldis. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

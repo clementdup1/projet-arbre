@@ -1,0 +1,79 @@
+{
+  "sosa": 166,
+  "generation": 7,
+  "nom": "Van Lancker",
+  "prenoms": "Vitalis",
+  "sexe": "M",
+  "pere": 332,
+  "mere": 333,
+  "naissance": {
+    "date": "21 OCT 1779",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b2a-p806, b2a-p806-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b2a-p806.htm#b2a-p806-i2",
+        "transcription": "doop-akte, 22/10/1779, Dikkelvenne, p *** ; b2a-p806-i2, doopkind, Vitalis Van Lancker, °21-10-1779 circa horam undecimam vespertinam natus et postridie baptizatus ; vader, Petrus Joannes Van Lancker, ex Synghem ; moeder, Anna Kellens, incolae de Dickelvenne ; getuige, Laurentius Van Alfaene, habitans in Dickelvenne ; getuige, Rosalia Vermassen, habitans in Paulaetem ; registrator, L. Van Hamme, quod attestor pastor in Dickelvenne | image : https://genealogie.arch.be/514/514_1075_000_01589_000/B_0807",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "9 SEP 1806",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, mariages 1806, acte n° 9",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1806.htm#j9",
+        "transcription": "trouw-akte, 09/09/1806, Dikkelvenne ; j1806-n9, bruidegom, Vitalis Van Lancker, 26j10m °alhier hier-wonende dagloner ; bruid, Maria Therese Nottermans, 27j °Volkegem dienstmeid hier-wonende ; vader-vrouw, Jacque Nottermans, dagloner +Volkegem 04-vend-13 ; moeder-vrouw, Marianne Vanderdonckt, hier-tegenwoordig-en-toestemmende | image : https://genealogie.arch.be/514/514_9999_999_761592_000/0_0117",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 167
+  },
+  "deces": {
+    "date": "16 JAN 1862",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, décès 1862, acte n° 3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1862.htm#j3",
+        "transcription": "overlijdensakte, 16/01/1862, Dikkelvenne ; j1862-n3, overledene, Vitalis Van Lancker, +16-01-1862 leeftijd:82j beschrijving: landman °alhier ; vader, Petrus Van Lancker ; moeder, Anna Kellens ; echtgenote, Maria Theresia Noterman ; klik hier voor volgende foto te zien van onderstaande akte(s) op arch.be (kleine foutmarge mogelijk) | image : https://genealogie.arch.be/514/514_9999_999_761595_000/0_0326",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père de Theresia Van Lancker (acte de naissance Dikkelvenne 1819 n° 8, Prosapia) (2026-12-20)",
+    "Prosapia p=213324 : https://www.prosapia.be/codigav2.php?p=213324 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

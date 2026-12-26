@@ -1,0 +1,51 @@
+{
+  "sosa": 897,
+  "generation": 9,
+  "nom": "Cumer",
+  "prenoms": "Maria",
+  "sexe": "F",
+  "pere": 1794,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1680",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PMLM-TRN",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PMLM-TRN",
+        "transcription": "Maria Cumer : naissance ABT 1680. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 896
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PMLM-TRN), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

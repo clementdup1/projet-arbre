@@ -1,0 +1,43 @@
+{
+  "sosa": 762,
+  "generation": 9,
+  "nom": "Paul",
+  "prenoms": "Nicolas Joseph",
+  "sexe": "M",
+  "pere": 1524,
+  "mere": 1525,
+  "naissance": {
+    "date": "ABT 1731",
+    "lieu": "aubencheul-au-bac-59",
+    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 763
+  },
+  "deces": {
+    "date": "5 JAN 1812",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500434"
+  },
+  "maj_le": "2026-12-19"
+}

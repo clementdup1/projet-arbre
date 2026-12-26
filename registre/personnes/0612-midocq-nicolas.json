@@ -1,0 +1,72 @@
+{
+  "sosa": 612,
+  "generation": 9,
+  "nom": "Midocq",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "22 NOV 1729",
+    "lieu": "courmont-02",
+    "lieu_texte": "Courmont, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1173 (1670-1762)",
+        "vue": "87",
+        "url": "https://archives.aisne.fr/ark:/63271/vtadc09d555b591869d/daogrp/0/87",
+        "transcription": "Le vingt deuxième Novembre 1729 se sont épousez solennellement Nicolas Midocq de la paroisse de Fre[sne ?] d'une part et Marie Jouan de cette paroisse d'autre part en présence de leurs parents et amis soussignés. (Parents non nommés.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 613
+  },
+  "deces": {
+    "date": "28 MAY 1776",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "47",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/47",
+        "transcription": "Inhumé le 29 mai 1776 : Nicolas Midocq garde de la terre de Fresnes et de Courtmont, 71 ans, mort la veille. Présents : Jean Baptiste Midocq, garde des mêmes terres, son fils ; Michel Vivien, bourlier à Villers-Agron, et Jacques Luelo [?], maréchal à Fresnes, ses gendres.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Jean Baptiste (Fresnes-en-Tardenois, 13 JUN 1774, 5Mi1175 (1771-an IV) vues 30-31) : garde de la terre de Fresnes, présent, signe. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Courmont le 22 novembre 1729 (cralinette, et un relevé « mariage 1729 Courmont ») ; né vers 1705, mort à Fresnes le 29 mai 1776, fils de Nicolas Midocq et de Magdeleine Ducamp. (2026-12-25)",
+    "Garde de la terre de Fresnes et de Courmont (acte de décès de sa veuve, 1782). (2026-12-25)",
+    "Berger en juin 1739 (baptême de son fils Jean Baptiste), plus tard garde de la terre de Fresnes. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

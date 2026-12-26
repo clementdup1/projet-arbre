@@ -1,0 +1,74 @@
+{
+  "sosa": 1504,
+  "generation": 10,
+  "nom": "Lefebvre",
+  "prenoms": "Simon",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "6 FEB 1707",
+    "lieu": "blecourt-59",
+    "lieu_texte": "Blécourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 004 (mariages 1693-1725)",
+        "vue": "1",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q34xt79pnm12/5dde09b6-1ebf-4a5d-9aed-d34f2cafee9d",
+        "transcription": "Le 6 de febr 1707 ont contracté le sacrement de mariage en l'église paroissialle de Blecourt Simon Lefebvre de la paroisse d'Abancourt et Marie Dehé de la paroisse de Blecourt en presence de [blanc] et de Marie Billoart. (Parents non nommés.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1505
+  },
+  "deces": {
+    "date": "28 SEP 1742",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 001 (BMS 1737-1792)",
+        "vue": "51",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/m8lfwp4t0cjx/82a7afbc-3f46-458e-b461-ece01084982a",
+        "transcription": "le 28 de septembre 1742 est decedé simon lefeure agé de 64 ans et inhumé le 29 en presence de son fils albert lefeure et de pierre dehez son beau frere.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de son fils Albert François (Abancourt, 12 AUG 1720, 5 Mi 013 R 001 (baptêmes 1610-1740) vue 94) : ménager, signe « Simon Le Febure ». (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Blécourt (Nord) le 6 FEB 1707, p. 14, contrat à Cambrai le 19 JAN 1707 ; fils de Rémy Lefebvre et Marie Magdeleine Bocquet ; mort avant 1744 (mimie83). (2026-12-25)",
+    "De la paroisse d'Abancourt à son mariage ; parents non nommés. (2026-12-25)",
+    "Vivant le 19 MAY 1739 (sépulture de sa fille Marie Catherine, 29 ans, Abancourt, p4jklqd6s95z vue 10). Décès non trouvé jusqu'en mars 1740 : chercher d'avril 1740 à 1743 (BMS 1737-92). (2026-12-25)",
+    "Décès non trouvé d'avril à décembre 1743 (BMS 1737-92 vues 57-60) ; restent les vues 33 à 56. (2026-12-25)",
+    "64 ans en septembre 1742, donc né vers 1678 ; son fils Albert et son beau-frère Pierre Dehez sont présents à son inhumation. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

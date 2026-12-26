@@ -1,0 +1,149 @@
+{
+  "sosa": 22,
+  "generation": 4,
+  "nom": "Delsaux",
+  "prenoms": "Jules Edouard Henri Joseph",
+  "sexe": "M",
+  "pere": 44,
+  "mere": 45,
+  "naissance": {
+    "date": "25 AUG 1880",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "22 APR 1907",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "3 E 6784 (NMD 1891-1914)",
+        "vue": "131-132/185",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/mh947knpgjbx/5aaa4442-e936-4d0e-9f73-cc918059ba07",
+        "transcription": "Acte n°4 (mariage), Haynecourt, 22 avril 1907 : Delsaux Jules Edouard Henri Joseph, 26 ans, ouvrier agricole [?], né à Épinoy (Pas-de-Calais) le 25 août 1880, domicilié à Haynecourt, fils majeur légitime de Joseph Delsaux et de Catherine Cuvellier, décédés ; avec Copin Juliette Adélaïde, née à Haynecourt le 6 novembre 1880 (selon son acte de naissance), domiciliée à Haynecourt, fille majeure légitime de François Copin, cultivateur, et d'Hortense Lefebvre, présents et consentants. Publications les 7 et 14 avril 1907 à Haynecourt et Épinoy. Contrat chez Me L'Amico [?], notaire à Cambrai, le 28 mars [?] 1907. Témoins (lecture partielle) : Jules Delsaux, 50 ans, oncle paternel de l'époux ; Émile [?], 30 ans, jardinier [?], beau-frère ; Simeon Bughin [?], 50 ans, cousin de l'épouse ; Amédée Desailly [?], 50 ans, cultivateur.",
+        "personnes_citees": [
+          {
+            "nom": "Jules Edouard Henri Joseph Delsaux",
+            "role": "époux",
+            "age": "26 ans"
+          },
+          {
+            "nom": "Juliette Adélaïde Copin",
+            "role": "épouse",
+            "age": "26 ans"
+          },
+          {
+            "nom": "Joseph Delsaux",
+            "role": "père de l'époux (décédé)"
+          },
+          {
+            "nom": "Catherine Cuvellier",
+            "role": "mère de l'époux (décédée)"
+          },
+          {
+            "nom": "François Copin",
+            "role": "père de l'épouse",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Hortense Lefebvre",
+            "role": "mère de l'épouse"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "conjoint": 23
+  },
+  "deces": {
+    "date": "16 SEP 1927",
+    "lieu": "laon-02",
+    "lieu_texte": "Laon, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives départementales de l'Aisne",
+        "cote": "1 E 453/112",
+        "vue": "104-105",
+        "url": "https://archives.aisne.fr/ark:/63271/1769669.1860334/daogrp/0/104",
+        "transcription": "Acte n° 415 (Hôtel-Dieu, Delsaux, homme). « Le seize septembre mil neuf cent vingt-sept, [?] heures trente minutes, Jules Edouard Delsaux, [né] à Épinoy (Pas-de-Calais) le vingt-cinq août mil huit cent quatre-vingt, cultivateur, fils des défunts Joseph Delsaux et Catherine Cuvelier, époux de Juliette Copin, domicilié à Bourguignon-sous-Montbavin (Aisne), décédé à l'Hôtel-Dieu de Laon. Dressé le dix-sept septembre mil neuf cent vingt-sept, … sur déclaration de Jacques Parigi, quarante-quatre ans, directeur des Hospices, chevalier de la Légion d'honneur, domicilié à Laon … Albert Harang, Croix de guerre, adjoint au maire de Laon, officier de l'état civil par délégation. » Lecture partielle (heure et nom du village de domicile à confirmer).",
+        "personnes_citees": [
+          {
+            "nom": "Jules Edouard Delsaux",
+            "role": "défunt",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Joseph Delsaux",
+            "role": "père (décédé)"
+          },
+          {
+            "nom": "Catherine Cuvelier",
+            "role": "mère (décédée)"
+          },
+          {
+            "nom": "Juliette Copin",
+            "role": "épouse"
+          },
+          {
+            "nom": "Jacques Parigi",
+            "role": "déclarant",
+            "age": "44 ans",
+            "metier": "directeur des Hospices"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cultivateur"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "page 976",
+      "url": "https://archivesenligne.pasdecalais.fr/v2/ad62/visualiseur/etat_civil.html?id=381147619",
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Baptêmes et naissances",
+      "type_probable": "naissance",
+      "texte": "Jules Edouard Henri Joseph DELSAUX | Naissance : 25 août 1880 - Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France | Source : Archives du Pas-de-Calais | Information supplémentaire :",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, mariages civils dans le Nord, 1792-1937",
+      "type_probable": "mariage",
+      "texte": "Jules Edouard Henri Joseph DELSAUX & Juliette Adelaide COPIN | Mariage : 22 avr 1907 | Marié : Jules Edouard Henri Joseph DELSAUX | Naissance : Environ 1881 | Âge : 26 | Père : Joseph DELSAUX | Mère : Catherine CUVELIER | Jeune mariée : Juliette Adelaide COPIN (DELSAUX) | Père : Francois COPIN | Mère : Hortence LEFEBVRE",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Acte dressé le 17 SEP 1927 (n° 415). Retrouvé via la table alphabétique (vue 151) puis les vues 98-113. Naissance (Épinoy, 25 août 1880) et parents confirmés par l'acte ; domicile Bourguignon-sous-Montbavin. (2026-12-20)",
+    "Acte lu aux vues 131 (début, partie droite) et 132 (fin, partie gauche) ; date conforme à MyHeritage. Le prénom du père de l'époux est Joseph (pas Pierre Joseph) : à comparer avec la fiche sosa 44. (2026-12-20)"
+  ],
+  "origine": {
+    "myheritage": "I500317",
+    "ancien_projet": "P0063"
+  },
+  "maj_le": "2026-12-20"
+}

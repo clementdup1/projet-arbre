@@ -1,0 +1,53 @@
+{
+  "sosa": 88,
+  "generation": 6,
+  "nom": "Delsaux",
+  "prenoms": "Edouard",
+  "sexe": "M",
+  "pere": 176,
+  "mere": 177,
+  "naissance": {
+    "date": "14 APR 1815",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 AUG 1847",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 89
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Mariages",
+      "type_probable": "mariage",
+      "texte": "Edouard Joseph DELSAUX & Marie Josephe LAURENT | Type de document : Wedding | Mariage : 1 août 1847 - Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France | Époux : Edouard Joseph DELSAUX | Épouse : Marie Josephe LAURENT | Source : Archives du Pas-de-Calais | Information supplémentaire : mber EC62298-1847-M-001879-0000003514",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case SW84), naissance : 15 APR 1815, Epinoy, Pas-de-Calais, France (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500321"
+  },
+  "maj_le": "2026-12-22"
+}

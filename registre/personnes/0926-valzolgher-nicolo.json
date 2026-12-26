@@ -1,0 +1,67 @@
+{
+  "sosa": 926,
+  "generation": 9,
+  "nom": "Valzolgher",
+  "prenoms": "Nicolo",
+  "sexe": "M",
+  "pere": 1852,
+  "mere": 1853,
+  "naissance": {
+    "date": "ABT 1720",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCB-GXP",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCB-GXP",
+        "transcription": "Nicolo Valzolgher : naissance ABT 1720. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "6 OCT 1738",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCB-GXP",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCB-GXP",
+        "transcription": "Mariage Nicolo Valzolgher x Domenica Marzari, 6 OCT 1738. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 927
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRCB-GXP), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

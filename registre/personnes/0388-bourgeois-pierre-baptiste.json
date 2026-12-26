@@ -4,30 +4,73 @@
   "nom": "Bourgeois",
   "prenoms": "Pierre Baptiste",
   "sexe": "M",
-  "pere": null,
+  "pere": 776,
   "mere": null,
   "naissance": {
-    "date": null,
+    "date": "1722",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HB73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "29 MAY 1758",
+    "lieu": "les-hopitaux-vieux-25",
+    "lieu_texte": "Les Hôpitaux-Vieux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux, BMS 1737-1777",
+        "vue": "108-109",
+        "url": "https://archives.doubs.fr/ark:/25993/x94h312cjtq5/745da140-8af6-4f87-84ed-cb0f506b5821",
+        "transcription": "Le 29 mai 1758, Pierre Baptiste, fils de Jean Baptiste Bourgeois, de la paroisse de Jougne, âgé d'environ 33 ans, muni de la lettre de Mr Languetin, son curé, a épousé Françoise, fille de feu François Robbe-Griller, des Hôpitaux-Neufs, âgée d'environ 23 ans et munie du consentement d'Anne Gresset, sa mère et tutrice ; en présence de Jean Baptiste Bourgeois, père de l'époux, de Claude Alexis et Claude Antoine Robbe, frères de l'épouse, et d'Hugues Maire. Signé : Pierre Baptiste Bourgeois, Françoise Robbe, Jean Baptiste Bourgeois.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 389
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 APR 1797",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HB73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, MD 1793-an XI",
+        "vue": "78",
+        "url": "https://archives.doubs.fr/ark:/25993/rxf9q4kz0smj/cfba0f92-0a88-466d-ac70-cddcd5e8ded1",
+        "transcription": "18 germinal an V. Alexis et Jacques Bourgeois, de la Combe, déclarent que Pierre Baptiste Bourgeois leur père, âgé de soixante-cinq [?] ans, est mort dans leur domicile hier à quatre heures du soir. Signé J. F. Bourgeois, C. L. A. Bourgeois.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -43,9 +86,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 1797 » remplacée par « 6 APR 1797 » (2026-12-24)",
+    "Âge au décès lu « soixante-cinq » [?] ans, soit né vers 1732 ; l'Excel dit 1722. (2026-12-24)",
+    "« Pierre Baptiste Bourgeois, de Jougne » signe au mariage de Jeanne Claudine Robbe-Griller, fille de feu François, des Hôpitaux-Neufs (Les Hôpitaux, 1 FEB 1761, BMS 1737-1777, vue 122), et est parrain d'un Robbe-Griller en septembre 1762 (vue 134). (2026-12-24)",
+    "Âgé d'environ 33 ans à son mariage en 1758, soit né vers 1725 (l'Excel dit 1722). (2026-12-24)",
+    "Baptême introuvable : pas de registre de baptêmes de Jougne en ligne entre 1718 et octobre 1726 ; rien de novembre 1726 à janvier 1732 (BMS 1726-1737, vues 1-33). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500542"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

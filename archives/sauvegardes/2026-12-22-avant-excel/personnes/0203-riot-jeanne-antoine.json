@@ -1,0 +1,46 @@
+{
+  "sosa": 203,
+  "generation": 7,
+  "nom": "Riot",
+  "prenoms": "Jeanne Antoine",
+  "sexe": "F",
+  "pere": 406,
+  "mere": 407,
+  "naissance": {
+    "date": "2 APR 1775",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 202
+  },
+  "deces": {
+    "date": "8 MAY 1820",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Jeanne Scholastique DU SAULCYe : Jeanne Antoine RIOT",
+      "url": "https://www.myheritage.fr/research/collection-14020/france-index-de-letat-civil?itemId=93349418&action=showRecord",
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500336"
+  },
+  "maj_le": "2026-12-19"
+}

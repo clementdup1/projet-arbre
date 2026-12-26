@@ -63,8 +63,18 @@
     "date": "20 FEB 2004",
     "lieu": "chalons-en-champagne-51",
     "lieu_texte": "Châlons-en-Champagne, Marne, Champagne-Ardenne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-21"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -87,5 +97,5 @@
     "myheritage": "I500132",
     "ancien_projet": "P0019"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-21"
 }

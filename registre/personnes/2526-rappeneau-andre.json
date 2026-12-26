@@ -1,0 +1,51 @@
+{
+  "sosa": 2526,
+  "generation": 11,
+  "nom": "Rappeneau",
+  "prenoms": "André",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "24 AUG 1721",
+    "lieu": "domecy-sur-cure-89",
+    "lieu_texte": "Domecy-sur-Cure, Yonne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "5 Mi 1359/1",
+        "vue": "820",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346718ec21a9/daogrp/0/820",
+        "transcription": "Le vingt quatrième jour d'aoust 1721 est décédé André Rappeneau laboureur demeurant aux bois de Chores, âgé d'environ quatre vingt ans, en présence de Jean et d'André Rappeneau ses fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Jeanne (Domecy-sur-Cure, 1 FEB 1700, 5 Mi 1359/1 vues 617-618). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : né à Saint-André-en-Morvan le 5 FEB 1646 (4 E 229/1, 18/345), mort à Domecy-sur-Cure le 24 AUG 1721 (5 Mi 1359/1, 820/1577) (dlhermitte1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

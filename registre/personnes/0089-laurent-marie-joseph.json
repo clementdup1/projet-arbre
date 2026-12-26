@@ -7,22 +7,44 @@
   "pere": 178,
   "mere": 179,
   "naissance": {
-    "date": "EST 7 SEP 1816",
+    "date": "3 FEB 1823",
     "lieu": "epinoy-62",
-    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34100?nom=&prenom=Laurent&only_individu_principal=0&page=3",
+        "transcription": "03/02/23. Laurent Marie Joseph, fille de Laurent Jean Baptiste et de Gilleron Marie Caroline. Témoins : Cousin Charles François Joseph, Richard Jean Pierre.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 88
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "1 AUG 1885",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363/1929",
+        "transcription": "1er août 1885. Marie Joseph Laurent, 62 ans, ménagère.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -38,9 +60,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "naissance : date « EST 7 SEP 1816 » remplacée par « 3 FEB 1823 » (2026-12-24)",
+    "MyHeritage la dit née vers le 7 SEP 1816 de Charles Louis Laurent et Marie Thérèse Labalette : son mariage (1847, 24 ans) nomme d'autres parents, Jean Baptiste Laurent et Marie Caroline Gilleron. Voir registre/propositions/sosa_178-181.md. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500322"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -15,19 +15,43 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": "20 MAY 1661",
+    "date": "22 MAY 1661",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "32",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/1d813f70-1418-4bdb-b70a-86f01268c8b5",
+        "transcription": "[22 mai 1661] se sont alliés par mariage Nicolas Herbert et Barbe Vuagon en présence de M. Jean Marlart pasteur et de Guillaume Laurent et de Martin Vuagon ; parents « au 3 et 4 degrés », dispense de Gaspard Nemius, archevêque de Cambrai.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 6107
   },
   "deces": {
     "date": "24 JAN 1702",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "40",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/63a6da86-aa61-4344-b23b-f7b650d8b7db",
+        "transcription": "Hac die 2[3 ou 5 ?]a januarii 1702 obiit Nicolaus Herbert.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +59,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Jour du décès mal lisible (23 ou 25 JAN 1702) ; la date du 24 vient de MyHeritage. (2026-12-24)",
+    "mariage : date « 20 MAY 1661 » remplacée par « 22 MAY 1661 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500478"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

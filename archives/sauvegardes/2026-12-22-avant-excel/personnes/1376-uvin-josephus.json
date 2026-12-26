@@ -1,0 +1,66 @@
+{
+  "sosa": 1376,
+  "generation": 10,
+  "nom": "Uvin",
+  "prenoms": "Josephus",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "28 OCT 1733",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p235, b2-p235-i10",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p235.htm#b2-p235-i10",
+        "transcription": "trouw-akte, 28/10/1733, Bottelare, p *** ; b2-p235-i10, bruidegom, Laurentius Josephus Uvin ; bruid, Petronella Matthijs ; getuige, Petrus Hoste ; getuige, Marianna Matthijs ; tekst, factis proclamationibus ; registrator, A. Blondeau, pastor ; Opmerking, klapperlink: huw. p28 lijn 3 huw. p37 lijn 2, Bottelare parochie-registers b2-p235 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0235",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "16 JUL 1743",
+    "lieu": "bottelare-be",
+    "lieu_texte": "Bottelare, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Bottelare, registre b2-p289, b2-p289-i18",
+        "url": "https://www.prosapia.be/Ra_ftxt_Bottelare8/b2-p289.htm#b2-p289-i18",
+        "transcription": "overlijdensakte, 16/07/1743, Bottelare, p *** ; b2-p289-i18, overledene, Joseph Uvin, +16-07-1743 ; tekst, maritus Petronellae Matthijs ; Opmerking, klapperlink: overl. p45 lijn 18 | image : https://genealogie.arch.be/514/514_1075_000_01513_000/0_0289",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=25539 : https://www.prosapia.be/codigav2.php?p=25539 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

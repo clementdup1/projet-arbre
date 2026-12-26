@@ -1,0 +1,49 @@
+{
+  "sosa": 57696,
+  "generation": 15,
+  "nom": "Gaiger",
+  "prenoms": "Giovanni",
+  "sexe": "M",
+  "pere": 115392,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1488",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Mezzomonte, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GKGG-MSG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GKGG-MSG",
+        "transcription": "Giovanni Gaiger : naissance ABT 1488. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GKGG-MSG), non prouvé, à justifier. Autres graphies : Giovanni Molinaro detto Gaigher. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

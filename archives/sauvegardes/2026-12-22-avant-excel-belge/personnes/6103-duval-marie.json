@@ -1,0 +1,38 @@
+{
+  "sosa": 6103,
+  "generation": 12,
+  "nom": "Duval",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 6102
+  },
+  "deces": {
+    "date": "9 MAY 1712",
+    "lieu": "goeulzin-59",
+    "lieu_texte": "Goeulzin, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500473"
+  },
+  "maj_le": "2026-12-19"
+}

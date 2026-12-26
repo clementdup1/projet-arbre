@@ -1,0 +1,50 @@
+{
+  "sosa": 859,
+  "generation": 9,
+  "nom": "Maître",
+  "prenoms": "Anne Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "28 NOV 1755",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1751-1769",
+        "vue": "70",
+        "url": "https://archives.doubs.fr/ark:/25993/9wmc0rp25f6k/3e6d8ee0-08e8-4576-820b-4690ff56a27c",
+        "transcription": "Anne Marguerite Maître, veuve du sieur Jean Guillaume Humbert, notaire à Maîche, âgée d'environ quatre-vingts ans, morte le 28 novembre 1755, inhumée le lendemain dans l'église de Maîche.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême et au décès d'Anne Claude Humbert (Maîche, 1718 et an X). Parenté probable à Épauvillers (Jura suisse) : parrain Thomas Maître en 1718. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

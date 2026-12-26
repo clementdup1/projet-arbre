@@ -1,0 +1,67 @@
+{
+  "sosa": 1854,
+  "generation": 10,
+  "nom": "Marzari",
+  "prenoms": "Pietro",
+  "sexe": "M",
+  "pere": 3708,
+  "mere": 3709,
+  "naissance": {
+    "date": "ABT 1699",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHRF-TL9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHRF-TL9",
+        "transcription": "Pietro Marzari : naissance ABT 1699. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 APR 1718",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PHRF-TL9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PHRF-TL9",
+        "transcription": "Mariage Pietro Marzari x Orsola Pergher, 26 APR 1718. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1855
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PHRF-TL9), non prouvé, à justifier. Autres graphies : Pietro Cramer. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

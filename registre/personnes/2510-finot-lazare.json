@@ -1,0 +1,59 @@
+{
+  "sosa": 2510,
+  "generation": 11,
+  "nom": "Finot",
+  "prenoms": "Lazare",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "11 JUL 1678",
+    "lieu": "marigny-l-eglise-58",
+    "lieu_texte": "Marigny-l'Église, Nièvre, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nièvre",
+        "cote": "4 E 157/1 (1668-1725)",
+        "vue": "129",
+        "url": "https://archives.nievre.fr/ark:/60877/rd19j87h54vb/a9ca88c8-dcea-4b35-9421-8db4d4b677c0",
+        "transcription": "L'onze Juillet a été marié Lazare Finot charpentier demeurant à la Verdure, âgé de quarante ans, assisté de Jean Finot laboureur son frère ; avec Anne fille de deffunt Antoine Bazolin [?] de Marigny la Ville et d'Olive Bernard, âgée de vingt cinq ans, agissant sous l'autorité de lad. Olive sa mère, assistée de Jean Baz[olin] son cousin.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2511
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême de sa fille Marguerite (Marigny-l'Église, 24 DEC 1679, 4 E 157/1 vue 140) : charpentier à la Verdière. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Marigny le 11 JUL 1678 (4 E 157/1, 129/230), veuf de Légère Chevilotte, mort à Marigny le 23 DEC 1691 (dlhermitte1). (2026-12-25)",
+    "40 ans en juillet 1678, donc né vers 1638 ; charpentier. Première femme : Légère Chevillotte (inhumation de leur fils Toussaint, Marigny, 1 JAN 1669, 4 E 157/1 vue 26). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

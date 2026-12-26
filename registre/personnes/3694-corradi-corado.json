@@ -1,0 +1,66 @@
+{
+  "sosa": 3694,
+  "generation": 11,
+  "nom": "Corradi",
+  "prenoms": "Corado",
+  "sexe": "M",
+  "pere": 7388,
+  "mere": 7389,
+  "naissance": {
+    "date": "21 JUN 1628",
+    "lieu": "lavarone-it",
+    "lieu_texte": "Magrè, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G24S-VV9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G24S-VV9",
+        "transcription": "Corado Corradi : naissance 21 JUN 1628. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "21 JUN 1628",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G24S-VV9",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G24S-VV9",
+        "transcription": "Corado Corradi : bapteme 21 JUN 1628. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G24S-VV9), non prouvé, à justifier. Autres graphies : Conrado di Magrè, Corrado Corradi. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

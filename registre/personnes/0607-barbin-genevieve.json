@@ -1,0 +1,64 @@
+{
+  "sosa": 607,
+  "generation": 9,
+  "nom": "Barbin",
+  "prenoms": "Geneviève",
+  "sexe": "F",
+  "pere": 1214,
+  "mere": 1215,
+  "naissance": {
+    "date": "17 FEB 1713",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "151",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/151",
+        "transcription": "Genneviefve fille de Pierre Barben manouvrier et de Jeanne Vivien sa femme (baptême). Parrain Huistache Lanclume [?], laboureur ; marraine Jeanne Midocq, femme de Nicolas Legros, marchand.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 606
+  },
+  "deces": {
+    "date": "14 SEP 1783",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1771-1787)",
+        "vue": "200",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaa6836dee9e28678b/daogrp/0/200",
+        "transcription": "Inhumée le même jour, âgée de soixante douze ans […] Geneviève Barbin femme de Pierre Levistre manouvrier. Présents : Pierre Levistre son mari ; Antoine son frère ; Pierre Levistre son fils ; Louis Joseph Louvet son beau-fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Geneviève Angélique (Beuvardes, 14 DEC 1772, 5Mi1159 (1771-1787) vue 25) ; nom lu « Barbin [?] ». (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

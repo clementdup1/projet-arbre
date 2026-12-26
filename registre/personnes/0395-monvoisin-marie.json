@@ -1,0 +1,41 @@
+{
+  "sosa": 395,
+  "generation": 8,
+  "nom": "Monvoisin",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": 790,
+  "mere": 791,
+  "naissance": {
+    "date": "ABT 1770",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 394
+  },
+  "deces": {
+    "date": "BEF 10 OCT 1809",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Dite « feue » : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). Frère probable (oncle de l’épouse) : Nicolas Monvoisin, négociant à Besançon, né vers 1768. (2026-12-25)",
+    "20 ans, de la paroisse Ste-Madeleine : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Piste Geneanet (niveau C, non vérifiée) : Marie Élisabeth, 1770-1794 (arbres de jpsimonin et rfricot1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

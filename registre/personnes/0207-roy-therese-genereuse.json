@@ -10,8 +10,20 @@
     "date": "20 JUN 1788",
     "lieu": "le-barboux-25",
     "lieu_texte": "Le Barboux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Le Barboux, BMS 1738-1790",
+        "vue": "268",
+        "url": "https://archives.doubs.fr/ark:/25993/qg0kc85fsdw7/27d55a25-dfb9-4bb9-b66d-2c6ae53ab19f",
+        "transcription": "Thérèse Généreuse, fille de François Xavier Roy, laboureur, et de Marie Agnès Godot, née le 20 et baptisée le 21 juin 1788 ; parrain Pierre Modeste Roy, marraine Marie Thérèse Feuvrier.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,20 @@
     "date": "1 MAY 1845",
     "lieu": "charquemont-25",
     "lieu_texte": "Charquemont, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, D 1833-1872",
+        "vue": "68",
+        "url": "https://archives.doubs.fr/ark:/25993/3pv2j8l6htkq/10aedf26-4cab-4c57-85f9-3f361338d83b",
+        "transcription": "N° 8, 1er mai 1845. Joseph Jeanclerc, 32 ans, cultivateur, voisin, et François Xavier Mougin, 21 ans, déclarent que ce jour à deux heures du matin Généreuse Roy, 55 ans, mendiante, veuve d'Alexis Gauthier, est décédée en son domicile, maison Jeanclerc.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case OL78), deces : 1 MAY 1846, Grand'Combe-des-Bois, Doubs, France (2026-12-22)",
+    "L'acte de mariage de sa fille (Charquemont, 13 APR 1846, vue 25) la dit décédée à Charquemont « le premier mai dernier », donc le 1er mai 1845 : conforme à MyHeritage, la piste Excel (1 MAY 1846, Grand'Combe-des-Bois) est exclue. Acte de décès à voir. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500340"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,53 @@
+{
+  "sosa": 1271,
+  "generation": 10,
+  "nom": "Robert",
+  "prenoms": "Marie Magdelaine",
+  "sexe": "F",
+  "pere": 2542,
+  "mere": 2543,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1270
+  },
+  "deces": {
+    "date": "7 AUG 1755",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1753-1779)",
+        "vue": "8",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1c31040b2e2296a9/daogrp/0/8",
+        "transcription": "Mil sept cent cinquante cinq le sept aoust est décédée Marie Magdelaine Robert âgée de [blanc] veuve de Louis Charpentier laboureur. Présents : Louis Michel, 27 ans, Jean Baptiste, 26 ans, et Sébastien Charpentier, 23 ans, ses fils, laboureurs ; Nicolas Blin, charron.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Marie (Cierges, 5Mi1165 (1676-1752) vue 201, 17 OCT 1741), présente ; marraine de sa petite-fille Marie Madeleine Blin en 1744. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Cierges le 7 AUG 1755 (5Mi1165 1753-1779, vues 8-9), fille de Gilles Robert (1659-1713) et de Marie Magdeleine Halet (1657-1729) (genea12018). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

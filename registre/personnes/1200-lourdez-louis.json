@@ -1,0 +1,60 @@
+{
+  "sosa": 1200,
+  "generation": 10,
+  "nom": "Lourdez",
+  "prenoms": "Louis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "21 OCT 1715",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "275",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/275",
+        "transcription": "Louis Lourdés d'une part veuf de [Anne ?] Bellier de la paroisse de Ronchères, et Louise Levent d'autre part de cette paroisse, fille de Cristophe Levent et de Marguerite Levistre. Témoins : Jacques Levent, Claude Chapron, Antoine Bouchez, Hubert Lefebvre.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1201
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Lourdez x Braale (Beuvardes, 21 NOV 1741, 5Mi1159 1722-1753 vue 166) : « Louïs Lourdé », manouvrier à Beuvardes, présent. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : « le Jeune », 1691-1745, fils de Louis Lourdez et de Magdeleine Crapart (levistrejp). (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : mariage 21 OCT 1715 (275/314). (2026-12-25)",
+    "Veuf d'[Anne ?] Bellier, de Ronchères, à son mariage de 1715 ; l'acte ne nomme pas ses parents. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

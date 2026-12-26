@@ -4,22 +4,54 @@
   "nom": "Coix",
   "prenoms": "Antoine",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 292,
+  "mere": 293,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
+    "date": "24 JUL 1789",
+    "lieu": "billy-sur-ourcq-02",
+    "lieu_texte": "Billy-sur-Ourcq, Aisne, France",
+    "statut": "a_verifier",
     "sources": []
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "9 MAY 1813",
+    "lieu": "fere-en-tardenois-02",
+    "lieu_texte": "Fère-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1156 (1810-1818)",
+        "vue": "179-180",
+        "url": "https://archives.aisne.fr/ark:/63271/vta080d2a76930340ce/daogrp/0/179",
+        "transcription": "François Antoine Couet, manouvrier, âgé de vingt-quatre ans, né à Billy-sur-Ourcq le 24 juillet 1789, demeurant à Villemoyenne (Fère), fils de feu Nicolas Couet, manouvrier, et de Marie Jeanne Lecossais, présente et consentante ; Marie Marguerite Lecossois, âgée de vingt-trois ans, née à Fère le 17 février 1790, demeurant à Villemoyenne, fille de Nicolas Lecossois, manouvrier à Villemoyenne, et de Marie Jeanne Lefèvre, présents et consentants. (orthographe normalisée)",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas Couet",
+            "role": "père de l'époux, décédé",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Jeanne Lecossais",
+            "role": "mère de l'époux"
+          },
+          {
+            "nom": "Nicolas Lecossois",
+            "role": "père de l'épouse",
+            "metier": "manouvrier"
+          },
+          {
+            "nom": "Marie Jeanne Lefèvre",
+            "role": "mère de l'épouse"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
     "conjoint": 147
   },
   "deces": {
@@ -31,7 +63,9 @@
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "manouvrier"
+  ],
   "residences": [],
   "indices": [
     {
@@ -43,9 +77,16 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "métier : manouvrier (acte de naissance de sa fille sosa 73, 1821) (2026-12-21)",
+    "Époux écrit « Couet » dans cet acte, « Coix » dans les actes de Beuvardes (enfants nés et morts de 1815 à 1821). Même homme : même épouse née à Fère, et sa mère est relevée à Beuvardes comme femme de Nicolas Coix. (2026-12-22)",
+    "Naissance du 24 juillet 1789 à Billy-sur-Ourcq et prénoms « François Antoine » cités dans son acte de mariage (Fère-en-Tardenois, 5Mi1156 vue 179). Acte de baptême à voir (chercher Couet et Coix). (2026-12-22)",
+    "Baptême (24 juillet 1789) non trouvé : aucun registre de Billy-sur-Ourcq en ligne avant 1813 aux AD de l'Aisne (recherche 1700-1802 sans résultat). Piste : collection communale en mairie. (2026-12-22)",
+    "Vivant le 27 février 1837 : déclare à Beuvardes le décès de sa femme sosa 147 (5Mi1160 1836-1847, vue 35). Son décès est donc postérieur. (2026-12-22)",
+    "Décès non trouvé : absent des tables de Beuvardes 1843-1852 (5Mi0006 vue 14), 1853-1862 (5Mi0007 vue 14) et 1863-1872 (5Mi0008 vue 11), alors qu'il y vivait le 20 mars 1843. Pistes : mort dans une autre commune ; mariages de ses enfants après 1843 ; tables des successions de Fère-en-Tardenois. (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500526"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

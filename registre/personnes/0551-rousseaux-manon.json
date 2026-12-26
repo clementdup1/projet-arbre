@@ -1,0 +1,73 @@
+{
+  "sosa": 551,
+  "generation": 9,
+  "nom": "Rousseaux",
+  "prenoms": "Manon",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "1728",
+    "lieu": "gruyeres-08",
+    "lieu_texte": "Gruyères, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case DG68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 550
+  },
+  "deces": {
+    "date": "11 APR 1805",
+    "lieu": "gruyeres-08",
+    "lieu_texte": "Gruyères, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case DG68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/GRUYERES/E 3 (1792-1806)",
+        "vue": "86",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "En marge : « Décès de Anne Rousseau 21 germinal an 13 ». Copie d'un jugement du tribunal de Charleville du 16 août 1808 (registre de l'an XIII brûlé) : anne Rousseau veuve de Jean Baptiste Blanchet, est décédée à Gruyères le vingt un germinal an treize.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « ROUSSEAUX Manon » (2026-12-22)",
+    "deces : date « 15 APR 1805 » remplacée par « 11 APR 1805 » (2026-12-24)",
+    "Prénom Anne dans l'acte (Manon et Nanon en sont des diminutifs). Décès le 21 germinal an XIII (11 APR 1805), et non le 15 avril comme dans l'arbre Excel. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

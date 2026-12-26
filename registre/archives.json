@@ -25,6 +25,11 @@
     "url": "https://archives.meuse.fr",
     "fiche": null
   },
+  "58": {
+    "nom": "AD Nièvre",
+    "url": "https://archives.nievre.fr",
+    "fiche": "registre/sites/ad58.md"
+  },
   "59": {
     "nom": "AD Nord",
     "url": "https://archivesdepartementales.lenord.fr",
@@ -41,16 +46,10 @@
     "url": "https://archives.paris.fr",
     "fiche": null
   },
-  "Suisse": {
-    "nom": "Archives cantonales (Berne, Neuchâtel)",
-    "url": null,
-    "fiche": "registre/sites/staatsarchiv-be.md"
-  },
-  "Italie": {
-    "nom": "Nati in Trentino / Archives diocésaines de Trente",
-    "url": "https://www.natitrentino.mondotrentino.net",
-    "fiche": "registre/sites/nati-trentino.md",
-    "script": "outils/sources/nati_trentino.py"
+  "88": {
+    "nom": "AD Vosges",
+    "url": "https://recherche-archives.vosges.fr",
+    "fiche": "registre/sites/ad88.md"
   },
   "Belgique": {
     "nom": "Prosapia (relevés, sud de Gand) puis Archives de l'État en Belgique (Agatha)",
@@ -58,5 +57,16 @@
     "fiche": "registre/sites/prosapia.md",
     "autre_fiche": "registre/sites/arch-be.md",
     "script": "outils/sources/arch_be.py"
+  },
+  "Italie": {
+    "nom": "Nati in Trentino / Archives diocésaines de Trente",
+    "url": "https://www.natitrentino.mondotrentino.net",
+    "fiche": "registre/sites/nati-trentino.md",
+    "script": "outils/sources/nati_trentino.py"
+  },
+  "Suisse": {
+    "nom": "Archives cantonales (Berne, Neuchâtel)",
+    "url": null,
+    "fiche": "registre/sites/staatsarchiv-be.md"
   }
 }

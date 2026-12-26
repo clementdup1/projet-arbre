@@ -1,0 +1,36 @@
+{
+  "sosa": 1762,
+  "generation": 10,
+  "nom": "Matthey",
+  "prenoms": "Jacques",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1683",
+    "lieu": "le-locle-ch",
+    "lieu_texte": "Le Locle, Canton de Neuchatel , Suisse",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500411"
+  },
+  "maj_le": "2026-12-19"
+}

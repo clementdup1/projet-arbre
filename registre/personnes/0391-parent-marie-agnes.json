@@ -4,14 +4,26 @@
   "nom": "Parent",
   "prenoms": "Marie Agnès",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 782,
+  "mere": 783,
   "naissance": {
-    "date": "ABT 1741",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "5 MAY 1741",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1737-1750",
+        "vue": "47",
+        "url": "https://archives.doubs.fr/ark:/25993/27k63cdtbwv1/f0b418b9-d970-4ab1-8920-b38c32c231d6",
+        "transcription": "Marie Agnès, fille de Claude Joseph Parent de la Lizerne et de Jeanne Claude Renaud, née en légitime mariage, baptisée le cinq de mai 1741 ; parrain Étienne François Jaquot du Friolais, marraine Anne Ignace Nappey de Maîche.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,20 @@
     "date": "3 MAY 1829",
     "lieu": "damprichard-25",
     "lieu_texte": "Damprichard, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, D an XII-1862",
+        "vue": "133",
+        "url": "https://archives.doubs.fr/ark:/25993/vc2hwlpgd17x/04183ede-ce1a-4fa7-9b76-8f731b5d9238",
+        "transcription": "N° 4, 3 mai 1829. Marcelin Farine, 48 [?] ans, fils, et Félix Isidore Bouhelier, 25 ans, cultivateurs, déclarent que ce jour à six heures du matin Marie Agnès Parent, veuve de Jacques Ignace Farine, 88 ans, cultivatrice, est décédée à son domicile.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case HQ73), naissance : 5 MAY 1741, La Lizerne, Doubs, France (2026-12-22)",
+    "naissance : date « ABT 1741 » remplacée par « 5 MAY 1741 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500541"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

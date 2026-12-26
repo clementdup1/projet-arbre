@@ -1,0 +1,77 @@
+{
+  "sosa": 1404,
+  "generation": 10,
+  "nom": "Van Volsem",
+  "prenoms": "Egidius",
+  "sexe": "M",
+  "pere": 2808,
+  "mere": 2809,
+  "naissance": {
+    "date": "25 JAN 1718",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1-p478, b1-p478-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1-p478.htm#b1-p478-i4",
+        "transcription": "doop-akte, 25/01/1718, Dikkelvenne, p *** ; b1-p478-i4, doopkind, Egidius Van Volschem ; vader, Livinus Van Volschem ; moeder, Adriana Halebos, conj. ; getuige, Egidius Van Volschem ; getuige, Joanna Smoers | image : https://genealogie.arch.be/514/514_1075_000_01586_000/A_0478",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "3 APR 1743",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b1a-p663, b1a-p663-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b1a-p663.htm#b1a-p663-i2",
+        "transcription": "",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "28 JAN 1785",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre b4-p1095, b4-p1095-i4",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/b4-p1095.htm#b4-p1095-i4",
+        "transcription": "overlijdensakte, 28/01/1785, Dikkelvenne, p *** ; b4-p1095-i4, overledene, Egidius Van Volsem, +28-01-1785 ; tekst, mane hora nona obiit marituus Annae Mariae De Smet aetatis circa sexaginta septem annorum morte subitanea | image : https://genealogie.arch.be/514/514_1075_000_01587_000/0_1095",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=217120 : https://www.prosapia.be/codigav2.php?p=217120 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

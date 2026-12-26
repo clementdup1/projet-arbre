@@ -1,0 +1,32 @@
+[
+ {
+  "sosa": 2396,
+  "evenement": "deces",
+  "date": "11 JUN 1716",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1159 (1669-1721)",
+   "vue": "281",
+   "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/281",
+   "transcription": "Toussaint Levasseur, maître d'école pendant 47 ans, environ 70 ans."
+  }
+ },
+ {
+  "sosa": 2420,
+  "evenement": "deces",
+  "date": "11 JUN 1716",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1159 (1669-1721)",
+   "vue": "281",
+   "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/281",
+   "transcription": "Toussaint Levasseur, maître d'école pendant 47 ans, environ 70 ans."
+  }
+ }
+]

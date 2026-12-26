@@ -4,14 +4,26 @@
   "nom": "Hable",
   "prenoms": "Anne Françoise",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 778,
+  "mere": 779,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "4 JUL 1735",
+    "lieu": "les-hopitaux-vieux-25",
+    "lieu_texte": "Les Hôpitaux-Vieux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux, BMS 1727-1784",
+        "vue": "23",
+        "url": "https://archives.doubs.fr/ark:/25993/m2gdvr97lbt8/6eae973f-1a28-4867-9165-1571c8210e57",
+        "transcription": "Françoise, fille de François Robbe-Griller, des Hôpitaux-Neufs, et d'Anne Agathe Gresset, son épouse, a été baptisée le quatre juillet mil sept cent trente-cinq ; parrain François Gresset, des Hôpitaux-Vieux, marraine Denise Françoise Maire, femme de Vincent Robbe.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -38,9 +50,15 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "« Françoise Robbe » au mariage de son fils (Damprichard, 1798), « Anne Françoise Hable » à son décès (1846). Robbe (Robbe-Griller, Robbe-Dady…) est un nom courant aux Hôpitaux-Vieux et Hôpitaux-Neufs, d'où est natif le fils : forme probablement juste. (2026-12-24)",
+    "Écrite « Anne Françoise Robbe des Hôpitaux » au baptême de son fils Jacques François (Jougne, 5 FEB 1766, vue 292) et d'une fille Jeanne Marguerite (Jougne, 6 JUN 1768, vue 310). (2026-12-24)",
+    "« Françoise Robbe-Griller, femme de Pierre Baptiste Bourgeois, de Jougne » est marraine aux Hôpitaux le 11 JUL 1763 (BMS 1737-1777, vue 137) : son nom complet est Robbe-Griller. Mariage absent des Hôpitaux de février 1761 à 1765 (vues 122-154). (2026-12-24)",
+    "Mariage trouvé : 29 MAY 1758, Les Hôpitaux (vue 108) ; elle y est « Françoise, fille de feu François Robbe-Griller, des Hôpitaux-Neufs », environ 23 ans, soit née vers 1735. (2026-12-24)",
+    "Baptême du 4 JUL 1735 : 22 ans à son mariage du 29 MAY 1758 (acte : environ 23 ans). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500543"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

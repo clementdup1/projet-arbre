@@ -1,0 +1,62 @@
+{
+  "sosa": 449,
+  "generation": 8,
+  "nom": "dal Dosso",
+  "prenoms": "Margarita",
+  "sexe": "F",
+  "pere": 898,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1724",
+    "lieu": "terragnolo-it",
+    "lieu_texte": "Terragnolo, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LX3V-ZNW",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LX3V-ZNW",
+        "transcription": "Margarita dal Dosso : naissance ABT 1724. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 448
+  },
+  "deces": {
+    "date": null,
+    "lieu": "rovereto-it",
+    "lieu_texte": "Rovereto, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LX3V-ZNW",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LX3V-ZNW",
+        "transcription": "Margarita dal Dosso : deces sans date. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LX3V-ZNW), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

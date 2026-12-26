@@ -1,0 +1,46 @@
+{
+  "sosa": 411,
+  "generation": 8,
+  "nom": "Simonin",
+  "prenoms": "Marie Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1737",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 410
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "François Xavier PECHE & Marie Rose FROSSARD | Type de document : Mariage | Mariage : 19 avr 1807 - Plains-et-Grands-Essarts (Les), Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France | Époux : Nom :François Xavier PECHENaissance :Environ 1770Résidence :Environ 1807�, FranceMère :Ursule LIGIERMother's Death :15 sept 1777re :François Alexis FROSSARDFather's Death :12 déc 1806p;gt;famille_temoin : | Nom : Jacques Ignace BRESSE | Naissance : Environ 1773 | famille_temoin : | Nom : Joseph FROSSARD | Naissance : Environ 1776 | famille_temoin : | Nom : Hugues Joseph ROMAIN | Naissance : Environ 1752 | famille_temoin : | Nom : Charles Borromée MAIROT | Naissance : Environ 1772 | Reference Number : 113320039052119107 | Notes : 213 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500573"
+  },
+  "maj_le": "2026-12-19"
+}

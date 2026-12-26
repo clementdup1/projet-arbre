@@ -1,0 +1,43 @@
+{
+  "sosa": 3052,
+  "generation": 11,
+  "nom": "Boutrouille",
+  "prenoms": "Louis Bernard",
+  "sexe": "M",
+  "pere": 6104,
+  "mere": 6105,
+  "naissance": {
+    "date": "ABT 1657",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "ABT 1695",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 3053
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500466"
+  },
+  "maj_le": "2026-12-19"
+}

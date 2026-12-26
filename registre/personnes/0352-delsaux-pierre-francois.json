@@ -1,0 +1,39 @@
+{
+  "sosa": 352,
+  "generation": 8,
+  "nom": "Delsaux",
+  "prenoms": "Pierre François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Pierre Joseph (sosa 176), Épinoy, 14 FEB 1811 (relevé Geneanet). Décès non trouvé à Épinoy entre 1793 et 1844. (2026-12-24)",
+    "Piste Geneanet (arbre dmdoyen, actes transcrits par l'auteur ; Pas-de-Calais, site bloqué) : baptisé le 3 DEC 1733 à Épinoy (vue 295/806), menuisier, marié le 1 MAR 1772 à Épinoy (vue 524/806), mort le 28 JAN 1789 (vue 740/806), fils de Jean Hubert Delsaux (1699-1759) et Anne Joseph Dupuis. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

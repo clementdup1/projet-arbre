@@ -7,26 +7,74 @@
   "pere": 208,
   "mere": 209,
   "naissance": {
-    "date": "23 JAN 1780",
+    "date": "8 JUL 1780",
     "lieu": "saignelegier-ch",
-    "lieu_texte": "Vatenalvre, Saignelégier, Canton du Jura, Suisse",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Saignelégier, Suisse",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Geneanet, arbre de François Boillot Lesage (fboillot), qui cite le CGAEB-Jura",
+        "url": "https://gw.geneanet.org/fboillot?lang=fr&n=mercier&p=joseph+louis&type=tree",
+        "transcription": "Joseph Louis MERCIER, naissance 8 juil. 1780, Saignelégier. Ni parents ni conjoint sur la page lue.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "date": "23 NOV 1814",
     "lieu": "goumois-25",
     "lieu_texte": "Goumois, Doubs, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Goumois, M 1793-1832 (registre de supplément 1814), 1er acte",
+        "vue": "45-46",
+        "url": "https://archives.doubs.fr/ark:/25993/x42qflcb6z38/29386d1d-bf1b-4284-a278-2ed39e281821",
+        "transcription": "23 novembre 1814, devant François Joseph Willemin, maire : Louis Joseph Mercier, 34 ans, né à Vautenaivre le 23 janvier 1780, cultivateur à Vautenaivre, fils de Pierre François Mercier, cultivateur, présent et consentant, et de Marie Barbe Moris, décédée à Vautenaivre le 17 juin 1811 ; et Mélanie Willemin, 22 ans, née à Goumois le 30 mars 1792, cultivatrice, fille de Pierre François Willemin, cultivateur, présent et consentant, et de Jeanne Marie Mercier. Témoins : Pierre François Mercier (68 ans, père de l'époux), Jean Baptiste Mercier (36 ans, [lien non lu]), Pierre François Willemin (70 ans, père de l'épouse), Claude François Willemin (29 ans, [lien non lu]), tous cultivateurs.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Joseph Mercier",
+            "role": "époux",
+            "age": "34 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Mélanie Willemin",
+            "role": "épouse",
+            "age": "22 ans",
+            "metier": "cultivatrice"
+          },
+          {
+            "nom": "Pierre François Mercier",
+            "role": "père de l'époux",
+            "age": "68 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Pierre François Willemin",
+            "role": "père de l'épouse",
+            "age": "70 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 105
   },
   "deces": {
     "date": "25 NOV 1833",
     "lieu": "goumois-25",
-    "lieu_texte": "Montbaron, Goumois, Doubs, France",
-    "statut": "a_verifier",
+    "lieu_texte": "Goumois, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "acte",
@@ -73,6 +121,37 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0039, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Goumois, D 1822-1912, acte n° 4 de 1833",
+        "vue": "27-28",
+        "url": "https://archives.doubs.fr/ark:/25993/c0j2fnq3tzlw/97ac21c4-0e3d-4c5c-8b46-f4ed3fb04b0d",
+        "transcription": "26 novembre 1833 : comparaissent Casimir Willemin (37 ans, cultivateur) et Félix Taillard (35 ans, cultivateur), voisins ; déclarent le décès, le 25 novembre, de Louis Mercier, 59 ans, cultivateur domicilié à Goumois, marié, en sa maison.",
+        "personnes_citees": [
+          {
+            "nom": "Louis Mercier",
+            "role": "défunt",
+            "age": "59 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Casimir Willemin",
+            "role": "déclarant",
+            "age": "37 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Félix Taillard",
+            "role": "déclarant",
+            "age": "35 ans",
+            "metier": "cultivateur"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -100,10 +179,18 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Âge de 59 ans erroné (déclaration de voisins) : né le 23/01/1780, il avait 53 ans. Identité prouvée par l'acte de mariage de son fils Eugène (Urtière 1849, sosa 52), qui cite ce décès du 25/11/1833 à Montbaron. (2026-12-20)",
+    "Naissance 23/01/1780 à Vautenaivre (pays de Porrentruy, ancien évêché de Bâle) : donnée par l'acte de mariage de 1814 (mention, pas l'acte de baptême, non trouvé). La fiche indique Saignelégier : à comparer, voir a_trancher.md. (2026-12-20)",
+    "Baptême cherché sans succès (2026-12-22), janvier 1780 : AD Doubs BMS 1737-1790 de Charmauvillers (vues 300-301) et de Fessevillers (vue 250) : pas de Louis Mercier vers le 23/01. Pas de registre de Vautenaivre ni de Goumois avant 1793 aux AD Doubs ; aucun relevé de baptême sur Geneanet. Registres de Goumois/Franquemont peut-être perdus (forum et wiki, non vérifié) ; à demander aux AAEB de Porrentruy (notaires 1711-1797, dénombrements 1793). (2026-12-22)",
+    "Côté suisse (2026-12-22) : table des baptêmes du CGAEB-Jura, Saignelégier = 38 actes Mercier entre 1591 et 1857, détail réservé aux membres (cgaeb-jura.ch/actes), non consulté. Geneanet (Saignelégier 1775-1785) : seul un arbre (fboillot) avec un « Joseph Louis Mercier » né le 8 juillet 1780, date différente du 23 janvier : à ne pas confondre sans l'acte. Registre de Saignelégier en microfilm à la Bibliothèque cantonale jurassienne, Porrentruy (bobine 35/8, d'après un article, non vérifié). (2026-12-22)",
+    "naissance : date « 23 JAN 1780 » remplacée par « 8 JUL 1780 » (2026-12-22)",
+    "Décision de Clément (2026-12-22) : retenir la date de l'arbre Geneanet (rose), les archives du Jura suisse étant réservées aux membres. L'acte de mariage de 1814 dit né à Vautenaivre le 23/01/1780 ; identité avec ce « Joseph Louis » non prouvée. (2026-12-22)",
+    "FamilySearch (2026-12-22, connecté) : registres paroissiaux de Saignelégier 1581-1873 au catalogue (koha:582644) ; baptêmes 1645-1852 = film 1348398, DGS 8095329, 886 images, toutes verrouillées (cadenas) à distance. À voir dans un centre FamilySearch ou une bibliothèque affiliée (janvier et juillet 1780). (2026-12-22)"
+  ],
   "origine": {
     "myheritage": "I500311",
     "ancien_projet": "P0053"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-22"
 }

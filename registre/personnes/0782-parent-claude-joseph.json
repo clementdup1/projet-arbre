@@ -1,0 +1,110 @@
+{
+  "sosa": 782,
+  "generation": 9,
+  "nom": "Parent",
+  "prenoms": "Claude Joseph",
+  "sexe": "M",
+  "pere": 1564,
+  "mere": 1565,
+  "naissance": {
+    "date": "6 SEP 1691",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HQ68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1686-1692",
+        "vue": "36",
+        "url": "https://archives.doubs.fr/ark:/25993/509zb6kp8rt4/79261f26-07e8-4e7e-a629-ddb0ca440491",
+        "transcription": "Le sixième jour du mois de septembre 1691 a été baptisé par Claude Richard, curé de Maîche, Claude Joseph, fils d'Étienne Parent, absent, de la Lizerne, laboureur de profession, et de Claude Françoise Derceot, né le même jour ; parrain Claude Derceot, marraine Élisabeth Derceot, de Montandon.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "13 OCT 1715",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HT68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1692-1756",
+        "vue": "36",
+        "url": "https://archives.doubs.fr/ark:/25993/q40twbxlkr52/06bfb9d6-3d7e-49a9-94ac-5cc11d21bceb",
+        "transcription": "Mariage célébré le 13 octobre 1715 entre Claude Joseph Parent, de la Lizerne, et Jeanne Claude Daubanne, de Mancenans ; présents Mr Boissenin, vicaire de Trévillers, Pierre Perret, maître d'école, et beaucoup d'autres (acte en latin).",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 783
+  },
+  "deces": {
+    "date": "16 APR 1759",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HQ68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Maîche, BMS 1751-1769",
+        "vue": "125",
+        "url": "https://archives.doubs.fr/ark:/25993/9wmc0rp25f6k/58d3daca-772f-4895-8304-395dbe59c212",
+        "transcription": "Claude Joseph Parent, de la Lizerne, âgé de soixante-huit ans, a rendu son âme à Dieu le seizième jour du mois d'avril 1759 ; le surlendemain son corps fut inhumé dans le caveau de l'église de Maîche.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur à la Lizerne"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « PARENT Claude Joseph » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -7,11 +7,23 @@
   "pere": 262,
   "mere": 263,
   "naissance": {
-    "date": "5 JAN 1770",
+    "date": "5 JAN 1778",
     "lieu": "virginy-51",
-    "lieu_texte": "Virginy, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/1 (1693-1792)",
+        "vue": "318-319",
+        "url": "https://archives.marne.fr/ark:/86869/90r68nzfv3td/05b79340-0c5b-4ce8-bd76-06e1e8692878",
+        "transcription": "Baptême du 5 janvier 1778 : La fille de jean baptiste Etienne Laboureur et de marie magdelaine Wiart ses pere et mere mariés ensembles habitans dud. virginie, nommée marie marguerite. Parrain Mre ponce Wiart curé dud Virginy son oncle ; marraine Marguerite Chanson veuve de jean baptiste Etienne grande mere dud enfant.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +33,41 @@
     "date": "10 SEP 1834",
     "lieu": "virginy-51",
     "lieu_texte": "Virginy, Marne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/6",
+        "vue": "233",
+        "url": "https://archives.marne.fr/ark:/86869/tl71h6ngprzb/9769d053-36d5-4c15-8c32-d1ac9c23859f",
+        "transcription": "[résumé de lecture] Acte du 11 septembre 1834. Déclarants : Sébastien Léandre Vignon, 53 ans [?], charron [?], et Jean Nicolas Moutié(r), son gendre [?], 30 ans, tisserand [?], domiciliés à Virginy. Le dix septembre, « Étienne Marie Marguerite, âgée de cinquante six ans, est décédée en la maison de Sébastien Léandre Vignon, son époux, sise à Virginy, rue Fringuet [?] ».",
+        "personnes_citees": [
+          {
+            "nom": "Sébastien Léandre Vignon",
+            "role": "mari, déclarant",
+            "metier": "charron [?]"
+          },
+          {
+            "nom": "Jean Nicolas Moutié(r)",
+            "role": "déclarant, gendre [?]",
+            "metier": "tisserand [?]"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé Centre Généalogique et Héraldique de la Marne)",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcghmarned/1125440",
+        "transcription": "Etienne Marie-Marguerite, 56 ans, conjoint Vignon Sébastien-Léandre, 1834.09.11, Virginy",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -45,9 +90,16 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mention dans l'acte de mariage du 15 pluviôse an XIII (2 E 767/4 vue 67) : née à Virginy le 5 janvier 1770, fille de Jean-Baptiste Étienne et de Marie Madeleine Wiart ; acte de naissance de 1770 à chercher (registre paroissial). (2026-12-21)",
+    "2026-12-21 : registre paroissial Virginy 1693-1792 (2 E 767/1), médias 281-283 parcourus (nov 1769 – juil 1770) : aucun baptême d'une Étienne début janvier 1770 ; le registre de 1770 commence au média 282 (premier acte lu comme un décès de février). Date et année de l'acte de mariage 1805 à relire. À chercher : baptêmes 1769-1771 (médias ~279-290), ou autre paroisse. (2026-12-21)",
+    "2026-12-21 : relecture de l'acte de mariage 1805 (2 E 767/4 vue 67, page droite) : « née à Virginy le cinq janvier mil sept cent soixante dix, fille majeure de Jean Baptiste Étienne, cultivateur, domicilié à Virginy, présent et consentant, et de défunte Marie Madeleine Wiart ». Lecture « cinq janvier » nette ; « soixante-dix » lu avec une encre un peu chargée sur « sept cent » : à confirmer par Clément. Si 1770 est exact, le baptême aurait dû figurer dans le registre de 1770 (médias 282-283) : absent, à chercher plus largement. (2026-12-21)",
+    "Âgée de 56 ans à son décès (acte et relevé Geneanet) : née vers 1778, et non 1770. Le baptême n'a pas été trouvé en 1770 ; « soixante dix huit » possible dans l'acte de mariage de 1805, à relire (mais 35 ans y a été lu). Piste : baptêmes de Virginy vers janvier 1778, 2 E 767/1. (2026-12-22)",
+    "naissance : date « 5 JAN 1770 » remplacée par « 5 JAN 1778 » (2026-12-24)",
+    "Baptême vu : 5 janvier 1778. Le « soixante dix » lu dans l'acte de mariage de 1805 était donc une erreur ou une lecture incomplète (« soixante dix huit ») ; les 56 ans du décès concordent. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500138"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

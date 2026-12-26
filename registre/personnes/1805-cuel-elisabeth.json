@@ -1,0 +1,68 @@
+{
+  "sosa": 1805,
+  "generation": 10,
+  "nom": "Cuel",
+  "prenoms": "Elisabeth",
+  "sexe": "F",
+  "pere": 3610,
+  "mere": 3611,
+  "naissance": {
+    "date": "21 SEP 1627",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G221-9HG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G221-9HG",
+        "transcription": "Elisabeth Cuel : naissance 21 SEP 1627. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "21 SEP 1627",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G221-9HG",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G221-9HG",
+        "transcription": "Elisabeth Cuel : bapteme 21 SEP 1627. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 1804
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G221-9HG), non prouvé, à justifier. Autres graphies : Elisabetha Coilÿ. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

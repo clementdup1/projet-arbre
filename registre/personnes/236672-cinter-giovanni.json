@@ -1,0 +1,49 @@
+{
+  "sosa": 236672,
+  "generation": 17,
+  "nom": "Cinter",
+  "prenoms": "Giovanni",
+  "sexe": "M",
+  "pere": 473344,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1452",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRFG-KZP",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRFG-KZP",
+        "transcription": "Giovanni Cinter : naissance ABT 1452. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRFG-KZP), non prouvé, à justifier. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

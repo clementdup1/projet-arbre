@@ -1,0 +1,87 @@
+{
+  "sosa": 1060,
+  "generation": 10,
+  "nom": "Garot",
+  "prenoms": "Mathieu",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "1657",
+    "lieu": "prez-08",
+    "lieu_texte": "La Cerleau, Prez, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IG63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 MAR 1695",
+    "lieu": "prez-08",
+    "lieu_texte": "La Cerleau, Prez, Ardennes, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case II63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 1061
+  },
+  "deces": {
+    "date": "4 NOV 1738",
+    "lieu": "prez-08",
+    "lieu_texte": "Prez, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille DUPIN, case IG63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/PREZ/E 5 (1733-1742)",
+        "vue": "20",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "L'an de grâce mille sept cens trente huit le quatrième novembre est decedé subitement en cette paroisse Mathieu Garot vivant veuf de Catherine Parisot, cordonnier, aagé d'environ quatre vingt un an, lequel [le] cinquiesme dudit mois a été inhumé dans le cimetière de la susditte paroisse […] en presence des temoins qui ont signé avec nous. Signatures : Jacque Viart [?], Claude Garot, Arnoux Garot ; Drouin, curé.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « GAROT Mathieu » (2026-12-22)",
+    "Mariage avec Catherine Parisot absent de Prez au 1er MAR 1695 (E 2, vues 29-31) et début 1696 (vues 31-34) ; restent 1697-1702 et avant 1694. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

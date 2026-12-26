@@ -10,7 +10,7 @@
     "date": "26 MAY 1910",
     "lieu": "nederzwalm-hermelgem-be",
     "lieu_texte": "Nederzwalm-Hermelgem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -31,15 +31,36 @@
         "vue": "page imprimée 7302",
         "transcription": "DE GROOTE (Julien), Nderzwalm (Belgique), 26-05-10 - 13713x47-02",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, registres paroissiaux et état civil 1541-1920)",
+        "cote": "Microfilm 005891537, image 81/165, naissances 1910, acte n° 11",
+        "vue": "81",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89Q1-N3D6?i=80&cat=1482052",
+        "transcription": "Page gauche, 3e acte : marge « N° 11 … De Groote », texte nommant Juliaan Oscar ; l'index FamilySearch de l'image donne : Juliaan Oscar de Groot, né, père Isidore de Groot, mère Marie Emma Leÿman. Texte manuscrit lu en partie ; jour du mois en marge peu lisible (date reprise du relevé Prosapia).",
+        "personnes_citees": [
+          {
+            "nom": "Isidore De Groote",
+            "role": "père"
+          },
+          {
+            "nom": "Marie Emma Leyman",
+            "role": "mère"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
+    "date": "14 NOV 1944",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
+    "statut": "a_verifier",
     "sources": [],
     "conjoint": 11
   },
@@ -86,7 +107,8 @@
     "prénom dans l'acte : Juliaan Oscar ; MyHeritage le confondait avec un homonyme né à Gentbrugge le 2 août 1910 (2026-12-20)",
     "décès 12/09/1989 à Charmes : information familiale confirmée par Clément (2026-12-20)",
     "naturalisé français : répertoire des naturalisations (Gallica, p. 7302), dossier 13713 X 47 ; le « 02 » final est probablement le département de résidence (Aisne). Date de naturalisation 16 juillet 1948 selon l'index MyHeritage (2026-12-20)",
-    "PISTE : dossier de naturalisation n° 13713 X 47 (répertoire des naturalisations, Gallica https://gallica.bnf.fr/ark:/12148/bpt6k1569039p, p. 7302), en principe conservé aux Archives nationales ; peut contenir son acte de mariage avec Fernande Delsaux et des pièces d'état civil (2026-12-20)"
+    "PISTE : dossier de naturalisation n° 13713 X 47 (répertoire des naturalisations, Gallica https://gallica.bnf.fr/ark:/12148/bpt6k1569039p, p. 7302), en principe conservé aux Archives nationales ; peut contenir son acte de mariage avec Fernande Delsaux et des pièces d'état civil (2026-12-20)",
+    "Date indiquée par Clément (2026-12-20), indice non prouvé, lieu inconnu. Cohérent : Fernande 24 ans, naissance de Marie-Cécile en 1950, naturalisation de Julien en 1948 (probablement par mariage). Recherche du 2026-12-20 : aucun relevé Geneanet (arbres seulement) ; marge de la naissance de Fernande (1 E 126/4_10, n° 5, vue 3) : décès seulement ; AD Aisne : Bourguignon-sous-Montbavin 1923-1949 non en ligne. Pistes : mairie (Bourguignon-sous-Montbavin ?), dossier de naturalisation 13713 X 47. (2026-12-20)"
   ],
   "origine": {
     "myheritage": "I500143",

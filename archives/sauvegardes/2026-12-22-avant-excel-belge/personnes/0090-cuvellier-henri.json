@@ -1,0 +1,43 @@
+{
+  "sosa": 90,
+  "generation": 6,
+  "nom": "Cuvellier",
+  "prenoms": "Henri",
+  "sexe": "M",
+  "pere": 180,
+  "mere": 181,
+  "naissance": {
+    "date": "30 SEP 1844",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 91
+  },
+  "deces": {
+    "date": "27 OCT 1906",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500323"
+  },
+  "maj_le": "2026-12-19"
+}

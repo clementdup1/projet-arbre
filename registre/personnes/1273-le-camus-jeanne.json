@@ -1,0 +1,65 @@
+{
+  "sosa": 1273,
+  "generation": 10,
+  "nom": "Le Camus",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": 2546,
+  "mere": 2547,
+  "naissance": {
+    "date": "3 JUN 1684",
+    "lieu": "champvoisy-51",
+    "lieu_texte": "Champvoisy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 135/1",
+        "vue": "37",
+        "url": "https://archives.marne.fr/ark:/86869/5vd3g0whn2rz/337579d9-08ac-4f2c-91e4-6c9b70830350",
+        "transcription": "Le troisiesme jour du mois de juing audit an fut née Jeanne fille d'Aymery Camus tourneur et de Catherine Michon ses pere et mere, elle a esté baptisée le quatriesme jour. Parrain Jean Camus, vigneron à Passy-Grigny [?], marraine Jeanne Gobance [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "5 APR 1725",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "138",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/138",
+        "transcription": "Le cinq d'avril est décédée et a été inhumée le six Jeanne Camus agée d'environ quarante deux ans, femme de Claude Glavié tisserand et habitant en cette paroisse.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean François (Sergy, 5Mi1182 (1675-1753) vue 231, 23 NOV 1751), alors défunte. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : née à Champvoisy (Marne) le 3 JUN 1684 (2E135/1, 37/294), morte à Cierges le 5 APR 1725 (138/258), fille d'Aymery Le Camus (vers 1652-1716) et de Catherine Michon (vers 1647-1715) (dlhermitte1). (2026-12-25)",
+    "L'acte de décès écrit « Camus », sans « Le ». (2026-12-25)",
+    "« Camus » à son baptême et à son décès, jamais « Le Camus ». (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

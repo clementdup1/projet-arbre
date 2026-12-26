@@ -10,8 +10,19 @@
     "date": "1 MAY 1805",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Mater, registre ga13, a13-n65",
+        "url": "https://www.prosapia.be/Ra_ftxt_Mater8/ga13.htm#a13-n65",
+        "transcription": "geboorte-akte, 02/05/1805, Mater ; a13-n65, geborene, Sophia Marijns, °01-05-1805 ; vader, Josephus Maryns ; moeder, Maria Regina Delbecq | image : https://agatha.arch.be/data/images/517/517_9999_999_758257_000/0_0087",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": null,
@@ -42,7 +53,8 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "date et lieu de naissance cités dans son acte de mariage (Dikkelvenne 1836 n° 13) ; acte de naissance non vu (2026-12-20)"
+    "date et lieu de naissance cités dans son acte de mariage (Dikkelvenne 1836 n° 13) ; acte de naissance non vu (2026-12-20)",
+    "Prosapia p=190910 : https://www.prosapia.be/codigav2.php?p=190910 (2026-12-20)"
   ],
   "origine": {
     "cree_par": "maj"

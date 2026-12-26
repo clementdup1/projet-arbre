@@ -1,0 +1,165 @@
+{
+  "sosa": 308,
+  "generation": 8,
+  "nom": "David",
+  "prenoms": "Nicolas",
+  "sexe": "M",
+  "pere": 616,
+  "mere": 617,
+  "naissance": {
+    "date": "1 OCT 1749",
+    "lieu": "saint-gilles-51",
+    "lieu_texte": "Saint-Gilles, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 573/1",
+        "vue": "148",
+        "url": "https://archives.marne.fr/ark:/86869/vw10kqzs86m4/5b033eef-5708-40e8-9dfd-38387c90e5c6",
+        "transcription": "L'an de grace 1749 le 1er octobre […] baptisé le fils de Nicolas David charpentier et de Marguerite Marcoin ses pere et mere mariés ensemble de cette paroisse […] le nom de Nicolas, le parein a esté Nicolas David et la mareine Marie Louise David oncle et tante. (Jour de naissance non lu.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 NOV 1771",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "78",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/78",
+        "transcription": "[résumé de lecture] Nicolas David, charpentier, 22 ans, fils de défunt Nicolas David, charpentier, et de défunte Marguerite Marcoin [?], de droit de Saint-Gilles, diocèse de Reims, de fait de Coulonges ; Marie Louise Legros, 22 ans et demi [?], fille de Nicolas Legros, charbonnier, et de Marie Louise Legendre, de Fresnes.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas David",
+            "role": "père de l'époux, décédé",
+            "metier": "charpentier"
+          },
+          {
+            "nom": "Marguerite Marcoin [?]",
+            "role": "mère de l'époux, décédée"
+          },
+          {
+            "nom": "Nicolas Legros",
+            "role": "père de l'épouse",
+            "metier": "charbonnier"
+          },
+          {
+            "nom": "Marie Louise Legendre",
+            "role": "mère de l'épouse"
+          },
+          {
+            "nom": "Jean Antoine [?] David",
+            "role": "témoin, oncle de l'époux",
+            "metier": "charpentier"
+          },
+          {
+            "nom": "Joseph Legros",
+            "role": "témoin, frère de l'épouse",
+            "metier": "charbonnier"
+          },
+          {
+            "nom": "Adrien Legros",
+            "role": "témoin, oncle de l'épouse",
+            "metier": "charbonnier"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "7",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/7",
+        "transcription": "L'an mil sept cens soixante onze le cinq du mois de novembre… nicolas david charpentier agé de vingt deux ans, fils de defunct nicolas david vivant charpentier et de defunte marguerite marcoin, de droit de la paroisse de saint gilles diocese de Reims et de fait de celle de coulonges ; marie louise legros agée de vingt deux ans et demi, fille de de[funt] nicolas legros vivant charbonier et de marie louise le gendre de cette paroisse ; consentement de marie louise Legendre mere et tutrice de l'épouse.",
+        "personnes_citees": [
+          {
+            "nom": "Nicolas David",
+            "role": "père de l'époux, décédé",
+            "metier": "charpentier"
+          },
+          {
+            "nom": "Marguerite Marcoin",
+            "role": "mère de l'époux, décédée"
+          },
+          {
+            "nom": "Nicolas Legros",
+            "role": "père de l'épouse, décédé",
+            "metier": "charbonnier"
+          },
+          {
+            "nom": "Marie Louise Legendre",
+            "role": "mère et tutrice de l'épouse"
+          },
+          {
+            "nom": "Joseph Dequet",
+            "role": "tuteur de l'époux",
+            "metier": "meunier à Saint-Gilles"
+          },
+          {
+            "nom": "Jean Antoine David",
+            "role": "témoin, oncle de l'époux",
+            "metier": "charpentier"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 309
+  },
+  "deces": {
+    "date": "15 JUN 1813",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1810-1824)",
+        "vue": "37",
+        "url": "https://archives.aisne.fr/ark:/63271/vtacea4ee2ccc62e4b3/daogrp/0/37",
+        "transcription": "Acte du 16 juin 1813 : Nicolas David âgé de soixante trois ans leur père meunier […] époux en seconde noce de Marie Joseph Remiot survivante, mort en sa maison. Déclarants, ses fils : Nicolas David, 34 ans, charpentier ; Joseph et Médard David, majeurs, de Fresnes.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "meunier",
+    "charpentier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Âge (58 ans) cité au mariage de son fils sosa 154 (Fresnes-en-Tardenois, 10 juin 1805, 5Mi1175 vue 106) ; meunier à Fresnes, vivant à cette date. (2026-12-22)",
+    "Charpentier en 1771, meunier en 1805. Âge de 22 ans en 1771 (~1749), 58 ans en 1805 (~1747). (2026-12-22)",
+    "ATTENTION : le n° de vue 78 cité pour le mariage du 5 novembre 1771 est faux (la vue 78 porte des sépultures de 1781). Acte à relocaliser, sans doute vers les vues 1 à 12. (2026-12-22)",
+    "Mariage du 5 novembre 1771 relocalisé : la bonne vue est la 7 ; la source qui cite la vue 78 est une erreur. (2026-12-22)",
+    "L'acte de décès ne nomme pas Marie Louise Legros ; identité par le métier, l'âge et son fils Nicolas, charpentier. Remarié avec Marie Joseph Remiot. Piste Geneanet : baptisé le 1 OCT 1749 à Saint-Gilles (Marne), 2E 573/1 vue 148. (2026-12-24)",
+    "naissance : date « ABT 1747 » remplacée par « 1 OCT 1749 » (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

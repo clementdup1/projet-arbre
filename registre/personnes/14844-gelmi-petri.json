@@ -1,0 +1,67 @@
+{
+  "sosa": 14844,
+  "generation": 13,
+  "nom": "Gelmi",
+  "prenoms": "Petri",
+  "sexe": "M",
+  "pere": 29688,
+  "mere": 29689,
+  "naissance": {
+    "date": "ABT 1588",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2PZ-KDB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2PZ-KDB",
+        "transcription": "Petri Gelmi : naissance ABT 1588. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JUN 1611",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G2PZ-KDB",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G2PZ-KDB",
+        "transcription": "Mariage Petri Gelmi x Madalena Plotegher, 8 JUN 1611. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 14845
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G2PZ-KDB), non prouvé, à justifier. Autres graphies : Piero Gielm. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

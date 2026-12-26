@@ -1,0 +1,58 @@
+{
+  "sosa": 386,
+  "generation": 8,
+  "nom": "Roch",
+  "prenoms": "Antoine François",
+  "sexe": "M",
+  "pere": 772,
+  "mere": 773,
+  "naissance": {
+    "date": "22 MAR 1724",
+    "lieu": "sancey-25",
+    "lieu_texte": "Sancey-le-Grand, Sancey, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 JAN 1754",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": [],
+    "conjoint": 387
+  },
+  "deces": {
+    "date": "7 FEB 1807",
+    "lieu": "provenchere-25",
+    "lieu_texte": "Provenchère, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Antoine François ROCH | Type de document : Naissance | Nom : Antoine François ROCH | Naissance : 22 mar 1724ogne-Franche-Comté, France | Notes : p et m : Jean François Pepiot et Antoinette Girardot | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    },
+    {
+      "collection": "France, Index de l'état civil",
+      "type_probable": "autre",
+      "texte": "Anne Généreuse ROCH | Type de document : Naissance | Nom : Anne Généreuse ROCH | Naissance : 30 oct 1763 Bourgogne-Franche-Comté, Francean Claude ROCH | famille_parrain : Anne PERROT | Reference Number : 113300135392919189 | Notes : 304 | Source : Centre d'Entraide Généalogique de Franche Comté (CEGFC)",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500342"
+  },
+  "maj_le": "2026-12-19"
+}

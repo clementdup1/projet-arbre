@@ -1,0 +1,38 @@
+{
+  "sosa": 3061,
+  "generation": 11,
+  "nom": "Galand",
+  "prenoms": "Claire",
+  "sexe": "F",
+  "pere": 6122,
+  "mere": 6123,
+  "naissance": {
+    "date": "26 SEP 1656",
+    "lieu": "abancourt-59",
+    "lieu_texte": "Abancourt, Nord, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3060
+  },
+  "deces": {
+    "date": "EST 5 OCT 1728",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500509"
+  },
+  "maj_le": "2026-12-19"
+}

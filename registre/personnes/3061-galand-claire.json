@@ -18,11 +18,23 @@
     "voir": 3060
   },
   "deces": {
-    "date": "EST 5 OCT 1728",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "15 OCT 1728",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "47",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/a1aabada-4c31-44be-b609-7fed958bcfb0",
+        "transcription": "[15 octobre 1728] obiit C[lara] Galan [?], vidua Guillelmi Dehordain.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +42,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « EST 5 OCT 1728 » remplacée par « 15 OCT 1728 » (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500509"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

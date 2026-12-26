@@ -8,10 +8,22 @@
   "mere": 775,
   "naissance": {
     "date": "11 NOV 1724",
-    "lieu": "les-terre-de-chaux-25",
-    "lieu_texte": "Les Terre-de-Chaux, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "chaux-les-chatillon-25",
+    "lieu_texte": "Chaux-lès-Châtillon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chaux-lès-Châtillon, B 1699-1743",
+        "vue": "103",
+        "url": "https://archives.doubs.fr/ark:/25993/4s8cqk6vxwt0/a3fe2ac2-73f2-48af-9b5a-1696a43be5ee",
+        "transcription": "Peseux, 1724 : Jeanne Antoine Justine, fille de Nicolas Joseph Huguenot et de Jeanne Baptiste Jacquot, conjoints, de Peseux, née et baptisée le 11 novembre 1724 ; parrain Pierre Delagrange, marraine Jeanne Antoine Jacquot (acte en latin).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -20,9 +32,21 @@
   "deces": {
     "date": "18 FEB 1782",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1760-1790",
+        "vue": "121",
+        "url": "https://archives.doubs.fr/ark:/25993/dtf8k0n2lwhs/a368fccc-e5f6-472c-ac3d-1da9a8083388",
+        "transcription": "Jeanne Antoine Justine Huguenot, femme d'Antoine [François] Roch, laboureur à Provenchère, âgée de cinquante-huit ans, est morte le dix-huit du mois de février 1782 ; inhumée le vingt.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -42,5 +66,5 @@
   "origine": {
     "myheritage": "I500343"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

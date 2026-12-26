@@ -1,0 +1,40 @@
+{
+  "sosa": 157,
+  "generation": 7,
+  "nom": "Chatelin",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 156
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "décédée avant le 28 déc 1831, en son vivant domiciliée à Sérée, Saint-André (Nièvre) ; acte de mariage de son fils sosa 78 (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500537"
+  },
+  "maj_le": "2026-12-21"
+}

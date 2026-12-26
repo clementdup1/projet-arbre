@@ -10,6 +10,10 @@
     ],
     "details": [
       "Villeret"
+    ],
+    "geo": [
+      47.15775,
+      7.018
     ]
   },
   "abancourt-59": {
@@ -21,7 +25,11 @@
     "variantes": [
       "Abancourt, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2367,
+      3.2087
+    ]
   },
   "anneux-59": {
     "id": "anneux-59",
@@ -32,7 +40,11 @@
     "variantes": [
       "Anneux, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.1556,
+      3.123
+    ]
   },
   "aubencheul-au-bac-59": {
     "id": "aubencheul-au-bac-59",
@@ -43,7 +55,11 @@
     "variantes": [
       "Aubencheul-au-Bac, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2518,
+      3.1641
+    ]
   },
   "belfort-90": {
     "id": "belfort-90",
@@ -65,10 +81,16 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Laviolette, Belleherbe, Doubs, France"
+      "Laviolette, Belleherbe, Doubs, France",
+      "Belleherbe, Doubs, France",
+      "Droitfontaine, Belleherbe, Doubs, France"
     ],
     "details": [
       "Laviolette"
+    ],
+    "geo": [
+      47.2659,
+      6.6533
     ]
   },
   "berne-ch": {
@@ -78,7 +100,8 @@
     "code_dep": null,
     "pays": "Suisse",
     "variantes": [
-      "Ocourt, Berne, Suisse"
+      "Ocourt, Berne, Suisse",
+      "Villeret, Berne, Suisse"
     ],
     "details": [
       "Ocourt"
@@ -95,7 +118,11 @@
       "Beuvardes, Aisne, Hauts-De-France, France",
       "Beuvardes, Aisne, Hauts-de-France, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.1278,
+      3.4884
+    ]
   },
   "blecourt-59": {
     "id": "blecourt-59",
@@ -106,7 +133,11 @@
     "variantes": [
       "Blécourt, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2176,
+      3.2134
+    ]
   },
   "bourgignon-sous-montbavin-02": {
     "id": "bourgignon-sous-montbavin-02",
@@ -128,7 +159,11 @@
     "variantes": [
       "Bourguignon-sous-Montbavin, Aisne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.528,
+      3.5389
+    ]
   },
   "bourlon-62": {
     "id": "bourlon-62",
@@ -139,7 +174,11 @@
     "variantes": [
       "Bourlon, Pas-de-Calais, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.181,
+      3.1239
+    ]
   },
   "bouverans-25": {
     "id": "bouverans-25",
@@ -148,9 +187,14 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Bouvérans, Doubs, France"
+      "Bouvérans, Doubs, France",
+      "Bouverans, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      46.8413,
+      6.2152
+    ]
   },
   "chalons-en-champagne-51": {
     "id": "chalons-en-champagne-51",
@@ -163,11 +207,16 @@
       "Châlons-En-Champagne, Marne, Grand Est, France",
       "Châlons-en-Champagne, Marne, Champagne-Ardenne, France",
       "Châlons-sur-Marne, Champagne, France",
-      "Châlons-sur-Marne, Marne, France"
+      "Châlons-sur-Marne, Marne, France",
+      "Châlons-en-Champagne, Marne, France"
     ],
     "details": [
       "Chalon sur marne",
       "Châlons-sur-Marne"
+    ],
+    "geo": [
+      48.9656,
+      4.3801
     ]
   },
   "chamesol-25": {
@@ -183,7 +232,11 @@
       "Chamesol, Doubs, France",
       "Chamesol, Doubs, Franche-Comté, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3434,
+      6.8499
+    ]
   },
   "charmauvillers-25": {
     "id": "charmauvillers-25",
@@ -205,7 +258,11 @@
     "variantes": [
       "Charmes, Aisne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.6524,
+      3.3834
+    ]
   },
   "charquemont-25": {
     "id": "charquemont-25",
@@ -221,6 +278,10 @@
     ],
     "details": [
       "Charquemont (EC)"
+    ],
+    "geo": [
+      47.2017,
+      6.8485
     ]
   },
   "cierges-02": {
@@ -230,9 +291,14 @@
     "code_dep": "02",
     "pays": "France",
     "variantes": [
-      "Cierges, Aisne, Hauts-de-France, France"
+      "Cierges, Aisne, Hauts-de-France, France",
+      "Cierges, Aisne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.1659,
+      3.6022
+    ]
   },
   "corgemont-ch": {
     "id": "corgemont-ch",
@@ -243,7 +309,11 @@
     "variantes": [
       "Corgémont, Canton de Bern, Suisse"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.19475,
+      7.14478
+    ]
   },
   "courtefontaine-25": {
     "id": "courtefontaine-25",
@@ -252,9 +322,14 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Courtefontaine, Doubs, Franche-Comté, France"
+      "Courtefontaine, Doubs, Franche-Comté, France",
+      "Courtefontaine, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3191,
+      6.914
+    ]
   },
   "couvonges-55": {
     "id": "couvonges-55",
@@ -277,7 +352,11 @@
     "variantes": [
       "Dampjoux, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3386,
+      6.7454
+    ]
   },
   "damprichard-25": {
     "id": "damprichard-25",
@@ -289,7 +368,11 @@
       "Damprichard, Doubs, Bourgogne-Franche-Comté, France",
       "Damprichard, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.238,
+      6.8796
+    ]
   },
   "doubs-84": {
     "id": "doubs-84",
@@ -313,7 +396,11 @@
     "variantes": [
       "Dury, Pas-De-Calais, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2498,
+      3.0026
+    ]
   },
   "epinoy-62": {
     "id": "epinoy-62",
@@ -323,10 +410,16 @@
     "pays": "France",
     "variantes": [
       "Epinoy, Épinoy, Pas-de-Calais, Hauts-de-France, France",
-      "Épinoy, Pas-de-Calais, Hauts-de-France, France"
+      "Épinoy, Pas-de-Calais, Hauts-de-France, France",
+      "Epinoy, Pas-de-Calais, France",
+      "Épinoy, Pas-de-Calais, France"
     ],
     "details": [
       "Epinoy"
+    ],
+    "geo": [
+      50.2322,
+      3.1616
     ]
   },
   "fere-en-tardenois-02": {
@@ -336,10 +429,16 @@
     "code_dep": "02",
     "pays": "France",
     "variantes": [
-      "Fére, Fère-en-Tardenois, Aisne, Hauts-de-France, France"
+      "Fére, Fère-en-Tardenois, Aisne, Hauts-de-France, France",
+      "Fère en Tardenois, Aisne, France",
+      "Fère-en-Tardenois, Aisne, France"
     ],
     "details": [
       "Fére"
+    ],
+    "geo": [
+      49.1833,
+      3.5126
     ]
   },
   "folgaria-it": {
@@ -349,10 +448,28 @@
     "code_dep": null,
     "pays": "Italie",
     "variantes": [
-      "Santa Cristina, Serrada, Folgaria, Trento, Trentino-Alto Adige, Italy"
+      "Santa Cristina, Serrada, Folgaria, Trento, Trentino-Alto Adige, Italy",
+      "Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+      "Santa Cristina, Serrada, Folgaria, Trentin-Haut-Adige, Italie",
+      "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+      "Mezzaselva, Folgaria, Trentin-Haut-Adige, Italie",
+      "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+      "Nocchi, Folgaria, Trentin-Haut-Adige, Italie",
+      "Folgaria, Trentin-Haut-Adige, Italie",
+      "Girardi di Sopra, Folgaria, Trentin-Haut-Adige, Italie",
+      "Guardia, Folgaria, Trentin-Haut-Adige, Italie",
+      "Costa, Folgaria, Trentin-Haut-Adige, Italie",
+      "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+      "Mezzomonte, Folgaria, Trentin-Haut-Adige, Italie",
+      "Buse, Folgaria, Trentin-Haut-Adige, Italie",
+      "Erspameri, Folgaria, Trentin-Haut-Adige, Italie"
     ],
     "details": [
       "Santa Cristina, Serrada"
+    ],
+    "geo": [
+      45.90259,
+      11.18662
     ]
   },
   "foulzy-08": {
@@ -364,7 +481,11 @@
     "variantes": [
       "Foulzy, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.85414,
+      4.37678
+    ]
   },
   "fournet-blancheroche-25": {
     "id": "fournet-blancheroche-25",
@@ -375,7 +496,11 @@
     "variantes": [
       "Fournet-Blancheroche, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.1649,
+      6.8249
+    ]
   },
   "frances-08": {
     "id": "frances-08",
@@ -398,9 +523,14 @@
     "pays": "France",
     "variantes": [
       "Fresnes-en-Tardenois, Aisne, France",
-      "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France"
+      "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
+      "Fresnes en Tardenois, Aisne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.1448,
+      3.5511
+    ]
   },
   "geneve-ch": {
     "id": "geneve-ch",
@@ -411,7 +541,11 @@
     "variantes": [
       "Geneve, Suisse"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      46.20176,
+      6.1466
+    ]
   },
   "gentbrugge-be": {
     "id": "gentbrugge-be",
@@ -433,7 +567,11 @@
     "variantes": [
       "Goeulzin, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.3161,
+      3.1011
+    ]
   },
   "goumois-25": {
     "id": "goumois-25",
@@ -447,6 +585,10 @@
     ],
     "details": [
       "Montbaron"
+    ],
+    "geo": [
+      47.2662,
+      6.94
     ]
   },
   "goussancourt-02": {
@@ -469,7 +611,11 @@
     "variantes": [
       "Graincourt-lès-Havrincourt, Pas-de-Calais,France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.1442,
+      3.1021
+    ]
   },
   "grand-charmont-25": {
     "id": "grand-charmont-25",
@@ -491,9 +637,14 @@
     "variantes": [
       "Grand'Combe-des-Bois, Doubs, Bourgogne-Franche-Comté, France",
       "Grand'Combe-des-Bois, Doubs, Franche-Comté, France",
-      "Grand’Combe-des-Bois, Doubs, France"
+      "Grand’Combe-des-Bois, Doubs, France",
+      "Grand'Combe-des-Bois, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.1329,
+      6.7794
+    ]
   },
   "guincourt-08": {
     "id": "guincourt-08",
@@ -504,7 +655,11 @@
     "variantes": [
       "Guincourt, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.5576,
+      4.6302
+    ]
   },
   "haynecourt-59": {
     "id": "haynecourt-59",
@@ -513,9 +668,14 @@
     "code_dep": "59",
     "pays": "France",
     "variantes": [
-      "Haynecourt, Nord, France"
+      "Haynecourt, Nord, France",
+      "Haynecourt"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2081,
+      3.1564
+    ]
   },
   "italie-autriche-xx": {
     "id": "italie-autriche-xx",
@@ -549,7 +709,11 @@
       "Le Barboux - 25210 - Doubs, Région Franche-Comté, France",
       "Le Barboux, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.1219,
+      6.7207
+    ]
   },
   "le-locle-ch": {
     "id": "le-locle-ch",
@@ -560,7 +724,11 @@
     "variantes": [
       "Le Locle, Canton de Neuchatel , Suisse"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.05559,
+      6.74545
+    ]
   },
   "lenz-autriche-at": {
     "id": "lenz-autriche-at",
@@ -571,7 +739,11 @@
     "variantes": [
       "Lenz Autriche, Autriche"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      48.3059,
+      14.2862
+    ]
   },
   "les-ecorces-25": {
     "id": "les-ecorces-25",
@@ -585,6 +757,10 @@
     ],
     "details": [
       "Ecorces"
+    ],
+    "geo": [
+      47.2053,
+      6.799
     ]
   },
   "les-fontenelles-25": {
@@ -597,7 +773,11 @@
       "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
       "Les Fontenelles, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.1925,
+      6.7535
+    ]
   },
   "les-plains-et-grands-essarts-25": {
     "id": "les-plains-et-grands-essarts-25",
@@ -607,9 +787,14 @@
     "pays": "France",
     "variantes": [
       "Les Plains-et-Grands-Essarts, Doubs, Bourgogne-Franche-Comté, France",
-      "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France"
+      "Les Plains-et-Grands-Essarts, Doubs, Franche-Comté, France",
+      "Les Plains-et-Grands-Essarts, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3025,
+      6.8954
+    ]
   },
   "les-terre-de-chaux-25": {
     "id": "les-terre-de-chaux-25",
@@ -620,7 +805,11 @@
     "variantes": [
       "Les Terre-de-Chaux, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3151,
+      6.7327
+    ]
   },
   "liart-08": {
     "id": "liart-08",
@@ -632,7 +821,11 @@
       "Liart, Ardennes, Champagne-Ardenne, France",
       "Liart, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.7608,
+      4.3426
+    ]
   },
   "logny-bogny-08": {
     "id": "logny-bogny-08",
@@ -643,7 +836,11 @@
     "variantes": [
       "Logny-Bogny, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.7739,
+      4.3865
+    ]
   },
   "luisans-25": {
     "id": "luisans-25",
@@ -654,7 +851,11 @@
     "variantes": [
       "Luisans, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.1077,
+      6.5663
+    ]
   },
   "maiche-25": {
     "id": "maiche-25",
@@ -666,7 +867,11 @@
       "Maîche, Doubs, Bourgogne-Franche-Comté, France",
       "Maîche, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.2412,
+      6.7915
+    ]
   },
   "mont-de-vougney-25": {
     "id": "mont-de-vougney-25",
@@ -689,7 +894,11 @@
       "Montbéliard, Doubs, Bourgogne-Franche-Comté, France",
       "Montbéliard, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.5168,
+      6.7834
+    ]
   },
   "neuchatel-ch": {
     "id": "neuchatel-ch",
@@ -702,6 +911,10 @@
     ],
     "details": [
       "La Chaux-de-Fonds"
+    ],
+    "geo": [
+      46.98958,
+      6.92926
     ]
   },
   "oisy-le-verger-62": {
@@ -713,7 +926,11 @@
     "variantes": [
       "Oisy-le-Verger, Pas-de-Calais"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2494,
+      3.1147
+    ]
   },
   "peseux-25": {
     "id": "peseux-25",
@@ -724,7 +941,11 @@
     "variantes": [
       "Péseux, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3173,
+      6.6872
+    ]
   },
   "pont-de-roide-25": {
     "id": "pont-de-roide-25",
@@ -735,7 +956,11 @@
     "variantes": [
       "Pont-de-Roide, Doubs, Franche-Comté, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.3872,
+      6.7657
+    ]
   },
   "provenchere-25": {
     "id": "provenchere-25",
@@ -745,9 +970,14 @@
     "pays": "France",
     "variantes": [
       "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-      "Provenchère, Franche-Comté, France"
+      "Provenchère, Franche-Comté, France",
+      "Provenchère, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.2897,
+      6.6464
+    ]
   },
   "province-de-namur-be": {
     "id": "province-de-namur-be",
@@ -771,7 +1001,11 @@
     "variantes": [
       "Reims, Marne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.2535,
+      4.0551
+    ]
   },
   "rovereto-it": {
     "id": "rovereto-it",
@@ -782,11 +1016,17 @@
     "variantes": [
       "Rovereto, Trentin-Haut-Adige, Italie",
       "Sacco, Rovereto, Trento, Italia",
-      "San Marco Evangelista, Rovereto, Trento, Italy"
+      "San Marco Evangelista, Rovereto, Trento, Italy",
+      "San Giovanni Battista, Sacco, Rovereto, Trentin-Haut-Adige, Italie",
+      "San Giovanni Battista, Rovereto, Trentin-Haut-Adige, Italie"
     ],
     "details": [
       "Sacco",
       "San Marco Evangelista"
+    ],
+    "geo": [
+      45.88655,
+      11.04524
     ]
   },
   "saignelegier-ch": {
@@ -796,10 +1036,15 @@
     "code_dep": null,
     "pays": "Suisse",
     "variantes": [
-      "Vatenalvre, Saignelégier, Canton du Jura, Suisse"
+      "Vatenalvre, Saignelégier, Canton du Jura, Suisse",
+      "Saignelégier, Suisse"
     ],
     "details": [
       "Vatenalvre"
+    ],
+    "geo": [
+      47.2558,
+      6.99636
     ]
   },
   "saint-andree-58": {
@@ -822,7 +1067,11 @@
     "variantes": [
       "Saint-Imier, Canton de Bern, Suisse"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.15178,
+      6.9972
+    ]
   },
   "saint-jorioz-74": {
     "id": "saint-jorioz-74",
@@ -831,9 +1080,14 @@
     "code_dep": "74",
     "pays": "France",
     "variantes": [
-      "Saint-Jorioz, Haute-Savoie, France"
+      "Saint-Jorioz, Haute-Savoie, France",
+      "Saint Jorioz, Haute-Savoie, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      45.8247,
+      6.1496
+    ]
   },
   "sainte-menehould-51": {
     "id": "sainte-menehould-51",
@@ -842,9 +1096,14 @@
     "code_dep": "51",
     "pays": "France",
     "variantes": [
-      "Sainte-Menehould, Marne, France"
+      "Sainte-Menehould, Marne, France",
+      "La Grange-aux-Bois, Sainte-Menehould, Marne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.0844,
+      4.9351
+    ]
   },
   "sancey-25": {
     "id": "sancey-25",
@@ -868,7 +1127,11 @@
     "variantes": [
       "Sancourt, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2134,
+      3.1906
+    ]
   },
   "saulces-monclin-08": {
     "id": "saulces-monclin-08",
@@ -880,7 +1143,11 @@
       "Saulces-Monclin, Ardennes, France",
       "Saulces-Monclin, Ardennes, Grand Est, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.5732,
+      4.5094
+    ]
   },
   "seloncourt-25": {
     "id": "seloncourt-25",
@@ -891,7 +1158,11 @@
     "variantes": [
       "Seloncourt, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.4558,
+      6.865
+    ]
   },
   "sermiers-51": {
     "id": "sermiers-51",
@@ -924,9 +1195,14 @@
     "code_dep": "08",
     "pays": "France",
     "variantes": [
-      "Signy-l'Abbaye, Ardennes, Grand Est, France"
+      "Signy-l'Abbaye, Ardennes, Grand Est, France",
+      "Signy-l'Abbaye, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.7015,
+      4.4004
+    ]
   },
   "terragnolo-it": {
     "id": "terragnolo-it",
@@ -935,9 +1211,14 @@
     "code_dep": null,
     "pays": "Italie",
     "variantes": [
-      "Terragnolo, Trento, Trentino-Alto Adige, Italy"
+      "Terragnolo, Trento, Trentino-Alto Adige, Italy",
+      "Terragnolo, Trentin-Haut-Adige, Italie"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      45.86525,
+      11.17742
+    ]
   },
   "thin-le-moutier-08": {
     "id": "thin-le-moutier-08",
@@ -947,9 +1228,14 @@
     "pays": "France",
     "variantes": [
       "Thin-le-Moutier, Ardennes, Grand Est, France",
-      "Thin-le-Moutier, France"
+      "Thin-le-Moutier, France",
+      "Thin-le-Moutier, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.7162,
+      4.5134
+    ]
   },
   "tirol-at": {
     "id": "tirol-at",
@@ -969,10 +1255,17 @@
     "code_dep": null,
     "pays": "Italie",
     "variantes": [
-      "San Mauro Abate, Trambileno, Trento, Italie"
+      "San Mauro Abate, Trambileno, Trento, Italie",
+      "Trambileno, Trentin-Haut-Adige, Italie",
+      "San Mauro, Moscheri, Trambileno, Trentin-Haut-Adige, Italie",
+      "Vanza, Trambileno, Trentin-Haut-Adige, Italie"
     ],
     "details": [
       "San Mauro Abate"
+    ],
+    "geo": [
+      45.83485,
+      11.13921
     ]
   },
   "travers-ch": {
@@ -996,7 +1289,11 @@
       "Urtière, 25470, Doubs, France",
       "Urtière, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.2588,
+      6.9225
+    ]
   },
   "valentigney-25": {
     "id": "valentigney-25",
@@ -1005,9 +1302,14 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Valentigney, Doubs,  France"
+      "Valentigney, Doubs,  France",
+      "Valentigney, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.464,
+      6.8243
+    ]
   },
   "viel-saint-remy-08": {
     "id": "viel-saint-remy-08",
@@ -1016,9 +1318,14 @@
     "code_dep": "08",
     "pays": "France",
     "variantes": [
-      "Viel-Saint-Remy, Ardennes, Grand Est, France"
+      "Viel-Saint-Remy, Ardennes, Grand Est, France",
+      "Viel-Saint-Remy, Ardennes, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.633,
+      4.4822
+    ]
   },
   "vieux-charmont-25": {
     "id": "vieux-charmont-25",
@@ -1027,9 +1334,14 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Vieux-Charmont, Doubs, Franche-Comté, France"
+      "Vieux-Charmont, Doubs, Franche-Comté, France",
+      "Vieux-Charmont, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.525,
+      6.8431
+    ]
   },
   "villejuif-75": {
     "id": "villejuif-75",
@@ -1038,9 +1350,14 @@
     "code_dep": "75",
     "pays": "France",
     "variantes": [
-      "Villejuif [?], Seine, France"
+      "Villejuif [?], Seine, France",
+      "Villejuif, Seine, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      48.82661,
+      2.35714
+    ]
   },
   "villeret-ch": {
     "id": "villeret-ch",
@@ -1055,14 +1372,20 @@
   },
   "villers-sur-fere-02": {
     "id": "villers-sur-fere-02",
-    "commune": "Villers Sur Fáere",
-    "departement": null,
-    "code_dep": null,
-    "pays": null,
+    "commune": "Villers-sur-Fère",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
     "variantes": [
-      "Villers Sur Fáere"
+      "Villers Sur Fáere",
+      "Villers-sur-Fère, Aisne, France",
+      "Villers sur Fère, Aisne, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.1679,
+      3.5302
+    ]
   },
   "virginy-51": {
     "id": "virginy-51",
@@ -1074,7 +1397,11 @@
       "Virginy, Marne, France",
       "Virginy, Marne, Grand Est, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      49.1665,
+      4.7612
+    ]
   },
   "volano-it": {
     "id": "volano-it",
@@ -1098,7 +1425,11 @@
     "variantes": [
       "Wasnes-au-Bac, Nord, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.2696,
+      3.2528
+    ]
   },
   "nederzwalm-hermelgem-be": {
     "id": "nederzwalm-hermelgem-be",
@@ -1109,7 +1440,11 @@
     "variantes": [
       "Nederzwalm-Hermelgem, Flandre-Orientale, Belgique"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.88669,
+      3.68807
+    ]
   },
   "dikkelvenne-be": {
     "id": "dikkelvenne-be",
@@ -1120,7 +1455,11 @@
     "variantes": [
       "Dikkelvenne, Flandre-Orientale, Belgique"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.91767,
+      3.68945
+    ]
   },
   "meilegem-be": {
     "id": "meilegem-be",
@@ -1131,7 +1470,11 @@
     "variantes": [
       "Meilegem, Flandre-Orientale, Belgique"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.90519,
+      3.69929
+    ]
   },
   "baaigem-be": {
     "id": "baaigem-be",
@@ -1142,7 +1485,11 @@
     "variantes": [
       "Baaigem, Flandre-Orientale, Belgique"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.93095,
+      3.72194
+    ]
   },
   "mater-be": {
     "id": "mater-be",
@@ -1153,7 +1500,11 @@
     "variantes": [
       "Mater, Flandre-Orientale, Belgique"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.8429,
+      3.66365
+    ]
   },
   "sint-maria-horebeke-be": {
     "id": "sint-maria-horebeke-be",
@@ -1162,9 +1513,14 @@
     "code_dep": null,
     "pays": "Belgique",
     "variantes": [
-      "Sint-Maria-Horebeke, Flandre-Orientale, Belgique"
+      "Sint-Maria-Horebeke, Flandre-Orientale, Belgique",
+      "Sint-Maria-Horebeke, Belgique"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      50.83834,
+      3.68751
+    ]
   },
   "besancon-25": {
     "id": "besancon-25",
@@ -1175,6 +1531,1647 @@
     "variantes": [
       "Besançon, Doubs, France"
     ],
-    "details": []
+    "details": [],
+    "geo": [
+      47.2602,
+      6.0123
+    ]
+  },
+  "villeret-suisse-xx": {
+    "id": "villeret-suisse-xx",
+    "commune": "Villeret (Suisse)",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Villeret (Suisse)"
+    ],
+    "details": [],
+    "geo": [
+      47.15828,
+      7.01777
+    ]
+  },
+  "villejuif-94": {
+    "id": "villejuif-94",
+    "commune": "Villejuif",
+    "departement": "Val-de-Marne",
+    "code_dep": "94",
+    "pays": "France",
+    "variantes": [
+      "Villejuif, Val-de-Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      48.7934,
+      2.3603
+    ]
+  },
+  "reuves-51": {
+    "id": "reuves-51",
+    "commune": "Reuves",
+    "departement": "Marne",
+    "code_dep": "51",
+    "pays": "France",
+    "variantes": [
+      "Reuves, Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      48.7978,
+      3.8015
+    ]
+  },
+  "laon-02": {
+    "id": "laon-02",
+    "commune": "Laon",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Laon, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.5711,
+      3.613
+    ]
+  },
+  "librecy-08": {
+    "id": "librecy-08",
+    "commune": "Librecy",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Librecy, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.71077,
+      4.41173
+    ]
+  },
+  "bourg-et-comin-02": {
+    "id": "bourg-et-comin-02",
+    "commune": "Bourg-et-Comin",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Bourg-et-Comin, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.4038,
+      3.6565
+    ]
+  },
+  "schelderode-be": {
+    "id": "schelderode-be",
+    "commune": "Schelderode",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Schelderode, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.96988,
+      3.71319
+    ]
+  },
+  "gavere-be": {
+    "id": "gavere-be",
+    "commune": "Gavere",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Gavere, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.9293,
+      3.68635
+    ]
+  },
+  "asper-be": {
+    "id": "asper-be",
+    "commune": "Asper",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Asper, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.91353,
+      3.65175
+    ]
+  },
+  "vlierzele-be": {
+    "id": "vlierzele-be",
+    "commune": "Vlierzele",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Vlierzele, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.93156,
+      3.89756
+    ]
+  },
+  "berchem-be": {
+    "id": "berchem-be",
+    "commune": "Berchem",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Berchem, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.86492,
+      4.29467
+    ]
+  },
+  "volkegem-be": {
+    "id": "volkegem-be",
+    "commune": "Volkegem",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Volkegem, Flandre-Orientale, Belgique",
+      "Volkegem, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.83894,
+      3.64341
+    ]
+  },
+  "beerlegem-be": {
+    "id": "beerlegem-be",
+    "commune": "Beerlegem",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Beerlegem, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.90581,
+      3.7159
+    ]
+  },
+  "melsen-be": {
+    "id": "melsen-be",
+    "commune": "Melsen",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Melsen, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.95793,
+      3.69288
+    ]
+  },
+  "zingem-be": {
+    "id": "zingem-be",
+    "commune": "Zingem",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Zingem, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.90393,
+      3.65379
+    ]
+  },
+  "scheldewindeke-be": {
+    "id": "scheldewindeke-be",
+    "commune": "Scheldewindeke",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Scheldewindeke, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.93814,
+      3.78478
+    ]
+  },
+  "zwijnaarde-be": {
+    "id": "zwijnaarde-be",
+    "commune": "Zwijnaarde",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Zwijnaarde, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      51.00047,
+      3.71618
+    ]
+  },
+  "laarne-be": {
+    "id": "laarne-be",
+    "commune": "Laarne",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Laarne, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      51.02966,
+      3.85047
+    ]
+  },
+  "merelbeke-be": {
+    "id": "merelbeke-be",
+    "commune": "Merelbeke",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Merelbeke, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.99429,
+      3.74591
+    ]
+  },
+  "oosterzele-be": {
+    "id": "oosterzele-be",
+    "commune": "Oosterzele",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Oosterzele, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.93615,
+      3.7941
+    ]
+  },
+  "elene-be": {
+    "id": "elene-be",
+    "commune": "Elene",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Elene, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.89079,
+      3.80785
+    ]
+  },
+  "welden-be": {
+    "id": "welden-be",
+    "commune": "Welden",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Welden, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.8791,
+      3.65366
+    ]
+  },
+  "melden-be": {
+    "id": "melden-be",
+    "commune": "Melden",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Melden, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.81555,
+      3.56554
+    ]
+  },
+  "bottelare-be": {
+    "id": "bottelare-be",
+    "commune": "Bottelare",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Bottelare, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.96352,
+      3.75527
+    ]
+  },
+  "munte-be": {
+    "id": "munte-be",
+    "commune": "Munte",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Munte, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.94525,
+      3.74455
+    ]
+  },
+  "sint-denijs-westrem-be": {
+    "id": "sint-denijs-westrem-be",
+    "commune": "Sint-Denijs-Westrem",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Sint-Denijs-Westrem, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      51.01994,
+      3.66768
+    ]
+  },
+  "paulatem-be": {
+    "id": "paulatem-be",
+    "commune": "Paulatem",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Paulatem, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.89638,
+      3.71485
+    ]
+  },
+  "semmerzake-be": {
+    "id": "semmerzake-be",
+    "commune": "Semmerzake",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Semmerzake, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.94315,
+      3.66352
+    ]
+  },
+  "astene-be": {
+    "id": "astene-be",
+    "commune": "Astene",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Astene, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.98455,
+      3.56282
+    ]
+  },
+  "ertvelde-be": {
+    "id": "ertvelde-be",
+    "commune": "Ertvelde",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Ertvelde, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      51.17935,
+      3.74718
+    ]
+  },
+  "assenede-be": {
+    "id": "assenede-be",
+    "commune": "Assenede",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Assenede, Flandre-Orientale, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      51.22759,
+      3.75329
+    ]
+  },
+  "les-fourgs-25": {
+    "id": "les-fourgs-25",
+    "commune": "Les Fourgs",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Les Fourgs, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      46.84,
+      6.4163
+    ]
+  },
+  "gaudoncourt-88": {
+    "id": "gaudoncourt-88",
+    "commune": "Gaudoncourt",
+    "departement": "Vosges",
+    "code_dep": "88",
+    "pays": "France",
+    "variantes": [
+      "Gaudoncourt, Vosges, France"
+    ],
+    "details": [],
+    "geo_echec": "2026-12-25"
+  },
+  "saint-andre-en-morvan-58": {
+    "id": "saint-andre-en-morvan-58",
+    "commune": "Saint-André-en-Morvan",
+    "departement": "Nièvre",
+    "code_dep": "58",
+    "pays": "France",
+    "variantes": [
+      "Saint-André-en-Morvan, Nièvre, France"
+    ],
+    "details": [],
+    "geo": [
+      47.3979,
+      3.8569
+    ]
+  },
+  "namur-be": {
+    "id": "namur-be",
+    "commune": "Namur",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Gros-Fays, Namur, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      50.46653,
+      4.86619
+    ]
+  },
+  "gros-fays-be": {
+    "id": "gros-fays-be",
+    "commune": "Gros-Fays",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Gros-Fays, Belgique",
+      "Gros Fays, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.86952,
+      4.98309
+    ]
+  },
+  "wagnon-08": {
+    "id": "wagnon-08",
+    "commune": "Wagnon",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Wagnon, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.6442,
+      4.455
+    ]
+  },
+  "novion-porcien-08": {
+    "id": "novion-porcien-08",
+    "commune": "Novion-Porcien",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Novion-Porcien, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.5946,
+      4.4342
+    ]
+  },
+  "faux-lucquy-08": {
+    "id": "faux-lucquy-08",
+    "commune": "Faux-Lucquy",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Faux-Lucquy, Ardennes, France"
+    ],
+    "details": [],
+    "geo_echec": "2026-12-26"
+  },
+  "auboncourt-vauzelles-08": {
+    "id": "auboncourt-vauzelles-08",
+    "commune": "Auboncourt-Vauzelles",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Auboncourt-Vauzelles, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.5574,
+      4.4803
+    ]
+  },
+  "noirefontaine-25": {
+    "id": "noirefontaine-25",
+    "commune": "Noirefontaine",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Noirefontaine, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.3461,
+      6.7669
+    ]
+  },
+  "prez-08": {
+    "id": "prez-08",
+    "commune": "Prez",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Prez, Ardennes, France",
+      "La Cerleau, Prez, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.8016,
+      4.3612
+    ]
+  },
+  "gruyeres-08": {
+    "id": "gruyeres-08",
+    "commune": "Gruyères",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Gruyères, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.7099,
+      4.6006
+    ]
+  },
+  "talloires-74": {
+    "id": "talloires-74",
+    "commune": "Talloires",
+    "departement": "Haute-Savoie",
+    "code_dep": "74",
+    "pays": "France",
+    "variantes": [
+      "Les Granges, Talloires, Haute-Savoie, France",
+      "Talloires, Haute-Savoie, France"
+    ],
+    "details": [],
+    "geo": [
+      45.8171,
+      6.2319
+    ]
+  },
+  "ucimont-be": {
+    "id": "ucimont-be",
+    "commune": "Ucimont",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Ucimont, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.8314,
+      5.05739
+    ]
+  },
+  "sergy-02": {
+    "id": "sergy-02",
+    "commune": "Sergy",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Sergy, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.182,
+      3.568
+    ]
+  },
+  "cour-saint-maurice-25": {
+    "id": "cour-saint-maurice-25",
+    "commune": "Cour-Saint-Maurice",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Cour-Saint-Maurice, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.2643,
+      6.7106
+    ]
+  },
+  "blombay-08": {
+    "id": "blombay-08",
+    "commune": "Blombay",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Blombay, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.8166,
+      4.4565
+    ]
+  },
+  "launois-sur-vence-08": {
+    "id": "launois-sur-vence-08",
+    "commune": "Launois-sur-Vence",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Launois-sur-Vence, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.6664,
+      4.526
+    ]
+  },
+  "bellefontaine-be": {
+    "id": "bellefontaine-be",
+    "commune": "Bellefontaine",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Bellefontaine, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.66495,
+      5.49791
+    ]
+  },
+  "bellevaux-be": {
+    "id": "bellevaux-be",
+    "commune": "Bellevaux",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Bellevaux, Belgique",
+      "Les Hayons - Bellevaux, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.84022,
+      5.11021
+    ]
+  },
+  "mont-saint-pere-02": {
+    "id": "mont-saint-pere-02",
+    "commune": "Mont Saint Père",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Mont Saint Père, Aisne, France",
+      "Mont-Saint-Père, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.0809,
+      3.4776
+    ]
+  },
+  "reuilly-sauvigny-02": {
+    "id": "reuilly-sauvigny-02",
+    "commune": "Reuilly Sauvigny",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Reuilly Sauvigny, Aisne, France",
+      "Reuilly-Sauvigny, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.0525,
+      3.5616
+    ]
+  },
+  "arcis-le-ponsart-51": {
+    "id": "arcis-le-ponsart-51",
+    "commune": "Arcis le Ponsart",
+    "departement": "Marne",
+    "code_dep": "51",
+    "pays": "France",
+    "variantes": [
+      "Arcis le Ponsart, Marne, France",
+      "Arcis-le-Ponsart, Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.2235,
+      3.6868
+    ]
+  },
+  "jouarre-77": {
+    "id": "jouarre-77",
+    "commune": "Jouarre",
+    "departement": "Seine-et-Marne",
+    "code_dep": "77",
+    "pays": "France",
+    "variantes": [
+      "Jouarre, Seine-et-Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      48.9053,
+      3.1159
+    ]
+  },
+  "trevillers-25": {
+    "id": "trevillers-25",
+    "commune": "Trévillers",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Trévillers, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.2835,
+      6.8792
+    ]
+  },
+  "la-lizerne-25": {
+    "id": "la-lizerne-25",
+    "commune": "La Lizerne",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "La Lizerne, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.25482,
+      6.76734
+    ]
+  },
+  "bief-25": {
+    "id": "bief-25",
+    "commune": "Bief",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Bief, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.3235,
+      6.7752
+    ]
+  },
+  "montandon-25": {
+    "id": "montandon-25",
+    "commune": "Montandon",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Montandon, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.2986,
+      6.8365
+    ]
+  },
+  "marby-08": {
+    "id": "marby-08",
+    "commune": "Marby",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Marby, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.8355,
+      4.4276
+    ]
+  },
+  "louette-saint-denis-be": {
+    "id": "louette-saint-denis-be",
+    "commune": "Louette Saint Denis",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Louette Saint Denis, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.95891,
+      4.95725
+    ]
+  },
+  "oizy-be": {
+    "id": "oizy-be",
+    "commune": "Oizy",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Oizy, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.89349,
+      5.00893
+    ]
+  },
+  "aougny-51": {
+    "id": "aougny-51",
+    "commune": "Aougny",
+    "departement": "Marne",
+    "code_dep": "51",
+    "pays": "France",
+    "variantes": [
+      "Aougny, Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1878,
+      3.7267
+    ]
+  },
+  "roncheres-02": {
+    "id": "roncheres-02",
+    "commune": "Ronchères",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Ronchères, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1389,
+      3.6031
+    ]
+  },
+  "cernay-l-eglise-25": {
+    "id": "cernay-l-eglise-25",
+    "commune": "Cernay-l'Église",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Cernay-l'Église, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.2485,
+      6.8309
+    ]
+  },
+  "sensenruth-be": {
+    "id": "sensenruth-be",
+    "commune": "Sensenruth",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Sensenruth, Belgique"
+    ],
+    "details": [],
+    "geo": [
+      49.8254,
+      5.07388
+    ]
+  },
+  "gros-fahys-be": {
+    "id": "gros-fahys-be",
+    "commune": "Gros Fahys",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Belgique",
+    "variantes": [
+      "Gros Fahys, Belgique"
+    ],
+    "details": [],
+    "geo_echec": "2026-12-26"
+  },
+  "tournans-25": {
+    "id": "tournans-25",
+    "commune": "Tournans",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Tournans, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.4015,
+      6.3116
+    ]
+  },
+  "monceau-le-neuf-et-faucouzy-02": {
+    "id": "monceau-le-neuf-et-faucouzy-02",
+    "commune": "Monceau-le-Neuf-et-Faucouzy",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Monceau-le-Neuf-et-Faucouzy, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.7826,
+      3.6311
+    ]
+  },
+  "billy-sur-ourcq-02": {
+    "id": "billy-sur-ourcq-02",
+    "commune": "Billy-sur-Ourcq",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Billy-sur-Ourcq, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.2233,
+      3.301
+    ]
+  },
+  "sainte-gemme-51": {
+    "id": "sainte-gemme-51",
+    "commune": "Sainte-Gemme",
+    "departement": "Marne",
+    "code_dep": "51",
+    "pays": "France",
+    "variantes": [
+      "Sainte-Gemme, Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1444,
+      3.659
+    ]
+  },
+  "bluffy-74": {
+    "id": "bluffy-74",
+    "commune": "Bluffy",
+    "departement": "Haute-Savoie",
+    "code_dep": "74",
+    "pays": "France",
+    "variantes": [
+      "Bluffy, Haute-Savoie, France"
+    ],
+    "details": [],
+    "geo": [
+      45.8671,
+      6.2241
+    ]
+  },
+  "island-89": {
+    "id": "island-89",
+    "commune": "Island",
+    "departement": "Yonne",
+    "code_dep": "89",
+    "pays": "France",
+    "variantes": [
+      "Island, Yonne, France"
+    ],
+    "details": [],
+    "geo": [
+      47.4567,
+      3.8534
+    ]
+  },
+  "ocourt-ch": {
+    "id": "ocourt-ch",
+    "commune": "Ocourt",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Suisse",
+    "variantes": [
+      "Ocourt, Suisse"
+    ],
+    "details": [],
+    "geo": [
+      47.35139,
+      7.0776
+    ]
+  },
+  "sauchy-lestree-62": {
+    "id": "sauchy-lestree-62",
+    "commune": "Sauchy-Lestrée",
+    "departement": "Pas-de-Calais",
+    "code_dep": "62",
+    "pays": "France",
+    "variantes": [
+      "Sauchy-Lestrée, Pas-de-Calais, France"
+    ],
+    "details": [],
+    "geo": [
+      50.2186,
+      3.1144
+    ]
+  },
+  "chaux-les-chatillon-25": {
+    "id": "chaux-les-chatillon-25",
+    "commune": "Chaux-lès-Châtillon",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Chaux-lès-Châtillon, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.31904,
+      6.738
+    ]
+  },
+  "jougne-25": {
+    "id": "jougne-25",
+    "commune": "Jougne",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Jougne, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      46.7598,
+      6.4064
+    ]
+  },
+  "sancey-le-long-25": {
+    "id": "sancey-le-long-25",
+    "commune": "Sancey-le-Long",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Sancey-le-Long, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.30321,
+      6.60648
+    ]
+  },
+  "les-hopitaux-vieux-25": {
+    "id": "les-hopitaux-vieux-25",
+    "commune": "Les Hôpitaux-Vieux",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Les Hôpitaux-Vieux, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      46.802,
+      6.3988
+    ]
+  },
+  "noel-cerneux-25": {
+    "id": "noel-cerneux-25",
+    "commune": "Noël-Cerneux",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Noël-Cerneux, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.1062,
+      6.6556
+    ]
+  },
+  "vaucluse-25": {
+    "id": "vaucluse-25",
+    "commune": "Vaucluse",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Vaucluse, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.2478,
+      6.6905
+    ]
+  },
+  "trelou-sur-marne-02": {
+    "id": "trelou-sur-marne-02",
+    "commune": "Trélou-sur-Marne",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Trélou-sur-Marne, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.0903,
+      3.6055
+    ]
+  },
+  "raillencourt-sainte-olle-59": {
+    "id": "raillencourt-sainte-olle-59",
+    "commune": "Raillencourt-Sainte-Olle",
+    "departement": "Nord",
+    "code_dep": "59",
+    "pays": "France",
+    "variantes": [
+      "Raillencourt-Sainte-Olle, Nord, France"
+    ],
+    "details": [],
+    "geo": [
+      50.1883,
+      3.176
+    ]
+  },
+  "quarre-les-tombes-89": {
+    "id": "quarre-les-tombes-89",
+    "commune": "Quarré-les-Tombes",
+    "departement": "Yonne",
+    "code_dep": "89",
+    "pays": "France",
+    "variantes": [
+      "Quarré-les-Tombes, Yonne, France"
+    ],
+    "details": [],
+    "geo": [
+      47.3598,
+      4.0186
+    ]
+  },
+  "saint-andre-en-terre-plaine-89": {
+    "id": "saint-andre-en-terre-plaine-89",
+    "commune": "Saint-André-en-Terre-Plaine",
+    "departement": "Yonne",
+    "code_dep": "89",
+    "pays": "France",
+    "variantes": [
+      "Saint-André-en-Terre-Plaine, Yonne, France"
+    ],
+    "details": [],
+    "geo": [
+      47.4836,
+      4.0582
+    ]
+  },
+  "menades-89": {
+    "id": "menades-89",
+    "commune": "Menades",
+    "departement": "Yonne",
+    "code_dep": "89",
+    "pays": "France",
+    "variantes": [
+      "Menades, Yonne, France"
+    ],
+    "details": [],
+    "geo": [
+      47.4409,
+      3.8281
+    ]
+  },
+  "les-hautes-rivieres-08": {
+    "id": "les-hautes-rivieres-08",
+    "commune": "Les Hautes-Rivières",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Les Hautes-Rivières, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.9011,
+      4.8481
+    ]
+  },
+  "les-villards-sur-thones-74": {
+    "id": "les-villards-sur-thones-74",
+    "commune": "Les Villards-sur-Thônes",
+    "departement": "Haute-Savoie",
+    "code_dep": "74",
+    "pays": "France",
+    "variantes": [
+      "Les Villards-sur-Thônes, Haute-Savoie, France"
+    ],
+    "details": [],
+    "geo": [
+      45.9148,
+      6.3746
+    ]
+  },
+  "courmont-02": {
+    "id": "courmont-02",
+    "commune": "Courmont",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Courmont, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1411,
+      3.5712
+    ]
+  },
+  "saint-gilles-51": {
+    "id": "saint-gilles-51",
+    "commune": "Saint-Gilles",
+    "departement": "Marne",
+    "code_dep": "51",
+    "pays": "France",
+    "variantes": [
+      "Saint-Gilles, Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.2812,
+      3.6785
+    ]
+  },
+  "epieds-02": {
+    "id": "epieds-02",
+    "commune": "Épieds",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Épieds, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1023,
+      3.4579
+    ]
+  },
+  "marigny-l-eglise-58": {
+    "id": "marigny-l-eglise-58",
+    "commune": "Marigny-l'Église",
+    "departement": "Nièvre",
+    "code_dep": "58",
+    "pays": "France",
+    "variantes": [
+      "Marigny-l'Église, Nièvre, France"
+    ],
+    "details": [],
+    "geo": [
+      47.3445,
+      3.9346
+    ]
+  },
+  "seringes-et-nesles-02": {
+    "id": "seringes-et-nesles-02",
+    "commune": "Seringes-et-Nesles",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Seringes-et-Nesles, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.2115,
+      3.5606
+    ]
+  },
+  "coulonges-en-tardenois-02": {
+    "id": "coulonges-en-tardenois-02",
+    "commune": "Coulonges-en-Tardenois",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Coulonges-en-Tardenois, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.20086,
+      3.63661
+    ]
+  },
+  "champvoisy-51": {
+    "id": "champvoisy-51",
+    "commune": "Champvoisy",
+    "departement": "Marne",
+    "code_dep": "51",
+    "pays": "France",
+    "variantes": [
+      "Champvoisy, Marne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1274,
+      3.6267
+    ]
+  },
+  "domecy-sur-cure-89": {
+    "id": "domecy-sur-cure-89",
+    "commune": "Domecy-sur-Cure",
+    "departement": "Yonne",
+    "code_dep": "89",
+    "pays": "France",
+    "variantes": [
+      "Domecy-sur-Cure, Yonne, France"
+    ],
+    "details": [],
+    "geo": [
+      47.4085,
+      3.8133
+    ]
+  },
+  "montcornet-08": {
+    "id": "montcornet-08",
+    "commune": "Montcornet",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Montcornet, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.836,
+      4.655
+    ]
+  },
+  "gland-02": {
+    "id": "gland-02",
+    "commune": "Gland",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Gland, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.059,
+      3.4602
+    ]
+  },
+  "fossoy-02": {
+    "id": "fossoy-02",
+    "commune": "Fossoy",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Fossoy, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.0426,
+      3.4821
+    ]
+  },
+  "avallon-89": {
+    "id": "avallon-89",
+    "commune": "Avallon",
+    "departement": "Yonne",
+    "code_dep": "89",
+    "pays": "France",
+    "variantes": [
+      "Avallon, Yonne, France"
+    ],
+    "details": [],
+    "geo": [
+      47.4808,
+      3.9197
+    ]
+  },
+  "coulonges-cohan-02": {
+    "id": "coulonges-cohan-02",
+    "commune": "Coulonges-Cohan",
+    "departement": "Aisne",
+    "code_dep": "02",
+    "pays": "France",
+    "variantes": [
+      "Coulonges-Cohan, Aisne, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1958,
+      3.6238
+    ]
+  },
+  "lavarone-it": {
+    "id": "lavarone-it",
+    "commune": "Lavarone",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Italie",
+    "variantes": [
+      "Lavarone, Trentin-Haut-Adige, Italie",
+      "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+      "Bertoldi, Lavarone, Trentin-Haut-Adige, Italie",
+      "Magrè, Lavarone, Trentin-Haut-Adige, Italie"
+    ],
+    "details": [],
+    "geo": [
+      45.94456,
+      11.288
+    ]
+  },
+  "caldonazzo-it": {
+    "id": "caldonazzo-it",
+    "commune": "Caldonazzo",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Italie",
+    "variantes": [
+      "Caldonazzo, Trentin-Haut-Adige, Italie"
+    ],
+    "details": [],
+    "geo": [
+      45.98433,
+      11.27242
+    ]
+  },
+  "calliano-it": {
+    "id": "calliano-it",
+    "commune": "Calliano",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Italie",
+    "variantes": [
+      "Calliano, Trentin-Haut-Adige, Italie"
+    ],
+    "details": [],
+    "geo": [
+      45.93421,
+      11.09431
+    ]
+  },
+  "terlago-it": {
+    "id": "terlago-it",
+    "commune": "Terlago",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Italie",
+    "variantes": [
+      "Terlago, Trentin-Haut-Adige, Italie"
+    ],
+    "details": [],
+    "geo": [
+      46.09808,
+      11.04616
+    ]
+  },
+  "tonezza-del-cimone-it": {
+    "id": "tonezza-del-cimone-it",
+    "commune": "Tonezza del Cimone",
+    "departement": null,
+    "code_dep": null,
+    "pays": "Italie",
+    "variantes": [
+      "Tonezza del Cimone, Vicenza, Italie"
+    ],
+    "details": [],
+    "geo": [
+      45.84864,
+      11.34339
+    ]
+  },
+  "godoncourt-88": {
+    "id": "godoncourt-88",
+    "commune": "Godoncourt",
+    "departement": "Vosges",
+    "code_dep": "88",
+    "pays": "France",
+    "variantes": [
+      "Godoncourt, Vosges, France"
+    ],
+    "details": [],
+    "geo": [
+      47.9968,
+      5.9306
+    ]
+  },
+  "grattery-70": {
+    "id": "grattery-70",
+    "commune": "Grattery",
+    "departement": "Haute-Saône",
+    "code_dep": "70",
+    "pays": "France",
+    "variantes": [
+      "Grattery, Haute-Saône, France"
+    ],
+    "details": [],
+    "geo": [
+      47.6726,
+      6.0805
+    ]
+  },
+  "arras-62": {
+    "id": "arras-62",
+    "commune": "Arras",
+    "departement": "Pas-de-Calais",
+    "code_dep": "62",
+    "pays": "France",
+    "variantes": [
+      "Arras, Pas-de-Calais, France"
+    ],
+    "details": [],
+    "geo": [
+      50.2893,
+      2.7679
+    ]
   }
 }

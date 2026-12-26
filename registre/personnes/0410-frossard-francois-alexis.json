@@ -24,14 +24,16 @@
   },
   "deces": {
     "date": "12 DEC 1806",
-    "lieu": "berne-ch",
-    "lieu_texte": "Ocourt, Berne, Suisse",
+    "lieu": "ocourt-ch",
+    "lieu_texte": "Ocourt, Suisse",
     "statut": "a_verifier",
     "sources": []
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "meunier"
+  ],
   "residences": [],
   "indices": [
     {
@@ -43,9 +45,11 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Meunier, décédé au moulin du Doubs, commune d'Ocourt (alors Haut-Rhin, aujourd'hui canton du Jura) le 12 décembre 1806 d'après l'acte de mariage de sa fille (Les Plains, 19 APR 1807, vue 34, extrait cité) ; « Berne » de MyHeritage désigne l'ancien canton. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500572"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

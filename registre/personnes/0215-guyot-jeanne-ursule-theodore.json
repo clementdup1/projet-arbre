@@ -4,25 +4,49 @@
   "nom": "Guyot",
   "prenoms": "Jeanne Ursule Théodore",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 430,
+  "mere": 431,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "21 MAR 1755",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1751-1769 (1755, f. 5 v.)",
+        "vue": "62",
+        "url": "https://archives.doubs.fr/ark:/25993/9wmc0rp25f6k/6b358dc3-2265-44b7-a6e6-f69a41c33787",
+        "transcription": "Jeanne Ursule Théodore, fille de Charles Joseph Guiot, des Bichets, et de Anne Marie Morel, des Bréseux, ses père et mère, est née en légitime mariage le vingt-unième jour de mars 1755 et a été baptisée le même jour. Parrain le sieur Jean Félix Maillot, de Thiébouhans ; marraine Marguerite Ursule Morel, des Bréseux.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 214
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "21 APR 1832",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1813-1867 (1832)",
+        "vue": "121-122",
+        "url": "https://archives.doubs.fr/ark:/25993/3w4d91nfs72c/620fd441-bb44-412e-b127-b78edbb83bac",
+        "transcription": "Acte du 22 avril : le jour d'hier vingt et un courant à quatre heures du soir, Jeanne Ursule Théodore Guyot, âgée de soixante-dix-neuf ans, cultivatrice aux Seignottes, hameau de la commune de Maîche, épouse de François Joseph Perriot-Comte, âgé de soixante-dix-sept ans, cultivateur, est décédée dans sa demeure auxdites Seignottes. Déclarant Jean François Victor Bernard, 43 ans, cultivateur aux Bichets, beau-fils de la défunte.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Née vers 1753 d'après son âge au décès. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500353"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

@@ -1,0 +1,82 @@
+{
+  "sosa": 428,
+  "generation": 8,
+  "nom": "Perriot Comte",
+  "prenoms": "Pierre Joseph",
+  "sexe": "M",
+  "pere": 856,
+  "mere": 857,
+  "naissance": {
+    "date": "3 DEC 1714",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BS 1676-1717",
+        "vue": "91",
+        "url": "https://archives.doubs.fr/ark:/25993/sf2trch9dvlb/82552ca4-d8e1-4274-a2dd-c5f52a69342f",
+        "transcription": "Petrus Josephus, filius Stephani Marci Perriault-Comte, des Seignottes, et Annae Claudiae Maillot, conjugum, baptisatus est die tertia decembris 1714. Parrain Pierre François Berceot, des Seignottes ; marraine Jeanne Antoine Perriault, des Seignottes.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "18 NOV 1738",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "BMS 1737-1750 (1738, f. 8 v.-9)",
+        "vue": "22",
+        "url": "https://archives.doubs.fr/ark:/25993/27k63cdtbwv1/bb45110c-5f3f-43b5-a8d2-a5abe2f180be",
+        "transcription": "Le dix-huit du mois de novembre 1738, mariage célébré entre Pierre Joseph Perriot-Comte, de Maîche, et Anne Claude Humbert, de Maîche, en présence de Jean Baptiste Varéchot, Pierre Ignace Jean de Maîche, Jacques Joseph Curty, Jean Pierre Perrin. Signatures P. J. Perriot Conte, A. C. Humbert, J. B. Humbert.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 429
+  },
+  "deces": {
+    "date": "19 OCT 1801",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1793-1813 (an X)",
+        "vue": "89",
+        "url": "https://archives.doubs.fr/ark:/25993/9c1g4rn5ptvh/8ca1f680-0c56-4569-a96e-89de90008676",
+        "transcription": "27 vendémiaire an X, Pierre Joseph Perriot-Comte, décédé le même jour à huit heures du soir, né et demeurant à Maîche, fils de feu Étienne Marc Perriot-Comte et d'Anne Claude Maillot, âgé de quatre-vingt-neuf ans. Déclarants François Joseph Perriot-Comte, des Seignottes, son fils, et Jean Baptiste Jacquot, beau-fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de François Joseph (Maîche, 25 OCT 1780) : laboureur aux Seignottes, vivant. (2026-12-24)",
+    "Autres enfants vus à Maîche : Jean Baptiste (28 JUL 1739, parrain Jean Baptiste Humbert), Marie Reine Généreuse (11 MAY 1758). Aux Seignottes de Maîche. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -4,25 +4,49 @@
   "nom": "Regnier",
   "prenoms": "Anne Elisabeth",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 1658,
+  "mere": 1659,
   "naissance": {
-    "date": "ABT 1714",
-    "lieu": "les-fontenelles-25",
-    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "11 FEB 1716",
+    "lieu": "charquemont-25",
+    "lieu_texte": "Charquemont, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Charquemont, B 1701-1728",
+        "vue": "31",
+        "url": "https://archives.doubs.fr/ark:/25993/5w6fr3p2tzdm/c4d247ec-a563-4726-8d70-c28452ca0f45",
+        "transcription": "Anna Elizabeth, fille de Pierre Claude Regnier et d'Anne Marie Jeannot, conjoints, née et baptisée le 11 février 1716 ; parrain Claude Ignace Binetruy, marraine Anne Elizabeth Monnot (acte en latin).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 828
   },
   "deces": {
-    "date": "22 FEB 1748",
+    "date": "19 FEB 1748",
     "lieu": "les-fontenelles-25",
-    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Les Fontenelles, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Fontenelles, BMS 1737-1790",
+        "vue": "72",
+        "url": "https://archives.doubs.fr/ark:/25993/r0z8tw43gkbp/e327f82d-fd1b-4f06-89fd-9b96ffd3ee8b",
+        "transcription": "Sépulture du vingtième de février : Anne Élisabeth Regnier, femme de Guillaume Joseph Roi des Fontenelles, laboureur, âgée d'environ trente-quatre ans, étant décédée le dix-neuf du même mois.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +54,15 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "deces : date « 22 FEB 1748 » remplacée par « 19 FEB 1748 » (2026-12-24)",
+    "MyHeritage donnait le 22 FEB 1748. (2026-12-24)",
+    "Naissance : pas aux Fontenelles (B 1706-1723, vues 9-12, 1714-1718), ni à Charquemont de 1712 à 1714 (B 1701-1728, vues 24-29). Un frère, Pierre Baptiste, fils de Pierre Claude Regnier et de Jeanne Marie Jeannot, y est baptisé le 8 SEP 1712 (vue 24). (2026-12-24)",
+    "naissance : date « ABT 1714 » remplacée par « 11 FEB 1716 » (2026-12-24)",
+    "Baptisée à Charquemont, et non aux Fontenelles (MyHeritage : ABT 1714). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500569"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

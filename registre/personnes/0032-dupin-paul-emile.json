@@ -9,24 +9,106 @@
   "naissance": {
     "date": "10 JUN 1844",
     "lieu": "virginy-51",
-    "lieu_texte": "Virginy, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/2",
+        "vue": "315",
+        "url": "https://archives.marne.fr/ark:/86869/75sml32xf6cg/fd2afadb-733c-4763-9f09-ca75124e4e7d",
+        "transcription": "Acte n° 10 de 1844. Comparaît Dupin Joseph Alsindor, 35 ans [?], cultivateur, domicilié à Virginy, qui présente un enfant mâle né en sa maison rue Charmont le 10 juin à 7 h du matin, de lui et de Louise Célestine Vignon son épouse, prénommé Paul Emil. Témoins : Jean Nicolas Moutier, 40 ans, cultivateur ; Jean Auguste Vignon, 36 ans, charron.",
+        "personnes_citees": [
+          {
+            "nom": "Joseph Alsindor Dupin",
+            "role": "père",
+            "age": "35 ans [?]",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Louise Célestine Vignon",
+            "role": "mère"
+          },
+          {
+            "nom": "Jean Nicolas Moutier",
+            "role": "témoin",
+            "age": "40 ans",
+            "metier": "cultivateur"
+          },
+          {
+            "nom": "Jean Auguste Vignon",
+            "role": "témoin",
+            "age": "36 ans",
+            "metier": "charron"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": "15 SEP 1867",
-    "lieu": "virginy-51",
-    "lieu_texte": "Virginy, Marne, Grand Est, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "date": "30 SEP 1867",
+    "lieu": "reims-51",
+    "lieu_texte": "Reims, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 534/421",
+        "vue": "273",
+        "url": "https://archives.marne.fr/ark:/86869/bfxsw7dnjkm1/574103ec-2e00-49af-8760-41bb053d4960",
+        "transcription": "Acte n° 325, 30 septembre 1867, 10 h, mairie de Reims. Paul Emile Dupin, 23 ans, menuisier, né à Virginy le 10 juin 1844, domicilié chez ses parents, fils de Joseph Alcindor Dupin, 58 ans, tonnelier, et de Louise Célestine Vignon, 54 ans, sans profession, domiciliés à Virginy. Marie Adeline Lassaux, 28 ans, née à Signy-l'Abbaye (Ardennes) en 1839 [?], domiciliée à Reims rue de la Belle Image n° 4, fille de Quentin Lassaux et de Jeanne Marie Marandelle, 64 ans chacun, sans profession, domiciliés à [Sécoy ?], commune de Signy-l'Abbaye.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Emile Dupin",
+            "role": "époux",
+            "age": "23 ans",
+            "metier": "menuisier"
+          },
+          {
+            "nom": "Marie Adeline Lassaux",
+            "role": "épouse",
+            "age": "28 ans"
+          },
+          {
+            "nom": "Joseph Alcindor Dupin",
+            "role": "père de l'époux",
+            "age": "58 ans",
+            "metier": "tonnelier"
+          },
+          {
+            "nom": "Louise Célestine Vignon",
+            "role": "mère de l'époux",
+            "age": "54 ans"
+          },
+          {
+            "nom": "Quentin Lassaux",
+            "role": "père de l'épouse",
+            "age": "64 ans"
+          },
+          {
+            "nom": "Jeanne Marie Marandelle",
+            "role": "mère de l'épouse",
+            "age": "64 ans"
+          }
+        ],
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ],
     "conjoint": 33
   },
   "deces": {
     "date": "7 FEB 1893",
-    "lieu": "villejuif-75",
-    "lieu_texte": "Villejuif [?], Seine, France",
-    "statut": "a_verifier",
+    "lieu": "villejuif-94",
+    "lieu_texte": "Villejuif, Val-de-Marne, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "acte",
@@ -68,12 +150,55 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0019, vérification : confirme"
+      },
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Val-de-Marne",
+        "cote": "1MI 2321",
+        "vue": "150",
+        "url": "https://archives.valdemarne.fr/recherches/archives-en-ligne/etat-civil",
+        "transcription": "Table alphabétique des décès de Villejuif 1893-1902 (page 74) : « Dupin — Paul — 7 février 1893 ». Numéro d'acte non indiqué dans la table.",
+        "personnes_citees": [
+          {
+            "nom": "Paul Dupin",
+            "role": "défunt"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Val-de-Marne",
+        "cote": "1MI 2318",
+        "vue": "157",
+        "transcription": "n° 76. Dupin Paul, 47 ans, menuisier, né à Reims (Marne), domicilié à Paris rue Sauthier n° 9 [?], décédé le 7 février 1893 à 10 h 30 du matin à Villejuif, rue de l'asile, sans autres renseignements. Déclarants : Julien Darval, 50 ans, et Eugène Delieux [?], 27 ans, employés à l'asile-hospice.",
+        "personnes_citees": [
+          {
+            "nom": "Julien Darval",
+            "role": "déclarant",
+            "age": "50 ans",
+            "metier": "employé"
+          },
+          {
+            "nom": "Eugène Delieux [?]",
+            "role": "déclarant",
+            "age": "27 ans",
+            "metier": "employé"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "menuisier"
+  ],
   "residences": [],
   "indices": [
     {
@@ -106,10 +231,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "L'acte écrit « Paul Emil ». Table décennale Virginy 1843-1852 (125 M 71, média 2) concordante. (2026-12-20)",
+    "Virginy 1867 vu (2 E 767/4, médias 335-336) : un seul acte, du 15 octobre ; le mariage du 15 sept 1867 à Virginy n'existe pas. Reims Mariages 1867 (2 E 534/421, 377 médias) : actes 332 à 341 des 2 et 7 octobre (médias 277-285), donc le 30 sept (MyHeritage) est avant le média 277, actes ~320-331. À chercher via la table décennale 125 M 100 (Dupin au média 36) ; sinon Frances (Ardennes). (2026-12-20)",
+    "mariage : date « 15 SEP 1867 » remplacée par « 30 SEP 1867 » (2026-12-20)",
+    "MyHeritage donnait Virginy 15 sept : faux, le 15 sept est la date d'une publication. Lieu de naissance de l'épouse : acte = Signy-l'Abbaye, fiche = Frances (Ardennes), à trancher. Témoins au début du média 274 (dont deux Dupin et un pharmacien), non relus. (2026-12-20)",
+    "Villejuif était dans la Seine (arrondissement de Sceaux) ; l'état civil est aux AD94, pas aux Archives de Paris. Acte non lu : registre des décès 1893 à ouvrir (cote 5E 3xx, filtre Commune = Villejuif). (2026-12-20)",
+    "Acte lu (2026-12-20). Identification à confirmer : l'acte donne 47 ans et né à Reims (fiche : 48 ans, né à Virginy), sans parents ni épouse cités. Concordent : nom, prénom, métier, date, lieu, lien avec Reims. (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500130",
     "ancien_projet": "P0029"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

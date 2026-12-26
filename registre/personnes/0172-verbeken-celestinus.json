@@ -1,0 +1,77 @@
+{
+  "sosa": 172,
+  "generation": 7,
+  "nom": "Verbeken",
+  "prenoms": "Celestinus",
+  "sexe": "M",
+  "pere": 344,
+  "mere": 345,
+  "naissance": {
+    "date": "1 AUG 1800",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, registre ga08, a08-n25",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/ga08.htm#a08-n25",
+        "transcription": "geboorte-akte, 01/08/1800, Dikkelvenne ; a08-n25, geborene, Celestinus Verbeken, °01-08-1800 ; Opmerking, geen-namen-van-ouders niet-ingevulde akte, enkel naam van de geborene in de marge | image : https://genealogie.arch.be/514/514_9999_999_761590_000/0_0049",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "14 FEB 1824",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, mariages 1824, acte n° 2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/tj1824.htm#j2",
+        "transcription": "trouw-akte, 14/02/1824, Baaigem ; j1824-n2, bruidegom, Celestinus Verbeken, werkman hier-wonende °Dikkelvenne_op_01/08/1800 ; bruid, Seraphina Waeyenberge, spinster hier-wonende °Baaigem_op_08/12/1796 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14184-15113-2?cc=2138513&wc=9DLB-T38:1068737103,1068766801",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "18 JAN 1875",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1875, acte n° 1",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1875.htm#j1",
+        "transcription": "overlijdensakte, 07/02/1875, Baaigem ; j1875-n1, overledene, Celestinus Verbeken, +18-01-1875 leeftijd:75j beschrijving: zonder-beroep +Dikkelvenne ; vader, Livinus Verbeken ; moeder, Maria Livina Hercus ; echtgenote, Seraphina Waeyenberge ; tekst, akte:afschrift | image : https://genealogie.arch.be/514/514_9997_997_44020_031/0_0024",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Prosapia p=68654 : https://www.prosapia.be/codigav2.php?p=68654 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

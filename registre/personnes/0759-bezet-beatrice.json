@@ -1,0 +1,53 @@
+{
+  "sosa": 759,
+  "generation": 9,
+  "nom": "Bezet",
+  "prenoms": "Béatrice",
+  "sexe": "F",
+  "pere": 1518,
+  "mere": 1519,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "19 DEC 1811",
+    "lieu": "raillencourt-sainte-olle-59",
+    "lieu_texte": "Raillencourt-Sainte-Olle, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 021 (NMD 1800-1853)",
+        "vue": "226",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/2n5pg4tzcjml/8a565dfb-f8e0-4fe1-97d2-31f3b8c19678",
+        "transcription": "Acte du 20 décembre 1811 : Beser, Béatrice, âgée de quatre vingt un ans et neuf mois, fileuse, demeurant à Raillencourt, fille de Charles Beser et de Marie Josèphe Herlin, en leurs vivant demeurant à Sailly. Déclarants : Hocquet Olivier, fils ; Taquet Pierre Joseph, voisin. (Mari non cité.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de sa fille Béatrice (Raillencourt, 24 FEB 1789, 5 Mi 013 R 020 vues 219-220) : vivante ; nom lu « Bezet [?] » dans les deux actes, « Marie Béatrix Bizet » dans un arbre Geneanet. (2026-12-24)",
+    "« Bisez » aux baptêmes de 1756 et 1758 (Raillencourt). Table 1802-1812 (3E TD 488/02 vue 14) : « Bezer [?] Béatrice », décembre 1811 ; acte à voir pour l'âge et le mari. (2026-12-25)",
+    "81 ans et 9 mois en décembre 1811 : née vers mars 1730, parents de Sailly (Nord). Naissance et mariage à chercher à Sailly-lez-Cambrai. (2026-12-25)",
+    "Sailly-lez-Cambrai n'a aucun registre en ligne avant 1812 : naissance et mariage introuvables par cette voie. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

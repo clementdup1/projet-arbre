@@ -1,0 +1,40 @@
+{
+  "sosa": 155,
+  "generation": 7,
+  "nom": "Midocq",
+  "prenoms": "Marie Françoise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 154
+  },
+  "deces": {
+    "date": "26 FEB 1815",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "acte de mariage de sa fille sosa 77 (1830) : décédée le 26 février 1815 (concorde avec MyHeritage) ; Louis Antoine Midocq, 41 ans, oncle maternel de la mariée (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500535"
+  },
+  "maj_le": "2026-12-21"
+}

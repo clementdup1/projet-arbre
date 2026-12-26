@@ -1,0 +1,79 @@
+{
+  "sosa": 7357,
+  "generation": 12,
+  "nom": "Valduga",
+  "prenoms": "Margarita",
+  "sexe": "F",
+  "pere": 14714,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1588",
+    "lieu": "calliano-it",
+    "lieu_texte": "Calliano, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVW4-WV7",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVW4-WV7",
+        "transcription": "Margarita Valduga : naissance ABT 1588. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 7356
+  },
+  "deces": {
+    "date": "28 JUN 1640",
+    "lieu": "calliano-it",
+    "lieu_texte": "Calliano, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVW4-WV7",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVW4-WV7",
+        "transcription": "Margarita Valduga : deces 28 JUN 1640. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": {
+    "date": "28 JUN 1640",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche LVW4-WV7",
+        "url": "https://www.familysearch.org/fr/tree/person/details/LVW4-WV7",
+        "transcription": "Margarita Valduga : inhumation 28 JUN 1640. Donnée d'arbre, non prouvée.",
+        "type_acte": "inhumation",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche LVW4-WV7), non prouvé, à justifier. Autres graphies : Margarita Valouga. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

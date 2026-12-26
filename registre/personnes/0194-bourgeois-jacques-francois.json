@@ -7,31 +7,78 @@
   "pere": 388,
   "mere": 389,
   "naissance": {
-    "date": "ABT 1766",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "5 FEB 1766",
+    "lieu": "jougne-25",
+    "lieu_texte": "Jougne, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Jougne, BMS 1737-1779",
+        "vue": "292",
+        "url": "https://archives.doubs.fr/ark:/25993/pk193w6fvxjd/293fb8e6-c683-4e10-85d3-c6655156bed0",
+        "transcription": "Jacques François, fils de Pierre Baptiste Bourgeois et d'Anne Françoise Robbe, des Hôpitaux, sa femme, est né et a été baptisé le cinq février 1766 ; parrain Jacques François Ferreux [?], d'Entre-les-Fourgs, marraine Jeanne Françoise Barthet, femme de Claude Antoine Robbe, des Hôpitaux. Signé J. F. Barthet, Languetin curé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "16 JAN 1798",
+    "lieu": "damprichard-25",
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HK78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, MD 1793-an XI",
+        "vue": "29",
+        "url": "https://archives.doubs.fr/ark:/25993/rxf9q4kz0smj/c1f8f260-1ec5-4af5-849c-f225d166aeba",
+        "transcription": "27 nivôse an VI. Jacques François Bourgeois, laboureur, 31 ans, fils de feu Pierre Baptiste Bourgeois et de Françoise Robbe, demeurant à la Combe ; et Marie Thérèse Éléonore Farine, 29 ans, fille de feu Jacques Ignace Farine et de Marie Agnès Parent. Témoins : Alexis Bourgeois, frère de l'époux, Pierre François Farine, frère, Jean François Farine, oncle paternel, Jean Baptiste Albert Farine, frère de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 195
   },
   "deces": {
     "date": "13 MAY 1846",
     "lieu": "damprichard-25",
-    "lieu_texte": "Damprichard, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Damprichard, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Damprichard, D an XII-1862",
+        "vue": "215",
+        "url": "https://archives.doubs.fr/ark:/25993/vc2hwlpgd17x/687df22f-601d-491b-9cc2-7f56e0aa85d1",
+        "transcription": "N° 9, 14 mai 1846. Marcelin Auguste Casimir Bourgeois, 45 ans, propriétaire cultivateur à la Combe, fils du décédé, et Marcelin Charles Nappey, 28 ans, neveu, déclarent que hier à huit heures du soir Jacques François Bourgeois, 80 ans, cultivateur à la Combe, veuf de Thérèse Farine, fils de Pierre Baptiste Bourgeois et d'Anne Françoise Hable, natif des Hôpitaux, arrondissement de Pontarlier, est décédé.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "cultivateur"
+  ],
   "residences": [
     {
       "date": "ABT 1846",
@@ -62,9 +109,17 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Piste Excel (feuille ROCH - FILZ, case HC78), naissance : 1766, Damprichard, Doubs, France (2026-12-22)",
+    "Vivant et présent au mariage de sa fille (Charquemont, 11 JAN 1837, vue 223), dit âgé de 72 ans (né vers 1765). (2026-12-22)",
+    "Né aux « Hôpitaux, arrondissement de Pontarlier » (Les Hôpitaux-Vieux ou Les Hôpitaux-Neufs) vers 1766 d'après son acte de décès : y chercher son baptême. (2026-12-24)",
+    "mariage : date « 18 JAN 1798 » remplacée par « 16 JAN 1798 » (2026-12-24)",
+    "27 nivôse an VI = 16 janvier 1798 (MyHeritage et Excel : 18 JAN). (2026-12-24)",
+    "naissance : date « ABT 1766 » remplacée par « 5 FEB 1766 » (2026-12-24)",
+    "Baptisé à Jougne ; « des Hôpitaux » s'applique à sa mère. (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500170"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

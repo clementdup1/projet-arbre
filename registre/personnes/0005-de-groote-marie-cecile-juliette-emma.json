@@ -8,10 +8,20 @@
   "mere": 11,
   "naissance": {
     "date": "30 MAR 1950",
-    "lieu": "bourgignon-sous-montbavin-02",
-    "lieu_texte": "Bourgignon-sous-Montbavin, Aisne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "bourguignon-sous-montbavin-02",
+    "lieu_texte": "Bourguignon-sous-Montbavin, Aisne, France",
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -21,8 +31,18 @@
     "date": "23 SEP 2013",
     "lieu": "seloncourt-25",
     "lieu_texte": "Seloncourt, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "famille",
+    "sources": [
+      {
+        "type": "famille",
+        "niveau": "B",
+        "depot": "Famille (Clément)",
+        "cote": "Information familiale sûre, papier manquant",
+        "transcription": "Information transmise par la famille, jugée sûre ; acte papier non vu.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -46,11 +66,12 @@
   ],
   "autres_sources": [],
   "notes": [
-    "acquis — source : arbre MyHeritage de Clément, non prouvé"
+    "acquis — source : arbre MyHeritage de Clément, non prouvé",
+    "crémation à Sausheim (Haut-Rhin), inhumée à Seloncourt (info familiale ; l'avis de décès MyHeritage cite Sausheim) (2026-12-20)"
   ],
   "origine": {
     "myheritage": "I500124",
     "ancien_projet": "P0005"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

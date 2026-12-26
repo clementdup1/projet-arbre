@@ -1,0 +1,74 @@
+{
+  "sosa": 776,
+  "generation": 9,
+  "nom": "Bourgeois",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "1678",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HB68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "28 AUG 1767",
+    "lieu": "jougne-25",
+    "lieu_texte": "Jougne, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case HB68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Jougne, BMS 1737-1779",
+        "vue": "305",
+        "url": "https://archives.doubs.fr/ark:/25993/pk193w6fvxjd/23ad36f5-8bb4-4aa1-b4d4-2f58777b39b9",
+        "transcription": "Jean Baptiste Bourgeois, âgé de quatre-vingt-neuf ans, est décédé muni des sacrements le vingt-huit d'août, et son corps a été déposé le lendemain dans le caveau de la chapelle de St Jean en l'église de Jougne, l'an mil sept cent soixante-sept, en présence des confrères, de Denis Vincent Lonchamp, recteur d'école.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « Jean Baptiste BOURGEOIS 1678-1767 » (2026-12-22)",
+    "Vivant et présent au mariage de son fils Pierre Baptiste (Les Hôpitaux, 29 MAY 1758, BMS 1737-1777, vues 108-109) ; il signe « Jean Baptiste Bourgeis ». Le lien de père à fils est donc prouvé par l'acte. (2026-12-24)",
+    "deces : date « 1767 » remplacée par « 28 AUG 1767 » (2026-12-24)",
+    "89 ans au décès (28 AUG 1767), soit né vers 1678, comme dans l'Excel. Une fille Jeanne Pierrette se marie à Jougne le 25 JAN 1729 avec Jacques François Ferreux (BMS 1726-1737, vue 13) ; il est parrain de leur fille le 20 APR 1730 (vue 23). (2026-12-24)",
+    "Naissance vers 1678 et mariage absents de Jougne (B 1664-1688, vues 22-27, années 1675-1680 ; mariages 1693-1718, BM 1688-1718, vues 80-99). Piste : une famille Bourgeois « de Longeville » réside dans la paroisse (mariages de Jeanne Baptiste, 5 FEB 1709, vue 92, et de Pierre, fils de Jacques, 1712, vue 94) : chercher à La Longeville. Attention : « Bourgeois » est aussi le surnom d'une branche des Gresset d'Entre-les-Fourgs. (2026-12-24)",
+    "Baptême absent aussi des Longevilles-Mont-d'Or (B 1640-1687, vues 28-34, vue 29 non lue) : enfants Bourgeois de 1680-1684, pas de Jean Baptiste. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,59 @@
+{
+  "sosa": 394,
+  "generation": 8,
+  "nom": "Simonin",
+  "prenoms": "Jean Antoine",
+  "sexe": "M",
+  "pere": 788,
+  "mere": 789,
+  "naissance": {
+    "date": "ABT 1766",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "18 MAY 1790",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine",
+        "cote": "DSCN 927",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcm/23849",
+        "transcription": "SIMONIN Jean Antoine, 24 ans, de Besançon Ste-Madeleine, fils de † François Xavier, cabaretier, et de BATAILLARD Anne Claude ; MONVOISIN Marie, 20 ans, de Besançon Ste-Madeleine, fille de Charles Louis, marchand, et de NICOLE Marie. Témoins : BERLY Jean Marie, DUCAT Adrien, BATAILLARD Claude.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 395
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "journalier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Vivant, demeurant à Besançon et signant le 10 OCT 1809 : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). (2026-12-25)",
+    "24 ans, de la paroisse Ste-Madeleine : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Relevés CEGFC de naissances d'enfants du couple en 1766 et 1767, à ouvrir. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

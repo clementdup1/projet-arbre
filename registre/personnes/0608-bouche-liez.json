@@ -1,0 +1,102 @@
+{
+  "sosa": 608,
+  "generation": 9,
+  "nom": "Bouché",
+  "prenoms": "Liez",
+  "sexe": "M",
+  "pere": 1216,
+  "mere": 1217,
+  "naissance": {
+    "date": "17 APR 1713",
+    "lieu": "arcis-le-ponsart-51",
+    "lieu_texte": "Arcis-le-Ponsart, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BR68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 14/1 (BMS 1669-1716)",
+        "vue": "308",
+        "url": "https://archives.marne.fr/ark:/86869/qdvk4gtr6lwp/c2589802-3504-497e-bb20-f603c20f7cbc",
+        "transcription": "Le dix septieme d'Avril 1713 a esté baptisé Lié fils de Jean Bouché laboureur et de Margueritte Thibaut sa femme, habitans de cette paroisse. Le parrein Lié Thibault jeune garçon d'Ogny et la marreine Marie Dauvet [?] jeune fille d'Arcis. Delalondre, curé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "16 FEB 1745",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BT68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "194-195",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/194",
+        "transcription": "Liez Bouché, garçon domestique, âgé de trente-deux ans ou environ, fils majeur de défunt Jean Boucher, vivant laboureur, et de Marguerite Thibaut (demeurant au hameau de Beauregard, paroisse de Fleury-la-Rivière), et Jeanne Crapart, âgée de dix-neuf ans ou environ, fille mineure de François Crapart, manouvrier, et de Marguerite Priolet ; fiançailles le 15 février ; témoins Liez Thibaut, manouvrier, oncle maternel et parrain de l'époux, Charles Bouvin [?], maître d'école, Pierre Plateau, bourrelier, Louis Philippon, cousin germain et parrain de l'épouse, François Priolet, maréchal, oncle maternel de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 609
+  },
+  "deces": {
+    "date": "28 SEP 1753",
+    "lieu": "jouarre-77",
+    "lieu_texte": "Jouarre, Seine-et-Marne, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille LEFEVRE Albertine, case BR68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "garçon domestique"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOUCHÉ Liez » (2026-12-22)",
+    "mariage : date « 16 JAN 1745 » remplacée par « 16 FEB 1745 » (2026-12-24)",
+    "Prénom Lié au baptême. Le parrain Lié Thibault, d'Aougny, est l'oncle maternel cité à son mariage. (2026-12-24) (2026-12-24)",
+    "Mort avant le 13 DEC 1779 (dit défunt au mariage de son fils Charles Antoine) ; manouvrier. (2026-12-24) (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

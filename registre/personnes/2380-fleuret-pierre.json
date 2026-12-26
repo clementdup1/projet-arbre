@@ -1,0 +1,39 @@
+{
+  "sosa": 2380,
+  "generation": 11,
+  "nom": "Fleuret",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Pierre (Beuvardes, 17 MAY 1707, 5Mi1159 vue 194), mort avant cette date. Piste Geneanet (cbellec1) : 1644-1705. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : fils de Pierre Fleuret et Jeanne Naude ; marié avant septembre 1675 (cbellec1). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

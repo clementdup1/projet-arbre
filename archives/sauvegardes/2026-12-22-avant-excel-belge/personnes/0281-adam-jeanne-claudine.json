@@ -1,0 +1,50 @@
+{
+  "sosa": 281,
+  "generation": 8,
+  "nom": "Adam",
+  "prenoms": "Jeanne Claudine",
+  "sexe": "F",
+  "pere": 562,
+  "mere": 563,
+  "naissance": {
+    "date": "BET 16 MAY 1751 AND 1754",
+    "lieu": "talloires-74",
+    "lieu_texte": "Les Granges, Talloires, Haute-Savoie, France",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case GA73",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 280
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « ADAM Jeanne Claudine » (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

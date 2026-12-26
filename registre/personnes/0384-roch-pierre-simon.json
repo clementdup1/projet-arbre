@@ -17,17 +17,41 @@
   "mariage": {
     "date": "3 FEB 1750",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, BMS 1740-1759",
+        "vue": "65",
+        "url": "https://archives.doubs.fr/ark:/25993/zkvhtr45jxm8/c33c1948-cf54-440d-8e2a-1ce6e81a8409",
+        "transcription": "Le troisième jour du mois de février 1750, Pierre Simon Roch a épousé Jeanne Barbe Vuillier, tous deux de Provenchère, en présence de Claude Ligier Roch, son oncle, Jean Claude Roch, son cousin, Claude Athanase Vuillier, frère, Claude François Vannot, beau-frère, et Jean Jacques Racine, cousin.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 385
   },
   "deces": {
     "date": "12 MAR 1811",
     "lieu": "provenchere-25",
-    "lieu_texte": "Provenchère, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Provenchère, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Provenchère, D 1793-1841",
+        "vue": "48-49",
+        "url": "https://archives.doubs.fr/ark:/25993/428rhsdkvc9j/ca3cc97d-34e5-480e-980d-4e37f8158c4e",
+        "transcription": "13 mars 1811. Désiré Roch, 58 ans, fils, déclare que Pierre Simon Roch, quatre-vingt[…] ans, époux de Justine Racine, fils de feu Claude François Roch et de Jeanne Baptiste Monin, décédés à Provenchère, est décédé.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -71,9 +95,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Remarié à Justine Racine après 1789 (acte de décès de 1811). (2026-12-24)",
+    "Naissance vers 1731 : pas à Vaucluse, paroisse de sa mère (BMS 1631-1737, vues 206-217, mars 1730-mars 1733). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500178"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

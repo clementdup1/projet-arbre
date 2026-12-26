@@ -1,0 +1,52 @@
+{
+  "sosa": 183,
+  "generation": 7,
+  "nom": "Théron",
+  "prenoms": "Marie Catherine",
+  "sexe": "F",
+  "pere": 366,
+  "mere": 367,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 182
+  },
+  "deces": {
+    "date": "9 JAN 1855",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Theron&prenom=Marie+Catherine&only_individu_principal=1&page=1",
+        "transcription": "09/01/1855. Théron Catherine, 74 ans, née à Épinoy, ménagère, conjoint Lecomte Jean Baptiste, journalier, fille de Théron François [?] et de Defontaine N. Témoins : Lecomte Alexandre, Cuvellier Henri.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "nom corrigé : « Th_on » → « Théron » (2026-12-24)",
+    "Nom « Th_on » de MyHeritage lu « Théron » dans les relevés du mariage (1807) et du décès (1855). (2026-12-24)"
+  ],
+  "origine": {
+    "myheritage": "I500523"
+  },
+  "maj_le": "2026-12-24"
+}

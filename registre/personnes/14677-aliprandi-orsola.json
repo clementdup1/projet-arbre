@@ -1,0 +1,77 @@
+{
+  "sosa": 14677,
+  "generation": 13,
+  "nom": "Aliprandi",
+  "prenoms": "Orsola",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1560",
+    "lieu": "terlago-it",
+    "lieu_texte": "Terlago, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PMRX-GX5",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PMRX-GX5",
+        "transcription": "Orsola Aliprandi : naissance ABT 1560. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "21 MAR 1603",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PMRX-GX5",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PMRX-GX5",
+        "transcription": "Orsola Aliprandi : deces 21 MAR 1603. Donnée d'arbre, non prouvée.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": {
+    "date": "22 MAR 1603",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche PMRX-GX5",
+        "url": "https://www.familysearch.org/fr/tree/person/details/PMRX-GX5",
+        "transcription": "Orsola Aliprandi : inhumation 22 MAR 1603. Donnée d'arbre, non prouvée.",
+        "type_acte": "inhumation",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche PMRX-GX5), non prouvé, à justifier. Autres graphies : Orsola Ilprandi. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -1,0 +1,39 @@
+{
+  "sosa": 566,
+  "generation": 9,
+  "nom": "Maître Bazin",
+  "prenoms": "Jean François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de sa fille Marie (Les Villards-sur-Thônes, 12 JUL 1763, EDEPOT 302 GG 2 vue 70) : des Villards-sur-Thônes, non dit défunt. (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : mort aux Villards le 17 DEC 1768 (josettev, marcfallet). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

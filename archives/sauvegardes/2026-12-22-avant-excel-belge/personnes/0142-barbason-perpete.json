@@ -1,0 +1,63 @@
+{
+  "sosa": 142,
+  "generation": 7,
+  "nom": "Barbason",
+  "prenoms": "Perpete",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "9 FEB 1789",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros Fays, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case HO78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 DEC 1812",
+    "lieu": "gros-fays-be",
+    "lieu_texte": "Gros Fays, Belgique",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille MACQUART Laure, case KF78",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      }
+    ],
+    "conjoint": 143
+  },
+  "deces": {
+    "date": "24 MAY 1841",
+    "lieu": "province-de-namur-be",
+    "lieu_texte": "Gros-Fays, Province de Namur, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500399"
+  },
+  "maj_le": "2026-12-22"
+}

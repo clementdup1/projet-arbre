@@ -1,0 +1,64 @@
+{
+  "sosa": 429,
+  "generation": 8,
+  "nom": "Humbert",
+  "prenoms": "Anne Claude",
+  "sexe": "F",
+  "pere": 858,
+  "mere": 859,
+  "naissance": {
+    "date": "17 MAY 1718",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "B 1717-1737",
+        "vue": "7",
+        "url": "https://archives.doubs.fr/ark:/25993/2s7njhvz14x3/c1329270-84ab-4474-abb8-dbfe42c5c91e",
+        "transcription": "Anna Claudia, filia honorabilis J. Guillelmi Humbert, de Maîche, nuper magni majoris in baronia et ditione de Maîche, et Margaretae Maître, conjugum, nata et baptisata est die decima septima mensis maii 1718. Parrain Thomas Maître, de la paroisse d'Épauvillers ; Jean François Joseph Jannoutot, de Saignelégier, tenait sa place.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 428
+  },
+  "deces": {
+    "date": "8 JUL 1802",
+    "lieu": "maiche-25",
+    "lieu_texte": "Maîche, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "D 1793-1813 (an X)",
+        "vue": "94",
+        "url": "https://archives.doubs.fr/ark:/25993/9c1g4rn5ptvh/a6cbf9fb-770a-4549-97d1-55afcbbc834c",
+        "transcription": "20 messidor an X, Anne Claude Humbert, décédée le 19 à six heures du soir, née et demeurant à Maîche, fille de Guillaume Humbert et de Marguerite Maître, âgée de quatre-vingt-quatre [surchargé] ans. Déclarant Félix Perriot-Comte, son fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de François Joseph Perriot-Comte (Maîche, 25 OCT 1780), vivante. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

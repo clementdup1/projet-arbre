@@ -1,0 +1,86 @@
+{
+  "sosa": 306,
+  "generation": 8,
+  "nom": "Midocq",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": 612,
+  "mere": 613,
+  "naissance": {
+    "date": "22 JUN 1739",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "237",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/237",
+        "transcription": "Le vingt deuxieme Juin est né et le meme Jour a été Baptisé Jean Baptiste fils de Nicolas Midoc Berger, et de Marie Jouan sa femme : le parein Nicolas Santé domestique, la Marreine Jeanne Catherine Demoulin fille. Signe Nicolas midocq. (Année 1739 d'après les actes voisins.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "13 JUN 1774",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1771-an IV)",
+        "vue": "30-31",
+        "url": "https://archives.aisne.fr/ark:/63271/vta35e56c19991529a8/daogrp/0/30",
+        "transcription": "Jean Baptiste Midocq, garde de la terre de Fresnes, veuf de Marie Thérèse Roussis, 35 ans, et Marie Jeanne Dubois, 24 ans, fille de Claude Dubois, sabotier, et de défunte Catherine Huyart [?], de Fresnes. Présents et consentants : Nicolas Midocq, garde de la terre de Fresnes, père de l'époux ; Marie Jouan, mère de l'ép[oux] ; Claude Dubois, père de l'épouse. Témoins : Louis Roussy, sabotier, et Pierre Voussy [Roussy ?], sabotier à Courtemont-Varennes, beaux-frères de l'époux ; François Dubois, sabotier, frère de l'épouse ; Jacques Quelon [?], maréchal, oncle et parrain de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
+    "conjoint": 307
+  },
+  "deces": {
+    "date": "18 MAR 1813",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1810-1824)",
+        "vue": "32",
+        "url": "https://archives.aisne.fr/ark:/63271/vtacea4ee2ccc62e4b3/daogrp/0/32",
+        "transcription": "Acte du 19 mars 1813 : Jean Baptiste Midocq âgé de soixante quatorze ans époux en seconde nôce de défunte Marie Jeanne Dubois, propriétaire, mort la veille en sa maison. Déclarants : [Henry ?] Jean Baptiste Midocq, 31 ans, garde-vente, et Pierre Honoré Midocq, 28 ans, garde, ses fils.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "garde-bois"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Même personne que sosa 310 (implexe : ses filles 153 et 155). Garde à Fresnes, présent au mariage de sosa 153 (Fère-en-Tardenois, 10 mars 1799, 5Mi1155 vue 487) ; année estimée d'après l'âge lu 66 ans [?] en 1805. (2026-12-22)",
+    "Dit défunt, garde de la terre de Fresnes, au décès de sa fille sosa 153 (2 septembre 1827, 5Mi1175 1825-1840, vue 30). (2026-12-22)",
+    "Premier mariage avec Marie Thérèse Roussy (morte en 1773 selon Geneanet). (2026-12-24)",
+    "naissance : date « ABT 1739 » remplacée par « 22 JUN 1739 » (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

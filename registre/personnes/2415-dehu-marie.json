@@ -1,0 +1,39 @@
+{
+  "sosa": 2415,
+  "generation": 11,
+  "nom": "Dehu",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au baptême d'Anne Ferrand (Fresnes, 27 JAN 1685, 5Mi1175 vue 89). Piste Geneanet (levistrejp) : 1658-1736. (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : née à Fresnes le 8 DEC 1658, morte à Fresnes le 16 (ou 6) OCT 1736, fille de Daniel Dehu (v. 1619-1669) et de Marie Martel. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

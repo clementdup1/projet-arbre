@@ -1,0 +1,74 @@
+{
+  "sosa": 1659,
+  "generation": 10,
+  "nom": "Jeannot",
+  "prenoms": "Anne Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1678",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NY63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-22"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1658
+  },
+  "deces": {
+    "date": "2 MAR 1762",
+    "lieu": "cernay-l-eglise-25",
+    "lieu_texte": "Cernay-l'Église, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case NY63",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Cernay-l'Église, BMS 1737-1790",
+        "vue": "144",
+        "url": "https://archives.doubs.fr/ark:/25993/k0rgfh31cdvj/dbcbbd32-781e-42f7-969a-cd8c46ec6b89",
+        "transcription": "Jeanne Marie Jeannot, de Damprichard, veuve de feu Pierre Claude Regnier, de Cernay, âgée d'environ quatre-vingt-quatre ans, est morte le second jour de mars 1762 et a été inhumée le quatre au cimetière de Cernay, en présence de Jean Baptiste Rième, recteur d'école, et d'Antoine Joseph Burnequel.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « JEANNOT Anne Marie » (2026-12-22)",
+    "Prénommée « Jeanne Marie » dans l'acte (« Anne Marie » dans l'arbre Excel) : voir a_trancher.md. (2026-12-24)",
+    "« Jeanne Marie Jeannot » aussi au baptême de son fils Pierre Baptiste (Charquemont, 8 SEP 1712, B 1701-1728, vue 24). (2026-12-24)",
+    "« Anne Marie Jeannot » au baptême de sa fille Anne Élisabeth (Charquemont, 11 FEB 1716, vue 31) : les deux formes, Anne Marie et Jeanne Marie, existent dans les actes. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

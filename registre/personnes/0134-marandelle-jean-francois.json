@@ -1,0 +1,61 @@
+{
+  "sosa": 134,
+  "generation": 7,
+  "nom": "Marandelle",
+  "prenoms": "Jean François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 135
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "bûcheron"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "MyHeritage (non fiable) donnait naissance : 27 DEC 1763, Couvonges, Meuse, Grand Est, France",
+    "MyHeritage (non fiable) donnait mariage : 20 NOV 1787, Couvonges, Meuse, Grand Est, France",
+    "MyHeritage (non fiable) donnait deces : 17 FEB 1808, Couvonges, Meuse, Lorraine, France",
+    "prenoms corrigé : « Joseph » → « Jean François » (2026-12-22)",
+    "Père de Jeanne Marie (sosa 67) d'après trois actes vus : sa naissance (Signy E 9, vue 76, an XII), son mariage (2E419 5, vue 29, 1826) et son décès (2E419 15, vue 265, 1895, « Marandel », manouvrier). Déjà mort au mariage de 1826, décédé à Librecy. Remplace « Joseph Marandelle » de MyHeritage (Couvonges, Meuse), qui est un autre homme. (2026-12-22)",
+    "Décès absent de la table décennale de Signy 1823-1832 (2E/CHARLEVILLE 18, vue 27) : mort sans doute avant 1823 ; table 1813-1822 (32 images) à voir. (2026-12-22)",
+    "Bûcheron à Librecy en 1798 (naissance de son fils Michel, Signy, EDEPOT/SIGNY-L'ABBAYE/E 8, vue 181), nom écrit « Marandel ». Décès à chercher dans la table 1813-1822 (2E/CHARLEVILLE 18, 32 images, lettre M). (2026-12-22)"
+  ],
+  "origine": {
+    "myheritage": "I500375"
+  },
+  "maj_le": "2026-12-22"
+}

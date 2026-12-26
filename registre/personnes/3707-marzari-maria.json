@@ -1,0 +1,68 @@
+{
+  "sosa": 3707,
+  "generation": 11,
+  "nom": "Marzari",
+  "prenoms": "Maria",
+  "sexe": "F",
+  "pere": 7414,
+  "mere": 7415,
+  "naissance": {
+    "date": "17 APR 1645",
+    "lieu": "folgaria-it",
+    "lieu_texte": "Nosellari, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCB-PKM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCB-PKM",
+        "transcription": "Maria Marzari : naissance 17 APR 1645. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "17 APR 1645",
+    "lieu": "lavarone-it",
+    "lieu_texte": "San Floriano, Lavarone, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche GRCB-PKM",
+        "url": "https://www.familysearch.org/fr/tree/person/details/GRCB-PKM",
+        "transcription": "Maria Marzari : bapteme 17 APR 1645. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "voir": 3706
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche GRCB-PKM), non prouvé, à justifier. Autres graphies : Maria Marzaro. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

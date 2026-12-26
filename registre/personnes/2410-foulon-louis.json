@@ -1,0 +1,74 @@
+{
+  "sosa": 2410,
+  "generation": 11,
+  "nom": "Foulon",
+  "prenoms": "Louis",
+  "sexe": "M",
+  "pere": 4820,
+  "mere": 4821,
+  "naissance": {
+    "date": "19 FEB 1659",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1235 (1607-1679)",
+        "vue": "209",
+        "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/209",
+        "transcription": "Le 19 Feburier 1659 A esté baptisé Louis filz de Anthoine Foulon et de Marie Doüé, le parin Joseph Baillieux, la marine Anthoinette de Gelier. (Date de baptême.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "5 MAR 1685",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "65",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/65",
+        "transcription": "Louis Foulon, âgé de vingt-cinq ans ou environ, assisté de sa mère et autres parents, et Margueritte Euloy, âgée de vingt-trois ans ou environ, assistée de Marguerite Beaufort sa mère et autres parents.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2411
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage Turlure x Foulon (Beuvardes, 15 FEB 1718, 5Mi1159 1669-1721 vue 292) : déjà mort. Piste Geneanet (levistrejp) : 1659-1694. (2026-12-25)",
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : né le 19 FEB 1659 (209/303 antérieur), mariage 5 MAR 1685 (65/314), mort le 9 AUG 1694 (128/314), fils d'Antoine Foulon et de Marie Doué ; veuf de Catherine Hiraux. (2026-12-25)",
+    "Sépulture possible : Beuvardes, 9 AUG 1694 (5Mi1159 1669-1721, vue 128), Louis Foulon, « quarante ans ou environ ». Non inscrite : 25 ans en mars 1685, donc environ 34 ans attendus ; ni conjoint ni parents nommés. (2026-12-25)",
+    "Baptisé en février 1659 : 26 ans à son mariage (« vingt-cinq ou environ »), 35 ans en août 1694 (« quarante ans ou environ ») : la sépulture du 9 AUG 1694 est probablement la sienne. (2026-12-25)",
+    "Âge à relire dans la sépulture du 9 AUG 1694 (vue 128) : lu « quarante ans ou environ », puis « 15 ans » lors d'une seconde lecture en petit. (2026-12-25)",
+    "Âge relu au zoom dans la sépulture du 9 AUG 1694 : « quarente ans ou environ », et non quinze. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

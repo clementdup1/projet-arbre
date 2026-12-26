@@ -1,0 +1,84 @@
+{
+  "sosa": 1850,
+  "generation": 10,
+  "nom": "Rech Wolf",
+  "prenoms": "Petrus",
+  "sexe": "M",
+  "pere": 3700,
+  "mere": 3701,
+  "naissance": {
+    "date": "25 OCT 1661",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Sebastiano, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G52Y-VRV",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G52Y-VRV",
+        "transcription": "Petrus Rech Wolf : naissance 25 OCT 1661. Donnée d'arbre, non prouvée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": {
+    "date": "25 OCT 1661",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G52Y-VRV",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G52Y-VRV",
+        "transcription": "Petrus Rech Wolf : bapteme 25 OCT 1661. Donnée d'arbre, non prouvée.",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "mariage": {
+    "date": "15 OCT 1697",
+    "lieu": "folgaria-it",
+    "lieu_texte": "San Lorenzo, Folgaria, Trentin-Haut-Adige, Italie",
+    "statut": "arbre",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "FamilySearch (arbre en ligne)",
+        "cote": "fiche G52Y-VRV",
+        "url": "https://www.familysearch.org/fr/tree/person/details/G52Y-VRV",
+        "transcription": "Mariage Petrus Rech Wolf x Maria Cuel, 15 OCT 1697. Donnée d'arbre, non prouvée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 1851
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Arbre FamilySearch (fiche G52Y-VRV), non prouvé, à justifier. Autres graphies : Petrus Rech-Bolf, Pietro Rech detto Bolf. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

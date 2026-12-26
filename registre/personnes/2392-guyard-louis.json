@@ -1,0 +1,58 @@
+{
+  "sosa": 2392,
+  "generation": 11,
+  "nom": "Guyard",
+  "prenoms": "Louis",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "22 NOV 1689",
+    "lieu": "fossoy-02",
+    "lieu_texte": "Fossoy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1100 (1668-1701)",
+        "vue": "146",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1e02e2f0db0df813/daogrp/0/146",
+        "transcription": "Le 22 novembre ont esté mariés Louis Guyar charon demeurant à Espiez âgé environ de 27 ans et Anne Gallié fille demeurant à Fossoy chez son père âgée d'environ 22 ans. (Parents non nommés.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-25"
+      }
+    ],
+    "conjoint": 2393
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au mariage de son fils Louis (Beuvardes, 10 SEP 1726, 5Mi1159 1722-1753 vue 32), présent. Piste Geneanet (bmariegeorges) : vers 1662-1743, d'Épieds. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : mariage à Fossoy le 22 NOV 1689 (146/205), charron, mort à Épieds le 28 JUL 1743, fils de Caprais Guyard et Marie Tintellier (ehiernard). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

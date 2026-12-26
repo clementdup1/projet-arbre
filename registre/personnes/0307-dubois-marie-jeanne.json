@@ -1,0 +1,67 @@
+{
+  "sosa": 307,
+  "generation": 8,
+  "nom": "Dubois",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 614,
+  "mere": 615,
+  "naissance": {
+    "date": "16 OCT 1750",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1747-1770)",
+        "vue": "20",
+        "url": "https://archives.aisne.fr/ark:/63271/vta79c768cdd72b0858/daogrp/0/20",
+        "transcription": "L'an mil sept cent cinquante le seizième jour du mois d'octobre est née et le lendemain a été baptisée Marie Jeanne fille de Claude Dubois sabotier et de Marie Catherine Huiart ses père et mère. Parrain Jacques [Queloy ?], de Villeneuve-sur-Fère ; marraine Charlotte Cheval.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 306
+  },
+  "deces": {
+    "date": "5 APR 1812",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1810-1824)",
+        "vue": "18-19",
+        "url": "https://archives.aisne.fr/ark:/63271/vtacea4ee2ccc62e4b3/daogrp/0/18",
+        "transcription": "Acte du 6 avril 1812 : le cinquième avril présent mois, heure de sept du soir, Marie Jeanne Duboise, âgée de soixante un ans, épouse du sieur Jean Baptiste Midocq leur père, propriétaire […] est décédée en sa maison. Déclarants, ses fils : Henry Baptiste Midocq, 30 ans, garde-vente, et Pierre Honoré Midocq, 27 ans, garde-bois.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Même personne que sosa 311 (implexe : ses filles 153 et 155). Présente au mariage de sosa 153 (Fère-en-Tardenois, 10 mars 1799, 5Mi1155 vue 487). (2026-12-22)",
+    "Dite défunte, domiciliée en son vivant à Fresnes, au décès de sa fille sosa 153 (2 septembre 1827, 5Mi1175 1825-1840, vue 30). (2026-12-22)",
+    "24 ans à son mariage (JUN 1774), donc née vers 1750. Morte entre le 10 JUN 1805 (mariage de sa fille Marie Françoise) et le 18 MAR 1813 (décès de son mari). (2026-12-24)",
+    "Morte le 5 avril 1812 (la table décennale dit le 6 août, à tort). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

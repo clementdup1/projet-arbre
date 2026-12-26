@@ -1,0 +1,52 @@
+{
+  "sosa": 43,
+  "generation": 5,
+  "nom": "Verbeken",
+  "prenoms": "Pelagie",
+  "sexe": "F",
+  "pere": 86,
+  "mere": 87,
+  "naissance": {
+    "date": "31 JUL 1851",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, naissances 1851, acte n° 11",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/gj1851.htm#j11",
+        "transcription": "geboorte-akte, 31/07/1851, Baaigem ; j1851-n11, geborene, Pelagie Verbeken, °31-07-1851 ; vader, Vitalis Verbeken ; moeder, Eulalia Bosschem | image : https://genealogie.arch.be/514/514_9999_999_761604_000/0_0140",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 42
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia) (2026-12-20)",
+    "Prosapia p=73873 : https://www.prosapia.be/codigav2.php?p=73873 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}

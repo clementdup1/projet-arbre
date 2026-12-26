@@ -1,0 +1,71 @@
+{
+  "sosa": 132,
+  "generation": 7,
+  "nom": "Lassaux",
+  "prenoms": "Jean-Baptiste",
+  "sexe": "M",
+  "pere": 264,
+  "mere": 265,
+  "naissance": {
+    "date": "1767",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 133
+  },
+  "deces": {
+    "date": "9 FEB 1820",
+    "lieu": "thin-le-moutier-08",
+    "lieu_texte": "Thin-le-Moutier, Ardennes, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "table_decennale",
+        "niveau": "B",
+        "depot": "AD Ardennes",
+        "cote": "2E/CHARLEVILLE 18",
+        "vue": "14",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "Table décennale 1813-1822, décès : « Lassaux, Jean Baptiste, 9 février 1820 » (date de l'acte). Acte à voir dans 2E449 3.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ],
+    "age": "52-53"
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cordonnier"
+  ],
+  "residences": [],
+  "indices": [
+    {
+      "collection": "Fauvel-Decrombecque - Willey",
+      "type_probable": "autre",
+      "texte": "Ajouté via une Person Discovery",
+      "url": null,
+      "origine": "MyHeritage"
+    }
+  ],
+  "autres_sources": [],
+  "notes": [
+    "Mariage avec Marie Catherine Dimart non trouvé. Geneanet (relevés naissances) : enfants nés à Thin-le-Moutier en 1793, 1795, 1800 et 1802 (Quentin, acte vu) => mariage probablement avant 1793, donc dans les registres paroissiaux 1782-1792 de Thin-le-Moutier (pas dans l'état civil E 3), vers 1785-1792. Aucun relevé de mariage sur Geneanet. (2026-12-20)",
+    "Table décennale 1813-1822 de Thin-le-Moutier (AD Ardennes 2E/CHARLEVILLE 18, vue 14, décès, lettre L) : « Lassaux, Jean Baptiste, 9 février 1820 » (date de l'acte ; MyHeritage donne 2 FEB 1820). Acte lui-même à voir dans 2E449 3 (décès 1810-1847, 241 vues) pour confirmer l'identité (il y a d'autres Lassaux). (2026-12-20)",
+    "deces : date « 2 FEB 1820 » remplacée par « 9 FEB 1820 » (2026-12-20)",
+    "acte de décès 1878 de son fils sosa 66 : cordonnier, domicilié et décédé à Thin-le-Moutier (avant 1826 d'après le mariage). (2026-12-21)"
+  ],
+  "origine": {
+    "myheritage": "I500367"
+  },
+  "maj_le": "2026-12-21"
+}

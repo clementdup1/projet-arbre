@@ -1,0 +1,39 @@
+{
+  "sosa": 420,
+  "generation": 8,
+  "nom": "Willemin",
+  "prenoms": "Jean Baptiste",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au décès de Pierre François Willemin (Goumois, 27 JUN 1828) ; mort à Goumois avant cette date. Un « Willemin Jean Baptiste » meurt à Goumois le 29 MAR 1793 (table 1793-1802, vue 11) : candidat, à vérifier. (2026-12-24)",
+    "Le « Jean Baptiste Vuillemin » mort en mars 1793 (Goumois, vue 2) n'est pas lui : l'acte cite « Pierre François Vuillemin, 42 ans, cousin ». (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

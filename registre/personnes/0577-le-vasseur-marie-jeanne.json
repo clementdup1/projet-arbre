@@ -1,0 +1,43 @@
+{
+  "sosa": 577,
+  "generation": 9,
+  "nom": "Le Vasseur",
+  "prenoms": "Marie Jeanne",
+  "sexe": "F",
+  "pere": 1154,
+  "mere": 1155,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 576
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Barthélemy (Villers-sur-Fère, 8 JAN 1770, 5Mi1189 (1770-an VII) vue 4) : vivante et présente, de Fère-en-Tardenois. (2026-12-24)",
+    "Environ 23 ans à son mariage (JUL 1743), donc née vers 1720. Piste Geneanet : morte en 1800 à Fère-en-Tardenois. (2026-12-24)",
+    "Très probablement la même personne que sosa 591 : mère aussi de Marie Jeanne Lefèvre, sosa 295 (mariage à Fère, 19 NOV 1782). (2026-12-24)",
+    "Piste Geneanet (niveau C, non vérifiée) : vers 1713-1800, Fère (mezieresjean). (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

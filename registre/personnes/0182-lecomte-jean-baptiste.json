@@ -4,8 +4,8 @@
   "nom": "Lecomte",
   "prenoms": "Jean Baptiste",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 364,
+  "mere": 365,
   "naissance": {
     "date": "ABT 1780",
     "lieu": null,
@@ -15,19 +15,41 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "21 APR 1807",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/2, p. 1186",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/33277?nom=Lecomte&prenom=&nom_conjoint=Theron&only_individu_principal=0",
+        "transcription": "Lecomte Jean Baptiste, 27 ans, ouvrier, fils d'Alexis et de Lamendin Marie Catherine Joseph, et Théron Marie Catherine, 27 ans, ouvrière, fille de Jean Antoine et de Defontaine Marie Catherine.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 183
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 AUG 1828",
+    "lieu": "epinoy-62",
+    "lieu_texte": "Épinoy, Pas-de-Calais, France",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé collaboratif de delestresophie, Épinoy)",
+        "cote": "AD Pas-de-Calais, 5 MIR 298/03",
+        "url": "https://www.geneanet.org/releves-collaboratifs/view/34363?nom=Lecomte&prenom=Jean+Baptiste&only_individu_principal=1&page=1",
+        "transcription": "24/08/1828. Lecomte Jean Baptiste, 48 ans, conjointe Théron Marie Catherine. Témoins : Lecomte Charles Louis et Henri, frères.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -39,5 +61,5 @@
   "origine": {
     "myheritage": "I500522"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

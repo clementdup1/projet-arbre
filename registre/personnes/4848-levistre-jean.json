@@ -1,0 +1,41 @@
+{
+  "sosa": 4848,
+  "generation": 12,
+  "nom": "Levistre",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "« Jean Levistre père », témoin au mariage de Pierre Levistre (Beuvardes, 8 AUG 1689, 5Mi1159 vue 101). Piste Geneanet (levistrejp) : 1633-1690, mari de Prothée Levent. (2026-12-25)",
+    "Confirmé par le baptême de son fils Pierre (Beuvardes, 23 APR 1659, 5Mi1235 vue 210), fils de « Jehan Le Vistre et Prothée Levent ». (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : né le 22 OCT 1633 (100/303), mort après 1690, fils de Nicolas Levistre et Anne Le Lay (levistrejp). (2026-12-25)",
+    "Baptême possible, à trancher : Jean, fils de Nicolas Le Vistres et d'Anne Le Lay, Beuvardes, 21 ou 22 OCT 1633 (5Mi1235 vue 100). JSON : registre/propositions/beuvardes_1632-1659.json. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

@@ -109,11 +109,11 @@
     "date": "21 AUG 1941",
     "lieu": "les-ecorces-25",
     "lieu_texte": "Les Écorces, Doubs, France",
-    "statut": "a_verifier",
+    "statut": "releve",
     "sources": [
       {
-        "type": "autre",
-        "type_acte": "index",
+        "type": "table_decennale",
+        "type_acte": "deces",
         "date": "21 AUG 1941",
         "lieu_texte": "Les Écorces, Doubs, France",
         "depot": "AD Doubs",
@@ -155,10 +155,12 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Acte non en ligne : AD Doubs, Les Écorces, registres D s'arrêtent en 1912. Seule la table décennale 1933-1942 est consultable ; acte à demander à la mairie des Écorces (décès 21 août 1941). Vérifié le 2026-12-20. (2026-12-20)"
+  ],
   "origine": {
     "myheritage": "I500028",
     "ancien_projet": "P0010"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-20"
 }

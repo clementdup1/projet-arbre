@@ -1,0 +1,43 @@
+{
+  "sosa": 3098,
+  "generation": 11,
+  "nom": "Bouhelier",
+  "prenoms": "Matthieu",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "23 FEB 1612",
+    "lieu": "grand-combe-des-bois-25",
+    "lieu_texte": "Grand'Combe-des-Bois, Doubs, Franche-Comté, France",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 3099
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [],
+  "origine": {
+    "myheritage": "I500550"
+  },
+  "maj_le": "2026-12-19"
+}

@@ -1,0 +1,68 @@
+{
+  "sosa": 1406,
+  "generation": 10,
+  "nom": "Vande Velde",
+  "prenoms": "Melchior",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": "ABT 1732",
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "27 APR 1745",
+    "lieu": "paulatem-be",
+    "lieu_texte": "Paulatem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Paulatem, registre b1-p127, b1-p127-i2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Paulatem8/b1-p127.htm#b1-p127-i2",
+        "transcription": "trouw-akte, 27/04/1745, Paulatem, p *** ; b1-p127-i2, bruidegom, Melchior Vande Velde ; bruid, Joanna De Corte ; getuige, Bartholomeus Vande Velde ; getuige, Barbara Vande Velde ; tekst, praevijs sponsalibus et 3 bannorum proclamationibus nulloque noto impedimento canonico ; registrator, J. Van Huffel, ita testor pastor in Berlegem et Paulathem | image : https://genealogie.arch.be/517/517_0900_000_00405_000/0_0128",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "deces": {
+    "date": "31 JUL 1800",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, registre oa08, a08-n8",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oa08.htm#a08-n8",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
+    "Prosapia p=184518 : https://www.prosapia.be/codigav2.php?p=184518 (2026-12-20)",
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case P63), naissance : BEF 1732, lieu ? (2026-12-22)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-22"
+}

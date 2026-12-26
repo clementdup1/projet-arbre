@@ -4,30 +4,75 @@
   "nom": "Roy",
   "prenoms": "Guillaume Joseph",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 1656,
+  "mere": 1657,
   "naissance": {
     "date": "6 FEB 1712",
     "lieu": "les-fontenelles-25",
-    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Les Fontenelles, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Fontenelles, B 1706-1723",
+        "vue": "6",
+        "url": "https://archives.doubs.fr/ark:/25993/xbt46wjnl7vq/9925d110-3509-40e8-8dc4-2dfd409cc35f",
+        "transcription": "Guillelmus Josephus filius Claudii Ignatii Roy des Fontenelles et Joannae Mariae Dart du Narbier [?] conjugum baptisatus est die sexta februarii 1712 ; parrain Nicolas Joseph Fournier du Russey [?], marraine Guillemette Simonnot du Bizot.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": [],
+    "date": "27 APR 1739",
+    "lieu": "les-fontenelles-25",
+    "lieu_texte": "Les Fontenelles, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "arbre",
+        "niveau": "C",
+        "depot": "Arbre Excel de Laurent Dupin (03-2021)",
+        "cote": "feuille ROCH - FILZ, case OB68",
+        "note": "validation de Laurent : vert : vérification à effectuer",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Fontenelles, BMS 1737-1790",
+        "vue": "14",
+        "url": "https://archives.doubs.fr/ark:/25993/r0z8tw43gkbp/8acaac5f-3faf-49d5-b02d-b998c6ba5ab9",
+        "transcription": "27 avril 1739. Guillaume Joseph Roy, fils de Claude Ignace Roy et de Jeanne Marie Dard des Fontenelles, 27 ans, et Anne Élisabeth Regnier, fille de feu Pierre Claude Regnier et de Jeanne Marie Jannot de Cernay. Présents : Pierre [sic] Ignace Roy, père de l'époux, Jeanne Marie Jannot, mère de l'épouse, Pierre Joseph Regnier, frère de l'épouse, Pierre Joseph Dard, parrain de l'époux, Claude Ignace Binétruy, parrain de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-24"
+      }
+    ],
     "conjoint": 829
   },
   "deces": {
     "date": "8 JUL 1777",
-    "lieu": "les-fontenelles-25",
-    "lieu_texte": "Les Fontenelles, Doubs, Bourgogne-Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu": "le-barboux-25",
+    "lieu_texte": "Le Barboux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Le Barboux, BMS 1738-1790",
+        "vue": "209",
+        "url": "https://archives.doubs.fr/ark:/25993/qg0kc85fsdw7/ae044ad0-b4f8-4240-8d85-9fbbadd6dab7",
+        "transcription": "Guillaume Joseph Roy, originaire des Fontenelles, demeurant au Barboux, âgé d'environ soixante-dix ans, est décédé dans la communion des fidèles le huit juillet 1777 et le lendemain a été inhumé au cimetière du Barboux, présents Claude François Roy, fils du défunt, et Thadée L'Épine, recteur d'école.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-24"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +80,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Décédé au Barboux (MyHeritage : Les Fontenelles). (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500568"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

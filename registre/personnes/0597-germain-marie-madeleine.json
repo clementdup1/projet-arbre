@@ -1,0 +1,53 @@
+{
+  "sosa": 597,
+  "generation": 9,
+  "nom": "Germain",
+  "prenoms": "Marie Madeleine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "4 MAY 1790",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1776-an III)",
+        "vue": "154-155",
+        "url": "https://archives.aisne.fr/ark:/63271/vtae223bc02566f3635/daogrp/0/154",
+        "transcription": "Inhumée le 5 mai 1790 : marie Madelaine Germain vivante épouse de Jean Baptiste Mansard charon, décédée de la veille agée d'environ soixante et dix ans. Présents : son mary, Louis Jean Baptiste Mansard, charon, et Pierre Martin Mansard, marchand à Beuvardes, ses enfants.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Pierre Martin (Beuvardes, 9 JAN 1786, 5Mi1159 (1771-1787) vue 240) : de Sergy, vivante. (2026-12-24)",
+    "Sépulture cherchée à Sergy en 1790 (5Mi1182 1776-an III, vtae223bc02566f3635, vues 148-150 survolées) : non repérée ; restent 143-147 et 151-153. (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée) : morte à Sergy le 4 MAY 1790 (georgesdurand). (2026-12-25)",
+    "Environ 70 ans à son décès, donc née vers 1720. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

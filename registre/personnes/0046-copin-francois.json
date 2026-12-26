@@ -7,10 +7,10 @@
   "pere": 92,
   "mere": 93,
   "naissance": {
-    "date": "1854",
+    "date": "6 AUG 1854",
     "lieu": "haynecourt-59",
     "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
+    "statut": "verifie",
     "sources": [
       {
         "type": "acte",
@@ -52,6 +52,29 @@
         "niveau": "A",
         "consulte_le": "2026-12-19",
         "origine": "ancien projet PR0047, vérification : confirme"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "1 Mi EC 294 R 001",
+        "vue": "193",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/tjdxhs597bcz/cdd55097-6839-470b-a738-6c61f2e68ffd",
+        "transcription": "Acte n° 27, 1854 : comparaît Copin François, 41 ans, domicilié à Haynecourt, qui présente un enfant mâle né à 22 h, rue de la Croix, de lui et de Senez Sézarine, 30 ans, son épouse ; prénom François. Témoins : un cultivateur de 40 ans et Thury François [?], 32 ans, instituteur.",
+        "personnes_citees": [
+          {
+            "nom": "François Copin",
+            "role": "père",
+            "age": "41 ans"
+          },
+          {
+            "nom": "Sézarine Senez",
+            "role": "mère",
+            "age": "30 ans"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
       }
     ]
   },
@@ -141,10 +164,18 @@
     }
   ],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Table décennale Haynecourt 1853-1863 (AD Nord, 5 Mi 013 R 013, vue 48) : « Copin François », 6 août [année coupée par le pli]. Acte non trouvé : registre NMD 1838-1860 (5 Mi 013 R 013, 284 vues) vue 15 = mars 1857, numérotation non proportionnelle aux années ; NMD 1838-1890 (1 Mi EC 294 R 001) non exploré pour 1854. (2026-12-20)",
+    "naissance : date « 1854 » remplacée par « 6 AUG 1854 » (2026-12-20)",
+    "date de déclaration lue six/dix août, naissance au 6 août d'après la table décennale ; âge de la mère 30 ans dans l'acte (MyHeritage : ~31) (2026-12-20)",
+    "Recherche 2026-12-20 : aucun relevé Geneanet de décès (seuls les arbres citent un décès 1893, pour le père sosa 92). TD Haynecourt en ligne s'arrête en 1884. Pistes : mentions « père/veuve de » dans les actes des enfants. (2026-12-20)",
+    "Décès absent des tables annuelles de Haynecourt 1885-1893 (1 Mi EC 294 R 001 et 3 E 6784). (2026-12-24)",
+    "Vivant le 23 OCT 1911 à Haynecourt, 57 ans, cultivateur, présent au mariage de sa fille Marie avec Oscar Charlet (3 E 6784, vue 163). Décès absent des tables 1899-1910 ; tables 1911-1914 à lire dès la vue 164 environ. (2026-12-24) (2026-12-24)",
+    "Absent aussi des tables des décès de Haynecourt 1911-1914 (3 E 6784, vues 167, 173, 178, 184). Aucun registre en ligne après 1914 pour la commune : décès après 1914, ou ailleurs. (2026-12-24) (2026-12-24)"
+  ],
   "origine": {
     "myheritage": "I500325",
     "ancien_projet": "P0065"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-24"
 }

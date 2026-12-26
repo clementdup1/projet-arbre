@@ -1,0 +1,52 @@
+{
+  "sosa": 525,
+  "generation": 9,
+  "nom": "Chanson",
+  "prenoms": "Marguerite",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "11 NOV 1789",
+    "lieu": "virginy-51",
+    "lieu_texte": "Virginy, Marne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Marne",
+        "cote": "2 E 767/1",
+        "vue": "387",
+        "url": "https://archives.marne.fr/ark:/86869/90r68nzfv3td/bfb66aeb-18a3-4e59-8ab2-d22cfb5b0f72",
+        "transcription": "L'an de grace 1789 le onze novembre, est decedée Marguerite Chausson agée de soixante dix neuf ans, épouse de deffunt Jeanbaptiste Etienne. Présents : Jeanbaptiste Etienne son fils, Nicolas Etienne et Jean Etienne ses neveux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-25"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère citée au mariage de son fils Jean Baptiste Etienne (Virginy, 27 JAN 1777, 2 E 767/1 vue 315) ; vivante le 5 JAN 1778, marraine de sa petite-fille (vues 318-319). Piste Geneanet : « Chausson », vers 1710-1789. (2026-12-24)",
+    "Décès (1789 selon Geneanet) à chercher à Virginy, 2 E 767/1, vues 380-392. Nommée « Chausson » dans un arbre. (2026-12-25)",
+    "« Marguerite Chausson » au baptême de son fils (1748). Autres enfants : Jean, déjà jeune garçon, et Marie, marraine en juin 1749. Décès non trouvé à Virginy de janvier à début novembre 1789 (2 E 767/1, médias 382-386) ; restent 387-388. (2026-12-25)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-25"
+}

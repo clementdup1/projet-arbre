@@ -1,0 +1,39 @@
+{
+  "sosa": 802,
+  "generation": 9,
+  "nom": "Bonnot",
+  "prenoms": "Hugues",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité dans l'acte de décès de sa fille Suzanne (sosa 401), Chamesol, 1808, vue 79. (2026-12-24)",
+    "Mariage avec Claudine Parisot absent de Blamont de 1712 à 1723 (BMS 1684-1723, vues 48-52, lues en entier). Lacune catholique ensuite jusqu'en 1740. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+  "sosa": 858,
+  "generation": 9,
+  "nom": "Humbert",
+  "prenoms": "Jean Guillaume",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père cité au baptême et au décès d'Anne Claude Humbert (Maîche, 1718 et an X). Notaire à Maîche, ancien « grand maire » de la baronnie. Veuf de Marie Catherine François, décédée à Maîche en AUG 1714 (sf2trch9dvlb, vue 160), avant son mariage avec Marguerite Maître. (2026-12-24)",
+    "Mort avant le 28 JAN 1739 : Anne Marguerite Maître est dite « veuve du sieur Humbert » comme marraine (27k63cdtbwv1, vue 26). Pas de sépulture entre janvier 1737 et cette date : il est donc mort entre 1718 et 1736, période dont les sépultures manquent. (2026-12-24)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-24"
+}

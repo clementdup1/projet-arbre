@@ -1,0 +1,63 @@
+{
+  "sosa": 161,
+  "generation": 7,
+  "nom": "Deweduwe",
+  "prenoms": "Agnes",
+  "sexe": "F",
+  "pere": 322,
+  "mere": 323,
+  "naissance": {
+    "date": "23 FEB 1767",
+    "lieu": "asper-be",
+    "lieu_texte": "Asper, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Asper, registre b12-p60, b12-p60-i3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Asper8/b12-p60.htm#b12-p60-i3",
+        "transcription": "doop-akte, 23/02/1767, Asper, p *** ; b12-p60-i3, doopkind, Agnes Verleyen, filia incestuosa [...] nata hodie circa horam tertiam post meridiem ; vader, Petrus Verleyen, viduus ; moeder, Maria Catharina Derweduwen, quae in partu declaravit obstetrici juratae patrem esse Petrum Verleyen viduum amitae suae ; referentie, Maria De Cuypere, obstetrix jurata ; getuige, Joannes Derweduwen ; getuige, Francisca Van Keulebroeck ; registrator, G. Van Rekendale, pastor | image : https://genealogie.arch.be/514/514_1075_000_01364_000/0_0060_r",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 160
+  },
+  "deces": {
+    "date": "14 APR 1833",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, état civil, décès 1833, acte n° 3",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oj1833.htm#j3",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère de Martin De Groote (acte de décès Meilegem 1871 n° 2, Prosapia) (2026-12-20)",
+    "Prosapia p=186076 : https://www.prosapia.be/codigav2.php?p=186076 (2026-12-20)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-20"
+}
