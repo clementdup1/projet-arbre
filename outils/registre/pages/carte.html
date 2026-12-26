@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Carte des ancêtres</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="lib/leaflet.css">
+<script src="lib/leaflet.js"></script>
+<script src="lib/fond-europe.js"></script>
+<style>
+/*COMMUN*/
+#zone{position:relative;min-height:0}
+#carte{position:absolute;inset:0;background:#dfe8f0;font:inherit}
+#carte .leaflet-tile-pane{filter:saturate(.3) brightness(1.05) contrast(.93)}
+#dessin{position:absolute;inset:0;z-index:450;pointer-events:none;transition:opacity .12s}
+#carte .leaflet-control-attribution{font-size:11px;background:rgba(255,255,255,.75);border-radius:0 0 8px 0}
+#carte .leaflet-control-zoom{border:1px solid var(--bord);border-radius:9px;overflow:hidden;box-shadow:var(--ombre)}
+#carte .leaflet-control-zoom a{color:var(--texte)}
+#temps{left:16px;right:16px;bottom:22px;z-index:900;padding:12px 18px 12px 14px;display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:4px 16px;align-items:center}
+#jouer{width:44px;height:44px;border-radius:50%;background:var(--accent);border-color:var(--accent);color:#fff;display:grid;place-items:center;padding:0}
+#jouer:hover{background:#174fa6}#jouer svg{width:18px;height:18px;fill:currentColor}
+#an{font-size:27px;font-weight:650;letter-spacing:-.02em;line-height:1.1;min-width:112px;font-variant-numeric:tabular-nums}
+#an small{display:block;font-size:12.5px;font-weight:400;letter-spacing:0;color:var(--doux);margin-top:2px;white-space:nowrap}
+.piste{position:relative;height:52px}#histo{position:absolute;inset:0 0 16px;width:100%;height:36px}
+.piste input{position:absolute;left:0;right:0;bottom:9px;width:100%;margin:0;height:14px;appearance:none;background:none;cursor:pointer}
+.piste input::-webkit-slider-runnable-track{height:3px;background:#cfd7e1;border-radius:2px}
+.piste input::-moz-range-track{height:3px;background:#cfd7e1;border-radius:2px}
+.piste input::-webkit-slider-thumb{appearance:none;width:16px;height:16px;margin-top:-6.5px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 1px 4px rgba(20,30,45,.4)}
+.piste input::-moz-range-thumb{width:11px;height:11px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 1px 4px rgba(20,30,45,.4)}
+#reperes{position:absolute;left:8px;right:8px;bottom:-5px;height:14px;font-size:11.5px;color:var(--doux);font-variant-numeric:tabular-nums}#reperes span{position:absolute;transform:translateX(-50%)}
+label.opt{display:flex;align-items:center;gap:9px;margin:5px 0;cursor:pointer}label.opt input{accent-color:var(--accent);width:15px;height:15px;margin:0;flex:none}
+.famille{margin:0 0 9px}.famille .sous{padding-left:24px;display:flex;gap:16px;flex-wrap:wrap}
+.pastille{width:11px;height:11px;border-radius:50%;flex:none}
+.liste{list-style:none;padding:0;margin:0}.liste li{margin:8px 0;line-height:1.4;position:relative}.liste li:has(.pt){padding-left:17px}
+.liste .pt{position:absolute;left:0;top:5px;width:9px;height:9px;border-radius:50%}
+.vitesse{display:flex;gap:4px}.vitesse button{padding:2px 9px;font-size:12.5px}
+.ligne{display:flex;align-items:center;justify-content:space-between;gap:8px}
+summary{cursor:pointer;font-weight:600;font-size:13px;margin-top:20px}
+.cle{display:grid;grid-template-columns:34px 1fr;gap:5px 10px;align-items:center;font-size:12.5px;color:var(--doux)}
+@media (max-width:900px){#zone{height:78vh}#temps{left:8px;right:8px;grid-template-columns:auto minmax(0,1fr)}.piste{grid-column:1/3}}
+</style></head><body>
+<header><h1>Arbre de Clément</h1>
+<nav class="onglets" aria-label="Vues"><a href="arbre.html#v=eventail">Éventail</a><a href="arbre.html#v=entier">Arbre entier</a><a href="arbre.html#v=croisements">Croisements</a><a href="carte.html" aria-current="page">Carte</a></nav>
+<span class="doux petit pousse">registre du __DATE__</span></header>
+<main><div id="zone"><div id="carte" role="application" aria-label="Carte des lieux de vie"></div><canvas id="dessin" aria-hidden="true"></canvas>
+<div id="temps" class="flotte"><button id="jouer" aria-label="Lancer l’animation"></button><div id="an" aria-live="off"></div>
+<div class="piste"><canvas id="histo" aria-hidden="true"></canvas><input type="range" id="curseur" aria-label="Année" step="1"><div id="reperes"></div></div></div></div>
+<aside><div id="lieu" hidden></div><div id="general">
+<h2 id="titre"></h2><p class="doux" id="resume" style="margin:4px 0 0"></p>
+<h3 id="t-mouv">Déplacements en cours</h3><ul class="liste" id="mouv"></ul>
+<h3>Branches</h3><div id="branches"></div>
+<h3>Afficher</h3>
+<label class="opt"><input type="checkbox" id="c-liens" checked>Déplacements</label>
+<label class="opt"><input type="checkbox" id="c-nonprouve" checked>Lieux et trajets non prouvés</label>
+<label class="opt"><input type="checkbox" id="c-noms" checked>Noms des communes</label>
+<label class="opt"><input type="checkbox" id="c-tuiles">Fond détaillé (internet)</label><div class="doux petit" id="err-tuiles" role="status"></div>
+<div class="ligne" style="margin-top:10px"><span>Vitesse</span><span class="vitesse" role="group" aria-label="Vitesse"><button data-v="6">Lente</button><button data-v="14" aria-pressed="true">Normale</button><button data-v="30">Rapide</button></span></div>
+<button id="recentrer" style="margin-top:12px">Voir toute la carte</button>
+<h3>Lire la carte</h3>
+<div class="cle"><svg width="34" height="16"><circle cx="17" cy="8" r="7" fill="#64707f"/></svg><span>commune : plus le cercle est grand, plus d’ancêtres y ont vécu ; pâle quand plus personne n’y vit</span>
+<svg width="34" height="16"><path d="M2 12Q17 0 32 12" fill="none" stroke="#64707f" stroke-width="2"/></svg><span>déplacement au cours d’une vie, ou du lieu du parent à celui de l’enfant</span>
+<svg width="34" height="16"><path d="M2 12Q17 0 32 12" fill="none" stroke="#64707f" stroke-width="2" stroke-dasharray="4 4"/></svg><span>trajet non prouvé par des actes, ou génération sans lieu connu</span></div>
+<details><summary>Toutes les communes</summary><ul class="liste" id="communes"></ul></details>
+<div id="manq"></div></div></aside></main>
+<div class="infobulle" id="bulle" hidden></div>
+<script>
+const D=/*DONNEES*/null, VERSION='__VERSION__', PUBLIC=/*PUBLIC*/false;
+const CLEF=/*CLEF*/'';
+const $=i=>document.getElementById(i);
+const COUL={4:'#1d6fd8',5:'#e8590c',6:'#12a594',7:'#9c1f6e',0:'#64707f'};
+const MOMENT={naissance:'sa naissance',mariage:'son mariage',deces:'son décès'};
+const NOMEV={naissance:'naissance',mariage:'mariage',deces:'décès'};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const G=D.gens,P=Object.keys(G).map(Number);
+const gp=br=>br>=8?br>>1:br>=4?br:0;                    // branche (8 à 15) → grand-parent (4 à 7)
+for(const s of P){const g=G[s];g.s=s;g.br=s>=8?g.br:0;g.gp=s>=8?gp(g.br):s>=4?s:0}
+const simple=n=>n.replace(/ \(.*\)$/,'');
+const km=(a,b)=>{const r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),y=(b[0]-a[0])*r;return Math.hypot(x,y)*6371};
+const nf=n=>n.toLocaleString('fr-FR');
+let actives=new Set([0,8,9,10,11,12,13,14,15]),lieuChoisi=null;
+
+/* ---- temps */
+const placees=P.filter(s=>D.base[s]);
+const T0=Math.floor(Math.min(...placees.map(s=>G[s].n))/10)*10,T1=new Date().getFullYear();
+let t=T1,joue=false,vitesse=14;
+const cur=$('curseur');cur.min=T0;cur.max=T1;cur.value=T1;
+{const h=new URLSearchParams(location.hash.slice(1));if(+h.get('an')>=T0&&+h.get('an')<=T1)t=+h.get('an');const l=h.get('lieu');if(D.lieux[l])lieuChoisi=l}
+const fin=()=>t>=T1;
+
+/* ---- carte et fond */
+const carte=L.map('carte',{zoomSnap:.25,zoomControl:false,attributionControl:false,wheelPxPerZoomLevel:90});L.control.zoom({position:'topright'}).addTo(carte);L.control.attribution({position:'topleft',prefix:false}).addTo(carte);
+const fond=L.geoJSON(window.FOND_EUROPE,{interactive:false,style:f=>({color:'#c3ccd6',weight:f.properties.id==='250'?1.3:.8,fillColor:f.properties.id==='250'?'#fdfdfc':'#f4f5f6',fillOpacity:1})}).addTo(carte);
+const ATTR='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, © <a href="https://carto.com/attribution/">CARTO</a>';
+const tuiles=CLEF
+ ?L.tileLayer('https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key='+encodeURIComponent(CLEF),{maxNativeZoom:18,maxZoom:20,attribution:ATTR})
+ :L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:18,subdomains:'abcd',attribution:ATTR});
+let erreurTuiles=false;tuiles.on('tileerror',()=>{if(erreurTuiles)return;erreurTuiles=true;
+ $('err-tuiles').textContent=CLEF?'Fond détaillé refusé par CARTO : clef invalide, quota atteint ou restriction de domaine.':'Fond détaillé indisponible (pas d’internet ?).'});
+// un seul fond à la fois : les formes des pays masqueraient le fond internet
+function choisirFond(internet){if(internet){carte.removeLayer(fond);tuiles.addTo(carte)}else{carte.removeLayer(tuiles);fond.addTo(carte)}}
+if(CLEF){$('c-tuiles').checked=true;choisirFond(true)}
+const cadrer=()=>carte.fitBounds(placees.map(s=>D.lieux[D.base[s]].geo),{paddingTopLeft:[40,50],paddingBottomRight:[40,130],animate:false});
+if(placees.length)cadrer();else carte.setView([48.5,3.5],6);
+
+/* ---- regroupement des communes proches à l'écran (se séparent en zoomant) */
+let groupes=[],flux=[],de={};
+const visible=s=>actives.has(G[s].br);
+// où se trouve une personne : dernier événement connu avant l'année, sinon son premier lieu
+function trajet(g){const np=$('c-nonprouve').checked;return g.evs.filter(e=>np||e.ok).sort((a,b)=>a.an-b.an)}
+function regrouper(){const poids={};
+ for(const s of P)if(visible(s)){const g=G[s];g.tr=trajet(g);for(const l of new Set(g.tr.map(e=>e.lieu)))poids[l]=(poids[l]||0)+1}else G[s].tr=[];
+ groupes=[];de={};const seuil=20;
+ for(const l of Object.keys(poids).sort((a,b)=>poids[b]-poids[a]||a.localeCompare(b))){const p=carte.latLngToContainerPoint(D.lieux[l].geo);
+  let c=groupes.find(c=>Math.hypot(c.x-p.x,c.y-p.y)<seuil);
+  if(!c)groupes.push(c={x:p.x,y:p.y,geo:D.lieux[l].geo,nom:simple(D.lieux[l].nom),lieux:[],poids:0});c.lieux.push(l);c.poids+=poids[l];de[l]=c}
+ for(const c of groupes){c.pers=[];for(const s of P){const v=G[s].tr.filter(e=>de[e.lieu]===c);if(v.length)c.pers.push({g:G[s],debut:Math.min(...v.map(e=>e.ev==='naissance'?G[s].n:e.an))})}c.pers.sort((a,b)=>a.debut-b.debut)}
+ const F={};const np=$('c-nonprouve').checked;
+ if($('c-liens').checked)for(const l of D.liens){if(!visible(l.p)||!np&&!l.ok)continue;const a=de[l.de],b=de[l.vers];if(!a||!b||a===b)continue;const g=G[l.p];
+  const k=groupes.indexOf(a)+'>'+groupes.indexOf(b)+'>'+g.gp;(F[k]??={a,b,gp:g.gp,L:[]}).L.push(l)}
+ flux=Object.values(F);for(const f of flux){f.L.sort((x,y)=>x.t1-y.t1);f.ok=f.L.some(l=>l.ok);const dx=f.b.x-f.a.x,dy=f.b.y-f.a.y;f.cx=(f.a.x+f.b.x)/2-dy*.16;f.cy=(f.a.y+f.b.y)/2+dx*.16;f.d=Math.hypot(dx,dy)}}
+
+/* ---- dessin */
+const toile=$('dessin'),x=toile.getContext('2d');let dpr=1;
+function tailler(){dpr=devicePixelRatio||1;const r=$('zone').getBoundingClientRect();toile.width=r.width*dpr;toile.height=r.height*dpr;toile.style.width=r.width+'px';toile.style.height=r.height+'px'}
+const vivant=g=>g.n<=t&&(g.d===null||g.d>=t);
+const ou=g=>{let l=g.tr[0]?.lieu;for(const e of g.tr)if(e.an<=t)l=e.lieu;return l};
+const bez=(f,u)=>{const v=1-u;return[v*v*f.a.x+2*v*u*f.cx+u*u*f.b.x,v*v*f.a.y+2*v*u*f.cy+u*u*f.b.y]};
+function courbe(f,u){x.beginPath();x.moveTo(f.a.x,f.a.y);if(u>=1)x.quadraticCurveTo(f.cx,f.cy,f.b.x,f.b.y);else{const q=[f.a.x+(f.cx-f.a.x)*u,f.a.y+(f.cy-f.a.y)*u];x.quadraticCurveTo(...q,...bez(f,u))}x.stroke()}
+function dessiner(){x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,toile.width,toile.height);x.lineCap='round';
+ for(const c of groupes){c.n=0;c.ici=0;c.parts={};for(const p of c.pers){if(p.debut>t)break;c.n++;c.parts[p.g.gp]=(c.parts[p.g.gp]||0)+1}}
+ if(!fin())for(const s of P){const g=G[s];if(g.tr.length&&vivant(g)){const c=de[ou(g)];if(c)c.ici++}}
+ const mobiles=[];
+ for(const f of flux){let faits=0,dernier=-1e9;for(const l of f.L){if(l.t1<=t){faits++;dernier=l.t1}else if(l.t0<t)mobiles.push([f,l])}
+  if(!faits)continue;const age=t-dernier;x.globalAlpha=fin()?.62:Math.max(.2,.85-age/70);x.strokeStyle=COUL[f.gp];x.lineWidth=1.3+Math.min(4.5,Math.sqrt(faits)*.75);x.setLineDash(f.ok?[]:[2,6]);courbe(f,1);x.setLineDash([]);
+  if(f.d>46){const m=bez(f,.55),n=bez(f,.58),a=Math.atan2(n[1]-m[1],n[0]-m[0]),k=3.5+x.lineWidth;x.beginPath();x.moveTo(m[0]+Math.cos(a)*k,m[1]+Math.sin(a)*k);for(const d of[2.5,-2.5])x.lineTo(m[0]+Math.cos(a+d)*k,m[1]+Math.sin(a+d)*k);x.closePath();x.fillStyle=COUL[f.gp];x.fill()}}
+ x.globalAlpha=1;
+ const pts=[];for(const[f,l]of mobiles){let u=(t-l.t0)/(l.t1-l.t0);u=u<.5?2*u*u:1-2*(1-u)*(1-u);x.strokeStyle=COUL[f.gp];x.lineWidth=2;x.globalAlpha=.8;x.setLineDash(l.ok?[]:[2,6]);courbe(f,u);x.setLineDash([]);pts.push([bez(f,u),COUL[f.gp]])}
+ x.globalAlpha=1;
+ for(const c of [...groupes].sort((a,b)=>b.n-a.n)){if(!c.n)continue;const r=c.r=4+Math.min(20,Math.sqrt(c.n)*1.75),plein=fin()||c.ici;x.globalAlpha=plein?1:.42;
+  x.beginPath();x.arc(c.x,c.y,r+2,0,7);x.fillStyle='#fff';x.fill();let a=-Math.PI/2;for(const k in c.parts){const b=a+c.parts[k]/c.n*Math.PI*2;x.beginPath();x.moveTo(c.x,c.y);x.arc(c.x,c.y,r,a,b);x.closePath();x.fillStyle=COUL[k];x.fill();a=b}
+  if(lieuChoisi&&c.lieux.includes(lieuChoisi)){x.globalAlpha=1;x.beginPath();x.arc(c.x,c.y,r+4.5,0,7);x.strokeStyle='#18202b';x.lineWidth=2;x.stroke()}}
+ x.globalAlpha=1;
+ for(const[p,c]of pts){x.beginPath();x.arc(p[0],p[1],5,0,7);x.fillStyle=c;x.fill();x.lineWidth=2;x.strokeStyle='#fff';x.stroke()}
+ if($('c-noms').checked)etiquettes()}
+function etiquettes(){const pris=groupes.filter(c=>c.n).map(c=>[c.x-c.r*.8,c.y-c.r*.8,c.x+c.r*.8,c.y+c.r*.8,c]);x.font='600 12px system-ui,-apple-system,"Segoe UI",sans-serif';x.textBaseline='middle';x.lineJoin='round';
+ // ordre fixe (poids total) : les noms ne sautent pas pendant l'animation
+ for(const c of [...groupes].sort((a,b)=>b.poids-a.poids)){if(!c.n)continue;const w=x.measureText(c.nom).width;
+  for(const[dx,dy]of[[c.r+6,0],[-c.r-6-w,0],[-w/2,-c.r-10],[-w/2,c.r+10]]){const b=[c.x+dx-3,c.y+dy-8,c.x+dx+w+3,c.y+dy+8];if(b[0]<0||b[2]>toile.width/dpr||pris.some(p=>p[4]!==c&&b[0]<p[2]&&b[2]>p[0]&&b[1]<p[3]&&b[3]>p[1]))continue;
+   pris.push([...b,null]);x.globalAlpha=fin()||c.ici?1:.6;x.strokeStyle='rgba(255,255,255,.95)';x.lineWidth=4;x.strokeText(c.nom,c.x+dx,c.y+dy);x.fillStyle='#18202b';x.fillText(c.nom,c.x+dx,c.y+dy);break}}
+ x.globalAlpha=1}
+
+/* ---- histogramme : ancêtres vivants par année */
+const vivants=y=>P.filter(s=>visible(s)&&G[s].n<=y&&(G[s].d===null||G[s].d>=y)).length;let serie=[];
+function histogramme(){const c=$('histo'),r=c.getBoundingClientRect(),h=c.getContext('2d');c.width=r.width*dpr;c.height=r.height*dpr;h.setTransform(dpr,0,0,dpr,0,0);h.clearRect(0,0,r.width,r.height);
+ const X=y=>8+(r.width-16)*(y-T0)/(T1-T0),m=Math.max(1,...serie),Y=v=>r.height-(r.height-2)*v/m;
+ for(const[lim,col]of[[T1,'#dfe5ec'],[t,'#a9c6f0']]){h.beginPath();h.moveTo(X(T0),r.height);for(let y=T0;y<=lim;y++)h.lineTo(X(y),Y(serie[y-T0]||0));h.lineTo(X(Math.min(lim,T1)),r.height);h.fillStyle=col;h.fill()}}
+for(let y=Math.ceil(T0/50)*50;y<=T1-15;y+=50){const e=document.createElement('span');e.textContent=y;e.style.left=100*(y-T0)/(T1-T0)+'%';$('reperes').appendChild(e)}
+
+/* ---- panneau */
+let dernierTexte=0;
+function panneau(force){const y=Math.floor(t);$('an').innerHTML=fin()?`${T0} – ${T1}<small>toute la période</small>`:`${y}<small>${serie[y-T0]||0} ancêtres vivants</small>`;cur.value=y;cur.setAttribute('aria-valuetext',fin()?'toute la période':y);histogramme();
+ const m=performance.now();if(!force&&m-dernierTexte<350)return;dernierTexte=m;
+ const nl=groupes.reduce((n,c)=>n+c.lieux.length,0);
+ if(fin()){$('titre').textContent='Toute la période';$('resume').textContent=`${nf(P.filter(s=>G[s].tr.length).length)} ancêtres placés dans ${nl} communes. Lancez l’animation pour voir la famille se rapprocher, génération après génération.`}
+ else{$('titre').textContent=`En ${y}`;const H=new Set(P.filter(s=>G[s].tr.length&&vivant(G[s])).map(s=>ou(G[s])));$('resume').textContent=`${serie[y-T0]||0} ancêtres vivants, présents dans ${H.size} commune${H.size>1?'s':''} connue${H.size>1?'s':''}. Les années non connues sont estimées.`}
+ // plus longs trajets : en cours, ou de toute la période
+ const np=$('c-nonprouve').checked,V=new Set(),L1=[];for(const l of D.liens){if(!visible(l.p)||!np&&!l.ok||l.de===l.vers||!fin()&&!(l.t0<=t&&l.t1>=t))continue;const d=km(D.lieux[l.de].geo,D.lieux[l.vers].geo);if(d>=2)L1.push([d,l])}
+ L1.sort((a,b)=>b[0]-a[0]);const top=[];for(const[d,l]of L1){const k=l.de+'>'+l.vers;if(V.has(k))continue;V.add(k);top.push([d,l]);if(top.length===6)break}
+ $('t-mouv').textContent=fin()?'Plus longs déplacements':'Déplacements en cours';
+ $('mouv').innerHTML=top.map(([d,l])=>`<li><span class="pt" style="background:${COUL[G[l.p].gp]}"></span>${esc(simple(D.lieux[l.de].nom))} → ${esc(simple(D.lieux[l.vers].nom))}, ${nf(Math.round(d))} km<br><span class="doux petit">${l.vie?`${lienP(l.p)}, entre ${MOMENT[l.vie[0]]} et ${MOMENT[l.vie[1]]}`:`${lienP(l.p)} puis ${lienP(l.e)}`}${l.ok?'':', non prouvé'}</span></li>`).join('')||'<li class="doux">Aucun déplacement connu cette année-là.</li>'}
+const lienP=s=>`<a href="arbre.html#v=eventail&r=${s}&c=${s}&g=7">${esc(G[s].nom)}</a>`;
+function ouvrirLieu(l,c){lieuChoisi=l;const z=$('lieu');z.hidden=!l;$('general').hidden=!!l;if(!l){dessiner();return}
+ const ids=c?c.lieux:[l];z.innerHTML='<button id="fermer" style="margin-bottom:14px">Revenir à la carte</button>'+ids.map(i=>{const E=[];for(const s of P)if(visible(s))for(const e of G[s].evs)if(e.lieu===i)E.push([e,s]);E.sort((a,b)=>a[0].an-b[0].an);
+  return `<h2${i===ids[0]?'':' style="margin-top:22px"'}>${esc(D.lieux[i].nom)}</h2><div class="doux petit">${E.length} événement${E.length>1?'s':''}</div><ul class="liste">${E.map(([e,s])=>`<li><span class="pt" style="background:${COUL[G[s].gp]}"></span>${lienP(s)}<br><span class="doux petit">${NOMEV[e.ev]}, ${esc(e.date||'vers '+e.an)}${e.ok?'':' (non prouvé)'}</span></li>`).join('')}</ul>`}).join('');
+ $('fermer').onclick=()=>ouvrirLieu(null);document.querySelector('aside').scrollTop=0;dessiner()}
+
+/* ---- animation */
+const JOUER='<svg viewBox="0 0 18 18"><path d="M4 2l12 7-12 7z"/></svg>',PAUSE='<svg viewBox="0 0 18 18"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg>';
+let avant=0;function boucle(m){if(!joue)return;t=Math.min(T1,t+Math.min(.1,(m-avant)/1000)*vitesse);avant=m;if(fin())arreter();rafraichir();if(joue)requestAnimationFrame(boucle)}
+function lancer(){if(fin()||t<=T0)t=T0;joue=true;$('jouer').innerHTML=PAUSE;$('jouer').setAttribute('aria-label','Mettre en pause');avant=performance.now();requestAnimationFrame(boucle)}
+function arreter(){joue=false;$('jouer').innerHTML=JOUER;$('jouer').setAttribute('aria-label','Lancer l’animation');history.replaceState(null,'',fin()?'#':`#an=${Math.floor(t)}`);panneau(true)}
+function rafraichir(force){dessiner();panneau(force)}
+function refaire(){serie=[];for(let y=T0;y<=T1;y++)serie.push(vivants(y));tailler();regrouper();rafraichir(true)}
+$('jouer').innerHTML=JOUER;$('jouer').onclick=()=>joue?arreter():lancer();
+cur.oninput=()=>{t=+cur.value;if(joue)arreter();rafraichir()};cur.onchange=()=>{history.replaceState(null,'',fin()?'#':`#an=${t}`);panneau(true)};
+addEventListener('keydown',e=>{if(e.key===' '&&!/INPUT|BUTTON|SUMMARY|A/.test(document.activeElement?.tagName)){e.preventDefault();$('jouer').click()}});
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{vitesse=+b.dataset.v;document.querySelectorAll('[data-v]').forEach(o=>o.setAttribute('aria-pressed',o===b))});
+carte.on('move',()=>{if(!carte._animatingZoom){const p=groupes[0]&&carte.latLngToContainerPoint(groupes[0].geo);if(p){const dx=p.x-groupes[0].x,dy=p.y-groupes[0].y;for(const c of groupes){c.x+=dx;c.y+=dy}for(const f of flux){f.cx+=dx;f.cy+=dy}dessiner()}}});
+carte.on('zoomstart',()=>toile.style.opacity=0);carte.on('zoomend moveend',()=>{regrouper();dessiner();toile.style.opacity=1});
+const sous=e=>{const p=carte.mouseEventToContainerPoint(e.originalEvent||e);return groupes.filter(c=>c.n&&Math.hypot(c.x-p.x,c.y-p.y)<Math.max(11,c.r+3)).sort((a,b)=>a.r-b.r)[0]};
+carte.on('mousemove',e=>{const c=sous(e),b=$('bulle');$('carte').style.cursor=c?'pointer':'';if(!c){b.hidden=true;return}
+ b.innerHTML=`<b>${esc(c.nom)}${c.lieux.length>1?` et ${c.lieux.length-1} commune${c.lieux.length>2?'s':''} proche${c.lieux.length>2?'s':''}`:''}</b><br><span>${c.n} ancêtre${c.n>1?'s':''}${fin()?'':` jusqu’ici, ${c.ici} en ${Math.floor(t)}`}</span>`;b.hidden=false;const o=e.originalEvent;b.style.left=Math.min(o.clientX+14,innerWidth-b.offsetWidth-8)+'px';b.style.top=Math.min(o.clientY+16,innerHeight-b.offsetHeight-8)+'px'});
+carte.on('mouseout',()=>$('bulle').hidden=true);carte.on('click',e=>{const c=sous(e);if(c)ouvrirLieu(c.lieux[0],c)});
+
+/* ---- filtres */
+for(const g of[4,5,6,7]){if(!D.branches[g])continue;const F=[2*g,2*g+1].filter(b=>D.branches[b]),z=document.createElement('div');z.className='famille';
+ z.innerHTML=`<label class="opt"><input type="checkbox" checked data-g="${g}"><span class="pastille" style="background:${COUL[g]}"></span>${esc(D.branches[g])} <span class="doux petit">${P.filter(s=>G[s].gp===g&&D.base[s]).length} ancêtres placés</span></label><div class="sous">${F.map(b=>`<label class="opt petit"><input type="checkbox" checked data-b="${b}">${esc(D.branches[b])}</label>`).join('')}</div>`;$('branches').appendChild(z);
+ const tout=z.querySelector('[data-g]'),I=[...z.querySelectorAll('[data-b]')],maj=()=>{for(const i of I)i.checked?actives.add(+i.dataset.b):actives.delete(+i.dataset.b);tout.checked=I.some(i=>i.checked);tout.indeterminate=tout.checked&&!I.every(i=>i.checked);refaire()};
+ tout.onchange=()=>{for(const i of I)i.checked=tout.checked;maj()};I.forEach(i=>i.onchange=maj)}
+for(const i of['c-liens','c-nonprouve'])$(i).onchange=refaire;$('c-noms').onchange=dessiner;$('recentrer').onclick=cadrer;$('c-tuiles').onchange=e=>choisirFond(e.target.checked);
+{const n={};for(const s of P)for(const l of new Set(G[s].evs.map(e=>e.lieu)))n[l]=(n[l]||0)+1;
+ $('communes').innerHTML=Object.keys(D.lieux).sort((a,b)=>D.lieux[a].nom.localeCompare(D.lieux[b].nom,'fr')).map(l=>`<li><button class="lienp" data-l="${esc(l)}">${esc(D.lieux[l].nom)}</button> <span class="doux petit">${n[l]}</span></li>`).join('');
+ $('communes').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{carte.setView(D.lieux[b.dataset.l].geo,Math.max(carte.getZoom(),11),{animate:false});ouvrirLieu(b.dataset.l)})}
+if(D.manquants.length)$('manq').innerHTML=`<h3>Pas encore placés</h3><div class="doux petit">${D.manquants.map(esc).join(', ')}</div>`;
+addEventListener('resize',()=>{carte.invalidateSize();refaire()});
+if(!PUBLIC)setInterval(()=>{if(document.hidden||joue)return;const s=document.createElement('script');s.src='version.js?t='+Date.now();s.onload=()=>{s.remove();if(window.REGISTRE&&window.REGISTRE!==VERSION)location.reload()};s.onerror=()=>s.remove();document.head.appendChild(s)},20000);
+refaire();if(lieuChoisi)ouvrirLieu(lieuChoisi);
+</script></body></html>

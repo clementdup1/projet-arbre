@@ -7,12 +7,15 @@
                                                         actes à trouver, les plus faciles d'abord
   python3 outils/arbre.py maj modif.json                applique une modification (format : registre/REGLES.md)
   python3 outils/arbre.py lieux [--a-revoir]            lieux normalisés et leurs variantes
-  python3 outils/arbre.py vue --ouvrir                  ouvre l'éventail cliquable (arbre/arbre.html, mis à jour après chaque maj)
+  python3 outils/arbre.py vue --ouvrir [--carte]        ouvre l'arbre (éventail, arbre entier, croisements) ou la carte animée, mis à jour après chaque maj
   python3 outils/arbre.py site                          version à partager dans site/, sans données privées (mise en ligne : npx wrangler deploy)
+  python3 outils/arbre.py croisement 306 310 --raison "…" [--statut probable] [--retirer]
+                                                        deux sosas sont la même personne (branches qui se croisent)
   python3 outils/arbre.py gedcom                        régénère arbre/arbre.ged depuis le registre
   python3 outils/arbre.py elaguer 10 --raison "…" [--sans-myheritage tout|naissance,deces]
                                                         coupe la branche au-dessus d'un ancêtre
   python3 outils/arbre.py importer FICHIER.ged          (ré)importe un export MyHeritage sans rien perdre
+  python3 outils/arbre.py excel [--appliquer]           pistes de l'arbre Excel de Laurent (ascendants, en rose) ; aperçu par défaut
 """
 from __future__ import annotations
 
@@ -30,7 +33,7 @@ from registre import lieux as L  # noqa: E402
 
 NOMS_EV = {"naissance": "Naissance", "bapteme": "Baptême", "mariage": "Mariage", "deces": "Décès",
            "inhumation": "Inhumation", "militaire": "Militaire"}
-STATUT_TXT = {"verifie": "vérifié (acte vu)", "releve": "relevé d'index", "a_verifier": "à vérifier (MyHeritage)",
+STATUT_TXT = {"famille": "source familiale (papier manquant)", "verifie": "vérifié (acte vu)", "releve": "relevé d'index", "arbre": "d'après un arbre tiers (non prouvé)", "a_verifier": "à vérifier (MyHeritage)",
               "manquant": "manquant"}
 
 
@@ -213,15 +216,22 @@ def appliquer(reg: B.Registre, modif: dict) -> list[str]:
             cr.append(f"{ev} lieu → {L.libelle(reg.lieu(e['lieu']))}")
         src = modif.get("source")
         if src:
-            if src.get("niveau") not in ("A", "B"):
-                raise ErreurModif("source.niveau : « A » (image de l'acte vue) ou « B » (relevé, index)")
+            if src.get("niveau") not in ("A", "B", "C"):
+                raise ErreurModif("source.niveau : « A » (image de l'acte vue), « B » (relevé, index) ou « C » (arbre tiers, non prouvé)")
             if src.get("type") not in B.TYPES_SOURCE:
                 raise ErreurModif(f"source.type attendu parmi {', '.join(B.TYPES_SOURCE)}")
             if not (src.get("url") or src.get("cote")):
                 raise ErreurModif("source : donner au moins « url » ou « cote »")
             src = {**src, "type_acte": src.get("type_acte") or ev, "consulte_le": src.get("consulte_le") or B.aujourdhui()}
-            if not any(s.get("url") == src.get("url") and s.get("cote") == src.get("cote") and s.get("vue") == src.get("vue")
-                       for s in e["sources"]):
+            deja = next((s for s in e["sources"] if s.get("url") == src.get("url") and s.get("cote") == src.get("cote")
+                         and s.get("vue") == src.get("vue")), None)
+            if deja is not None:
+                # même source déjà notée : on corrige seulement sa nature (type, type_acte, niveau)
+                for k in ("type", "type_acte", "niveau"):
+                    if modif["source"].get(k) and deja.get(k) != modif["source"][k]:
+                        cr.append(f"{ev} : source {k} {deja.get(k)} → {modif['source'][k]}")
+                        deja[k] = modif["source"][k]
+            else:
                 e["sources"].append(src)
                 cr.append(f"{ev} : source ajoutée ({src['niveau']}) {src.get('depot') or ''} {src.get('cote') or ''}".rstrip())
         if cible is not f:
@@ -254,7 +264,7 @@ def exporter_gedcom(reg: B.Registre) -> Path:
         out = [f"{niv} SOUR @S{n_src}@"]
         if s.get("vue") or s.get("cote"):
             out.append(f"{niv + 1} PAGE {', '.join(str(x) for x in (s.get('cote'), 'vue ' + str(s['vue']) if s.get('vue') else None) if x)}")
-        out.append(f"{niv + 1} QUAY {'3' if s.get('niveau') == 'A' else '2'}")
+        out.append(f"{niv + 1} QUAY " + {"A": "3", "B": "2"}.get(s.get("niveau"), "1"))
         return out
 
     def evt(e, tag):
@@ -340,9 +350,14 @@ def elaguer(reg: B.Registre, sosa: int, raison: str, sans_myheritage: str | None
 
 def regenerer(reg: B.Registre):
     """GEDCOM + vue HTML, après chaque modification."""
-    from registre import vue
+    from registre import geo, mouvements, vue
     exporter_gedcom(reg)
+    try:
+        geo.completer(reg, mouvements.lieux_carte(reg))
+    except Exception:
+        pass  # carte sans les nouveaux lieux ; on réessaiera
     vue.ecrire(reg)
+    vue.ecrire_carte(reg)
 
 
 def stats(reg: B.Registre) -> list[str]:
@@ -375,15 +390,21 @@ def main(argv=None) -> int:
     a = sp.add_parser("maj"); a.add_argument("fichier", type=Path)
     a = sp.add_parser("lieux"); a.add_argument("--a-revoir", action="store_true")
     sp.add_parser("gedcom")
-    a = sp.add_parser("vue", help="régénère arbre/arbre.html (éventail cliquable)"); a.add_argument("--ouvrir", action="store_true")
+    a = sp.add_parser("vue", help="régénère arbre/arbre.html (éventail) et arbre/carte.html (carte)")
+    a.add_argument("--ouvrir", action="store_true"); a.add_argument("--carte", action="store_true", help="ouvrir la carte")
+    sp.add_parser("site", help="construit site/, la version à partager (vivants masqués)")
+    a = sp.add_parser("croisement", help="déclare que deux sosas sont la même personne (branches qui se croisent)")
+    a.add_argument("a", type=int); a.add_argument("b", type=int); a.add_argument("--raison", default="")
+    a.add_argument("--statut", choices=("prouve", "probable"), default="prouve"); a.add_argument("--retirer", action="store_true")
     a = sp.add_parser("retirer-myheritage", help="retire les données MyHeritage non sourcées d'une fiche (et aux réimports)")
     a.add_argument("sosa", type=int); a.add_argument("--quoi", default="tout")
-    sp.add_parser("site", help="construit site/, la version à partager (vivants masqués)")
     a = sp.add_parser("elaguer", help="coupe la branche au-dessus d'un ancêtre")
     a.add_argument("sosa", type=int); a.add_argument("--raison", required=True)
     a.add_argument("--sans-myheritage", help="« tout » ou liste d'événements (naissance,deces…) à retirer de la fiche")
     a = sp.add_parser("importer"); a.add_argument("fichier", type=Path); a.add_argument("--racine-nom", default="Clément Dupin")
     a.add_argument("--neuf", action="store_true", help="réécrit tout le registre (perd les ajouts faits depuis)")
+    a = sp.add_parser("excel", help="pistes de l'arbre Excel de Laurent : aperçu, ou écriture avec --appliquer")
+    a.add_argument("fichier", type=Path, nargs="?"); a.add_argument("--appliquer", action="store_true")
     x = ap.parse_args(argv)
     reg = B.Registre()
     if x.cmd == "stats":
@@ -416,11 +437,23 @@ def main(argv=None) -> int:
         print(exporter_gedcom(reg))
     elif x.cmd == "vue":
         from registre import vue
-        chemin = vue.ecrire(reg)
+        regenerer(reg)
+        chemin = reg.racine / "arbre" / ("carte.html" if x.carte else "arbre.html")
         print(chemin)
         if x.ouvrir:
             import subprocess
             subprocess.Popen(["xdg-open", str(chemin)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    elif x.cmd == "site":
+        from registre import site
+        print(site.ecrire(reg))
+    elif x.cmd == "croisement":
+        from registre import croisements
+        try:
+            print(croisements.declarer(reg, x.a, x.b, x.statut, x.raison, x.retirer))
+        except ValueError as e:
+            print(f"REFUS : {e}")
+            return 1
+        regenerer(reg)
     elif x.cmd == "retirer-myheritage":
         from registre import importer as I
         f = reg.fiche(x.sosa)
@@ -430,9 +463,6 @@ def main(argv=None) -> int:
         reg.elagage.setdefault("sans_myheritage", {})[str(x.sosa)] = quoi
         B.ecrire_json(reg.dossier / "elagage.json", reg.elagage)
         regenerer(reg)
-    elif x.cmd == "site":
-        from registre import site
-        print(site.ecrire(reg))
     elif x.cmd == "elaguer":
         print("\n".join(elaguer(reg, x.sosa, x.raison, x.sans_myheritage)))
         regenerer(reg)
@@ -444,6 +474,26 @@ def main(argv=None) -> int:
             for l in r[k]:
                 print(f"  {k} : {l}")
         regenerer(B.Registre())
+    elif x.cmd == "excel":
+        from registre import excel as X
+        fichier = x.fichier or next((reg.racine / "data").glob("*.xlsx"), None)
+        if not fichier or not fichier.exists():
+            print("fichier Excel introuvable (data/*.xlsx)")
+            return 1
+        p = X.proposer(reg, X.lire_classeur(fichier))
+        print(f"{len(p['nouvelles'])} nouveaux ancêtres, {len(p['modifs'])} modifications, {len(p['doutes'])} doutes (non écrits)")
+        for s, n in p["nouvelles"].items():
+            print(f"  + {s:>5} {n}")
+        for m in p["modifs"]:
+            if m["sosa"] not in p["nouvelles"]:
+                print(f"  ~ {m['sosa']:>5} " + (m.get("note") or f"{m['evenement']} : {m.get('date') or '?'}, {m.get('lieu') or '?'}"))
+        for d in p["doutes"]:
+            print(f"  ? {d}")
+        if x.appliquer:
+            print(f"{X.ecrire(reg, p)} modifications écrites")
+            regenerer(reg)
+        else:
+            print("Aperçu seulement : relancer avec --appliquer pour écrire.")
     return 0
 
 

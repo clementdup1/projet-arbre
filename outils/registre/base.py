@@ -16,8 +16,8 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2]
 EVENEMENTS = ("naissance", "bapteme", "mariage", "deces", "inhumation", "militaire")
-STATUTS = ("verifie", "releve", "a_verifier", "manquant")
-TYPES_SOURCE = ("acte", "releve", "table_decennale", "matricule", "recensement", "presse", "autre")
+STATUTS = ("verifie", "releve", "famille", "arbre", "a_verifier", "manquant")
+TYPES_SOURCE = ("acte", "releve", "table_decennale", "matricule", "recensement", "presse", "famille", "arbre", "autre")
 
 
 def aujourdhui() -> str:
@@ -53,14 +53,21 @@ TYPES_COMPATIBLES = {"naissance": {"naissance", "bapteme"}, "bapteme": {"naissan
 
 
 def statut_de(ev: dict, nom: str | None = None) -> str:
-    """Statut déduit des sources : image de l'acte vue → verifie ; relevé/index → releve ; sinon a_verifier.
+    """Statut déduit des sources : image de l'acte vue → verifie ; relevé/index → releve ; arbre tiers (niveau C) → arbre ; sinon a_verifier.
     Seul l'acte de l'événement compte (l'acte de mariage d'un enfant qui cite un décès n'est qu'une mention)."""
     ok = TYPES_COMPATIBLES.get(nom or "", None)
     niveaux = {s.get("niveau") for s in ev.get("sources", []) if not ok or (s.get("type_acte") or nom) in ok}
     if "A" in niveaux:
         return "verifie"
     if "B" in niveaux:
+        # source familiale seule (papier manquant) : statut à part, affiché en bleu
+        if all(s.get("type") == "famille" for s in ev.get("sources", [])
+               if s.get("niveau") == "B" and (not ok or (s.get("type_acte") or nom) in ok)):
+            return "famille"
         return "releve"
+    if "C" in niveaux:
+        # donnée d'un arbre tiers (FamilySearch, Geneanet…), non prouvée : rose, repasse en vert dès qu'un acte (A) ou un relevé (B) est ajouté
+        return "arbre"
     return "a_verifier" if (ev.get("date") or ev.get("lieu_texte")) else "manquant"
 
 

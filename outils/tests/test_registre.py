@@ -128,7 +128,7 @@ def test_maj_mariage_cote_femme_range_chez_le_mari(reg):
 
 def test_maj_refus(reg):
     with pytest.raises(arbre.ErreurModif):
-        arbre.appliquer(reg, {"sosa": 2, "evenement": "naissance", "source": {"type": "acte", "niveau": "C", "url": "x"}})
+        arbre.appliquer(reg, {"sosa": 2, "evenement": "naissance", "source": {"type": "acte", "niveau": "D", "url": "x"}})
     with pytest.raises(arbre.ErreurModif):
         arbre.appliquer(reg, {"sosa": 40, "personne": {"nom": "X", "prenoms": "Y"}})  # enfant 20 absent
 
@@ -181,3 +181,52 @@ def test_vue_html(reg):
     assert "Paul Émile" in html and '"a_faire"' in html and "/*DONNEES*/" not in html
     d = vue.donnees(reg)
     assert "naissance" in d[4]["a_faire"] and "mariage" not in d[3]["a_faire"]
+
+
+def test_carte_prouve_et_non_prouve(reg, monkeypatch):
+    from registre import geo, mouvements, vue
+    arbre.appliquer(reg, {"sosa": 2, "evenement": "naissance",
+                          "source": {"type": "acte", "niveau": "A", "url": "https://archives.marne.fr/ark:/x"}})
+    r = B.Registre(reg.racine)
+    lieux = mouvements.lieux_carte(r)
+    assert "virginy-51" in lieux
+    monkeypatch.setattr(geo, "chercher", lambda l: [49.1, 4.8])
+    assert geo.completer(r, lieux) == len(lieux)
+    d = mouvements.donnees(B.Registre(reg.racine))
+    prouves = [(s, e["lieu"]) for s, g in d["gens"].items() for e in g["evs"] if e["ok"]]
+    assert prouves == [(2, "virginy-51")] and d["lieux"]["virginy-51"]["geo"] == [49.1, 4.8]
+    assert vue.ecrire_carte(B.Registre(reg.racine)).exists()
+
+
+def test_carte_clef_fond(reg, monkeypatch, tmp_path):
+    from registre import vue
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.delenv("MAP_API_KEY", raising=False)
+    html = vue.ecrire_carte(B.Registre(reg.racine)).read_text()
+    assert 'const CLEF="";' in html and "/*CLEF*/" not in html
+    (tmp_path / ".bashrc").write_text('alias x=y\nexport MAP_API_KEY="cb1_bashrc"\n')
+    assert vue.clef_carte() == "cb1_bashrc"
+    monkeypatch.setenv("MAP_API_KEY", "cb1_env")
+    html = vue.ecrire_carte(B.Registre(reg.racine)).read_text()
+    assert 'const CLEF="cb1_env";' in html and "basemaps.cartocdn.com/rastertiles/voyager/" in html
+
+
+def test_geo_sans_reseau(reg, monkeypatch):
+    from registre import geo
+    arbre.appliquer(reg, {"sosa": 2, "evenement": "naissance",
+                          "source": {"type": "acte", "niveau": "A", "url": "https://x"}})
+    def coupe(l):
+        raise OSError("pas de réseau")
+    monkeypatch.setattr(geo, "chercher", coupe)
+    r = B.Registre(reg.racine)
+    assert geo.completer(r, {"virginy-51"}) == 0 and "geo_echec" not in r.lieux["virginy-51"]
+
+
+def test_statut_arbre_tiers_niveau_c():
+    from registre import base as B
+    ev = {"date": "14 JUN 1892", "lieu_texte": "Rovereto", "sources": [{"niveau": "C", "type": "arbre", "type_acte": "naissance"}]}
+    assert B.statut_de(ev, "naissance") == "arbre"
+    ev["sources"].append({"niveau": "B", "type": "releve", "type_acte": "naissance"})
+    assert B.statut_de(ev, "naissance") == "releve"
+    ev["sources"].append({"niveau": "A", "type": "acte", "type_acte": "naissance"})
+    assert B.statut_de(ev, "naissance") == "verifie"

@@ -4,7 +4,11 @@ __pycache__/
 data/.outils/*.pkl
 .superpowers/
 etat/.verrou
+arbre/carte.html
+arbre/version.js
+.salve/
 /site/
 .wrangler/
 node_modules/
 .dev.vars*
+arbre/lib/

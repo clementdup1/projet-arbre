@@ -7,6 +7,8 @@ Recherche ciblée : **$ARGUMENTS**. Une seule personne, un seul acte.
 
 1. `python3 outils/arbre.py fiche <sosa>` (ne lis pas le JSON). Note la date, le lieu, le site d'archives
    et les indices MyHeritage (ils donnent souvent la date exacte, parfois la cote ou la page).
+   Les données de l'arbre Excel de Laurent (source [C], ou note « Piste Excel ») servent aussi de point de départ :
+   va d'abord au registre de cette commune à cette date. Ce ne sont jamais des preuves.
 2. Lis `registre/REGLES.md` et, s'il existe, `registre/sites/<fiche du site>` (indiquée par `registre/archives.json`).
 3. Dans Chrome (un seul onglet, fermé à la fin) :
    - va au registre de la commune et de l'année. Lis les pages de listes en **texte** (get_page_text, find), pas en capture ;
