@@ -10,7 +10,7 @@
     "date": "2 MAR 1819",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1819.htm#j8",
         "transcription": "Terisia Van Lancker, ° 02-03-1819, père Vitalis Van Lancker, mère Maria Theresia Noterman | image : Agatha (arch.be), connexion requise",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, naissances 1815-1823, acte n° 8 de 1819",
+        "vue": "332",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761590_000/0_0345",
+        "transcription": "Acte du 3 mars 1819 : « Terisia », née le 2 mars à 5 h du matin, fille de Vitalis Van Lancker, 42 ans, cultivateur à Dikkelvenne, et de « Marie Tresia Noteman, geboren tot Volkegem, zyne huysvrouwe ». Témoins : Jan Baptista De Smet, 43 ans, garde champêtre ; Josephus De Smet, 16 ans [?]",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 82
+  },
   "deces": {
     "date": "6 FEB 1883",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,12 +54,25 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1883.htm#j4",
         "transcription": "Theresia Van Lancker, + 06-02-1883, 64 ans, épouse de Romanus Van Huffel, fille de Vitalis Van Lancker et Marie Therese Noteman (décédés) | image : Agatha (arch.be), connexion requise",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, décès 1881-1890, acte n° 4 de 1883",
+        "vue": "20",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_044/0_0020",
+        "transcription": "Acte du 7 février 1883, morte la veille à 6 h de l'après-midi : « Theresia Van Lancker, oud vier en zestig jaren, landbouwster, hier geboren en er wonende, weduwe van Romanus Van Huffel, dochter van beide wylen Vitalis en van Marie Theresia Noterman ». Déclarants : Francies De Groot, 42 ans, cultivateur, gendre ; Romanus Caus [?], 42 ans",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "landbouwster (cultivatrice)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
@@ -56,5 +82,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

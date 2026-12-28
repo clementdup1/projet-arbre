@@ -1,0 +1,52 @@
+{
+  "sosa": 1578,
+  "generation": 10,
+  "nom": "Bataillard",
+  "prenoms": "Jean Étienne",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "15 DEC 1780",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, DSCN 3249",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/55150",
+        "transcription": "Jean Étienne Bataillard, 64 ans, maître entrepreneur, conjoint Louise Guibert",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "tailleur de pierre",
+    "maître entrepreneur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père d'Anne Claude Bataillard, tailleur de pierre : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine), témoin (2026-12-28)",
+    "autres enfants, d'après des relevés CEGFC de Ste-Madeleine : Gabrielle, 33 ans, mariée le 22 JAN 1782 à Antoine Maigrot, tailleur de pierre (cm/22945 ; le père y est dit « Jean Antoine », écart) ; Joseph, 20 ans, marié le 19 OCT 1773 à Claudinette Rigaud (cm/21963) ; Gaspard, témoin en 1765 ; Claude, témoin en 1782 et 1790 (2026-12-28)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-28"
+}

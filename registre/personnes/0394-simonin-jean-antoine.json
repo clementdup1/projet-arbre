@@ -7,11 +7,21 @@
   "pere": 788,
   "mere": 789,
   "naissance": {
-    "date": "ABT 1766",
+    "date": "31 MAY 1766",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, 846 JPG",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcn/79087",
+        "transcription": "Jean Antoine Simonin, fils de François Xavier, perruquier, et de Jeanne Claude Bataillard. Parrain : Claude Antoine Simonin, grand-père ; marraine : Jeanne Louise Bataillard, grand-mère",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -43,17 +53,21 @@
   "inhumation": null,
   "militaire": null,
   "metiers": [
-    "journalier"
+    "journalier",
+    "négociant"
   ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "Vivant, demeurant à Besançon et signant le 10 OCT 1809 : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). (2026-12-25)",
-    "24 ans, de la paroisse Ste-Madeleine : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Relevés CEGFC de naissances d'enfants du couple en 1766 et 1767, à ouvrir. (2026-12-25)"
+    "24 ans, de la paroisse Ste-Madeleine : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Relevés CEGFC de naissances d'enfants du couple en 1766 et 1767, à ouvrir. (2026-12-25)",
+    "décès : aucun Jean Antoine Simonin dans les tables de Besançon d'octobre 1809 à 1822 (1803-12, vues 514-517 ; 1813-22, vues 225-233 ; un « Simonin Jean » le 29 AUG 1812, vue 517, non vérifié). Mort ailleurs ou après 1822 (2026-12-28)",
+    "piste de décès, non prouvée : « Simonin Jean antoine, 4 janvier 1825 », table des décès de Besançon 1823-1832 (AD25, f0s2dz417jc3, vue 190). Seul Jean Antoine Simonin relevé dans les tables de Besançon d'octobre 1809 à 1832, mais nom courant, ni âge ni proche : lire l'acte (Archives municipales, décès 1825) avant de l'inscrire (2026-12-28)",
+    "naissance : date « ABT 1766 » remplacée par « 31 MAY 1766 » (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

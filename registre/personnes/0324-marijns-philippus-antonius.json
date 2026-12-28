@@ -10,7 +10,7 @@
     "date": "5 FEB 1756",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 05/02/1756, Mater, p *** ; b1-p510-i6, doopkind, Philippus Marens ; vader, Petrus Josephus Marens ; moeder, Maria Francisca De Merlier, conjuges ; getuige, Bonaventura Buijs ; getuige, Theresia Marens | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0510",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, 517_0900_000_00266_000",
+        "vue": "0_0510",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00266_000/0_0510",
+        "transcription": "« Baptizatus est philippus filius petri josephi Marens et Maria Francisca de Merlier Conjugum : Susceperunt bonaventura Buijs et Theresia marens »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "14 OCT 1777",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +51,26 @@
         "transcription": "trouw-akte, 14/10/1777, Mater, p *** ; b1-p662a-i4, bruidegom, Philippus Antonius Marijns ; bruid, Maria Theresia De Bock ; tekst, tertio proclamati contraxerunt matrimonium ; getuige, Joannes Baptista Marijns ; getuige, Regina Van Loven ; uitvoerder, H. Camberlyn, pastor in Maetere, Mater parochie-registers b1-p662a | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0663_r",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, 517_0900_000_00266_000",
+        "vue": "0_0663_r",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00266_000/0_0663_r",
+        "transcription": "« contraxerunt matrimonium Philippus Antonius Marijns et Maria theresia de Bock […] testibus Joanne baptista Marijns et Regina van Loven ». Aucun parent nommé",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 325
   },
   "deces": {
     "date": "12 FEB 1799",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,6 +81,17 @@
         "transcription": "overlijdensakte, 12/02/1799, Mater ; a07-n24, overledene, Philippus Maryns, +12-02-1799 leeftijd:45j beschrijving: °Bevere ; echtgenote, Rosalia De Rycke ; Opmerking, geen-namen-van-ouders overlijdensdatum gelijk aan aktedatum genomen wegens ontbreken in bewerking | image : https://agatha.arch.be/data/images/517/517_9999_999_758257_000/0_0192",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, 517_9999_999_758257_000",
+        "vue": "0_0192",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_758257_000/0_0192",
+        "transcription": "N° 24, acte du 24 pluviôse : « philippus marijns oud vijf en veertig jaer woonende te maeter man van Rosalia De Rijcke geboortig van Bever », mort à 2 h du matin chez lui, rue Kerckgaete. Déclarants : Benedictus marijns, 34 ans ; Francis de bock, 50 ans. Parents non nommés. Rosalia De Rijcke est sa seconde femme",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -68,10 +102,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=486605 : https://www.prosapia.be/codigav2.php?p=486605 (2026-12-20)"
+    "Prosapia p=486605 : https://www.prosapia.be/codigav2.php?p=486605 (2026-12-20)",
+    "contrôle du 2026-12-28 : l'épouse Rosalia De Rycke de l'acte de décès de 1799 est sa seconde femme (baptêmes de leurs enfants à Mater, 30/01/1795 et 25/07/1796, mère « Maria Rosa De Rycke ex Bevere » : https://www.prosapia.be/Ra_ftxt_Mater8/b1-p912a.htm#b1-p912a-i5). « °Bevere » dans son décès est sans doute une confusion avec elle : son baptême est à Mater (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

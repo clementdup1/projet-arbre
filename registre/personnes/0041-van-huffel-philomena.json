@@ -10,7 +10,7 @@
     "date": "31 AUG 1843",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/gj1843.htm#j46",
         "transcription": "Philomena Van Lancker (sic), ° 31-08-1843, père Romanus Van Huffel, mère Theresia Van Lancker | image : https://www.familysearch.org/ark:/61903/3:1:939F-GPLH-V?i=265&wc=Q82R-415%3A1068735202%2C1068832101%3Fcc%3D2138513&cc=2138513",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Dikkelvenne, Geboorten 1824-1870, image 266/620, acte n° 46 de 1843",
+        "vue": "266",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:939F-GPLH-V?cc=2138513",
+        "transcription": "Née à 2 h du matin, déclarée par Vitalis Van Lancker, werkman, 60 ans, son grand-père, comme enfant illégitime de sa fille non mariée Theresia Van Lancker, fileuse, 25 [?] ans ; père non nommé ; Philomena Van Lancker. Marge du 15 janvier 1863 : légitimée par le mariage de Romanus Vanhuffel et Theresia Vanlancker, Dikkelvenne, 14 mai 1862",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -71,10 +82,11 @@
   "autres_sources": [],
   "notes": [
     "inscrite à la naissance sous le nom de Van Lancker (nom de sa mère) ; ses parents se marient en 1862 (2026-12-20)",
-    "Prosapia p=158978 : https://www.prosapia.be/codigav2.php?p=158978 (2026-12-20)"
+    "Prosapia p=158978 : https://www.prosapia.be/codigav2.php?p=158978 (2026-12-20)",
+    "filiation Van Huffel prouvée : légitimée comme fille des deux époux au mariage de 1862, avec mention en marge de sa naissance (images vues) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

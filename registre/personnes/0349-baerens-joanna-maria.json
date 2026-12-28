@@ -10,7 +10,7 @@
     "date": "6 APR 1758",
     "lieu": "merelbeke-be",
     "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 06/04/1758, Merelbeke, p *** ; b3-p72-i7, doopkind, Joanna Maria Baerens ; vader, Bartholomeus Baerens ; moeder, Joanna De Pape ; getuige, Egidius Baerens ; getuige, Joanna Van de Walle ; Opmerking, klapperlink: kd1750-p01 lijn 4 | image : https://genealogie.arch.be/514/514_1075_000_02007_000/0_0073",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Merelbeke, 514_1075_000_02007_000",
+        "vue": "0_0073",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02007_000/0_0073",
+        "transcription": "« Baptizata est joanna maria filia legitima bartholomaei baerens et joannae de pape. Susceperunt egidius baerens et joanna van de walle »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -56,5 +67,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

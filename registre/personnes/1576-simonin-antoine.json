@@ -1,0 +1,39 @@
+{
+  "sosa": 1576,
+  "generation": 10,
+  "nom": "Simonin",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père de François Xavier Simonin : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine), témoin, illettré. Vivant le 23 FEB 1791, parrain de son arrière-petite-fille Marie Antoine (sosa 197) (2026-12-28)",
+    "dit « Claude Antoine » au baptême de son petit-fils en 1766 (relevé CEGFC cn/79087). Décès et mariage non trouvés dans les relevés de Ste-Madeleine (mariages relevés vers 1761-1791 seulement) (2026-12-28)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-28"
+}

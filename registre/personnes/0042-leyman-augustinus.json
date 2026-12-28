@@ -10,7 +10,7 @@
     "date": "4 AUG 1830",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,15 +21,26 @@
         "transcription": "geboorte-akte, 04/08/1830, Baaigem ; j1830-n15, geborene, Augustinus Leyman, °04-08-1830 ; vader, Judocus Leyman ; moeder, Anna Van de Velde | image : https://genealogie.arch.be/514/514_9999_999_761603_000/0_0297",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, naissances, acte n° 15 de 1830",
+        "vue": "283",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761603_000/0_0296",
+        "transcription": "Déclaré le 4 août par « Judocus Leyman, landbouwer, oud vier en dertig jaren » : enfant masculin né « heden ten dry uren 's morgens », Augustinus, de « Anna Van de Velde, oud negen en dertig jaren, zyne huysvrouw ». Témoins : Marten [?] Van Hecke, landbouwer, 36 ans ; Pieter De Jonge, veldwagter, 46 ans. Le père ne sait pas écrire. Année en lettres non distinguée (1830 d'après le registre)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
   "mariage": {
-    "date": "21 MAY 1902",
-    "lieu": "meilegem-be",
-    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "date": "1 DEC 1870",
+    "lieu": "scheldewindeke-be",
+    "lieu_texte": "Scheldewindeke, Flandre-Orientale, Belgique",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -38,8 +49,28 @@
         "cote": "Meilegem, état civil, mariages 1902, acte n° 8",
         "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/tj1902.htm#j8",
         "transcription": "trouw-akte, 21/05/1902, Meilegem ; j1902-n8, bruidegom, Petrus Blauwaert ; bruid, Pelagie Verbeken ; vader-man, Charles Louis Blauwaert ; moeder-man, Pelagie Wittebroodt ; vader-vrouw, Vital Verbeken ; moeder-vrouw, Eulanie Bosschens | image : https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q1-799C?i=47&cat=1482040",
-        "type_acte": "mariage",
+        "type_acte": "remariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "url": "https://www.prosapia.be/Ra_ftxt_Scheldewindeke8/tj1870.htm#j18",
+        "transcription": "Augustinus Leyman, landbouwer, 40 ans, né à Baaigem le 04/08/1830 ; Pelagie Verbeken, kantwerkster, 19 ans, née à Baaigem le 31/07/1851 ; père de l'époux Judocus Leyman ; mère Anna Van de Velde, décédée à Baaigem",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Scheldewindeke, état civil, mariages 1861-1870, acte n° 18 de 1870",
+        "vue": "440",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_771698_000/0_0449",
+        "transcription": "N° 18. Achttien honderd zeventig, den eersten December, ten vijf ure 's namiddags, voor Jan Francies Van der [?], schepen … zijn verschenen : Augustinus Leyman, landbouwer, oud veertig jaren, geboren te Baeygem den vierden Augusti 1830, woonende …, meerderjarigen ongehuwden zoon van Judocus, landbouwer, woonende te Baeygem, en van wijlen Anna Van de Velde, overleden te Baeygem [21 ou 31 ?] December 1858 … akte van toestemming van Judocus Leyman, zijnen vader, 29 [?] October 1870, notaris te Gavre ; en Pelagie Verbeken, kantwerkster, oud negentien jaren, geboren te Baeygem den een en dertigsten Juli 1851, verblijvende te Scheldewindeke, minderjarige ongehuwde dochter van Vitalis en van Eulalie Bosschem, werklieden, woonende te Scheldewindeke, alle twee tegenwoordig en toestemmende",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
     ],
     "conjoint": 43
@@ -48,7 +79,7 @@
     "date": "24 JAN 1897",
     "lieu": "schelderode-be",
     "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -59,21 +90,36 @@
         "transcription": "overlijdensakte, 25/01/1897, Schelderode ; j1897-n3, overledene, Augustinus Leyman, +24-01-1897 beschrijving: landbouwer ; echtgenote, Pelagie Verbeken ; vader, Judocus Leyman, + ; moeder, Anna Van de Velde, + ; klik hier voor volgende foto te zien van onderstaande akte(s) op arch.be (tamelijke foutmarge mogelijk) | image : https://genealogie.arch.be/514/514_9997_997_44043_059/0_0118",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Schelderode, état civil, décès 1881-1900, acte n° 3 de 1897",
+        "vue": "118",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44043_059/0_0118",
+        "transcription": "Déclaré le 25 janvier 1897 par « Eduard Leyman, oud vijf en twintig jaren, landbouwer, zoon van den overledenen » et Gustaaf Van Den Bulcke, 24 ans, werkman, kennis. Mort « gisteren vier en twintigsten Januari, om acht uren 's avonds » : « Augustien Leyman, oud zes en zestig jaren vijf maanden en twintig dagen, landbouwer, geboren te Baaigem en wonende te Schelderode, zoon van Judocus en van Anna Van De Velde, beiden overleden, echtgenoot van Pelagie Verbeken, oud zes en veertig jaren, landbouwersvrouw »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "landbouwer (cultivateur)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "père de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia) (2026-12-20)",
-    "Prosapia p=142456 : https://www.prosapia.be/codigav2.php?p=142456 (2026-12-20)"
+    "Prosapia p=142456 : https://www.prosapia.be/codigav2.php?p=142456 (2026-12-20)",
+    "ERREUR CORRIGÉE : l'acte de Meilegem du 21 mai 1902 (n° 8) est le remariage de sa veuve Pelagie Verbeken avec Petrus Blauwaert, pas son propre mariage ; attribué à tort au couple à l'import Prosapia (2026-12-28)",
+    "mariage : date « 21 MAY 1902 » remplacée par « 1 DEC 1870 » (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

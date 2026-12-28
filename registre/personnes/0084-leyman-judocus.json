@@ -10,7 +10,7 @@
     "date": "12 MAR 1796",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 12/03/1796, Dikkelvenne, p *** ; b3-p1082-i1, doopkind, Judocus Leyman ; vader, Brixius Leyman, ex Berlegem ; moeder, Philippina Van der Meersch, ex Melsene conjuges hic habitantes ; getuige, Egidius Franciscus Van der Meersch ; getuige, Joanna Carolina Leyman ; registrator, P. J. Van Cauter, pastor | image : https://genealogie.arch.be/514/514_1075_000_01588_000/0_1083",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, baptêmes, p. 1082",
+        "vue": "56",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01588_000/0_1083",
+        "transcription": "« 12ma Martii 1796 baptizatus est Judocus filius legitimus Brixii Leijman ex Berlegem, et Philippinae Van den Meersch ex Melsene, conjugum hic habitantium. Susceptores Egidius Franciscus Van Den Meersch et Joanna Carolina Leijman »",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "10 OCT 1822",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +51,26 @@
         "transcription": "trouw-akte, 10/10/1822, Gavere ; j1822-n10, bruidegom, Judocus Leyman, dagloner wonende_te_Dikkelvenne °Dikkelvenne_op_12/03/1796 ; bruid, Anna Van de Velde, landbouwer hier-wonende °Gavere_op_15/06/1792 | image : https://www.familysearch.org/ark:/61903/3:1:S7WX-9FN9-W9?i=179&wc=Q82R-Z8B%3A1068854801%2C1068846601&cc=2138513",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Gavere, mariages, image 180/187, acte n° 10 de 1822",
+        "vue": "180",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S7WX-9FN9-W9?cc=2138513",
+        "transcription": "Judocus Leyman, journalier, né à Dikkelvenne le 12 mars 1796, fils de Brixius, mort à Dikkelvenne en février 1810, et de Philippina Van den Kersch [?], morte en janvier 1810 ; son grand-père maternel Jan Baptiste, cultivateur à Synghem, présent, consent. Anna Van De Velde, née à Gavere le 16 juin 1792, fille de feu Constantinus et de feue Maria Weymael [?]. Témoins : Ludovicus Desmet, Antonius Van De Putte, Francis Desmet, Pieter Schepens. Jour (10) lu petit",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 85
   },
   "deces": {
     "date": "23 OCT 1874",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,12 +81,25 @@
         "transcription": "overlijdensakte, 24/10/1874, Baaigem ; j1874-n12, overledene, Judocus Leyman, +23-10-1874 leeftijd:78j beschrijving: landbouwer ; echtgenote, Anna Van de Velde ; vader, Brixius Leyman, +Dikkelvenne ; moeder, Philippina Vermeirsch, +Dikkelvnne | image : https://genealogie.arch.be/514/514_9997_997_44020_031/0_0021",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, décès 1871-1880, acte n° 12 de 1874",
+        "vue": "21",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_031/0_0021",
+        "transcription": "Acte du 24 octobre 1874. Judocus Leyman, 78 ans, landbouwer, né à Dikkelvenne, domicilié à Baaigem, mort le 23 octobre « ten twaalf ure des nachts », Molenwijk ; fils de Brixius Leyman et de Philippina Vermeirsch [?], morts à Dikkelvenne ; veuf d'Anna Van de Velde, morte à Baaigem. Déclarants : Seraphinus Leyman, 51 ans, landbouwer, fils ; Ivo Picard, 49 ans, veldwachter",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "landbouwer (cultivateur)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
@@ -73,5 +109,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

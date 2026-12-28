@@ -10,7 +10,7 @@
     "date": "4 APR 1720",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 04/04/1720, Dikkelvenne, p *** ; b1-p484-i3, doopkind, Jacobus Kellens ; doopkind, Antonius Franciscus Kellens, filij gemini ; vader, Judocus Kellens ; moeder, Anna De Ridder, conj. ; getuige, Jacobus Willems ; getuige, Francisca Willems, susc. Jacobi ; getuige, Antonius Limayge ; getuige, Petronella De Pauw, susc. Antonij Francisci | image : https://genealogie.arch.be/514/514_1075_000_01586_000/A_0484",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01586_000",
+        "vue": "A_0484",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/A_0484",
+        "transcription": "« 4 april bapt sunt jacobus et antonius franciscus Kellens filii gemini judoci et anne de ridder conj: […] susc antonij francisci sunt antonius limaige [?] et petronelle de pauw » (Année non visible sur la partie lue ; d'après le relevé et la place dans le registre)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "27 NOV 1745",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +51,26 @@
         "transcription": "trouw-akte, 27/11/1745, Dikkelvenne, p *** ; b1a-p666-i2, bruidegom, Antonius Kellens ; bruid, Petronilla Alfaene, juncti sunt matrimonio coram me pastore et testibus ; getuige, Petrus Alfaene ; getuige, Maria Joanna Alfaene | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0667",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01586_000",
+        "vue": "C_0667",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/C_0667",
+        "transcription": "« Die 27 9bris Juncti sunt matrimonio antonius Kellens et petronilla alfaene coram me past. et testibus petro alfaene et maria joanna alfaene ». Aucun parent nommé (Année non visible sur la partie lue ; d'après le relevé et la place dans le registre)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 667
   },
   "deces": {
     "date": "4 JUL 1789",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,6 +81,17 @@
         "transcription": "overlijdensakte, 04/07/1789, Dikkelvenne, p *** ; b4-p1106-i7, overledene, Anthonius Kellens, +04-07-1789 ; tekst, quadrante post duodecimam noctis obiit aetatis circiter sexaginta quinque annorum viduus | image : https://genealogie.arch.be/514/514_1075_000_01587_000/0_1107",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01587_000",
+        "vue": "0_1107",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01587_000/0_1107",
+        "transcription": "« Die 4ta julii 1789 quadrante post duodecimam noctis obiit anthonius Kellens aetatis circiter sexaginta quinque annorum viduus ». Ni parents ni épouse nommés",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -68,10 +102,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=127335 : https://www.prosapia.be/codigav2.php?p=127335 (2026-12-20)"
+    "Prosapia p=127335 : https://www.prosapia.be/codigav2.php?p=127335 (2026-12-20)",
+    "« environ 65 ans » à son décès de 1789, 69 ans d'après son baptême de 1720 : écart admis pour un âge approché ; il est dit veuf, et sa femme est morte en 1783 (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

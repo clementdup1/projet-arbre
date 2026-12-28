@@ -10,7 +10,7 @@
     "date": "7 OCT 1762",
     "lieu": "oosterzele-be",
     "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 07/10/1762, Oosterzele, p *** ; b4-p213-i6, doopkind, Joannes Bernardus Van Waeyenbergh ; vader, Joannes Livinus Van Waeyenbergh ; moeder, Joanna Maria Gillis, conjuges ; getuige, Bernardus Lauwers ; getuige, Catharina Gillis | image : https://genealogie.arch.be/514/514_1075_000_02172_000/0_0214",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Oosterzele, 514_1075_000_02172_000",
+        "vue": "0_0214",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02172_000/0_0214",
+        "transcription": "« Die 7. 8bris 1762 Baptizatus est Joannes bernardus filius Joannis Livini van Waeyenberge et Joannae mariae gillis conjugum susceperunt bernardus Lauwbers [?] et Catharina gillis »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "18 OCT 1791",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,8 +51,20 @@
         "transcription": "trouw-akte, 18/10/1791, Baaigem, p *** ; b2-p88-i2, bruidegom, Bernardus Waeyenberge, ex Oosterzeele ; bruid, Florentina Lowichius, ex Elene ; getuige, Petrus Franciscus Waeyenberge, ex Oosterzeele ; getuige, Anna Catharina Waeyenberge, ex Oosterzeele ; tekst, factis tribus proclamationibus ; registrator, M. L. Van Boeckel, pastor | image : https://genealogie.arch.be/514/514_1075_000_01415_000/0_0088",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, 514_1075_000_01415_000",
+        "vue": "0_0088",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01415_000/0_0088",
+        "transcription": "« contraxerunt matrimonium bernardus waeyenberge ex oosterzele et florentina Lowichius ex elene ». Témoins : petrus franciscus waeyenberge et anna Catharina waeyenberge, d'Oosterzele. Tous signent d'une croix. Aucun parent nommé. Jour lu 14 ou 18 sur l'image, 18 dans le relevé",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 347
   },
   "deces": {
     "date": "25 MAR 1833",
@@ -52,16 +75,19 @@
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "metser (maçon)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "deces : donnée de l'arbre Prosapia (p=121104), sans acte lié (2026-12-20)",
-    "Prosapia p=121104 : https://www.prosapia.be/codigav2.php?p=121104 (2026-12-20)"
+    "Prosapia p=121104 : https://www.prosapia.be/codigav2.php?p=121104 (2026-12-20)",
+    "maçon d'après l'acte de naissance de sa fille Seraphina (Baaigem, an V, n° 3, image vue) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

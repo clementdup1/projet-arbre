@@ -34,11 +34,21 @@
     "conjoint": 791
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 DEC 1810",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Doubs, Tables décennales de Besançon, NMD 1803-1812 (décès, lettre M), vue 460",
+        "url": "https://archives.doubs.fr/ark:/25993/xmp7kdf2bqvr/b2f3ec8f-7230-4948-aa15-dc03f8285b5f",
+        "transcription": "Table : « Monvoisin Charles Louis, 24 [décembre] 1810 » (date de l'acte). Ni âge ni proche nommé dans la table ; nom et prénoms rares, vivant à 75 ans le 10 octobre 1809. Acte à lire aux Archives municipales de Besançon",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -52,10 +62,12 @@
   "autres_sources": [],
   "notes": [
     "75 ans, demeurant à Besançon, aïeul maternel de l'épouse et témoin : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). (2026-12-25)",
-    "Originaire d'Arras, 32 ans (vers 1736) : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine) ; 75 ans en 1809 (vers 1734). Baptême à chercher à Arras (AD Pas-de-Calais). Piste Geneanet (niveau C, non vérifiée) : né en 1735, paroisse de La Chapelette, mort à Besançon en 1810 (arbre de micheljacquespierre5). (2026-12-25)"
+    "Originaire d'Arras, 32 ans (vers 1736) : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine) ; 75 ans en 1809 (vers 1734). Baptême à chercher à Arras (AD Pas-de-Calais). Piste Geneanet (niveau C, non vérifiée) : né en 1735, paroisse de La Chapelette, mort à Besançon en 1810 (arbre de micheljacquespierre5). (2026-12-25)",
+    "Piste Geneanet (niveau C, non vérifiée, arbre de micheljacquespierre5) : né le 24 APR 1735, Arras, La Chapelette, AD62 5 MIR 041/22, vue 515/553 (2026-12-28)",
+    "soldat au régiment de Conti à son mariage en 1768, congé absolu donné par le marquis de Chabrillant ; illettré (relevé CEGFC cm/21382). Marchand en 1790. Autres enfants : Jean Nicolas François 1768 (marié le 20 APR 1790 à Jeanne Claude Ducat, cm/23836), Marcelin 1771, Simon Thérèse 1772, Jeanne Claude 1775 (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

@@ -14,12 +14,14 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 666
+  },
   "deces": {
     "date": "23 FEB 1783",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -30,6 +32,17 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01589_000",
+        "vue": "B_0965",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01589_000/B_0965",
+        "transcription": "« Die vigesima tertia februarii obiit de nocte […] et vigesima quarta sepulta est petronilla van alfaene uxor Antonii Kellens » (Année non visible sur la partie lue ; d'après le relevé et la place dans le registre)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -45,5 +58,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

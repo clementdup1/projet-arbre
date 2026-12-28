@@ -1,0 +1,66 @@
+{
+  "sosa": 175,
+  "generation": 7,
+  "nom": "Van Volsem",
+  "prenoms": "Amelia",
+  "sexe": "F",
+  "pere": null,
+  "mere": 351,
+  "naissance": {
+    "date": "18 MAR 1794",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "a_verifier",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 174
+  },
+  "deces": {
+    "date": "22 DEC 1865",
+    "lieu": "baaigem-be",
+    "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Baaigem, état civil, décès 1865, acte n° 23",
+        "url": "https://www.prosapia.be/Ra_ftxt_Baaigem8/oj1865.htm#j23",
+        "transcription": "",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Baaigem, état civil, image 409/441, acte n° 23 de 1865",
+        "vue": "409",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XXZ3-HLN?cc=2138513",
+        "transcription": "Acte du 23 décembre, morte la veille à 14 h chez son fils : Amelia Van Volsem, 75 ans, fileuse, née à Gavere, fille d'Anna Van Volsem, morte à Baaigem, veuve de Marcellinus Bosschem. Déclarants : Joannes Baptista Bosschem, 42 ans, journalier, son fils ; un garde champêtre",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "naissance : donnée de l'arbre Prosapia (p=53620), sans acte lié (2026-12-20)",
+    "Prosapia p=53620 : https://www.prosapia.be/codigav2.php?p=53620 (2026-12-20)",
+    "nom corrigé : « Volseghem » → « Van Volsem » (2026-12-28)",
+    "nom corrigé de « Volseghem » en « Van Volsem », nom de sa mère (sosa 351) : fille naturelle, père non nommé (mariage de Baaigem, 15 NOV 1821 n° 8, image vue) ; « Volseghem » et « Van Velseghem » dans deux actes de sa fille. Née à Dikkelvenne le 16 ou le 18 mars 1794 (jour à contrôler sur le baptême) (2026-12-28)",
+    "décès de 1865 : l'index FamilySearch la dit née à Gavere, 75 ans, fille d'Anna Van Volsem ; son mariage de 1821 (image vue) la dit née à Dikkelvenne en mars 1794. Image 409/441 à lire : https://www.familysearch.org/ark:/61903/3:1:S3HT-XXZ3-HLN?cc=2138513 (2026-12-28)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-28"
+}

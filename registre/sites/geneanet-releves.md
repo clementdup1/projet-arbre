@@ -44,3 +44,5 @@ Clément est abonné Premium et connecté dans son Chrome : les relevés collabo
 numérisés réservés aux abonnés sont accessibles. Recherche : https://www.geneanet.org/fonds/individus/ (filtrer sur
 « Relevés », « Registres », « Archives » ; ignorer « Arbres »). Ne jamais saisir d'identifiant.
 - Astuce : ajouter `&with_variantes_nom=1&with_variantes_nom_conjoint=1` à l'URL de recherche fait sortir les variantes (« Chatelain » pour « Chatelin ») (2026-12-22).
+- 2026-12-28, relevés du CEGFC (Besançon Ste-Madeleine), lisibles avec la session de Clément : `/cercles/view/colgnecmcegfcm/<id>` mariages, `…cegfcn/<id>` naissances, `…cegfcd/<id>` décès. Filtre : `&categories[0]=releves_collaboratifs&size=100`. Lire `document.body.innerText` entre « documents d'origine » et « Collection mise ». Une femme peut y porter le nom de son mari.
+- 2026-12-28 : sans filtre de paroisse, les relevés CEGFC font aussi sortir `colgnecmcegfcdiv` (contrats de mariage notariés, origine des futurs, cote 3 E).

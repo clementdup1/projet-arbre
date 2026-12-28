@@ -7,22 +7,42 @@
   "pere": 790,
   "mere": 791,
   "naissance": {
-    "date": "ABT 1770",
+    "date": "12 FEB 1770",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, 1257 JPG",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcn/80882",
+        "transcription": "Marie Élisabeth Monvoisin, fille de Charles Louis et de Marie Nicole. Parrain : Pierre Landry ; marraine : Marie Élisabeth Sallot, épouse de Jean Bonaventure Bunouf",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
     "voir": 394
   },
   "deces": {
-    "date": "BEF 10 OCT 1809",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "28 MAY 1794",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "AD Doubs, Tables décennales de Besançon, décès 1793-1802, vue 93",
+        "url": "https://archives.doubs.fr/ark:/25993/rfb6cn9sjxg2/bb92b499-8880-415b-b0f0-3038b5e68747",
+        "transcription": "Table : « Monvoisin marie, 9 Prairéal an 2, St Pierre » (date de l'acte). Ni âge ni proche nommé dans la table ; seule Marie Monvoisin de la table 1793-1802, dite feue en 1809. Acte à lire pour confirmer (époux Simonin ?)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -32,10 +52,12 @@
   "autres_sources": [],
   "notes": [
     "Dite « feue » : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). Frère probable (oncle de l’épouse) : Nicolas Monvoisin, négociant à Besançon, né vers 1768. (2026-12-25)",
-    "20 ans, de la paroisse Ste-Madeleine : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Piste Geneanet (niveau C, non vérifiée) : Marie Élisabeth, 1770-1794 (arbres de jpsimonin et rfricot1). (2026-12-25)"
+    "20 ans, de la paroisse Ste-Madeleine : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Piste Geneanet (niveau C, non vérifiée) : Marie Élisabeth, 1770-1794 (arbres de jpsimonin et rfricot1). (2026-12-25)",
+    "deces : date « BEF 10 OCT 1809 » remplacée par « 28 MAY 1794 » (2026-12-28)",
+    "naissance : date « ABT 1770 » remplacée par « 12 FEB 1770 » (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

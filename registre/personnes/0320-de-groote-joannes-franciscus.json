@@ -18,7 +18,7 @@
     "date": "28 MAY 1758",
     "lieu": "meilegem-be",
     "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,14 +29,26 @@
         "transcription": "trouw-akte, 28/05/1758, Meilegem, p *** ; b1-p66-i1, bruidegom, Joannes Franciscus De Groote ; bruid, Anna Willecom ; getuige, Franciscus Willecom ; getuige, Joanna Catharina De Groote | image : http://search.arch.be/nl/zoeken-naar-archieven/zoekresultaat/inventaris/rabscan/eadid/BE-A0517_109887_108684_DUT/inventarisnr/I109887108684515/level/file/scan-index/36/foto/517_0900_000_00270_000_0_0001",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Meilegem, Sint-Martinus, mariages, p. 66",
+        "vue": "36",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00270_000/0_0067",
+        "transcription": "« 28 [mai 1758] coram me infra scripto contraxerunt matrimonium joannes franciscus de groote et anna willecom, et testibus francisco willecom et joanna catharina de groote ». Parents non nommés",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 321
   },
   "deces": {
     "date": "12 NOV 1817",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -47,6 +59,17 @@
         "transcription": "overlijdensakte, 13/11/1817, Dikkelvenne ; j1817-n39, overledene, Petrus Franciscus De Groote, +12-11-1817 leeftijd:83j ; echtgenote, Anna Catharina Willecom ; Opmerking, geen-namen-van-ouders | image : https://genealogie.arch.be/514/514_9999_999_761594_000/0_0267",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, décès 1796-1833, 514_9999_999_761594_000, acte n° 39 de 1817",
+        "vue": "0_0267",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761594_000/0_0267",
+        "transcription": "Acte du 13 novembre : « Petrus Franciscus de Groote », 83 ans, veuf d'« anna christina Willekom », mort la veille à 9 h du soir dans sa maison. Déclarants : Josephus de Groote, son fils ; Jan Baptiste De Smet, garde champêtre. Parents non nommés",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -58,10 +81,12 @@
   "autres_sources": [],
   "notes": [
     "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
-    "Prosapia p=185570 : https://www.prosapia.be/codigav2.php?p=185570 (2026-12-20)"
+    "Prosapia p=185570 : https://www.prosapia.be/codigav2.php?p=185570 (2026-12-20)",
+    "baptême de son fils Augustinus (Dikkelvenne 28 JAN 1765, image vue) : père « Franciscus », mère « Anna Willecom ». Sur la même page, un « Petrus Franciscus De Groote » a un enfant d'« Agnes Sincq » (22, novembre 1764 [?]) : c'est un autre homme. L'identification de l'Excel (Petrus Franciscus, né en 1723) paraît donc fausse ; Joannes Franciscus est conservé (2026-12-28)",
+    "prénom variable : « Petrus Franciscus » à son décès (1817), « joannes franciscus » à son mariage (1758), « françois » au mariage de son fils (1801) et au décès de sa femme (1805) ; même épouse Willecom partout. 83 ans en 1817, donc né vers 1734 : pas le Petrus Franciscus né en 1723 de l'Excel (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

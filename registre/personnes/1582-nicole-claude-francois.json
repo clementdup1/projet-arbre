@@ -16,11 +16,21 @@
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 MAR 1775",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, DSCN 2564",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/52784",
+        "transcription": "Claude François Nicole, 80 ans, conjoint « Jeanne Louise Landi », décédée. Témoins : Claude François Guenot, clerc ; Jean Baptiste Boilliet, fossoyeur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -31,10 +41,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Maître tailleur, vivant et témoin : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). Piste Geneanet (niveau C, non vérifiée) : 1700-1775, marié en 1735 (arbre de rfricot1). (2026-12-25)"
+    "Maître tailleur, vivant et témoin : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). Piste Geneanet (niveau C, non vérifiée) : 1700-1775, marié en 1735 (arbre de rfricot1). (2026-12-25)",
+    "Pistes Geneanet (niveau C, non vérifiées, arbre de rfricot1) : marié le 27 FEB 1735 à Besançon ; né le 26 MAR 1700 (GG 179, St-Pierre), ce qui ne va pas avec 80 ans en 1775 (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

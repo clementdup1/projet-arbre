@@ -10,7 +10,7 @@
     "date": "1 MAY 1805",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "transcription": "geboorte-akte, 02/05/1805, Mater ; a13-n65, geborene, Sophia Marijns, °01-05-1805 ; vader, Josephus Maryns ; moeder, Maria Regina Delbecq | image : https://agatha.arch.be/data/images/517/517_9999_999_758257_000/0_0087",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, état civil, naissances an XIII, acte n° 65",
+        "vue": "82",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_758257_000/0_0087",
+        "transcription": "Acte du 12 floréal an XIII, née la veille à 15 h : Sophia, fille de Josephus Marijns, 26 ans, herbergier à Mater, et de Regine Delbeque [?], son épouse. Témoins : Joannes Allaer, 36 ans, herbergier ; Jan Baptist Roman, 49 ans",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 80
+  },
   "deces": {
     "date": "16 JAN 1844",
     "lieu": "meilegem-be",
     "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +54,17 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oj1844.htm#j2",
         "transcription": "Sophia Maryns, + 16-01-1844, 38 ans, spinster (fileuse), née à Mater, fille de Josephus Maryns et Maria Regina Delbecq, épouse de Martin De Groote | image : Agatha (arch.be), connexion requise",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Meilegem, état civil, décès, acte n° 2 de 1844 (copie)",
+        "vue": "73",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_758271_000/0_0077",
+        "transcription": "Acte du 17 janvier 1844, morte la veille : « Sophia Marijns, spinster, oud achten dertig jaren, geboren te Mater, wonende te Meylegem, dochter van Josephus Marijns en van Regina Delbecque, beyde overleden, en huysvrouw van Martinus De Groote, werkman te Meylegem ». Déclarants : Urbanus Hoekman [?], garde champêtre ; Leo Droesbeke, échevin",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -59,5 +83,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

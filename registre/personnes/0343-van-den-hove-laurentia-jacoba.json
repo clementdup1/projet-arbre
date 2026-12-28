@@ -10,7 +10,7 @@
     "date": "10 AUG 1716",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01586_000",
+        "vue": "A_0474",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/A_0474",
+        "transcription": "« 10 augusti bapt: Laurentia jacoba vanden hoove filia judoci et adrianae de clerck conj: susc: Livinus Scatman [?] et judine de theye [?] » (Année non visible sur la partie lue ; d'après le relevé et la place dans le registre)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -30,7 +41,7 @@
     "date": "23 AUG 1782",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +52,17 @@
         "transcription": "overlijdensakte, 24/08/1782, Gavere, p *** ; b5-p139-i1, overledene, Laurentia Van den Hove, +23-08-1782 ; tekst, sepulta est ex Dickelvinne uxor in 1is nuptiis Michaelis De Clerck in 2dis Petri Wijmaere mortua heri hora 4ta matutina aetatis circiter sexaginta sex annorum ; registrator, P. J. De Smet, pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0139_r",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Gavere, registre paroissial, 514_1075_000_01686_000",
+        "vue": "0_0139_r",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01686_000/0_0139_r",
+        "transcription": "« […] augusti 1782 Sepulta est Laurentia Van den hove ex Dickelvinne uxor in 1is nuptiis Michaelis De Clerck in 2dis petri Wijmaere mortua heri hora 4a matutina aetatis circiter sexaginta sex annorum »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -51,10 +73,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=187141 : https://www.prosapia.be/codigav2.php?p=187141 (2026-12-20)"
+    "Prosapia p=187141 : https://www.prosapia.be/codigav2.php?p=187141 (2026-12-20)",
+    "jour du décès à un jour près : inhumée le 24 août d'après le relevé, « vigesima quinta » (25) d'après notre lecture de l'image, et morte la veille ; 23 AUG 1782 gardé (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

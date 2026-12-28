@@ -1,0 +1,48 @@
+{
+  "sosa": 1577,
+  "generation": 10,
+  "nom": "Mareschal",
+  "prenoms": "Anne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "17 DEC 1787",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, DSCN 652",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/58165",
+        "transcription": "Anne Marechal, 70 ans, conjoint Antoine Simonin",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère de François Xavier Simonin : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine) (2026-12-28)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-28"
+}

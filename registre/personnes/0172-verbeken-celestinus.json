@@ -29,7 +29,7 @@
     "date": "14 FEB 1824",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +40,26 @@
         "transcription": "trouw-akte, 14/02/1824, Baaigem ; j1824-n2, bruidegom, Celestinus Verbeken, werkman hier-wonende °Dikkelvenne_op_01/08/1800 ; bruid, Seraphina Waeyenberge, spinster hier-wonende °Baaigem_op_08/12/1796 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14184-15113-2?cc=2138513&wc=9DLB-T38:1068737103,1068766801",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Baaigem, Huwelijken 1796-1870, image 201/463, acte n° 2 de 1824",
+        "vue": "201",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:939F-G5NP-P?cc=2138513",
+        "transcription": "Encre très pâle. Celestinus Verbeken, werkman à Baaigem, né à Dikkelvenne en août 18.. (acte de notoriété du juge de paix d'Oosterzele), fils de Livinus, werkman à Dikkelvenne, présent, et de feue Marie […] Arents ; Seraphina Waeyenberghe, fileuse, née à Baaigem en novembre [?] 1796, fille de Bernard, werkman, présent, et de feue Florentine Louijssens [?], morte à Baaigem en 1821. Témoins non lus",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 173
   },
   "deces": {
     "date": "18 JAN 1875",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,20 +70,34 @@
         "transcription": "overlijdensakte, 07/02/1875, Baaigem ; j1875-n1, overledene, Celestinus Verbeken, +18-01-1875 leeftijd:75j beschrijving: zonder-beroep +Dikkelvenne ; vader, Livinus Verbeken ; moeder, Maria Livina Hercus ; echtgenote, Seraphina Waeyenberge ; tekst, akte:afschrift | image : https://genealogie.arch.be/514/514_9997_997_44020_031/0_0024",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, décès 1871-1880, acte n° 1 de 1875 (transcription de Dikkelvenne)",
+        "vue": "24",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_031/0_0024",
+        "transcription": "Extrait du registre de Dikkelvenne transcrit à Baaigem. Marge : 18 janvier. Celestinus Verbeken, 75 ans, sans profession, né à Dikkelvenne, domicilié à Baaigem, veuf de Seraphina Waeyenberge ; fils de Livinus et de Marie Levine Arens [?] ; mort chez Camille Verbeken. Déclarants : … Smet, 63 ans, veldwachter ; Antonius De Cock, 41 ans, voisin. Haut de l'acte non lu de près",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "zager (scieur)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=68654 : https://www.prosapia.be/codigav2.php?p=68654 (2026-12-20)"
+    "Prosapia p=68654 : https://www.prosapia.be/codigav2.php?p=68654 (2026-12-20)",
+    "acte de naissance vu (Dikkelvenne, an 8, n° 25, https://agatha.arch.be/fr/data/images/514/514_9999_999_761590_000/0_0049, p. 45) : formulaire non rempli, seul le prénom Celestinus et le nom en marge ; il ne donne ni date ni parents. Le 1er août 1800 est la date reprise dans son acte de mariage (1824) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

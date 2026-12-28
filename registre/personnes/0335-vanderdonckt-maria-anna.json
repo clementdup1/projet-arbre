@@ -1,7 +1,7 @@
 {
   "sosa": 335,
   "generation": 8,
-  "nom": "Verdonck",
+  "nom": "Vanderdonckt",
   "prenoms": "Maria Anna",
   "sexe": "F",
   "pere": null,
@@ -31,10 +31,12 @@
   "notes": [
     "deces : donnée de l'arbre Prosapia (p=216521), sans acte lié (2026-12-20)",
     "Prosapia p=216521 : https://www.prosapia.be/codigav2.php?p=216521 (2026-12-20)",
-    "Encore vivante le 9 SEP 1806 (présente au mariage de sa fille à Dikkelvenne). Nom écrit « Vanderdonckt » dans trois mariages de ses enfants (1798, 1806, 1811). (2026-12-24)"
+    "Encore vivante le 9 SEP 1806 (présente au mariage de sa fille à Dikkelvenne). Nom écrit « Vanderdonckt » dans trois mariages de ses enfants (1798, 1806, 1811). (2026-12-24)",
+    "nom corrigé : « Verdonck » → « Vanderdonckt » (2026-12-28)",
+    "nom d'après deux actes vus de sa fille (Dikkelvenne, mariage 1806 n° 9 ; décès 1853 n° 17) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-28"
 }

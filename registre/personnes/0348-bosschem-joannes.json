@@ -36,7 +36,7 @@
     "date": "14 JAN 1799",
     "lieu": "schelderode-be",
     "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -47,6 +47,17 @@
         "transcription": "overlijdensakte, 14/01/1799, Schelderode, p *** ; b4-p334-i5, overledene, Joannes Bosschem, +14-01-1799 ; tekst, hora sexta vespertina obiit conjux Joannae Mariae Barens in aetate sexaginta quinque annorum | image : https://genealogie.arch.be/514/514_1075_000_02206_000/B_0334",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Schelderode, registre paroissial, 514_1075_000_02206_000",
+        "vue": "B_0334",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02206_000/B_0334",
+        "transcription": "« Die decima quarta januarij hora sexta vesperi obiit joannes Bosschem conjux joanna maria barens in aetate sexaginta quinque annorum »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -63,5 +74,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

@@ -10,7 +10,7 @@
     "date": "18 MAR 1829",
     "lieu": "schelderode-be",
     "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "transcription": "geboorte-akte, 19/03/1829, Schelderode ; j1829-n10, geborene, Eulalia Bosschem, °18-03-1829 ; vader, Marcelinus Bosschem ; moeder, Amelia Volseghem | image : https://genealogie.arch.be/514/514_9999_999_771704_000/0_0308",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Schelderode, état civil, naissances, acte n° 10 de 1829",
+        "vue": "298",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_771704_000/0_0308",
+        "transcription": "Acte du 19 mars 1829, enfant née la veille à 5 h de l'après-midi : Eulalia Bosschem, fille de Marcelinus Bosschem, 46 ans, werkman à Schelderode, et d'Amelia Volseghem, son épouse. Témoins : Pieter Francis Huys, koster ; Ferdinand Van Lancker, 39 ans. Le père ne sait pas écrire",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 86
+  },
   "deces": {
     "date": "16 JAN 1894",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +54,17 @@
         "transcription": "overlijdensakte, 16/01/1894, Baaigem ; j1894-n1, overledene, Eulalia Bosschem, +16-01-1894 leeftijd:65j ; vader, Marcelinus Bosschem ; moeder, Amelia Volseghem ; echtgenoot, Vitalis Verbeken | image : https://genealogie.arch.be/514/514_9997_997_44020_033/0_0016",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, décès 1891-1900, acte n° 1 de 1894",
+        "vue": "19",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_033/0_0019",
+        "transcription": "« Bosschem Eulalie », 65 ans, née à Schelderode, morte le 16 janvier 1894 à 7 h du matin, wijk Eede ; fille de Marcellin et d'Amilia Van Volsem [?], morts à Baaigem ; épouse de Vital Verbeken, houtzager. Déclarants : Vital Verbeken, 65 ans, son mari ; Ivo Picard, 68 ans, veldwachter",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -56,5 +80,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

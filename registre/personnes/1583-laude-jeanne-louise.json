@@ -16,11 +16,21 @@
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": "BEF 26 JAN 1768",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "16 NOV 1763",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, 520 JPG",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/48247",
+        "transcription": "Jeanne Louise Laude, 62 ans, conjoint Claude François Nicole, maître tailleur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -29,10 +39,12 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Dite décédée : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). Relevé CEGFC d'un décès de 1763 lié au couple, à ouvrir. (2026-12-25)"
+    "Dite décédée : relevé CEGFC du mariage du 26 JAN 1768 (Besançon, Ste-Madeleine). Relevé CEGFC d'un décès de 1763 lié au couple, à ouvrir. (2026-12-25)",
+    "deces : date « BEF 26 JAN 1768 » remplacée par « 16 NOV 1763 » (2026-12-28)",
+    "Piste Geneanet (niveau C, non vérifiée, arbre de rfricot1) : baptisée le 13 NOV 1701, Besançon Ste-Madeleine (GG 59), ce qui va avec 62 ans en 1763 (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

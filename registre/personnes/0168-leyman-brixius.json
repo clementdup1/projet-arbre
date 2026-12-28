@@ -10,7 +10,7 @@
     "date": "20 JUL 1741",
     "lieu": "beerlegem-be",
     "lieu_texte": "Beerlegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 20/07/1741, Beerlegem, p *** ; b2-p27-i5, doopkind, Brixius Leyman ; vader, Joannes Leyman ; moeder, Livina Aelterman, coniuges ; getuige, Ludovicus Stevens ; getuige, Adriana Maria Aeltermans | image : https://genealogie.arch.be/517/517_0900_000_00007_000/0_0027_r",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Beerlegem, baptêmes, 1741",
+        "vue": "28",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00007_000/0_0027_r",
+        "transcription": "« 20 Julij Brixius baptizatus est filius Joannis Leijman et Livinae Altreman [?] conjugum ». Parrain et marraine : Ludovicus Ste[…]s [?] et Adriana Maria Aeltermans [?]",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "29 AUG 1786",
     "lieu": "melsen-be",
     "lieu_texte": "Melsen, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +51,26 @@
         "transcription": "trouw-akte, 29/08/1786, Melsen, p *** ; b1-p556-i1, bruidegom, Brixus Leyman, ex Berlegem ; bruid, Philippina Van der Meirsch, ex hac majorennes ; getuige, Joannes Baptista Van den Beurre, in Berleghem ; getuige, Petronilla Livina Van der Meirsch, in hac ; tekst, die 14a augusti contraxerunt sponsalia et factis tribus bannis ubique iniverunt matrimonium die 29a ejusdem ; registrator, J. J. Maes, quod attestor Pastor | image : https://genealogie.arch.be/514/514_1075_000_01994_000/0_0557",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Melsen, mariages, p. 556",
+        "vue": "123",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01994_000/0_0557",
+        "transcription": "Fiançailles le 14 août, mariage le 29 août 1786 : « Brixius Leijman ex Berlegem et Philippina Van der Meirsch ex hac, majorennes ». Témoins : Joannes Baptista Vanden Beurre, de Berlegem ; Petronilla Livina Van der Meirsch, de Melsen. Parents non nommés",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 169
   },
   "deces": {
     "date": "11 FEB 1810",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,6 +81,17 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, décès, acte n° 4 de 1810",
+        "vue": "185",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761594_000/0_0189",
+        "transcription": "Acte du 12 février 1810 : « hier à trois heures de relevée » est mort « Brixius Leyman », 71 ans, veuf de « philyppine vander mirsch », né à « Beirleghem », fils de feu Jean et de […] [A]elterman [?], décédés à Beerlegem. Déclarants : Jos. Vandeputte, 48 ans, voisin ; « Jean Baptiste vander miersch », 78 ans, cultivateur à Syngem, « père de son épouse »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -73,5 +107,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

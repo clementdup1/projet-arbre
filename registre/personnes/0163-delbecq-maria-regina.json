@@ -21,7 +21,7 @@
     "date": "3 OCT 1837",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -32,12 +32,25 @@
         "transcription": "overlijdensakte, 04/10/1837, Mater ; j1837-n85, overledene, Regina Delbeque, +03-10-1837 leeftijd:58j beschrijving: zonder-beroep °Berchem wonende-te-Mater ; vader, Franciscus Delbeque ; moeder, Marie Therese Farceur ; echtgenoot, Josephus Maryns, + | image : https://agatha.arch.be/data/images/517/517_9999_999_1217541_000/0_0058",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, état civil, décès, acte n° 85 de 1837",
+        "vue": "55",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_1217541_000/0_0058",
+        "transcription": "Acte du 4 octobre 1837, morte la veille à minuit : « Regina Delbeque oud agt en vyftig [jaren] spinster geboren te Berchem en woonende te Maeter, dochter [van] Jan Franciscus en van Marie Therese Farcuur [?] … weduwe van Josephus Maryns ». Déclarants : deux voisins",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "spinster (fileuse)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
@@ -49,5 +62,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-28"
 }

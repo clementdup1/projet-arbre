@@ -18,7 +18,7 @@
     "date": "14 MAR 1778",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,14 +29,26 @@
         "transcription": "trouw-akte, 14/03/1778, Gavere, p **** ; b5-p109-i3, tekst, die 14ta martii 1778 coram me infrascripto obtenta dispensatione super tribus bannis et tempore clauso legitime contraxerunt matrimonium Constantinus Van de Velde et Maria Theresia Wymaere cum legimationis prolis ab ipsa nata quarta 9bris 1776 et in baptismo nominata Hubertus coram his testibus nempe R. D. Philippus Le cat et Theresia Van Poucke coram quibus testibus etiam praefatus Constantinus prolem ut suam ab ipsa generandam J. L. Kieckepoost Pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0109_r",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Gavere, mariages, 1778",
+        "vue": "105",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01686_000/0_0109_r",
+        "transcription": "14 mars 1778, dispense des trois bans et du temps clos : « Constantinus Vande Velde et Maria Theresia Wymaere ». Légitimation d'un enfant né le 4 novembre 1776, « Hubert[…] » [?], reconnu par Constantinus. Témoins : R.D. Philippus Le Cat et Theresia Van Poucke [?]. Parents des époux non nommés",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 171
   },
   "deces": {
     "date": "1 MAR 1816",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -47,6 +59,17 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Gavere, état civil, image 213/277, acte n° 5 de 1816",
+        "vue": "213",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S7WX-9FNW-C9?i=212&cc=2138513",
+        "transcription": "Acte du 2 mars, mort la veille à 21 h : Constantinus Van de Velde, 68 ans, habitant Gavere, mari de Marie Weymaere. Déclarants : Augustin Blauwaert [?], 27 ans, son gendre ; un garde champêtre, 37 ans. Aucun parent nommé",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -64,5 +87,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-22"
+  "maj_le": "2026-12-28"
 }

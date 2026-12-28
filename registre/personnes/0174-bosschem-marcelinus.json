@@ -10,7 +10,7 @@
     "date": "6 NOV 1786",
     "lieu": "schelderode-be",
     "lieu_texte": "Schelderode, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 07/11/1786, Schelderode, p *** ; b3-p307-i1, doopkind, Marcelinus Bosschem, °06-11-1786 natus pridie hora 10ma vespert. ; vader, Joannes Bosschem, ex hac parochia ; moeder, Joanna Maria Barens, ex Merlebeke ; getuige, Joannes Franciscus Hebbelinck ; getuige, Petronilla Bosschem ; registrator, J. De Tiege, quod attestor pastor in Schelderode ; Opmerking, klapperlink: dopen p4 lijn 22 | image : https://genealogie.arch.be/514/514_1075_000_02206_000/A_0308",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Schelderode, baptêmes, p. 307",
+        "vue": "28",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02206_000/A_0308",
+        "transcription": "7 novembre 1786, né la veille à 10 h du soir : « Marcelinus filius legitimus Joannis Bosschem ex hac parochia et Joannae Mariae Baens [?] ex Merlebeke ». Parrain et marraine : Joannes Franciscus Hebbelinck et Petronilla Bosschem",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "15 NOV 1821",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +51,26 @@
         "transcription": "trouw-akte, 15/11/1821, Baaigem ; j1821-n8, bruidegom, Marcelinus Bosschem, wever hier-wonende °Schelderode_op_06/11/1786 ; bruid, Amelie Van Volsem, spinster hier-wonende ° ; klik hier voor volgende foto te zien van onderstaande akte(s) op familysearch.org | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14184-15093-87?cc=2138513&wc=9DLB-T38:1068737103,1068766801",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Baaigem, Huwelijken 1796-1870, image 179/463, acte n° 8 de 1821",
+        "vue": "179",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:939F-G5NP-3?cc=2138513",
+        "transcription": "Marcellinus Bosschem, tisserand à Baaigem, né à Schelderode le 6 [?] novembre 1786, fils de feu Jan et de Joanna Marie Sarens [?], présente ; Amelie Van Volsem, fileuse à Baaigem, née à Dikkelvenne le 16 [ou 18 ?] mars 1794, fille naturelle d'Anne Christina Van Volsem, cultivatrice à Baaigem, 50 ans, présente et consentante ; aucun père nommé. Les époux légitiment un fils inscrit en septembre [1821 ?], Jan Bap[tiste ?]. Témoins non lus",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 175
   },
   "deces": {
     "date": "30 MAY 1844",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,12 +81,25 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Baaigem, état civil, image 295/441, acte n° 6 de 1844",
+        "vue": "295",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XXZ3-WTN?cc=2138513",
+        "transcription": "Acte du 31 mai : « Martinus Bosschem », 64 ans, né à Schelderode, cultivateur, fils de Jan Baptiste et de Joanna Clara Baerens [?], morts à Schelderode, mari d'Amelia Van Volsem. Témoins : Pieter De Jonge, garde champêtre ; Désiré Piens, cultivateur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "wever (tisserand)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
@@ -73,5 +109,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

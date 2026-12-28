@@ -4,8 +4,8 @@
   "nom": "Bataillard",
   "prenoms": "Anne Claude",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 1578,
+  "mere": 1579,
   "naissance": {
     "date": null,
     "lieu": null,
@@ -14,7 +14,9 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 788
+  },
   "deces": {
     "date": null,
     "lieu": null,
@@ -29,10 +31,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Nommée dans le relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine) ; « Jeanne Claude » dans d'autres relevés et arbres. (2026-12-25)"
+    "Nommée dans le relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine) ; « Jeanne Claude » dans d'autres relevés et arbres. (2026-12-25)",
+    "décès : pas d'Anne Claude ni de Jeanne Claude Bataillard dans la table de Besançon 1793-1802 (vue 7 : seulement Jeanne, deux fois, et Rose) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

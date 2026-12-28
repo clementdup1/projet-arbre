@@ -7,10 +7,10 @@
   "pere": null,
   "mere": null,
   "naissance": {
-    "date": "ABT 1732",
+    "date": null,
     "lieu": null,
     "lieu_texte": null,
-    "statut": "a_verifier",
+    "statut": "manquant",
     "sources": []
   },
   "bapteme": null,
@@ -33,36 +33,43 @@
     ]
   },
   "deces": {
-    "date": "31 JUL 1800",
-    "lieu": "meilegem-be",
-    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
-    "sources": [
-      {
-        "type": "releve",
-        "niveau": "B",
-        "depot": "Prosapia (relevé des registres de l'état civil belge)",
-        "cote": "Meilegem, registre oa08, a08-n8",
-        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oa08.htm#a08-n8",
-        "transcription": "",
-        "type_acte": "deces",
-        "consulte_le": "2026-12-20"
-      }
-    ]
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
   },
   "inhumation": null,
   "militaire": null,
   "metiers": [],
   "residences": [],
   "indices": [],
-  "autres_sources": [],
+  "autres_sources": [
+    {
+      "type": "releve",
+      "niveau": "B",
+      "depot": "Prosapia (relevé des registres de l'état civil belge)",
+      "cote": "Meilegem, registre oa08, a08-n8",
+      "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oa08.htm#a08-n8",
+      "transcription": "",
+      "type_acte": "deces",
+      "consulte_le": "2026-12-20",
+      "note": "détachée (deces) : décès de Meilegem, 31/07/1800, à 68 ans (né vers 1732) : homonyme probable, l'ancêtre se marie en 1745 ; retiré avec l'accord de Clément le 2026-12-28"
+    }
+  ],
   "notes": [
     "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
     "Prosapia p=184518 : https://www.prosapia.be/codigav2.php?p=184518 (2026-12-20)",
-    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case P63), naissance : BEF 1732, lieu ? (2026-12-22)"
+    "Piste Excel (feuille DE GROOTE-DELSAUX Marie Cécile, case P63), naissance : BEF 1732, lieu ? (2026-12-22)",
+    "contrôle du 2026-12-28 : naissance « vers 1732 » impossible (marié en 1745, enfants dès 1747) ; elle vient de l'âge de 68 ans au décès de Meilegem, 31/07/1800, qui ne nomme ni parents ni conjointe. Soit l'âge est faux, soit ce décès est celui d'un homonyme : à trancher sur l'image (Meilegem, a08 n° 8) (2026-12-28)",
+    "acte de décès lu (Meilegem, 12 thermidor an 8, https://agatha.arch.be/fr/data/images/517/517_9999_999_758270_000/0_0153, p. 146) : « oud acht en sestig jaeren », veuf d'une femme dont le nom est laissé en blanc, ni parents ni lieu de naissance, déclaré par deux voisins. L'âge de 68 ans est bien écrit : cet homme, né vers 1732, ne peut pas être le marié de 1745, sauf erreur d'âge. Décès probablement d'un homonyme : ne pas s'y appuyer (2026-12-28)",
+    "deces : « 31 JUL 1800, Meilegem, Flandre-Orientale, Belgique » retiré (2026-12-28)",
+    "décès de Meilegem, 31/07/1800, à 68 ans (né vers 1732) : homonyme probable, l'ancêtre se marie en 1745 ; retiré avec l'accord de Clément le 2026-12-28 (2026-12-28)",
+    "naissance : « ABT 1732, ? » retiré (2026-12-28)",
+    "« vers 1732 » n'était que l'âge de ce décès ; naissance sans doute avant 1727 (marié en 1745) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-22"
+  "maj_le": "2026-12-28"
 }

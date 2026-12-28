@@ -25,7 +25,9 @@
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 324
+  },
   "deces": {
     "date": null,
     "lieu": null,
@@ -41,10 +43,11 @@
   "autres_sources": [],
   "notes": [
     "Prosapia p=486606 : https://www.prosapia.be/codigav2.php?p=486606 (2026-12-20)",
-    "Morte à Mater avant le 19 JUN 1800 (mariage de son fils Josephus à Berchem, relevé Prosapia). (2026-12-24)"
+    "Morte à Mater avant le 19 JUN 1800 (mariage de son fils Josephus à Berchem, relevé Prosapia). (2026-12-24)",
+    "décédée avant janvier 1795 : son mari a alors un enfant de sa seconde femme, Maria Rosa De Rycke (https://www.prosapia.be/Ra_ftxt_Mater8/b1-p912a.htm#b1-p912a-i5) ; dite décédée à Mater au mariage de son fils (Berchem, 19/06/1800) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-28"
 }

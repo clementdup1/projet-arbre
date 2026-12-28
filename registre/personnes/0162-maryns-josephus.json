@@ -10,7 +10,7 @@
     "date": "16 DEC 1778",
     "lieu": "mater-be",
     "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 16/12/1778, Mater, p *** ; b1-p719a-i1, doopkind, Josephus Marijns, quadrante ante 12 nocturnam natus ; vader, Philippus Antonius Marijns ; moeder, Maria Theresia De Bock, conjuges hic habitantes ; getuige, Petrus Roman, habitans in S. Cornelii Hoorebeke ; getuige, Maria Francisca De Merlier, hic habitans ; registrator, P. A. Callebaut, quod attestor vicep. in Maetere | image : https://agatha.arch.be/data/images/517/517_0900_000_00267_000/0_0720_r",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, Sint-Martinus, baptêmes, p. 719",
+        "vue": "57",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00267_000/0_0720_r",
+        "transcription": "« 16 Decembris 1778 baptizatus est P: [?] josephus, quadrante ante 12 nocturnam natus, filius Philippi Antonii Marijns et Mariae Theresiae De Bock conjugum hic habitantium. Susceperunt Petrus Roman … et Maria Francisca De Merlier »",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -48,7 +59,7 @@
     "date": "12 JUL 1822",
     "lieu": "vlierzele-be",
     "lieu_texte": "Vlierzele, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -59,21 +70,36 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Vlierzele, état civil, image 253/1009, acte de 1822 (n° 13 d'après le relevé)",
+        "vue": "253",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DC84-2P1?i=252&cc=2138513",
+        "transcription": "« Marcyns Josephus », 43 ans, époux de Regina Delbeke, demeurant à Mater, mort le jour même à 1 h chez Joannes Baptista Van Gyseghem. Déclarants : J. B. Van Gyseghem, cultivateur ; Josephus Poot [?], 60 ans. Aucun parent nommé",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "herbergier (aubergiste)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "père de Sophia Maryns (acte de décès Meilegem 1844 n° 2, Prosapia) (2026-12-20)",
-    "Prosapia p=165415 : https://www.prosapia.be/codigav2.php?p=165415 (2026-12-20)"
+    "Prosapia p=165415 : https://www.prosapia.be/codigav2.php?p=165415 (2026-12-20)",
+    "aubergiste à Mater en 1805 (naissance de sa fille Sophia, image vue) (2026-12-28)",
+    "date du baptême ; né un quart d'heure avant minuit, donc peut-être le 15. Sans doute « Petrus Josephus » : il est dit « Pierre Joseph » en 1812 (décès de son fils Philippe Eugène). À ne pas confondre avec un « Pierre Joseph Maryns », 29 ans, de mêmes parents, mort à Gand le 08/06/1808 (Mater 1808 n° 39, relevé Prosapia) : sosa 162 a encore des enfants en 1810 et vers 1817 et meurt en 1822 (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

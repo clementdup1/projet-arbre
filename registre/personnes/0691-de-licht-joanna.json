@@ -14,12 +14,14 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 690
+  },
   "deces": {
     "date": "28 FEB 1761",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -30,6 +32,17 @@
         "transcription": "overlijdensakte, 28/02/1761, Dikkelvenne, p *** ; b1a-p760-i9, overledene, Joanna De Licht, +28-02-1761 ; tekst, obijt uxor Petri Arcus | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0761",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01586_000",
+        "vue": "C_0761",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/C_0761",
+        "transcription": "« februarius 1761 28 obyt Joanna de Licht uxor petri arcus »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -45,5 +58,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

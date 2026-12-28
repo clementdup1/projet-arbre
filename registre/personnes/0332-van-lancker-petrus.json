@@ -18,7 +18,7 @@
     "date": "26 NOV 1771",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,8 +29,20 @@
         "transcription": "trouw-akte, 26/11/1771, Dikkelvenne, p *** ; b1a-p698-i3, bruidegom, Petrus Joannes Van Lancker ; bruid, Anna Kellens ; tekst, factis tribus proclamationibus ; getuige, Josephus Kellens ; getuige, Maria Alfaene ; registrator, L. Van Hamme, minister pastor loci | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0698",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, 514_1075_000_01586_000",
+        "vue": "C_0698",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/C_0698",
+        "transcription": "« juncti sunt matrimonio factis tribus proclamationibus petrus joannes van lancker et anna Kellens coram josepho Kellens et maria alfaene [?] »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 333
   },
   "deces": {
     "date": "20 SEP 1801",
@@ -63,5 +75,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-28"
 }

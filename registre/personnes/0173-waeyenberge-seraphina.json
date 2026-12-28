@@ -10,7 +10,7 @@
     "date": "8 DEC 1796",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "transcription": "geboorte-akte, 08/12/1796, Baaigem ; a05-n3, geborene, Seraphina Waeyenberge, °08-12-1796 ; vader, Joannes Bernardus Van Waeyenbergh ; moeder, Florentina Ludwig | image : https://genealogie.arch.be/514/514_9999_999_761603_000/0_0007",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, naissances an V, acte n° 3",
+        "vue": "3",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761603_000/0_0007",
+        "transcription": "« den achtienden Frimaire vyfde jaer » (8 décembre 1796) : fille, Seraphina, déclarée par « Bernardus Waeyenberge, metser » (maçon), son père ; mère « Florentina Lo…ius [?], zyne wettige huysvrouwe » (nom surchargé). Témoins : Bernardus De Laeter, 18 ans, et Marie Livine De Laeter, 28 ans",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 172
+  },
   "deces": {
     "date": "11 MAY 1874",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +54,17 @@
         "transcription": "overlijdensakte, 12/05/1874, Baaigem ; j1874-n4, overledene, Seraphina Waeyenberge, +11-05-1874 leeftijd:77j beschrijving: zonder-beroep °alhier ; vader, Joannes Bernardus Van Waeyenbergh ; moeder, Florentina Ludwig ; echtgenoot, Celestinus Verbeken | image : https://genealogie.arch.be/514/514_9997_997_44020_031/0_0020",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, décès 1871-1880, acte n° 4 de 1874",
+        "vue": "20",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_031/0_0020",
+        "transcription": "Acte du 12 mai 1874. Seraphina Waeyenberge, 77 ans, sans profession, née à Baaigem, morte le 11 mai à midi ; fille de Bernardus Waeyenberge et de Florentina Ludovica Hermi [?], morts à Baaigem ; épouse de Celestinus Verbeken. Déclarants : Celestinus Verbeken, 74 ans, zager, son mari ; Ivo Picard, 48 ans, veldwachter",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -56,5 +80,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

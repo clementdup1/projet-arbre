@@ -10,7 +10,7 @@
     "date": "25 MAR 1753",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "transcription": "",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Gavere, 514_1075_000_01685_000",
+        "vue": "0_0007_r",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01685_000/0_0007_r",
+        "transcription": "« Baptizavi Mariam theresiam filiam petri weymaele et Laurentiae van maerssen [?] Conj: natam circa 3am vesp: Suscep: aegidius Caus et joanna de Buyst ». Le nom de la mère est une erreur du vicaire : Van den Hove dans les six autres baptêmes du couple et au décès de 1817",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 170
+  },
   "deces": {
     "date": "8 MAR 1817",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +54,17 @@
         "transcription": "overlijdensakte, 08/03/1817, Gavere ; j1817-n7, overledene, Marie Weymaere, +08-03-1817 leeftijd:61j beschrijving: °Gavere ; vader, Petrus Weymaer ; moeder, Laurentia Jacoba Van den Hove ; echtgenoot, Constantinus Van de Velde | image : https://www.familysearch.org/ark:/61903/3:1:S7WF-9FRK-P9?i=224&wc=Q82R-ZDM%3A1068854801%2C1068737702&cc=2138513",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Gavere, état civil, image 225/277, acte n° 7 de 1817",
+        "vue": "225",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9FRK-P9?i=224&cc=2138513",
+        "transcription": "« Marie Weymaere », fille de Pieter et de Laurence Van den hove, née à Gavere, veuve de Constantinus Van de Velde, 61 ans, morte le jour même à 7 h. Déclarants : Augustinus Blauwaert [?], cultivateur ; Pieter Francis Braeckman, garde champêtre",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -51,10 +75,12 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=188274 : https://www.prosapia.be/codigav2.php?p=188274 (2026-12-20)"
+    "Prosapia p=188274 : https://www.prosapia.be/codigav2.php?p=188274 (2026-12-20)",
+    "baptême à contrôler : celui du 25 MAR 1753 (relevé) dit la mère « Laurentia Van Maerken », et 61 ans en 1817 donne plutôt 1755-1756 : peut-être une homonyme ou une sœur morte jeune (2026-12-28)",
+    "baptême du 25 MAR 1753 confirmé par les relevés de Gavere : seule Maria parmi les sept baptêmes d'enfants du couple Petrus Weymaer x Laurentia Van den Hove (1744-1763) ; le parrain Egidius Caus est aussi celui de 1750 et de 1754. « Van Maerken » est donc une erreur du vicaire ou du relevé, et l'âge de 61 ans en 1817 est faux (63 ans). Annule le doute noté le même jour ; image encore à lire : https://agatha.arch.be/fr/data/images/514/514_1075_000_01685_000/0_0007_r (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

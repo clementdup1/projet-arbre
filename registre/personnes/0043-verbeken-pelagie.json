@@ -10,7 +10,7 @@
     "date": "31 JUL 1851",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "geboorte-akte, 31/07/1851, Baaigem ; j1851-n11, geborene, Pelagie Verbeken, °31-07-1851 ; vader, Vitalis Verbeken ; moeder, Eulalia Bosschem | image : https://genealogie.arch.be/514/514_9999_999_761604_000/0_0140",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Baaigem, état civil, naissances, acte n° 11 de 1851",
+        "vue": "128",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761604_000/0_0139",
+        "transcription": "Marge : 31 July. Fille, « Pelagia », déclarée par Vitalis Verbeken, handzager, 23 ans [?], né et demeurant à Baaigem ; mère « Eulalie Bosschem, spinster, oud twee en twintig jaren [?], geboren tot Schelderode ». Témoins : Pieter De Jonge, veldwagter ; Désiré Piens, landbouwer. Le père ne sait pas écrire",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -37,16 +48,20 @@
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "kantwerkster (dentellière)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "mère de Marie Emma Leyman (acte de naissance Baaigem 1879 n° 14, mariage Meilegem 1902 n° 6, Prosapia) (2026-12-20)",
-    "Prosapia p=73873 : https://www.prosapia.be/codigav2.php?p=73873 (2026-12-20)"
+    "Prosapia p=73873 : https://www.prosapia.be/codigav2.php?p=73873 (2026-12-20)",
+    "veuve d'Augustinus Leyman (1897), elle se remarie à Meilegem le 21 mai 1902 avec Petrus Blauwaert (acte n° 8, relevé Prosapia https://www.prosapia.be/Ra_ftxt_Meilegem8/tj1902.htm#j8 ; image https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q1-799C?i=47&cat=1482040) : son décès est donc postérieur, à chercher sous Verbeken, veuve Leyman, épouse Blauwaert (2026-12-28)",
+    "recherche de son décès (2026-12-28) : absente sous Verbeken des tables décennales de décès de Meilegem 1901-1910 (517/517_9997_997_45000_008/0_0162) et 1911-1920 (517/517_9997_997_00130_000/0_0127). Morte ailleurs, ou après 1920. Homonyme à écarter : « Wittebroodt Pelagie, weduwe Blauwaert Louis », mère de son second mari (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

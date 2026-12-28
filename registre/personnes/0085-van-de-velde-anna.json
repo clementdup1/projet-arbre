@@ -10,7 +10,7 @@
     "date": "15 JUN 1792",
     "lieu": "gavere-be",
     "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "transcription": "doop-akte, 16/06/1792, Gavere, p *** ; b5-p78a-i4, doopkind, Anna Vandevelde, °15-06-1792 nata heri hora 11a vespertina ; vader, Constantinus Vandevelde, ex Dickelvinne ; moeder, Maria Weymaere, ex Gavere conjuges ; getuige, Ludovicus Vandevelde ; getuige, Angela Vanderstricht ; registrator, P. J. De Smet, pastor | image : https://genealogie.arch.be/514/514_1075_000_01686_000/0_0079_r",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Gavere, baptêmes, n° 29 de 1792",
+        "vue": "81",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01686_000/0_0079_r",
+        "transcription": "16 juin 1792, née la veille : « Annam filiam Constantini Vande Velde ex Dickelvim et Mariae Weijmaele [?] ex Gavre conjugum ». Parrain et marraine : Ludovicus Vande Velde et Angela Vander Stright [?]",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 84
+  },
   "deces": {
     "date": "31 JAN 1858",
     "lieu": "baaigem-be",
     "lieu_texte": "Baaigem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +54,17 @@
         "transcription": "overlijdensakte, 31/01/1858, Baaigem ; j1858-n3, overledene, Anna Van de Velde, +31-01-1858 leeftijd:68j beschrijving: landbouwer ; echtgenoot, Judocus Leyman ; vader, Constantinus Van de Velde, +Gavere ; moeder, Marie Weymaere, +Gavere | image : https://familysearch.org/pal:/MM9.3.1/TH-266-13030-87680-49?cc=2138513&wc=STJQ-C68:1068737103,1068735601",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Baaigem, décès 1796-1870, image 365/441, acte n° 3 de 1858",
+        "vue": "365",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XXZ3-4D2",
+        "transcription": "Acte du 31 janvier 1858, décès le jour même à 4 h du matin. « Anna Van De Velde, oud acht en zestig jaren, landbouwster, geboren te Gavre, woonende te Baeygem, huisvrouw van » Judocus Leyman, « dochter van Constantinus Vande Velde en van Marie Wymaers [?], beide overleden te Gavre ». Déclarants : Judocus Leyman, 61 ans, landbouwer, époux ; Ivo Picard, 33 ans, veldwachter",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -51,10 +75,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=142063 : https://www.prosapia.be/codigav2.php?p=142063 (2026-12-20)"
+    "Prosapia p=142063 : https://www.prosapia.be/codigav2.php?p=142063 (2026-12-20)",
+    "date confirmée sur l'image : le « December 1858 » de l'acte de mariage de son fils (Scheldewindeke 1870 n° 18) est une erreur. Âge déclaré 68 ans, 65 d'après le baptême (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

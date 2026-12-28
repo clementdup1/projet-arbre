@@ -4,8 +4,8 @@
   "nom": "Simonin",
   "prenoms": "François Xavier",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 1576,
+  "mere": 1577,
   "naissance": {
     "date": null,
     "lieu": null,
@@ -14,27 +14,57 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "date": "4 JUN 1765",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, 716 JPG",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcm/21104",
+        "transcription": "François Xavier Simonin, 20 ans, de Ste-Madeleine, fils d'Antoine et d'Anne Mareschal ; Anne Claude Bataillard, 18 ans, de Ste-Madeleine, fille de Jean Étienne, tailleur de pierre, et de Jeanne Louise Guibert. Témoins : les deux pères ; Gaspard Bataillard, frère de l'épouse ; Claude François Roy, cousin de l'épouse",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
+      }
+    ],
+    "conjoint": 789
+  },
   "deces": {
-    "date": "BEF 18 MAY 1790",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "a_verifier",
-    "sources": []
+    "date": "8 FEB 1787",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, DSCN 566",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/57817",
+        "transcription": "François Xavier Simonin, 41 ans, conjoint Anne Bataillard. Témoins : Jean Claude Simon, clerc ; Claude Étienne Grosrichard, fossoyeur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
   "metiers": [
-    "cabaretier"
+    "cabaretier",
+    "perruquier"
   ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Cabaretier, décédé avant le 18 MAY 1790 : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Autres relevés CEGFC repérés dans l'index Geneanet, à ouvrir : mariage 1765 (né vers 1745), décès 1787, Besançon Ste-Madeleine. (2026-12-25)"
+    "Cabaretier, décédé avant le 18 MAY 1790 : relevé CEGFC du mariage du 18 MAY 1790 (Besançon, Ste-Madeleine). Autres relevés CEGFC repérés dans l'index Geneanet, à ouvrir : mariage 1765 (né vers 1745), décès 1787, Besançon Ste-Madeleine. (2026-12-25)",
+    "deces : date « BEF 18 MAY 1790 » remplacée par « 8 FEB 1787 » (2026-12-28)",
+    "perruquier en 1766 (naissance de son fils Jean Antoine) ; un autre enfant, Pierre Thérèse, né le 1 AUG 1767 (relevé CEGFC cn/79654) (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-28"
 }

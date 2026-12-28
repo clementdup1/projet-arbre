@@ -10,7 +10,7 @@
     "date": "9 JUN 1748",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 09/06/1748, Dikkelvenne, p *** ; b1-p563-i6, doopkind, Livinus Van Volsem ; vader, Egidius Van Volsem ; moeder, Joanna Wijmeers, conj. ; getuige, Benedictus Van Volsem ; getuige, Livina Wymeers | image : https://genealogie.arch.be/514/514_1075_000_01586_000/A_0563",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01586_000",
+        "vue": "A_0563",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/A_0563",
+        "transcription": "« Die 9 junij Baptus est Livinus van volsem filius legitimus Egidij et joannae Wijmeers conj: susceptt: benedictus van volsem [et] livina wijmeers » (Année non visible sur la partie lue ; d'après le relevé et la place dans le registre)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -73,5 +84,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

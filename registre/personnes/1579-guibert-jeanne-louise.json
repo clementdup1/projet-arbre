@@ -1,0 +1,48 @@
+{
+  "sosa": 1579,
+  "generation": 10,
+  "nom": "Guibert",
+  "prenoms": "Jeanne Louise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "12 NOV 1783",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs",
+    "statut": "releve",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "depot": "Geneanet (relevé CEGFC), Besançon, Ste-Madeleine, DSCN 199",
+        "url": "https://www.geneanet.org/cercles/view/colgnecmcegfcd/56409",
+        "transcription": "Louise Guibert, 70 ans, conjoint Jean Étienne Bataillard, décédé, maître entrepreneur. Témoins : Claude François Guenot, clerc ; Claude Étienne Grosrichard, fossoyeur",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère d'Anne Claude Bataillard : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine). Marraine de Jean Antoine Simonin en 1766 (dite Bataillard, nom de son mari), illettrée (2026-12-28)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-28"
+}

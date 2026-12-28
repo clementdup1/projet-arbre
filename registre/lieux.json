@@ -1529,7 +1529,8 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Besançon, Doubs, France"
+      "Besançon, Doubs, France",
+      "Besançon, Doubs"
     ],
     "details": [],
     "geo": [
@@ -2116,7 +2117,7 @@
       "Faux-Lucquy, Ardennes, France"
     ],
     "details": [],
-    "geo_echec": "2026-12-26"
+    "geo_echec": "2026-12-28"
   },
   "auboncourt-vauzelles-08": {
     "id": "auboncourt-vauzelles-08",
@@ -2539,7 +2540,7 @@
       "Gros Fahys, Belgique"
     ],
     "details": [],
-    "geo_echec": "2026-12-26"
+    "geo_echec": "2026-12-28"
   },
   "tournans-25": {
     "id": "tournans-25",

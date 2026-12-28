@@ -24,16 +24,20 @@
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "cultivateur"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "date Prosapia non convertie : //1 (2026-12-20)",
-    "Prosapia p=163556 : https://www.prosapia.be/codigav2.php?p=163556 (2026-12-20)"
+    "Prosapia p=163556 : https://www.prosapia.be/codigav2.php?p=163556 (2026-12-20)",
+    "vivant en février 1810, 78 ans, cultivateur à Zingem (déclarant au décès de son gendre Brixius Leyman, Dikkelvenne 1810 n° 4, image vue) : né vers 1732 ; décès à chercher à Zingem après 1810 (2026-12-28)",
+    "encore vivant le 10 octobre 1822 : cultivateur à Zingem, il consent au mariage de son petit-fils Judocus Leyman (Gavere 1822 n° 10, image vue) ; il aurait environ 90 ans. Décès à chercher à Zingem après cette date (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

@@ -1,0 +1,111 @@
+{
+  "sosa": 80,
+  "generation": 6,
+  "nom": "De Groote",
+  "prenoms": "Joannes Baptiste dit Martin",
+  "sexe": "M",
+  "pere": 160,
+  "mere": 161,
+  "naissance": {
+    "date": "22 DEC 1803",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Meilegem, état civil, naissances an XII, acte n° 4 (copie de 1924)",
+        "vue": "100",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_758270_000/0_0107",
+        "transcription": "Marge : « frimaire 4, Joannes Baptista De Groote ». « Heden dertigsten frimaire twaelfste jaer » (22 décembre 1803), Augustinus De Groote, environ 40 ans, arbeyder [?], présente un fils né le trente frimaire à neuf heures du matin de son épouse Agnes Derweduwen [?], nommé Joannes Baptiste. Témoins : Joannes De Vos [?], environ 30 ans ; Amandus Stockman, 42 ans [?]",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "7 DEC 1836",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "mariage",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Dikkelvenne, état civil, mariages 1836, acte n° 13",
+        "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1836.htm#j13",
+        "transcription": "Martin De Groote, landbouwer, demeurant à Meilegem, ° Meilegem vers 1808, × Sophia Maryns, dienstmeid, demeurant à Dikkelvenne, ° Mater 01/05/1805 | image : Agatha (arch.be), connexion requise",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, mariages 1834-1842, acte n° 13 de 1836",
+        "vue": "361",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761592_000/0_0392",
+        "transcription": "7 décembre 1836. « Joannes Baptiste De Groote », landbouwer, né et demeurant à Meilegem, « den dertienden [sic, l'acte de naissance dit le 30] frimaire twaelfste jaer », fils de feu Augustinus et d'Agnes Derweduwen, morts à Meilegem les 24 juin 1831 et 14 avril 1833 ; Sophia Maryns, dienstmeyd à Dikkelvenne, née à Mater le 11 floréal an XIII, fille de feu Josephus, mort à Vlierzele le 12 juin ou juillet 1822, et de Regina Delbeque, fileuse à Mater, présente et consentante. Témoins : Constantin De Smet, 44 ans ; trois autres cultivateurs de Dikkelvenne",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
+      }
+    ],
+    "conjoint": 81
+  },
+  "deces": {
+    "date": "2 APR 1871",
+    "lieu": "meilegem-be",
+    "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "releve",
+        "niveau": "B",
+        "type_acte": "deces",
+        "depot": "Prosapia (relevé des registres de l'état civil belge)",
+        "cote": "Meilegem, état civil, décès 1871, acte n° 2",
+        "url": "https://www.prosapia.be/Ra_ftxt_Meilegem8/oj1871.htm#j2",
+        "transcription": "Martin De Groote, + 02-04-1871, 62 ans, dagloner (journalier), né à Meilegem, fils d'Augustinus De Groote et Agnes Deweduwe, veuf de Coleta Van Daele | image : https://familysearch.org/ark:/61903/3:1:33S7-9PDN-RCQ?i=61&cc=2138513",
+        "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Meilegem, décès, image 62/310 (registre reconstitué 1871-1900), acte n° 2 de 1871",
+        "vue": "62",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9PDN-RCQ?cc=2138513",
+        "transcription": "Déclaré le 3 avril, mort la veille à 15 h : Martin De Groote, journalier, né et demeurant à Meilegem, âge « … en zestig jaren » (62 ou 64), fils de feu Augustin et de feue Agnès Der Weduwen, veuf de Coleta Van [Daele]. Déclarants : Louis Van Wettere, cabaretier, 55 ans ; Pius Stockman, garde champêtre, 28 ans",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "dagloner (journalier)",
+    "landbouwer (cultivateur)"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "remarié en 1854 avec Coleta Van Daele après la mort de Sophia Maryns (2026-12-20)",
+    "naissance vers 1808 à Meilegem d'après son mariage (1836) et son décès (62 ans en 1871) ; acte de naissance non vu (2026-12-20)",
+    "Prosapia p=165666 : https://www.prosapia.be/codigav2.php?p=165666 (2026-12-20)",
+    "veuf de Sophia Maryns, il se remarie à Dikkelvenne le 06/12/1854 (n° 11) avec Coleta Van Daele (https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1854.htm#j11) ; cet acte nomme ses parents Augustinus De Groote et Agnes Derweduwen, avec leurs dates de décès (2026-12-28)",
+    "naissance : date « ABT 1808 » remplacée par « 22 DEC 1803 » (2026-12-28)",
+    "« Martin » est né sous le prénom de Joannes Baptiste : le marié de Sophia Maryns en 1836 est « Joannes Baptiste De Groote, né à Meilegem en frimaire an XII », fils des mêmes parents, et le veuf de Sophia Maryns remarié en 1854 est « Martin De Groote », fils des mêmes parents. Âges concordants : 60 ans en 1862, 65 en 1869 ; discordants : 62 ans au décès de 1871. Le « vers 1808 » venait de cet âge (2026-12-28)",
+    "prenoms corrigé : « Martin » → « Joannes Baptiste dit Martin » (2026-12-28)",
+    "prénoms : « Joannes Baptiste » à la naissance et au mariage de 1836, « Martin » dans la vie courante et au décès (2026-12-28)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-28"
+}

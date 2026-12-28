@@ -10,7 +10,7 @@
     "date": "21 OCT 1779",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 22/10/1779, Dikkelvenne, p *** ; b2a-p806-i2, doopkind, Vitalis Van Lancker, °21-10-1779 circa horam undecimam vespertinam natus et postridie baptizatus ; vader, Petrus Joannes Van Lancker, ex Synghem ; moeder, Anna Kellens, incolae de Dickelvenne ; getuige, Laurentius Van Alfaene, habitans in Dickelvenne ; getuige, Rosalia Vermassen, habitans in Paulaetem ; registrator, L. Van Hamme, quod attestor pastor in Dickelvenne | image : https://genealogie.arch.be/514/514_1075_000_01589_000/B_0807",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, baptêmes, p. 806",
+        "vue": "25",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01589_000/B_0807",
+        "transcription": "Né le 21 octobre 1779 vers 11 h du soir, baptisé le 22 : « Vitalis Van Lancker filius legitimus Petri Joannis ex Synghem et Annae Kellens, incolarum de Dickelvenne ». Parrain et marraine : Laurentius Van Alfaene et Rosalia Vermassen. Le père signe « Pieter Joannes Van Lancker »",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -29,7 +40,7 @@
     "date": "9 SEP 1806",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,6 +51,17 @@
         "transcription": "trouw-akte, 09/09/1806, Dikkelvenne ; j1806-n9, bruidegom, Vitalis Van Lancker, 26j10m °alhier hier-wonende dagloner ; bruid, Maria Therese Nottermans, 27j °Volkegem dienstmeid hier-wonende ; vader-vrouw, Jacque Nottermans, dagloner +Volkegem 04-vend-13 ; moeder-vrouw, Marianne Vanderdonckt, hier-tegenwoordig-en-toestemmende | image : https://genealogie.arch.be/514/514_9999_999_761592_000/0_0117",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, mariages, acte n° 9 de 1806",
+        "vue": "106",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761592_000/0_0117",
+        "transcription": "Acte en français. Vitalis Van Lancker, 26 ans et 10 mois, journalier, né et domicilié à Dikkelvenne, fils de feu Pierre Jean, cultivateur, mort à Dikkelvenne, et d'Anne Kellens, présente et consentante ; Marie Thérèse Notterman, 27 ans, née à Volkegem, servante à Dikkelvenne, fille de feu Jacques, journalier, mort à Volkegem le 4 vendémiaire an XIII, et de Marianne Vanderdonckt, présente et consentante. Publications 24 et 31 août. Témoins non lus",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
     ],
     "conjoint": 167
@@ -48,7 +70,7 @@
     "date": "16 JAN 1862",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -59,12 +81,25 @@
         "transcription": "overlijdensakte, 16/01/1862, Dikkelvenne ; j1862-n3, overledene, Vitalis Van Lancker, +16-01-1862 leeftijd:82j beschrijving: landman °alhier ; vader, Petrus Van Lancker ; moeder, Anna Kellens ; echtgenote, Maria Theresia Noterman ; klik hier voor volgende foto te zien van onderstaande akte(s) op arch.be (kleine foutmarge mogelijk) | image : https://genealogie.arch.be/514/514_9999_999_761595_000/0_0326",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, décès, acte n° 3 de 1862",
+        "vue": "322",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9999_999_761595_000/0_0326",
+        "transcription": "« Vitalis Vanlancker oud twee en tachentig jaren, landman, hier geboren en er wonende, weduwaer van Marie Therese Noterman [?], zoon van Peter en van Anna Kellens, alle drie hier overleden », mort le 16 janvier 1862 à 5 h du matin. Déclarants : Charles Louis Denoyette [?], 53 ans, et Pius Baele, 50 ans, voisins",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "journalier"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
@@ -75,5 +110,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

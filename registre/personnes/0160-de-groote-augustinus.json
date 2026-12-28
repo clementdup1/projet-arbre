@@ -10,7 +10,7 @@
     "date": "28 JAN 1765",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,15 +21,44 @@
         "transcription": "doop-akte, 28/01/1765, Dikkelvenne, p *** ; b1-p635-i5, doopkind, Augustinus De Groote ; vader, Franciscus De Groote ; moeder, Anna Willecom, conjug. ; getuige, Egidius Baele ; getuige, Barbara Willecom | image : https://genealogie.arch.be/514/514_1075_000_01586_000/B_0635",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, Sint-Petrus, baptêmes 1701-1778",
+        "vue": "109",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/B_0635",
+        "transcription": "« 28 Baptizatus est Augustinus filius legitimus Francisci De grooten [?] et Annae Willecom conjugum »",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
-  "bapteme": null,
+  "bapteme": {
+    "date": "28 JAN 1765",
+    "lieu": "dikkelvenne-be",
+    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, Sint-Petrus, baptêmes 1701-1778",
+        "vue": "109",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/B_0635",
+        "transcription": "« 28 Baptizatus est Augustinus filius legitimus Francisci De grooten [fin du nom douteuse] et Annae Willecom conjugum ; susceperunt Aegidius Baele et Barbara Willecom ». Mois et année d'après la suite des actes (entrée suivante : février 1765)",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
+      }
+    ]
+  },
   "mariage": {
     "date": "25 OCT 1801",
     "lieu": "asper-be",
     "lieu_texte": "Asper, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,6 +69,17 @@
         "transcription": "",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Asper, mariages, image 46/365, 3 brumaire an X",
+        "vue": "46",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:939N-4S5L-R?cc=2138513",
+        "transcription": "Acte en français. « augustin De groote », 36 ans, né à Dikkelvenne le 28 [?] janvier 1765, demeurant à Berleghem, « fils de françois et d'anne willecom tous deux vivants » ; « agnes der Weduwen », 35 [?] ans, née à Asper le 23 février 1767, « fille de catharine der Weduwen décédée ». Aucun père nommé pour l'épouse. Témoins non lus",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
     ],
     "conjoint": 161
@@ -48,7 +88,7 @@
     "date": "24 JUN 1831",
     "lieu": "meilegem-be",
     "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -59,12 +99,25 @@
         "transcription": "overlijdensakte, 24/06/1831, Meilegem ; j1831-n3, overledene, Augustinus De Groote, +24-06-1831 leeftijd:70j beschrijving: werkman °Dikkelvenne ; vader, Joannes Franciscus De Groote ; moeder, Anna Catharina Willecom ; echtgenote, Agnes Deweduwe | image : https://genealogie.arch.be/517/517_9999_999_758270_000/0_0467",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Meilegem, état civil, décès, acte n° 3 de 1831 (copie de 1924)",
+        "vue": "444",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_758270_000/0_0467",
+        "transcription": "« heden vier en twintigsten der maend Juny … ten twee uren 's nagts Augustinus De Groote werkman oud seventig jaren gebooren te Dickelvenne woonachtig te Meylegem soon van Francies De Groote en van Anna Catharina Willekom [?] en man van Agnes Derweduwen ». Déclarants : Marcellinus [?] De Groote, werkman, 26 ans, fils ; Joannes Baptista Uyttendaele [?], 46 ans, voisin",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "werkman (ouvrier)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
@@ -75,5 +128,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

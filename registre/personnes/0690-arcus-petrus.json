@@ -18,7 +18,7 @@
     "date": "4 MAY 1753",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,8 +29,20 @@
         "transcription": "trouw-akte, 04/05/1753, Dikkelvenne, p *** ; b1a-p674-i1, bruidegom, Petrus Franciscus Arcus ; bruid, Joanna De Licht ; tekst, praeviis tribus proclamationibus ; getuige, Joannes De Licht ; getuige, Isabella Daene | image : https://genealogie.arch.be/514/514_1075_000_01586_000/C_0675",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01586_000",
+        "vue": "C_0675",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01586_000/C_0675",
+        "transcription": "« 4 maij Praeviis tribus proclamationibus juncti sunt matrimonio petrus franciscus Arcus et Joanna De lichte coram testibus Joanne de lichte et isabella daene ». Aucun parent nommé",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 691
   },
   "deces": {
     "date": null,
@@ -51,5 +63,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

@@ -10,7 +10,7 @@
     "date": "23 FEB 1767",
     "lieu": "asper-be",
     "lieu_texte": "Asper, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,6 +21,17 @@
         "transcription": "doop-akte, 23/02/1767, Asper, p *** ; b12-p60-i3, doopkind, Agnes Verleyen, filia incestuosa [...] nata hodie circa horam tertiam post meridiem ; vader, Petrus Verleyen, viduus ; moeder, Maria Catharina Derweduwen, quae in partu declaravit obstetrici juratae patrem esse Petrum Verleyen viduum amitae suae ; referentie, Maria De Cuypere, obstetrix jurata ; getuige, Joannes Derweduwen ; getuige, Francisca Van Keulebroeck ; registrator, G. Van Rekendale, pastor | image : https://genealogie.arch.be/514/514_1075_000_01364_000/0_0060_r",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Asper, Sint-Martinus, baptêmes, p. 60",
+        "vue": "60",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01364_000/0_0060_r",
+        "transcription": "« Die 23 feb: 1767 baptizavi agnetem filiam incestuosam mariae catharinae der weduwen, quae in partu declaravit obstetrici juratae mariae de cuypere patrem esse petrum Verleyen [?] viduum amitae suae, natam hodie circa horam tertiam post meridiem. Suscept: joannes der weduwen et francisca Van Keulebroeck »",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
@@ -32,7 +43,7 @@
     "date": "14 APR 1833",
     "lieu": "meilegem-be",
     "lieu_texte": "Meilegem, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -43,21 +54,35 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Meilegem, état civil, décès, acte n° 3 de 1833 (copie de 1924)",
+        "vue": "450",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_758270_000/0_0473",
+        "transcription": "« heden veertienden der maend April ten vier uren 's morgens Agnes Derweduwen oud acht en sestig jaren spinster geboren te Asper, woonachtig te Meylegem, weduwe van Augustinus De Groote ». Aucun parent nommé. Déclarants : Martinus De Groote, wever, 28 ans, fils ; Joannes Baptista Uyttendaele, 48 ans, voisin",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "spinster (fileuse)"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "mère de Martin De Groote (acte de décès Meilegem 1871 n° 2, Prosapia) (2026-12-20)",
-    "Prosapia p=186076 : https://www.prosapia.be/codigav2.php?p=186076 (2026-12-20)"
+    "Prosapia p=186076 : https://www.prosapia.be/codigav2.php?p=186076 (2026-12-20)",
+    "enfant naturelle : la mère, Maria Catharina Derweduwen, désigne à la sage-femme jurée comme père Petrus Verleyen, veuf de sa tante paternelle (d'où « filiam incestuosam »). Le père (sosa 322) repose sur cette seule déclaration ; il n'y a pas de reconnaissance (2026-12-28)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-28"
 }

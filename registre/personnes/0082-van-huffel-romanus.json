@@ -29,7 +29,7 @@
     "date": "14 MAY 1862",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +40,26 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/tj1862.htm#j4",
         "transcription": "Romanus Van Huffel, ° Sint-Maria-Horebeke 22/11/1822, dienstbode, × Theresia Van Lancker, dienstmeid, ° Dikkelvenne 02/03/1819, demeurant à Gand ; père du marié Pieter Josephus Van Huffel + Sint-Maria-Horebeke 10-02-1847 ; mère du marié Josepha Kindt + Sint-Maria-Horebeke 06-12-1856 | image : https://familysearch.org/pal:/MM9.3.1/TH-1-14198-1989-29?cc=2138513&wc=STX7-FM9:1068735202,1068770603",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "FamilySearch (Belgique, Flandre-Orientale, état civil)",
+        "cote": "Dikkelvenne, Huwelijken 1851-1870, image 120/201, acte n° 4 de 1862",
+        "vue": "120",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:939F-PHSW-C?cc=2138513",
+        "transcription": "Romanus Vanhuffel, dienstbode, né à Maria-Hoorebeke le 22 novembre 1822, fils de Pieter Josephus, mort au même lieu le 10 février 1847, et de Josepha Kindt, morte au même lieu le 6 décembre 1856 ; Theresia Vanlancker, dienstmeid, née à Dikkelvenne le 2 mars 1819, demeurant à Gand, fille de Vitalis, mort en janvier 1862, et de Maria Theresia Noterman, morte le 12 [sic, 2] avril 1853. Les époux reconnaissent comme leur fille et légitiment l'enfant née le 31 août 1843, inscrite « Vanlancker Philomena » sous le n° 46. Témoins : Theophilus Stevens, Joannes Goublomme, Constantinus De Smet, Victor Gallicanus Putman",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-28"
       }
-    ]
+    ],
+    "conjoint": 83
   },
   "deces": {
     "date": "10 NOV 1876",
     "lieu": "dikkelvenne-be",
     "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,13 +70,25 @@
         "url": "https://www.prosapia.be/Ra_ftxt_Dikkelvenne8/oj1876.htm#j36",
         "transcription": "Romanus Van Huffel, + 10-11-1876, 54 ans, landman, époux de Theresia Van Lancker, fils de Pieter Joseph Van Huffel et Josepha Kindt (décédés) | image : Agatha (arch.be), connexion requise",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, état civil, décès 1871-1880, acte n° 36 de 1876",
+        "vue": "64",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_9997_997_44020_043/0_0064",
+        "transcription": "Acte du 12 novembre 1876, mort le 10 à 5 h de l'après-midi : « Romanus Van Huffel, oud vier en vyftig jaren, landman, geboren te Maria Hoorebeke en hier wonende, man van Theresia Van Lancker, landbouwster hier wonende, zoon van beide wylen Pieter Joseph en van Josepha Kindt ». Déclarants : Francies De Groote, 34 ans, demeurant à Meylegem, gendre ; Constantinus Desmet, 64 ans, garde champêtre",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-28"
       }
     ]
   },
   "inhumation": null,
   "militaire": null,
   "metiers": [
-    "landman (cultivateur)"
+    "landman (cultivateur)",
+    "dienstbode (domestique)"
   ],
   "residences": [],
   "indices": [],
@@ -76,5 +100,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-28"
 }
