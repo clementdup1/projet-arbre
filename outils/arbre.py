@@ -205,6 +205,14 @@ def appliquer(reg: B.Registre, modif: dict) -> list[str]:
         e = cible.get(ev) if isinstance(cible.get(ev), dict) else None
         if e is None:
             e = cible[ev] = B.evenement_vide()
+        if modif.get("detacher"):
+            # acte d'un homonyme : l'événement redevient inconnu, ses sources restent consultables dans « autres_sources »
+            if ev == "mariage" or modif.get("date") or modif.get("source") or not modif.get("note"):
+                raise ErreurModif("detacher : hors mariage, sans date ni source, avec une « note » qui dit pourquoi")
+            cible["autres_sources"] += [{**s, "note": f"détachée ({ev}) : {modif['note']}"} for s in e["sources"]]
+            cible["notes"].append(f"{ev} : « {e.get('date') or '?'}, {e.get('lieu_texte') or '?'} » retiré ({B.aujourdhui()})")
+            e = cible[ev] = B.evenement_vide()
+            cr.append(f"{ev} détaché")
         if modif.get("date") and modif["date"] != e.get("date"):
             if e.get("date"):
                 cible["notes"].append(f"{ev} : date « {e['date']} » remplacée par « {modif['date']} » ({B.aujourdhui()})")

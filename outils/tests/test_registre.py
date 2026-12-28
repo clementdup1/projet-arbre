@@ -133,6 +133,17 @@ def test_maj_refus(reg):
         arbre.appliquer(reg, {"sosa": 40, "personne": {"nom": "X", "prenoms": "Y"}})  # enfant 20 absent
 
 
+def test_detacher_acte_homonyme(reg):
+    src = {"type": "releve", "niveau": "B", "cote": "X 1"}
+    arbre.appliquer(reg, {"sosa": 2, "evenement": "deces", "date": "31 JUL 1900", "source": src})
+    with pytest.raises(arbre.ErreurModif):
+        arbre.appliquer(reg, {"sosa": 2, "evenement": "deces", "detacher": True})
+    arbre.appliquer(reg, {"sosa": 2, "evenement": "deces", "detacher": True, "note": "homonyme"})
+    f = reg.fiche(2)
+    assert f["deces"]["date"] is None and f["deces"]["statut"] == "manquant"
+    assert f["autres_sources"][-1]["cote"] == "X 1" and any("31 JUL 1900" in n for n in f["notes"])
+
+
 def test_mention_ne_verifie_pas_un_autre_evenement(reg):
     arbre.appliquer(reg, {"sosa": 2, "evenement": "deces", "date": "1893",
                           "source": {"type": "acte", "type_acte": "mariage", "niveau": "A", "url": "https://x"}})

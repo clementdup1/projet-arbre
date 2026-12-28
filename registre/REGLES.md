@@ -55,6 +55,7 @@ Seul l'acte de l'événement lui-même compte : l'acte de mariage d'un fils qui 
 - **Nouvel ancêtre** (parents trouvés dans un acte) : `{"sosa": 64, "personne": {"nom": "Dupin", "prenoms": "Joseph Alcindor", "sexe": "M"}, "evenement": "naissance", "date": "ABT 1816", "note": "âge (28 ans) cité dans l'acte de naissance de son fils sosa 32"}`.
 - Corriger un nom : `{"sosa": 39, "personne": {"nom": "Rappeneau"}, "note": "orthographe de l'acte de mariage"}`.
 - Une date remplacée est gardée dans les notes ; une source n'est jamais supprimée.
+- Acte d'un homonyme rattaché par erreur : `{"sosa": 1406, "evenement": "deces", "detacher": true, "note": "pourquoi"}` ; l'événement redevient inconnu, ses sources vont dans « autres sources ».
 
 Toujours **montrer la modification à Clément et attendre son accord** avant de lancer `arbre.py maj`.
 
