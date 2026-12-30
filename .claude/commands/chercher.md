@@ -10,7 +10,7 @@ Recherche ciblée : **$ARGUMENTS**. Une seule personne, un seul acte.
    Les données de l'arbre Excel de Laurent (source [C], ou note « Piste Excel ») servent aussi de point de départ :
    va d'abord au registre de cette commune à cette date. Ce ne sont jamais des preuves.
 2. Lis `registre/REGLES.md` et, s'il existe, `registre/sites/<fiche du site>` (indiquée par `registre/archives.json`).
-3. Dans Chrome (un seul onglet, fermé à la fin) :
+3. Dans Chrome (un seul onglet, fermé à la fin, sauf si un site bloque : laisse-le ouvert sur la page qui bloque) :
    - va au registre de la commune et de l'année. Lis les pages de listes en **texte** (get_page_text, find), pas en capture ;
    - si la date exacte est inconnue (ou après 1792 et qu'elle semble fausse), passe par la **table décennale** de la commune pour la décennie ;
    - ouvre la vue de l'acte, fais **une** capture zoomée sur l'acte, transcris-le aussitôt ;

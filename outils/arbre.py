@@ -255,7 +255,7 @@ def appliquer(reg: B.Registre, modif: dict) -> list[str]:
         from registre import blocages
         b = modif["blocage"]
         try:
-            cr.append("bloqué, " + blocages.declarer(reg, sosa, ev, b.get("raison"), b.get("detail"), b.get("action") or "", bool(b.get("toi"))))
+            cr.append("bloqué, " + blocages.declarer(reg, sosa, ev, b.get("raison"), b.get("detail"), b.get("action") or "", bool(b.get("toi")), b.get("url") or ""))
         except ValueError as e:
             raise ErreurModif(str(e))
     if modif.get("note"):
@@ -417,6 +417,7 @@ def main(argv=None) -> int:
     a = sp.add_parser("blocage", help="note pourquoi un acte, ou un site entier, est bloqué ; sans argument : résumé")
     a.add_argument("sosa", type=int, nargs="?"); a.add_argument("evenement", nargs="?"); a.add_argument("--zone", help="département ou pays")
     a.add_argument("--raison"); a.add_argument("--detail", default=""); a.add_argument("--action", default="", help="ce qui débloquerait")
+    a.add_argument("--url", default="", help="page où l'on voit le blocage (obligatoire pour la raison « site »)")
     a.add_argument("--toi", action="store_true", help="seul Clément peut débloquer"); a.add_argument("--retirer", action="store_true")
     a = sp.add_parser("retirer-myheritage", help="retire les données MyHeritage non sourcées d'une fiche (et aux réimports)")
     a.add_argument("sosa", type=int); a.add_argument("--quoi", default="tout")
@@ -485,9 +486,9 @@ def main(argv=None) -> int:
             if x.retirer:
                 print(K.retirer(reg, x.zone or f"{x.sosa} {x.evenement}"))
             elif x.zone:
-                print(K.declarer_zone(reg, x.zone, x.raison, x.detail, x.action, x.toi))
+                print(K.declarer_zone(reg, x.zone, x.raison, x.detail, x.action, x.toi, x.url))
             else:
-                print(K.declarer(reg, x.sosa, x.evenement, x.raison, x.detail, x.action, x.toi))
+                print(K.declarer(reg, x.sosa, x.evenement, x.raison, x.detail, x.action, x.toi, x.url))
         except ValueError as e:
             print(f"REFUS : {e}")
             return 1

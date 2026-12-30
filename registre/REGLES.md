@@ -92,6 +92,7 @@ Dans un `modif.json` : `"blocage": {"raison": …, "detail": …, "action": …,
 | `introuvable` | registres lus, acte absent |
 
 - `detail` : ce qui a été vérifié ; `action` : ce qui débloquerait ; `--toi` : seul Clément peut le faire.
+- Raison `site` : `--url` obligatoire, l'adresse exacte de la page où l'on voit le blocage, constaté le jour même (la vue affiche le lien et la date du dernier essai). Laisser l'onglet ouvert pour Clément.
 - Site entier bloqué : `--zone 62` (département ou pays) vaut pour tous ses actes manquants. Site rouvert : `blocage --zone 62 --retirer`.
 - Un acte trouvé se débloque tout seul. Une recherche seulement en cours n'est pas un blocage.
 

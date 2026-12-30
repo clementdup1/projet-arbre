@@ -47,6 +47,7 @@
 .cas .pill{margin:0 6px 0 0}
 .gens{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}.gens td,.gens th{padding:3px 4px;text-align:right;border-bottom:1px solid var(--bord);font-weight:400}.gens th{color:var(--doux)}
 /* blocages */
+.carte{border:1px solid var(--bord);cursor:pointer}.carte:hover{background:var(--survol)}.carte[aria-pressed=true]{background:var(--accent-doux);border-color:#b9d1f5}
 .filtre{display:flex;align-items:center;gap:9px;width:100%;margin:4px 0;padding:6px 10px;text-align:left}.filtre i,.bloc i{flex:none;width:11px;height:11px;border-radius:3px;display:inline-block}
 .filtre span{margin-left:auto;color:var(--doux);font-variant-numeric:tabular-nums}
 .bloc{font-size:13px;line-height:1.45;margin:3px 0 0}.bloc i{margin-right:6px;vertical-align:-1px}.cas .bloc{font-weight:400}
@@ -216,22 +217,23 @@ const FILTRES=()=>[...Object.entries(K.raisons),['toi','Toi seul peux débloquer
 const premier=s=>blocages(s).find(([,b])=>passe(s,b))?.[1];
 const teinteBloc=s=>{const b=premier(s);return b?CB[b.raison]:filtre?'#eef1f5':K.manque[s]?'#cdd4dd':'#eef1f5'};
 const encreBloc=s=>{const b=premier(s);return b?b.raison==='doute'?'':'#fff':'#7a8594'};
-const detailBloc=b=>`<div class="bloc"><i style="background:${CB[b.raison]}"></i><b style="min-width:0">${K.raisons[b.raison]}</b>${b.probable?' <span class="doux">(lieu supposé)</span>':''}<br>${esc(b.detail)}${b.action?`<br><span class="doux">${b.toi?'À faire par toi':'Pour débloquer'} : ${esc(b.action)}</span>`:''}</div>`;
+const detailBloc=b=>`<div class="bloc"><i style="background:${CB[b.raison]}"></i><b style="min-width:0">${K.raisons[b.raison]}</b>${b.probable?' <span class="doux">(lieu supposé)</span>':''}<br>${esc(b.detail)}${b.action?`<br><span class="doux">${b.toi?'À faire par toi':'Pour débloquer'} : ${esc(b.action)}</span>`:''}${b.url?`<br><a href="${esc(b.url)}" target="_blank" rel="noopener">Voir la page bloquée</a> <span class="doux">(dernier essai le ${b.le.split('-').reverse().join('/')})</span>`:''}</div>`;
 const nb=n=>n.toLocaleString('fr-FR');
 function listeBlocages(){const f=$('fiche'),T=tousBlocages(),haut=f.scrollTop,man=Object.values(K.manque).reduce((n,m)=>n+m.length,0),compte=k=>T.filter(x=>passe(x.s,x.b,k)).length;
  const bouton=([k,t])=>{const n=compte(k);return n?`<button class="filtre" data-b="${k}" aria-pressed="${filtre===k}">${CB[k]?`<i style="background:${CB[k]}"></i>`:''}${t}<span>${nb(n)}</span></button>`:''};
  const zones=Object.entries(K.zones).map(([z,b])=>[z,b,T.filter(x=>x.b.zone===z&&passe(x.s,x.b)).length]).filter(x=>x[2]).sort((a,b)=>b[2]-a[2]);
  const actes=T.filter(x=>!x.b.zone&&passe(x.s,x.b)),dansZone=filtre.startsWith('z:')?T.filter(x=>passe(x.s,x.b)):[];
- const carte=x=>`<button class="cas" data-s="${x.s}"><b>${esc(court(x.s))}</b> <span class="doux petit">${x.s} · ${NOMEV[x.ev].toLowerCase()}${D[x.s].evs[x.ev]?.date?' '+esc(D[x.s].evs[x.ev].date):''}</span>${arretee(x.s)&&x.ev!=='deces'?' <span class="pill p-a_verifier">branche arrêtée ici</span>':''}${x.b.zone?'':detailBloc(x.b)}</button>`;
+ const carte=x=>`<div class="cas carte" role="button" tabindex="0" data-s="${x.s}"><b>${esc(court(x.s))}</b> <span class="doux petit">${x.s} · ${NOMEV[x.ev].toLowerCase()}${D[x.s].evs[x.ev]?.date?' '+esc(D[x.s].evs[x.ev].date):''}</span>${arretee(x.s)&&x.ev!=='deces'?' <span class="pill p-a_verifier">branche arrêtée ici</span>':''}${x.b.zone?'':detailBloc(x.b)}</div>`;
  f.innerHTML=`<h2>Où la recherche est bloquée</h2><p class="doux" style="margin:4px 0 12px">${nb(T.length)} actes bloqués sur ${nb(man)} manquants. Les ${nb(man-T.length)} autres n’ont pas encore été cherchés, ou la recherche n’est pas finie.</p>`
  +FILTRES().filter(x=>x[1]).map(bouton).join('')+(filtre?'<button id="tout" style="margin-top:6px">Tout afficher</button>':'')
- +(zones.length?`<h3>Sites et pays entiers</h3>${zones.map(([z,b,n])=>`<button class="cas" data-b="z:${z}" aria-pressed="${filtre==='z:'+z}"><b>${esc(b.nom)}</b> <span class="doux petit">${nb(n)} actes</span>${detailBloc(b)}</button>`).join('')}`:'')
+ +(zones.length?`<h3>Sites et pays entiers</h3>${zones.map(([z,b,n])=>`<div class="cas carte" role="button" tabindex="0" data-b="z:${z}" aria-pressed="${filtre==='z:'+z}"><b>${esc(b.nom)}</b> <span class="doux petit">${nb(n)} actes</span>${detailBloc(b)}</div>`).join('')}`:'')
  +(actes.length?`<h3>Actes un par un (${nb(actes.length)})</h3>${actes.map(carte).join('')}`:'')
  +(dansZone.length?`<h3>Actes concernés (${nb(dansZone.length)})</h3>${dansZone.slice(0,150).map(carte).join('')}${dansZone.length>150?`<p class="doux petit">Et ${nb(dansZone.length-150)} autres, plus haut dans l’arbre.</p>`:''}`:'');
  f.scrollTop=haut;
  const mettre=k=>{filtre=filtre===k?'':k;panneauFiche=false;aller2()};
  f.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{mettre(b.dataset.b);f.scrollTop=0});if($('tout'))$('tout').onclick=()=>mettre(filtre);
- f.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{hautListe=f.scrollTop;choisir(+b.dataset.s,true)})}
+ f.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{hautListe=f.scrollTop;choisir(+b.dataset.s,true)});
+ f.querySelectorAll('.carte').forEach(c=>{c.onkeydown=e=>{if(e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}};c.querySelectorAll('a').forEach(a=>a.onclick=e=>e.stopPropagation())})}
 let hautListe=0;
 
 /* ---- fiche */

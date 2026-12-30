@@ -119,11 +119,11 @@ def test_blocage_acte_zone_proposition(reg):
     f[8]["mariage"]["statut"] = "manquant"
     K.declarer(reg, 9, "mariage", "introuvable", "tables lues")  # rangé chez le mari
     reg.lieux["c"]["code_dep"] = "62"
-    K.declarer_zone(reg, "62", "site", "en maintenance")
+    K.declarer_zone(reg, "62", "site", "en maintenance", url="https://x.fr")
     B.ecrire_json(reg.dossier / "propositions" / "x.json", {"sosa": 8, "evenement": "deces", "date": "1960", "source": {"niveau": "A"}})
     a = K.analyser(reg)
     assert a[8]["mariage"]["raison"] == "introuvable" and a[8]["deces"]["raison"] == "doute"
-    assert a[8]["naissance"] == {"raison": "site", "detail": "en maintenance", "le": B.aujourdhui(), "zone": "62"}
+    assert a[8]["naissance"] == {"raison": "site", "detail": "en maintenance", "url": "https://x.fr", "le": B.aujourdhui(), "zone": "62"}
     f[8]["mariage"]["statut"] = f[8]["naissance"]["statut"] = "verifie"  # trouvés : plus bloqués
     assert set(K.analyser(reg)[8]) == {"deces"}
     K.retirer(reg, "62")
@@ -141,7 +141,7 @@ def test_zone_sauf_annees_couvertes(reg):
 
 
 def test_blocage_refuse(reg):
-    for args in ((99, "deces", "site", "x"), (3, "naissance", "site", "x"), (9, "naissance", "autre", "x"), (9, "naissance", "site", " "), (9, "deces", "site", "x")):
+    for args in ((99, "deces", "site", "x"), (3, "naissance", "site", "x"), (9, "naissance", "autre", "x"), (9, "naissance", "lacune", " "), (9, "naissance", "site", "sans adresse"), (9, "deces", "site", "x")):
         with pytest.raises(ValueError):
             K.declarer(reg, *args)
 

@@ -110,7 +110,8 @@ Rien n'est enregistré dans git sans demande.
 - Jamais d'identifiant saisi, de paiement ni de compte créé. Une session que Clément a ouverte dans son Chrome peut servir.
 - Contrôle anti-robot ou captcha : jamais contourné ni rempli, même avec un accord. Une page d'attente qui passe seule est normale.
 - Conditions qui demandent un nom, un courriel ou un usage payant : c'est une connexion, donc pour Clément.
-- Site bloqué : ses actes vont dans « à faire lui-même », et tu continues ailleurs.
+- Site bloqué : ses actes vont dans « à faire lui-même », et tu continues ailleurs. **L'onglet où l'on voit le blocage reste ouvert** pour Clément, et `arbre.py blocage --url` garde l'adresse exacte.
+- Avant le compte rendu, réessaie chaque site bloqué : un blocage est souvent passager. Ne dis jamais « bloqué » d'après une vieille note.
 - Fiches modifiées seulement par `appliquer.py` ou `arbre.py` ; `data/` en lecture seule ; ne jamais ouvrir les JSON en entier.
 - Une requête à la fois par site, sans surcharger les serveurs ni l'ordinateur.
 

@@ -8,7 +8,7 @@ Le lot est un fichier Python qui définit L = [ … ] avec :
   D(sosa, evt, date, commune, ark, vue, cote, texte)       acte du Doubs lu avec planches_ad25.py (URL retrouvée toute seule)
   P(sosa, nom, prenoms, sexe, note)                        nouvel ancêtre (le placer AVANT ses actes)
   N(sosa, note)                                            note
-  X(sosa, evt, raison, detail, action, toi=False)           acte bloqué, avec la raison (vue Blocages ; raisons : registre/REGLES.md)
+  X(sosa, evt, raison, detail, action, toi=False, url="")   acte bloqué, avec la raison (vue Blocages ; raisons : registre/REGLES.md)
 Tout argument nommé en plus (metiers=[…], note="…") est ajouté à la modification.
 """
 import json
@@ -46,8 +46,8 @@ def N(sosa, note, **x):
     return {"sosa": sosa, "note": note, **x}
 
 
-def X(sosa, evt, raison, detail, action="", toi=False, **x):
-    return {"sosa": sosa, "evenement": evt, "blocage": {"raison": raison, "detail": detail, "action": action, "toi": toi}, **x}
+def X(sosa, evt, raison, detail, action="", toi=False, url="", **x):
+    return {"sosa": sosa, "evenement": evt, "blocage": {"raison": raison, "detail": detail, "action": action, "toi": toi, "url": url}, **x}
 
 
 def lire(lot: Path) -> list[dict]:

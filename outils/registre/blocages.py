@@ -39,7 +39,7 @@ def manquants(f: dict) -> list[str]:
     return [ev for ev in EVS if not (ev == "mariage" and f["sosa"] % 2) and _statut(f, ev) not in TROUVE and not (ev == "deces" and vivant(f))]
 
 
-def declarer(reg: B.Registre, sosa: int, ev: str, raison: str, detail: str, action: str = "", toi: bool = False) -> str:
+def declarer(reg: B.Registre, sosa: int, ev: str, raison: str, detail: str, action: str = "", toi: bool = False, url: str = "") -> str:
     if ev == "mariage" and sosa > 1 and sosa % 2:
         sosa -= 1
     f = reg.fiche(sosa)
@@ -49,20 +49,20 @@ def declarer(reg: B.Registre, sosa: int, ev: str, raison: str, detail: str, acti
         raise ValueError(f"événement attendu : {', '.join(EVS)}")
     if ev not in manquants(f):
         raise ValueError(f"sosa {sosa} : {ev} pas un acte manquant (déjà trouvé, ou personne présumée vivante)")
-    _verifier(raison, detail)
+    _verifier(raison, detail, url)
     d = lire(reg)
-    d["actes"][f"{sosa} {ev}"] = _entree(raison, detail, action, toi)
+    d["actes"][f"{sosa} {ev}"] = _entree(raison, detail, action, toi, url)
     _ecrire(reg, d)
     return f"{sosa} {ev} : {RAISONS[raison]}"
 
 
-def declarer_zone(reg: B.Registre, zone: str, raison: str, detail: str, action: str = "", toi: bool = False) -> str:
+def declarer_zone(reg: B.Registre, zone: str, raison: str, detail: str, action: str = "", toi: bool = False, url: str = "") -> str:
     if zone not in {x for l in reg.lieux.values() for x in (l.get("code_dep"), l.get("pays")) if x and x != "France"}:
         raise ValueError(f"zone inconnue : {zone} (code de département ou pays d'un lieu du registre)")
-    _verifier(raison, detail)
+    _verifier(raison, detail, url)
     d = lire(reg)
     # `sauf` (années couvertes malgré tout par un index) se règle à la main dans le fichier : on le garde
-    d["zones"][zone] = {**_entree(raison, detail, action, toi), **{k: v for k, v in d["zones"].get(zone, {}).items() if k == "sauf"}}
+    d["zones"][zone] = {**_entree(raison, detail, action, toi, url), **{k: v for k, v in d["zones"].get(zone, {}).items() if k == "sauf"}}
     _ecrire(reg, d)
     return f"zone {zone} : {RAISONS[raison]}"
 
@@ -76,16 +76,18 @@ def retirer(reg: B.Registre, clef: str) -> str:
     return f"débloqué : {clef}"
 
 
-def _verifier(raison: str, detail: str) -> None:
+def _verifier(raison: str, detail: str, url: str) -> None:
     if raison not in RAISONS:
         raise ValueError(f"raison attendue : {', '.join(RAISONS)}")
     if not (detail or "").strip():
         raise ValueError("donner un détail (ce qui a été vérifié)")
+    if raison == "site" and not url.startswith("https://"):
+        raise ValueError("site bloqué : donner l'adresse exacte de la page où l'on voit le blocage (--url https://…)")
 
 
-def _entree(raison, detail, action, toi) -> dict:
+def _entree(raison, detail, action, toi, url="") -> dict:
     return {"raison": raison, "detail": detail.strip(), **({"action": action.strip()} if action else {}),
-            **({"toi": True} if toi else {}), "le": B.aujourdhui()}
+            **({"toi": True} if toi else {}), **({"url": url} if url else {}), "le": B.aujourdhui()}
 
 
 def _ecrire(reg: B.Registre, d: dict) -> None:

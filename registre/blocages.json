@@ -2,22 +2,17 @@
   "zones": {
     "62": {
       "raison": "site",
-      "detail": "Le site des archives du Pas-de-Calais est en maintenance (erreur 503) à chaque essai, du 19 au 30 décembre 2026.",
+      "detail": "Le site du Pas-de-Calais affiche « Accès temporairement suspendu » (maintenance) à chaque essai depuis le 19 décembre 2026.",
       "action": "Réessayer https://archivesenligne.pasdecalais.fr ; plusieurs vues exactes sont déjà notées",
-      "le": "2026-12-30"
-    },
-    "08": {
-      "raison": "site",
-      "detail": "Depuis le 29 décembre 2026, le site des archives des Ardennes affiche une page « Anti-scraping protection » que Claude ne passe pas.",
-      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue », puis relancer la recherche",
-      "toi": true,
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "Suisse": {
       "raison": "site",
-      "detail": "Archives de Berne injoignables les 24 et 25 décembre 2026 ; registres de Neuchâtel (Flora) refusés à Claude (403).",
-      "action": "Réessayer dls.sta.be.ch ; ouvrir Flora à la main depuis archivesne.ch",
-      "le": "2026-12-30"
+      "detail": "Neuchâtel (lien ci-dessous) répond « 403 Forbidden ». Le site des archives de Berne, dls.sta.be.ch, ne répond pas du tout depuis le 24 décembre 2026.",
+      "action": "Neuchâtel : ouvrir Flora depuis archivesne.ch ; Berne : réessayer plus tard",
+      "le": "2026-12-30",
+      "url": "https://floraweb.ne.ch/"
     },
     "Italie": {
       "raison": "hors_ligne",
@@ -131,21 +126,19 @@
       "le": "2026-12-30"
     },
     "132 naissance": {
-      "raison": "hors_ligne",
-      "detail": "Né vers 1767 : aucun registre de Thin-le-Moutier en ligne avant 1791.",
-      "action": "Demander aux AD des Ardennes",
-      "toi": true,
+      "raison": "lacune",
+      "detail": "Né vers 1767 : aucun registre de Thin-le-Moutier en ligne avant 1791. Les archives des Ardennes précisent que tout ce qu'elles ont est numérisé : le registre leur manque.",
       "le": "2026-12-30"
     },
     "132 mariage": {
-      "raison": "hors_ligne",
-      "detail": "Mariage antérieur à 1791 : seule l'année 1791 de Thin-le-Moutier est en ligne avant 1793, et il n'y est pas.",
+      "raison": "lacune",
+      "detail": "Mariage antérieur à 1791 : seule l'année 1791 de Thin-le-Moutier est en ligne avant 1793, et il n'y est pas. Les archives des Ardennes précisent que tout ce qu'elles ont est numérisé : le registre leur manque.",
       "action": "Mariages des enfants : Thin 1813, Signy 1822, Paris 1824",
       "le": "2026-12-30"
     },
     "133 naissance": {
-      "raison": "hors_ligne",
-      "detail": "Née vers 1768, commune inconnue ; aucun registre de Thin-le-Moutier en ligne avant 1791.",
+      "raison": "lacune",
+      "detail": "Née vers 1768, commune inconnue ; aucun registre de Thin-le-Moutier en ligne avant 1791. Les archives des Ardennes précisent que tout ce qu'elles ont est numérisé : le registre leur manque.",
       "action": "Mariages des enfants : Thin 1813, Signy 1822, Paris 1824",
       "le": "2026-12-30"
     },
@@ -162,10 +155,8 @@
       "le": "2026-12-30"
     },
     "137 naissance": {
-      "raison": "hors_ligne",
-      "detail": "Baptême de décembre 1782 à Gruyères, dont le registre n'est pas en ligne.",
-      "action": "Demander aux AD des Ardennes",
-      "toi": true,
+      "raison": "lacune",
+      "detail": "Baptême de décembre 1782 à Gruyères, dont le registre n'est pas en ligne. Les archives des Ardennes précisent que tout ce qu'elles ont est numérisé : le registre leur manque.",
       "le": "2026-12-30"
     },
     "138 mariage": {
@@ -241,7 +232,8 @@
       "detail": "Mort le 17 JAN 1828 à Gros-Fays (arbre en ligne). Les images sont sur FamilySearch, qui demande une connexion.",
       "action": "Se connecter à FamilySearch (groupe 004933832)",
       "toi": true,
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://www.familysearch.org/search/film/004933832"
     },
     "285 naissance": {
       "raison": "introuvable",
@@ -254,7 +246,8 @@
       "detail": "Morte en 1837 (arbre en ligne). Les images de Gros-Fays sont sur FamilySearch, qui demande une connexion.",
       "action": "Se connecter à FamilySearch (groupe 004933832)",
       "toi": true,
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://www.familysearch.org/search/film/004933832"
     },
     "288 naissance": {
       "raison": "introuvable",
@@ -297,70 +290,81 @@
     },
     "318 deces": {
       "raison": "site",
-      "detail": "Acte repéré à Mareuil-sur-Ourcq (NMD 1812-1825, vue 30/120), mais le site des archives de l'Oise bloque Claude.",
-      "action": "Ouvrir https://archives.oise.fr et passer le contrôle",
+      "detail": "Acte repéré à Mareuil-sur-Ourcq (NMD 1812-1825, vue 30/120). Le 29 décembre, le site de l'Oise refusait l'accès (403) après l'acceptation des conditions ; le 30, l'accueil s'ouvre de nouveau, la suite n'a pas été essayée.",
+      "action": "Cliquer sur « J'accepte ces conditions » sur cette page, puis relancer /chercher 318 deces",
       "toi": true,
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://ressources.archives.oise.fr/v2/ad60/licence_clic"
     },
     "352 naissance": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 3 DEC 1733, vue 295/806.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "352 mariage": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 1 MAR 1772, vue 524/806.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "352 deces": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 28 JAN 1789, vue 740/806.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "354 naissance": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 11 OCT 1754.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "354 mariage": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 18 FEB 1783.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "364 naissance": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 14 DEC 1738, vue 15/321.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "364 mariage": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 24 JAN 1769, vue 497/806.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "364 deces": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 2 NOV 1815, vue 507/1124.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "366 naissance": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 21 FEB 1743.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "366 mariage": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 14 JAN 1772.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "382 deces": {
       "raison": "introuvable",
@@ -504,7 +508,8 @@
       "raison": "site",
       "detail": "Absent d'Abancourt. Piste : Sains-lès-Marquion, 24 ou 29 NOV 1744, dans le Pas-de-Calais (site en maintenance).",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "754 naissance": {
       "raison": "doute",
@@ -553,7 +558,8 @@
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Arras, La Chapelette, 24 APR 1735, 5 MIR 041/22, vue 515/553.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "797 naissance": {
       "raison": "introuvable",
@@ -607,27 +613,6 @@
       "detail": "Absent de Maîche en 1706-1716 ; les mariages de 1717 à 1736 manquent.",
       "le": "2026-12-30"
     },
-    "1052 deces": {
-      "raison": "site",
-      "detail": "Date connue (Montcornet, 12 DEC 1737), mais le site des Ardennes bloque Claude.",
-      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue »",
-      "toi": true,
-      "le": "2026-12-30"
-    },
-    "1053 deces": {
-      "raison": "site",
-      "detail": "Date connue (Montcornet, 4 JUN 1741), mais le site des Ardennes bloque Claude.",
-      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue »",
-      "toi": true,
-      "le": "2026-12-30"
-    },
-    "1055 deces": {
-      "raison": "site",
-      "detail": "Date connue (Montcornet E 3, 26 MAY 1751), mais le site des Ardennes bloque Claude.",
-      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue »",
-      "toi": true,
-      "le": "2026-12-30"
-    },
     "1060 mariage": {
       "raison": "introuvable",
       "detail": "Absent de Prez au 1 MAR 1695 et début 1696.",
@@ -635,8 +620,8 @@
       "le": "2026-12-30"
     },
     "1063 naissance": {
-      "raison": "hors_ligne",
-      "detail": "Née le 28 NOV 1668 : les registres de Marby en ligne commencent en 1677.",
+      "raison": "lacune",
+      "detail": "Née le 28 NOV 1668 : les registres de Marby en ligne commencent en 1677. Les archives des Ardennes précisent que tout ce qu'elles ont est numérisé : le registre leur manque.",
       "le": "2026-12-30"
     },
     "1130 naissance": {
@@ -723,25 +708,29 @@
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : 20 OCT 1697, 5 MIR 041/18, vue 1216/1435.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "1580 mariage": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Arras, Sainte-Croix, 16 SEP 1721.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "1580 deces": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : La Chapelette, 14 MAR 1746, 5 MIR 041/23, vue 134/1346.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "1581 deces": {
       "raison": "site",
       "detail": "Site du Pas-de-Calais en maintenance. Piste : Arras, 15 DEC 1773.",
       "action": "À lire dès que le site revient",
-      "le": "2026-12-30"
+      "le": "2026-12-30",
+      "url": "https://archivesenligne.pasdecalais.fr/"
     },
     "1584 deces": {
       "raison": "lacune",
