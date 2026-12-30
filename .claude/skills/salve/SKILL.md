@@ -74,12 +74,12 @@ Pendant qu'il tourne, ne touche ni à Chrome ni à ses sujets. Son rapport est u
 
 **À chaque retour**, enchaîne sans attendre :
 1. juge chaque acte (§ 4) ;
-2. écris `.salve/lots/bN.py` et lance `python3 outils/salve/appliquer.py .salve/lots/bN.py` (il essaie tout sur une copie avant d'écrire). Le lot définit `L=[…]` avec `P(…)` nouvel ancêtre, `A(…)` acte vu, `R(…)` relevé, `D(…)` acte du Doubs, `N(…)` note ; arguments : `--help` ;
+2. écris `.salve/lots/bN.py` et lance `python3 outils/salve/appliquer.py .salve/lots/bN.py` (il essaie tout sur une copie avant d'écrire). Le lot définit `L=[…]` avec `P(…)` nouvel ancêtre, `A(…)` acte vu, `R(…)` relevé, `D(…)` acte du Doubs, `N(…)` note, `X(…)` acte bloqué ; arguments : `--help` ;
 3. repères et astuces dans `registre/sites/`, lot et échecs (cotes et vues lues) au journal ;
 4. revois le plan : qu'est-ce que ces actes débloquent, qu'est-ce qu'ils rendent inutile ?
 5. message court à Clément (utilisation, trouvé avec dates, à trancher, non trouvé, suite et pourquoi), puis l'agent suivant dans le même tour.
 
-Échec : une relance par une autre voie, puis une note sur la fiche et on passe.
+Échec : une relance par une autre voie, puis une note sur la fiche et la raison du blocage, `X(…)` dans le lot (site entier en panne ou rouvert : `arbre.py blocage --zone`), et on passe.
 
 ## 4. Juger un acte
 | Cas | Suite |

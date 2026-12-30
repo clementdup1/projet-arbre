@@ -75,6 +75,26 @@ Quand un acte prouve que deux sosas sont la même personne : garder les deux fic
 `python3 outils/arbre.py croisement 306 310 --raison "mariage de …"` (`--statut probable` tant que ce n'est pas prouvé).
 Un couple = deux déclarations (l'homme, la femme). Leurs ascendants suivent tout seuls. La vue Croisements et la carte en dépendent.
 
+## Recherche bloquée (vue Blocages)
+
+Quand la recherche d'un acte s'arrête, noter pourquoi dans `registre/blocages.json`, toujours par l'outil :
+`python3 outils/arbre.py blocage 105 naissance --raison hors_ligne --detail "Aucun registre de Goumois en ligne." --action "Charmauvillers 1791-1792"`.
+Dans un `modif.json` : `"blocage": {"raison": …, "detail": …, "action": …, "toi": true}` à côté de `sosa` et `evenement`.
+
+| raison | sens |
+|---|---|
+| `site` | site en panne, contrôle anti-robot, connexion demandée |
+| `hors_ligne` | le registre existe peut-être, mais n'est pas en ligne |
+| `lacune` | années perdues ou manquantes dans le registre |
+| `illisible` | acte ou nom illisible |
+| `reserve` | acte trop récent ou accès réservé |
+| `doute` | acte trouvé, personne incertaine (les fichiers de `registre/propositions/` sont repris tout seuls) |
+| `introuvable` | registres lus, acte absent |
+
+- `detail` : ce qui a été vérifié ; `action` : ce qui débloquerait ; `--toi` : seul Clément peut le faire.
+- Site entier bloqué : `--zone 62` (département ou pays) vaut pour tous ses actes manquants. Site rouvert : `blocage --zone 62 --retirer`.
+- Un acte trouvé se débloque tout seul. Une recherche seulement en cours n'est pas un blocage.
+
 ## Lieux
 
 Les lieux sont normalisés (`registre/lieux.json`) : on écrit le lieu en clair (« Virginy, Marne, France »),

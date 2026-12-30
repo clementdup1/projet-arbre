@@ -11,6 +11,9 @@
   python3 outils/arbre.py site                          version à partager dans site/, sans données privées (mise en ligne : npx wrangler deploy)
   python3 outils/arbre.py croisement 306 310 --raison "…" [--statut probable] [--retirer]
                                                         deux sosas sont la même personne (branches qui se croisent)
+  python3 outils/arbre.py blocage 105 naissance --raison hors_ligne --detail "…" [--action "…"] [--toi]
+                                                        note pourquoi un acte est bloqué (vue Blocages) ; --zone 62 pour un site entier,
+                                                        --retirer pour effacer, sans argument : résumé
   python3 outils/arbre.py gedcom                        régénère arbre/arbre.ged depuis le registre
   python3 outils/arbre.py elaguer 10 --raison "…" [--sans-myheritage tout|naissance,deces]
                                                         coupe la branche au-dessus d'un ancêtre
@@ -248,6 +251,13 @@ def appliquer(reg: B.Registre, modif: dict) -> list[str]:
         if m not in f["metiers"]:
             f["metiers"].append(m)
             cr.append(f"métier + {m}")
+    if modif.get("blocage"):
+        from registre import blocages
+        b = modif["blocage"]
+        try:
+            cr.append("bloqué, " + blocages.declarer(reg, sosa, ev, b.get("raison"), b.get("detail"), b.get("action") or "", bool(b.get("toi"))))
+        except ValueError as e:
+            raise ErreurModif(str(e))
     if modif.get("note"):
         f["notes"].append(f"{modif['note']} ({B.aujourdhui()})")
         cr.append("note ajoutée")
@@ -404,6 +414,10 @@ def main(argv=None) -> int:
     a = sp.add_parser("croisement", help="déclare que deux sosas sont la même personne (branches qui se croisent)")
     a.add_argument("a", type=int); a.add_argument("b", type=int); a.add_argument("--raison", default="")
     a.add_argument("--statut", choices=("prouve", "probable"), default="prouve"); a.add_argument("--retirer", action="store_true")
+    a = sp.add_parser("blocage", help="note pourquoi un acte, ou un site entier, est bloqué ; sans argument : résumé")
+    a.add_argument("sosa", type=int, nargs="?"); a.add_argument("evenement", nargs="?"); a.add_argument("--zone", help="département ou pays")
+    a.add_argument("--raison"); a.add_argument("--detail", default=""); a.add_argument("--action", default="", help="ce qui débloquerait")
+    a.add_argument("--toi", action="store_true", help="seul Clément peut débloquer"); a.add_argument("--retirer", action="store_true")
     a = sp.add_parser("retirer-myheritage", help="retire les données MyHeritage non sourcées d'une fiche (et aux réimports)")
     a.add_argument("sosa", type=int); a.add_argument("--quoi", default="tout")
     a = sp.add_parser("elaguer", help="coupe la branche au-dessus d'un ancêtre")
@@ -458,6 +472,22 @@ def main(argv=None) -> int:
         from registre import croisements
         try:
             print(croisements.declarer(reg, x.a, x.b, x.statut, x.raison, x.retirer))
+        except ValueError as e:
+            print(f"REFUS : {e}")
+            return 1
+        regenerer(reg)
+    elif x.cmd == "blocage":
+        from registre import blocages as K
+        if not x.zone and x.sosa is None:
+            print("\n".join(K.resume(reg)))
+            return 0
+        try:
+            if x.retirer:
+                print(K.retirer(reg, x.zone or f"{x.sosa} {x.evenement}"))
+            elif x.zone:
+                print(K.declarer_zone(reg, x.zone, x.raison, x.detail, x.action, x.toi))
+            else:
+                print(K.declarer(reg, x.sosa, x.evenement, x.raison, x.detail, x.action, x.toi))
         except ValueError as e:
             print(f"REFUS : {e}")
             return 1

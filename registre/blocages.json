@@ -1,0 +1,902 @@
+{
+  "zones": {
+    "62": {
+      "raison": "site",
+      "detail": "Le site des archives du Pas-de-Calais est en maintenance (erreur 503) à chaque essai, du 19 au 30 décembre 2026.",
+      "action": "Réessayer https://archivesenligne.pasdecalais.fr ; plusieurs vues exactes sont déjà notées",
+      "le": "2026-12-30"
+    },
+    "08": {
+      "raison": "site",
+      "detail": "Depuis le 29 décembre 2026, le site des archives des Ardennes affiche une page « Anti-scraping protection » que Claude ne passe pas.",
+      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue », puis relancer la recherche",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "Suisse": {
+      "raison": "site",
+      "detail": "Archives de Berne injoignables les 24 et 25 décembre 2026 ; registres de Neuchâtel (Flora) refusés à Claude (403).",
+      "action": "Réessayer dls.sta.be.ch ; ouvrir Flora à la main depuis archivesne.ch",
+      "le": "2026-12-30"
+    },
+    "Italie": {
+      "raison": "hors_ligne",
+      "detail": "Les registres paroissiaux du Trentin ne sont pas consultables librement en ligne. Seul un index des naissances de 1815 à 1923 l'est (Nati in Trentino) ; FamilySearch n'a qu'une petite partie des images, souvent réservées à ses centres.",
+      "action": "Demander une copie aux archives diocésaines de Trente, ou consulter les films dans un centre FamilySearch",
+      "le": "2026-12-30",
+      "sauf": {
+        "naissance": [
+          1815,
+          1923
+        ]
+      }
+    }
+  },
+  "actes": {
+    "10 mariage": {
+      "raison": "reserve",
+      "detail": "Mariage du 14 NOV 1944, commune inconnue ; Bourguignon-sous-Montbavin 1923-1949 n'est pas en ligne.",
+      "action": "Demander à la mairie de Bourguignon-sous-Montbavin, ou voir le dossier de naturalisation 13713 X 47",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "14 mariage": {
+      "raison": "introuvable",
+      "detail": "Aucun relevé trouvé (Geneanet, FamilySearch). Sans doute vers 1919 dans la région de Rovereto.",
+      "action": "FamilySearch connecté : Trambileno et Sacco, 1918-1920",
+      "le": "2026-12-30"
+    },
+    "16 deces": {
+      "raison": "reserve",
+      "detail": "Décès du 12 SEP 1968 connu par une mention marginale ; l'acte n'est pas en ligne.",
+      "action": "Demander l'acte à la mairie de Châlons-en-Champagne",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "23 deces": {
+      "raison": "reserve",
+      "detail": "Registres de Bourguignon-sous-Montbavin 1923-1949 pas en ligne.",
+      "action": "Demander l'acte du 5 SEP 1948 à la mairie de Bourguignon-sous-Montbavin, puis à Laon",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "43 deces": {
+      "raison": "introuvable",
+      "detail": "Absente des tables de décès de Meilegem 1901-1920 : morte ailleurs, ou après 1920.",
+      "action": "Nederzwalm-Hermelgem et communes voisines",
+      "le": "2026-12-30"
+    },
+    "46 deces": {
+      "raison": "hors_ligne",
+      "detail": "Vivant en 1911, absent des tables de Haynecourt jusqu'à fin 1914 ; rien en ligne après 1914.",
+      "action": "Demander à la mairie de Haynecourt",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "47 deces": {
+      "raison": "hors_ligne",
+      "detail": "Vivante en 1911, absente des tables de Haynecourt jusqu'à fin 1914 ; rien en ligne après 1914.",
+      "action": "Demander à la mairie de Haynecourt",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "54 naissance": {
+      "raison": "introuvable",
+      "detail": "Père inconnu : l'acte de naissance de sosa 27 (1875) ne le nomme pas. Le parrain, Fritz Aeschlimann, n'a mené nulle part.",
+      "action": "Pistes détaillées sur la fiche",
+      "le": "2026-12-30"
+    },
+    "68 mariage": {
+      "raison": "introuvable",
+      "detail": "Trois essais : absent de Saulces-Monclin (1833-1842), Guincourt (1823-1842) et Auboncourt (1823-1832). Saulces-Monclin n'a rien en ligne avant 1833.",
+      "action": "Tables de Novion-Porcien 1823-1831, Sorcy-Bauthémont, Amagne ; ou acte du 2e mariage (1850-1869)",
+      "le": "2026-12-30"
+    },
+    "73 deces": {
+      "raison": "reserve",
+      "detail": "Vivante à Beuvardes en 1906, absente des décès 1903-1912. Le registre 1911-1936 (1 E 98/15) est en accès réservé.",
+      "action": "Demander l'accès réservé aux AD de l'Aisne, avec un compte",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "79 deces": {
+      "raison": "introuvable",
+      "detail": "Absente des décès de Fresnes de 1863 à 1902 : elle n'y est pas morte.",
+      "action": "Chercher dans les communes de ses enfants",
+      "le": "2026-12-30"
+    },
+    "86 deces": {
+      "raison": "introuvable",
+      "detail": "Absent des tables de Baaigem 1891-1920 et des relevés des communes voisines.",
+      "action": "Munte 1914-1920, Gand, Zwijnaarde",
+      "le": "2026-12-30"
+    },
+    "94 deces": {
+      "raison": "introuvable",
+      "detail": "Absent de toutes les tables de Haynecourt de 1873 à 1910 : sans doute mort dans une autre commune.",
+      "action": "Communes des enfants",
+      "le": "2026-12-30"
+    },
+    "104 naissance": {
+      "raison": "introuvable",
+      "detail": "Né le 23/01/1780 à Vautenaivre selon son mariage. Absent de Charmauvillers et Fessevillers ; registres de Goumois peut-être perdus ; images de Saignelégier verrouillées à distance.",
+      "action": "Écrire aux archives de l'ancien évêché de Bâle (Porrentruy), ou aller dans un centre FamilySearch",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "105 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Aucun registre paroissial de Goumois aux AD du Doubs.",
+      "action": "Charmauvillers 1791-1792",
+      "le": "2026-12-30"
+    },
+    "132 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Né vers 1767 : aucun registre de Thin-le-Moutier en ligne avant 1791.",
+      "action": "Demander aux AD des Ardennes",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "132 mariage": {
+      "raison": "hors_ligne",
+      "detail": "Mariage antérieur à 1791 : seule l'année 1791 de Thin-le-Moutier est en ligne avant 1793, et il n'y est pas.",
+      "action": "Mariages des enfants : Thin 1813, Signy 1822, Paris 1824",
+      "le": "2026-12-30"
+    },
+    "133 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Née vers 1768, commune inconnue ; aucun registre de Thin-le-Moutier en ligne avant 1791.",
+      "action": "Mariages des enfants : Thin 1813, Signy 1822, Paris 1824",
+      "le": "2026-12-30"
+    },
+    "134 deces": {
+      "raison": "introuvable",
+      "detail": "Absent de la table des décès de Signy 1823-1832.",
+      "action": "Table de Signy 1813-1822",
+      "le": "2026-12-30"
+    },
+    "135 deces": {
+      "raison": "introuvable",
+      "detail": "Deux essais : absente des tables de Signy-l'Abbaye 1823-1852.",
+      "action": "Table de Signy 1853-1862, communes voisines",
+      "le": "2026-12-30"
+    },
+    "137 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Baptême de décembre 1782 à Gruyères, dont le registre n'est pas en ligne.",
+      "action": "Demander aux AD des Ardennes",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "138 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent de Guincourt de l'an XI à 1812.",
+      "action": "Avant 1802, ou une autre commune",
+      "le": "2026-12-30"
+    },
+    "138 deces": {
+      "raison": "doute",
+      "detail": "Deux homonymes à Guincourt : un mort le 14 SEP 1810, l'autre le 11 FEB 1835. La table ne donne ni âge ni conjoint.",
+      "action": "Établir l'identité par le mariage d'un enfant",
+      "le": "2026-12-30"
+    },
+    "145 deces": {
+      "raison": "introuvable",
+      "detail": "Vivante en 1843, absente des tables de Villers-sur-Fère 1843-1872.",
+      "action": "Table 1873-1882, communes des enfants",
+      "le": "2026-12-30"
+    },
+    "146 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Né le 24 JUL 1789 à Billy-sur-Ourcq, qui n'a aucun registre en ligne avant 1813.",
+      "action": "Demander à la mairie de Billy-sur-Ourcq",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "146 deces": {
+      "raison": "introuvable",
+      "detail": "Vivant à Beuvardes en 1843, absent des tables 1843-1872.",
+      "action": "Mariages de ses enfants, successions de Fère-en-Tardenois",
+      "le": "2026-12-30"
+    },
+    "184 naissance": {
+      "raison": "introuvable",
+      "detail": "Baptêmes de Haynecourt lus d'octobre 1780 à octobre 1781 : absent.",
+      "action": "Novembre-décembre 1781, sinon une autre paroisse",
+      "le": "2026-12-30"
+    },
+    "196 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Né le 7 JUN 1780 à Godoncourt : les registres en ligne s'arrêtent au 23 APR 1780 et reprennent en janvier 1781.",
+      "action": "Demander mai-décembre 1780 aux AD des Vosges",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "199 deces": {
+      "raison": "introuvable",
+      "detail": "Morte entre 1802 et 1847, absente des tables de Dampjoux 1833-1852.",
+      "action": "Dampjoux 1803-1832, paroisses voisines",
+      "le": "2026-12-30"
+    },
+    "213 deces": {
+      "raison": "introuvable",
+      "detail": "Absente des tables de Maîche 1813-1842.",
+      "action": "Chercher sous le nom de son mari",
+      "le": "2026-12-30"
+    },
+    "265 naissance": {
+      "raison": "introuvable",
+      "detail": "Le baptême du 27 MAY 1741 (arbre en ligne) n'est pas à Prez, années 1736 à 1742 lues.",
+      "action": "Prez 1733-1735",
+      "le": "2026-12-30"
+    },
+    "265 deces": {
+      "raison": "introuvable",
+      "detail": "Absente de Prez en 1806 et 1810 et des tables de Thin-le-Moutier de l'an VIII à 1822.",
+      "action": "Thin-le-Moutier, ans VII, IX et X",
+      "le": "2026-12-30"
+    },
+    "284 deces": {
+      "raison": "site",
+      "detail": "Mort le 17 JAN 1828 à Gros-Fays (arbre en ligne). Les images sont sur FamilySearch, qui demande une connexion.",
+      "action": "Se connecter à FamilySearch (groupe 004933832)",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "285 naissance": {
+      "raison": "introuvable",
+      "detail": "Baptême non vu aux Hautes-Rivières en 1757.",
+      "action": "Hautes-Rivières 1756 et 1758-1760, ou Nafraiture (Belgique)",
+      "le": "2026-12-30"
+    },
+    "285 deces": {
+      "raison": "site",
+      "detail": "Morte en 1837 (arbre en ligne). Les images de Gros-Fays sont sur FamilySearch, qui demande une connexion.",
+      "action": "Se connecter à FamilySearch (groupe 004933832)",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "288 naissance": {
+      "raison": "introuvable",
+      "detail": "Fère-en-Tardenois 1747 et début 1748 survolés sans succès, images peu lisibles.",
+      "action": "Relire 1747 au zoom (5Mi1154, vues 48-72), puis vues 84-93",
+      "le": "2026-12-30"
+    },
+    "292 naissance": {
+      "raison": "hors_ligne",
+      "detail": "De Billy-sur-Ourcq, qui n'a aucun registre en ligne avant 1813.",
+      "action": "Demander à la mairie de Billy-sur-Ourcq",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "292 mariage": {
+      "raison": "hors_ligne",
+      "detail": "De Billy-sur-Ourcq, qui n'a aucun registre en ligne avant 1813.",
+      "action": "Demander à la mairie de Billy-sur-Ourcq",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "292 deces": {
+      "raison": "hors_ligne",
+      "detail": "Mort à Billy-sur-Ourcq avant le 9 MAY 1813 ; rien en ligne avant 1813.",
+      "action": "Demander à la mairie de Billy-sur-Ourcq",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "294 naissance": {
+      "raison": "illisible",
+      "detail": "Saponay 1757-1760 lu sans le repérer ; plusieurs actes pâles, dont un illisible (5Mi1181, vues 109-111).",
+      "action": "Relire la vue 109 au zoom, puis 1756 et 1761",
+      "le": "2026-12-30"
+    },
+    "318 naissance": {
+      "raison": "introuvable",
+      "detail": "Sergy 1753 et 1754 lus sans succès ; la date de l'arbre en ligne est celle d'un frère.",
+      "action": "Sergy 1755 (vue 6 et suivantes), ou Cierges",
+      "le": "2026-12-30"
+    },
+    "318 deces": {
+      "raison": "site",
+      "detail": "Acte repéré à Mareuil-sur-Ourcq (NMD 1812-1825, vue 30/120), mais le site des archives de l'Oise bloque Claude.",
+      "action": "Ouvrir https://archives.oise.fr et passer le contrôle",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "352 naissance": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 3 DEC 1733, vue 295/806.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "352 mariage": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 1 MAR 1772, vue 524/806.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "352 deces": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 28 JAN 1789, vue 740/806.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "354 naissance": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 11 OCT 1754.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "354 mariage": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 18 FEB 1783.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "364 naissance": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 14 DEC 1738, vue 15/321.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "364 mariage": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 24 JAN 1769, vue 497/806.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "364 deces": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 2 NOV 1815, vue 507/1124.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "366 naissance": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 21 FEB 1743.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "366 mariage": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Épinoy, 14 JAN 1772.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "382 deces": {
+      "raison": "introuvable",
+      "detail": "Vivant en 1820, absent des tables de Haynecourt 1813-1842.",
+      "action": "Communes des enfants",
+      "le": "2026-12-30"
+    },
+    "388 naissance": {
+      "raison": "lacune",
+      "detail": "Né vers 1722 à Jougne : aucun registre de baptêmes entre 1718 et octobre 1726.",
+      "le": "2026-12-30"
+    },
+    "396 naissance": {
+      "raison": "lacune",
+      "detail": "Piste du 20 JUL 1736 : aucun registre de baptêmes de Dampjoux entre novembre 1726 et 1737.",
+      "le": "2026-12-30"
+    },
+    "397 deces": {
+      "raison": "introuvable",
+      "detail": "Dampjoux survolé de 1774 à l'an X : rien repéré.",
+      "action": "Dampjoux an XI et après, paroisses voisines",
+      "le": "2026-12-30"
+    },
+    "398 deces": {
+      "raison": "introuvable",
+      "detail": "Dampjoux survolé de 1774 à l'an X : rien repéré. Encore cité vers l'été 1784.",
+      "action": "Paroisses voisines",
+      "le": "2026-12-30"
+    },
+    "399 naissance": {
+      "raison": "lacune",
+      "detail": "Baptême sans doute perdu : aucun registre de baptêmes de Dampjoux entre novembre 1726 et 1737.",
+      "le": "2026-12-30"
+    },
+    "399 deces": {
+      "raison": "introuvable",
+      "detail": "Dampjoux survolé de 1774 à l'an X : rien repéré.",
+      "action": "Dampjoux an XI et après, paroisses voisines",
+      "le": "2026-12-30"
+    },
+    "401 naissance": {
+      "raison": "lacune",
+      "detail": "Née vers 1724 à Blamont : registres catholiques en lacune de 1723 à 1740.",
+      "le": "2026-12-30"
+    },
+    "408 deces": {
+      "raison": "introuvable",
+      "detail": "Décès du 1 FEB 1785 absent de Courtefontaine, Trévillers et Fessevillers ; Indevillers n'a rien en ligne avant 1788.",
+      "action": "Demander Indevillers aux AD du Doubs",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "409 deces": {
+      "raison": "introuvable",
+      "detail": "Décès du 15 SEP 1777 absent de Courtefontaine, Trévillers et Fessevillers ; Indevillers n'a rien en ligne avant 1788.",
+      "action": "Demander Indevillers aux AD du Doubs",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "412 mariage": {
+      "raison": "lacune",
+      "detail": "Mariage du 9 MAY 1774 : la double page qui le porte (avril-juin 1774) n'a pas été photographiée, entre les vues 261 et 262 de la Grand'Combe-des-Bois.",
+      "action": "Demander la page manquante aux AD du Doubs",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "426 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent de Noël-Cerneux et du Bizot (1719-1734).",
+      "le": "2026-12-30"
+    },
+    "426 deces": {
+      "raison": "introuvable",
+      "detail": "Le Bizot 1773-1792 parcouru en entier sans succès.",
+      "le": "2026-12-30"
+    },
+    "427 naissance": {
+      "raison": "introuvable",
+      "detail": "Née vers 1720, pas à Noël-Cerneux d'après son nom ; paroisse inconnue.",
+      "action": "Trouver le mariage, qui la donnerait",
+      "le": "2026-12-30"
+    },
+    "530 mariage": {
+      "raison": "introuvable",
+      "detail": "Blombay lu de 1731 à 1743 et Prez en partie, souvent sans zoom ; pages abîmées en 1736.",
+      "action": "Blombay dès la vue 159, Prez E 5 (vues 12-27) et E 6 (17-31)",
+      "le": "2026-12-30"
+    },
+    "530 deces": {
+      "raison": "introuvable",
+      "detail": "La date de l'arbre en ligne (17 JUL 1781) ne correspond à rien à Prez.",
+      "le": "2026-12-30"
+    },
+    "531 deces": {
+      "raison": "introuvable",
+      "detail": "Les dates des arbres (24 MAR 1754 et 1764) ne correspondent à rien à Prez.",
+      "action": "Prez 1765",
+      "le": "2026-12-30"
+    },
+    "560 naissance": {
+      "raison": "introuvable",
+      "detail": "Saint-Jorioz 1727 lu en partie, sans succès.",
+      "action": "Autres années autour de 1720",
+      "le": "2026-12-30"
+    },
+    "580 naissance": {
+      "raison": "introuvable",
+      "detail": "Villers-sur-Fère 1718-1719 survolé sans succès.",
+      "action": "Relire 5Mi1188 au zoom",
+      "le": "2026-12-30"
+    },
+    "581 naissance": {
+      "raison": "lacune",
+      "detail": "Née entre 1713 et 1718 à Épieds : le registre manque de 1704 à 1712 et de 1714 à 1717.",
+      "action": "Années 1713 et 1718 (vues 232-235)",
+      "le": "2026-12-30"
+    },
+    "600 naissance": {
+      "raison": "introuvable",
+      "detail": "Quatre essais à Beuvardes, de 1716 à 1723 ; fin 1718 semble manquer.",
+      "action": "Beuvardes 1722-1753, vue 13 et suivantes",
+      "le": "2026-12-30"
+    },
+    "616 naissance": {
+      "raison": "lacune",
+      "detail": "Né vers 1723, famille de Cohan : registre en lacune en 1720-1721 et 1723-1724. Absent de Saint-Gilles.",
+      "le": "2026-12-30"
+    },
+    "616 deces": {
+      "raison": "introuvable",
+      "detail": "Saint-Gilles 1768-1770 lu sans succès.",
+      "action": "Saint-Gilles 1765-1767 et 1771, ou Cohan",
+      "le": "2026-12-30"
+    },
+    "738 naissance": {
+      "raison": "lacune",
+      "detail": "L'année 1711 manque dans les deux exemplaires du registre de Haynecourt.",
+      "le": "2026-12-30"
+    },
+    "752 mariage": {
+      "raison": "site",
+      "detail": "Absent d'Abancourt. Piste : Sains-lès-Marquion, 24 ou 29 NOV 1744, dans le Pas-de-Calais (site en maintenance).",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "754 naissance": {
+      "raison": "doute",
+      "detail": "Baptême possible vu (Haynecourt, 5 FEB 1703), mais l'âge au décès ne colle pas et le mariage de 1734 ne dit rien.",
+      "le": "2026-12-30"
+    },
+    "756 mariage": {
+      "raison": "lacune",
+      "detail": "Vers novembre 1752 : les mariages de Haynecourt manquent de 1749 à 1752.",
+      "le": "2026-12-30"
+    },
+    "758 mariage": {
+      "raison": "hors_ligne",
+      "detail": "Absent de Raillencourt (1749-1756) ; Sailly-lez-Cambrai n'a aucun registre en ligne avant 1812.",
+      "action": "Demander Sailly-lez-Cambrai aux AD du Nord",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "759 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Sailly-lez-Cambrai n'a aucun registre en ligne avant 1812.",
+      "action": "Demander Sailly-lez-Cambrai aux AD du Nord",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "760 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Né vers 1727 à Anneux, qui n'a aucun registre en ligne avant 1796.",
+      "action": "Demander aux AD du Nord",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "776 naissance": {
+      "raison": "introuvable",
+      "detail": "Absent de Jougne (1675-1680) et des Longevilles-Mont-d'Or.",
+      "action": "La Longeville",
+      "le": "2026-12-30"
+    },
+    "776 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent des mariages de Jougne 1693-1718.",
+      "action": "La Longeville",
+      "le": "2026-12-30"
+    },
+    "790 naissance": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Arras, La Chapelette, 24 APR 1735, 5 MIR 041/22, vue 515/553.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "797 naissance": {
+      "raison": "introuvable",
+      "detail": "Aucun baptême Richard à Dampjoux de 1697 à 1706.",
+      "action": "Cour-Saint-Maurice",
+      "le": "2026-12-30"
+    },
+    "801 naissance": {
+      "raison": "lacune",
+      "detail": "Née vers 1702 : les baptêmes de Chamesol manquent de 1693 à 1712.",
+      "le": "2026-12-30"
+    },
+    "802 mariage": {
+      "raison": "lacune",
+      "detail": "Absent de Blamont de 1712 à 1723 ; lacune des registres catholiques ensuite, jusqu'en 1740.",
+      "le": "2026-12-30"
+    },
+    "810 naissance": {
+      "raison": "lacune",
+      "detail": "Né vers 1706 : les baptêmes de Chamesol manquent de 1693 à 1712.",
+      "le": "2026-12-30"
+    },
+    "811 naissance": {
+      "raison": "lacune",
+      "detail": "Née vers 1702 : les baptêmes de Chamesol manquent de 1693 à 1712.",
+      "le": "2026-12-30"
+    },
+    "812 mariage": {
+      "raison": "lacune",
+      "detail": "Absent de Chamesol ; sans doute vers 1730 à Blamont, dont les registres catholiques manquent de 1723 à 1740.",
+      "le": "2026-12-30"
+    },
+    "830 deces": {
+      "raison": "lacune",
+      "detail": "Décès du 18 SEP 1792 : le registre du Barboux commence en février 1793.",
+      "le": "2026-12-30"
+    },
+    "858 deces": {
+      "raison": "lacune",
+      "detail": "Mort entre 1718 et 1736, période dont les sépultures manquent.",
+      "le": "2026-12-30"
+    },
+    "860 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent des mariages de Maîche 1706-1716.",
+      "action": "Paroisses voisines",
+      "le": "2026-12-30"
+    },
+    "862 mariage": {
+      "raison": "lacune",
+      "detail": "Absent de Maîche en 1706-1716 ; les mariages de 1717 à 1736 manquent.",
+      "le": "2026-12-30"
+    },
+    "1052 deces": {
+      "raison": "site",
+      "detail": "Date connue (Montcornet, 12 DEC 1737), mais le site des Ardennes bloque Claude.",
+      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue »",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "1053 deces": {
+      "raison": "site",
+      "detail": "Date connue (Montcornet, 4 JUN 1741), mais le site des Ardennes bloque Claude.",
+      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue »",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "1055 deces": {
+      "raison": "site",
+      "detail": "Date connue (Montcornet E 3, 26 MAY 1751), mais le site des Ardennes bloque Claude.",
+      "action": "Ouvrir https://archives.cd08.fr et cliquer sur « Continue »",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "1060 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent de Prez au 1 MAR 1695 et début 1696.",
+      "action": "Prez 1697-1702 et avant 1694",
+      "le": "2026-12-30"
+    },
+    "1063 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Née le 28 NOV 1668 : les registres de Marby en ligne commencent en 1677.",
+      "le": "2026-12-30"
+    },
+    "1130 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Talloires n'est en ligne qu'à partir de 1717 ; le film 1631-1730 (5 MI 831) n'a pas d'images.",
+      "action": "Demander aux AD de Haute-Savoie",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "1184 mariage": {
+      "raison": "lacune",
+      "detail": "Absent de Beuvardes en 1694 et 1696 ; les années 1695 et 1697 à 1699 manquent.",
+      "le": "2026-12-30"
+    },
+    "1186 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent de Reuilly-Sauvigny de 1717 à 1722.",
+      "action": "Avant 1717, paroisses voisines",
+      "le": "2026-12-30"
+    },
+    "1203 naissance": {
+      "raison": "lacune",
+      "detail": "Née vers 1696 : les années 1695 et 1697 à 1699 de Beuvardes manquent.",
+      "action": "Beuvardes à partir de 1700 (vue 136)",
+      "le": "2026-12-30"
+    },
+    "1211 deces": {
+      "raison": "introuvable",
+      "detail": "La date de l'arbre (22 JUN 1772) n'a rien donné à Beuvardes, survol seulement.",
+      "action": "Relire la vue 28 au zoom",
+      "le": "2026-12-30"
+    },
+    "1212 naissance": {
+      "raison": "lacune",
+      "detail": "Baptême du 7 OCT 1697 : les années 1697 à 1699 de Beuvardes manquent.",
+      "le": "2026-12-30"
+    },
+    "1216 naissance": {
+      "raison": "introuvable",
+      "detail": "Arcis-le-Ponsart 1678-1683 en grande partie lu, sans succès.",
+      "action": "2 E 14/1, médias 55-61, 78-79, 83-90",
+      "le": "2026-12-30"
+    },
+    "1265 deces": {
+      "raison": "introuvable",
+      "detail": "Non trouvée à Sergy en 1763.",
+      "action": "Sergy 1762 et 1764",
+      "le": "2026-12-30"
+    },
+    "1272 mariage": {
+      "raison": "lacune",
+      "detail": "Avant 1713, sans doute à Champvoisy : années 1703-1704, 1709, 1711 et 1712 en lacune.",
+      "action": "E dépôt 4229 (1702-1710, 24 vues)",
+      "le": "2026-12-30"
+    },
+    "1510 deces": {
+      "raison": "lacune",
+      "detail": "Pas de sépultures d'Abancourt avant avril 1717.",
+      "le": "2026-12-30"
+    },
+    "1525 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Née vers 1704 : le registre de Goeulzin commence en 1710.",
+      "le": "2026-12-30"
+    },
+    "1538 deces": {
+      "raison": "introuvable",
+      "detail": "Sépulture non trouvée à Vaucluse en 1737-1739 ; pas de sépultures repérées avant.",
+      "le": "2026-12-30"
+    },
+    "1576 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent de Besançon ; Saint-Gand survolé en partie.",
+      "action": "Saint-Gand 463EDEPOT2, vues 27, 37, puis 1-22",
+      "le": "2026-12-30"
+    },
+    "1577 naissance": {
+      "raison": "introuvable",
+      "detail": "Saint-Gand 1712-1721 survolé sans la repérer.",
+      "action": "Relire EC_463EDEPOT1 au zoom",
+      "le": "2026-12-30"
+    },
+    "1580 naissance": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : 20 OCT 1697, 5 MIR 041/18, vue 1216/1435.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "1580 mariage": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Arras, Sainte-Croix, 16 SEP 1721.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "1580 deces": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : La Chapelette, 14 MAR 1746, 5 MIR 041/23, vue 134/1346.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "1581 deces": {
+      "raison": "site",
+      "detail": "Site du Pas-de-Calais en maintenance. Piste : Arras, 15 DEC 1773.",
+      "action": "À lire dès que le site revient",
+      "le": "2026-12-30"
+    },
+    "1584 deces": {
+      "raison": "lacune",
+      "detail": "Absent des sépultures de Dampjoux 1680-1712 ; celles de 1713 à 1736 manquent.",
+      "le": "2026-12-30"
+    },
+    "1585 naissance": {
+      "raison": "lacune",
+      "detail": "Registre de Dampjoux 1659-1684 recopié et lacunaire : baptême non trouvé.",
+      "le": "2026-12-30"
+    },
+    "1586 mariage": {
+      "raison": "lacune",
+      "detail": "Absent de Trévillers en 1695 ; aucun registre de Montandon en ligne entre 1692 et 1736.",
+      "le": "2026-12-30"
+    },
+    "1586 deces": {
+      "raison": "lacune",
+      "detail": "Mort vers 1712 : aucun registre de Montandon en ligne entre 1692 et 1736.",
+      "le": "2026-12-30"
+    },
+    "1658 naissance": {
+      "raison": "introuvable",
+      "detail": "La date de l'arbre (26 JUN 1662) ne correspond à rien à Maîche.",
+      "le": "2026-12-30"
+    },
+    "2395 naissance": {
+      "raison": "lacune",
+      "detail": "Piste du 30 JUN 1680 : les années 1680 et 1681 de Beuvardes manquent.",
+      "le": "2026-12-30"
+    },
+    "2396 mariage": {
+      "raison": "lacune",
+      "detail": "Absent de Beuvardes en 1694 et 1696 ; 1695 manque.",
+      "action": "1693 et avant (vue 124 et moins)",
+      "le": "2026-12-30"
+    },
+    "2472 mariage": {
+      "raison": "lacune",
+      "detail": "Piste du 18 NOV 1697 à Beuvardes : années 1697 à 1699 manquantes.",
+      "le": "2026-12-30"
+    },
+    "2508 mariage": {
+      "raison": "lacune",
+      "detail": "Mariage du 3 FEB 1671 : le cahier de 1671 de Marigny-l'Église semble manquer.",
+      "le": "2026-12-30"
+    },
+    "2542 deces": {
+      "raison": "lacune",
+      "detail": "Mort avant janvier 1713, absent de 1712 ; les années 1710 et 1711 de Cierges manquent.",
+      "le": "2026-12-30"
+    },
+    "3023 naissance": {
+      "raison": "illisible",
+      "detail": "Nom de famille douteux au baptême de sa fille (Abancourt, 1654) : Godin, Gordin ou Godrin.",
+      "action": "Relire 5 Mi 013 R 001 vue 32",
+      "le": "2026-12-30"
+    },
+    "3051 deces": {
+      "raison": "introuvable",
+      "detail": "Décès du 25 JUL 1753 (MyHeritage) absent de Goeulzin.",
+      "le": "2026-12-30"
+    },
+    "3052 mariage": {
+      "raison": "introuvable",
+      "detail": "Absent de Haynecourt jusqu'en juin 1695 et en 1701.",
+      "action": "Juillet 1695 à mai 1700",
+      "le": "2026-12-30"
+    },
+    "3055 deces": {
+      "raison": "introuvable",
+      "detail": "Décès du 18 JAN 1740 (MyHeritage) absent de Haynecourt.",
+      "le": "2026-12-30"
+    },
+    "3062 mariage": {
+      "raison": "illisible",
+      "detail": "Mariage du 10 JUN 1681 : page presque noire (Haynecourt, vue 36), acte deviné mais illisible.",
+      "action": "Demander l'original ou une meilleure image aux AD du Nord",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "3076 naissance": {
+      "raison": "lacune",
+      "detail": "Vaucluse 1632-1657 parcouru en planche ; registre lacunaire de 1636 à 1642.",
+      "action": "Relire acte par acte",
+      "le": "2026-12-30"
+    },
+    "3077 naissance": {
+      "raison": "introuvable",
+      "detail": "Vaucluse 1632-1657 parcouru en planche sans la repérer.",
+      "action": "Relire acte par acte",
+      "le": "2026-12-30"
+    },
+    "3152 mariage": {
+      "raison": "introuvable",
+      "detail": "Avant 1709 : non repéré à Orchamps-Vennes.",
+      "le": "2026-12-30"
+    },
+    "3156 naissance": {
+      "raison": "introuvable",
+      "detail": "Vyt-lès-Belvoir 1675-1684 survolé sans succès.",
+      "action": "Relire les vues 8-20 de près",
+      "le": "2026-12-30"
+    },
+    "3157 naissance": {
+      "raison": "hors_ligne",
+      "detail": "De Rosières-sur-Barbèche, dont les registres en ligne ne commencent qu'en 1769.",
+      "action": "Demander aux AD du Doubs",
+      "toi": true,
+      "le": "2026-12-30"
+    },
+    "4790 deces": {
+      "raison": "introuvable",
+      "detail": "La date de l'arbre (3 MAY 1703) ne correspond à rien à Beuvardes.",
+      "le": "2026-12-30"
+    },
+    "4818 deces": {
+      "raison": "introuvable",
+      "detail": "La date de l'arbre (28 OCT 1693) ne correspond à rien à Beuvardes.",
+      "le": "2026-12-30"
+    },
+    "4823 naissance": {
+      "raison": "introuvable",
+      "detail": "Coulonges 1634-1636 lu en partie, sans succès.",
+      "action": "5Mi1170, vues 39 et 45-47",
+      "le": "2026-12-30"
+    },
+    "4893 naissance": {
+      "raison": "illisible",
+      "detail": "Nom de famille mal lisible au mariage de son fils (Fresnes, 1685) : impossible à chercher tel quel.",
+      "action": "Relire 5Mi1175 vue 91",
+      "le": "2026-12-30"
+    },
+    "5085 naissance": {
+      "raison": "illisible",
+      "detail": "Nom de famille très pâle au mariage de son fils (Cierges, 1683) : impossible à chercher tel quel.",
+      "action": "Relire 5Mi1165 vues 24-25",
+      "le": "2026-12-30"
+    },
+    "5087 naissance": {
+      "raison": "illisible",
+      "detail": "Nom de famille très pâle au mariage de sa fille (Cierges, 1683) : impossible à chercher tel quel.",
+      "action": "Relire 5Mi1165 vues 24-25",
+      "le": "2026-12-30"
+    },
+    "6105 deces": {
+      "raison": "lacune",
+      "detail": "Morte en 1686 : pas de sépultures conservées à Haynecourt avant juillet 1690.",
+      "le": "2026-12-30"
+    },
+    "9583 naissance": {
+      "raison": "illisible",
+      "detail": "Nom de famille douteux au mariage de sa fille (Beuvardes, 1678).",
+      "action": "Relire 5Mi1159 vue 38",
+      "le": "2026-12-30"
+    }
+  }
+}

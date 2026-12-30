@@ -8,6 +8,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from registre import base as B  # noqa: E402
+from registre import blocages as K  # noqa: E402
 from registre import croisements as C  # noqa: E402
 from registre import mouvements as M  # noqa: E402
 from registre import vue  # noqa: E402
@@ -89,13 +90,14 @@ def test_pages_autonomes(reg, monkeypatch, tmp_path):
     monkeypatch.delenv("MAP_API_KEY", raising=False)
     for page in (vue.ecrire(reg), vue.ecrire_carte(reg)):
         html = page.read_text()
-        assert not any(x in html for x in ("/*DONNEES*/", "/*CROISEMENTS*/", "/*COMMUN*/", "__VERSION__", "__DATE__"))
+        assert not any(x in html for x in ("/*DONNEES*/", "/*CROISEMENTS*/", "/*BLOCAGES*/", "/*COMMUN*/", "__VERSION__", "__DATE__"))
         assert (page.parent / "version.js").read_text().split('"')[1] in html  # même version : pas de rechargement en boucle
 
 
 def test_site_sans_donnees_privees(reg, monkeypatch):
     from registre import site
     monkeypatch.setenv("MAP_API_KEY", "clef-secrete")
+    K.declarer(reg, 9, "naissance", "lacune", "note-de-blocage")
     f = reg.fiches()
     f[1].update(prenoms="Clément Second", notes=["note-privee"], naissance={**f[1]["naissance"], "date": "17 APR 2003"})
     f[2]["mariage"] = {"date": "5 MAY 1999", "lieu": "a", "statut": "famille", "sources": []}
@@ -110,3 +112,44 @@ def test_site_sans_donnees_privees(reg, monkeypatch):
         assert not any(x in html for x in ("17 APR 2003", "5 MAY 1999", "Second", "note-", "née en 1936", "clef-secrete", "arbre.html", "/*PUBLIC*/"))
     assert "2 FEB 2020" in pages["index.html"] and "acte de 1880" in pages["index.html"]
     assert f[1]["notes"] == ["note-privee"]  # le registre n'est pas touché
+
+
+def test_blocage_acte_zone_proposition(reg):
+    f = reg.fiches()
+    f[8]["mariage"]["statut"] = "manquant"
+    K.declarer(reg, 9, "mariage", "introuvable", "tables lues")  # rangé chez le mari
+    reg.lieux["c"]["code_dep"] = "62"
+    K.declarer_zone(reg, "62", "site", "en maintenance")
+    B.ecrire_json(reg.dossier / "propositions" / "x.json", {"sosa": 8, "evenement": "deces", "date": "1960", "source": {"niveau": "A"}})
+    a = K.analyser(reg)
+    assert a[8]["mariage"]["raison"] == "introuvable" and a[8]["deces"]["raison"] == "doute"
+    assert a[8]["naissance"] == {"raison": "site", "detail": "en maintenance", "le": B.aujourdhui(), "zone": "62"}
+    f[8]["mariage"]["statut"] = f[8]["naissance"]["statut"] = "verifie"  # trouvés : plus bloqués
+    assert set(K.analyser(reg)[8]) == {"deces"}
+    K.retirer(reg, "62")
+    assert K.lire(reg) == {"zones": {}, "actes": {}}
+
+
+def test_zone_sauf_annees_couvertes(reg):
+    for l in reg.lieux.values():
+        l["pays"] = "Italie"
+    K.declarer_zone(reg, "Italie", "hors_ligne", "index seulement")
+    d = K.lire(reg)
+    d["zones"]["Italie"]["sauf"] = {"naissance": [1890, 1923]}
+    B.ecrire_json(reg.dossier / "blocages.json", d)
+    assert set(K.analyser(reg)[8]) == {"deces"}  # né en 1900 : couvert par l'index
+
+
+def test_blocage_refuse(reg):
+    for args in ((99, "deces", "site", "x"), (3, "naissance", "site", "x"), (9, "naissance", "autre", "x"), (9, "naissance", "site", " "), (9, "deces", "site", "x")):
+        with pytest.raises(ValueError):
+            K.declarer(reg, *args)
+
+
+def test_blocage_par_maj(reg):
+    import arbre
+    m = {"sosa": 9, "evenement": "naissance", "blocage": {"raison": "lacune", "detail": "1920-1930 perdu", "toi": True}}
+    arbre.appliquer(reg, m)
+    assert K.lire(reg)["actes"]["9 naissance"]["toi"]
+    with pytest.raises(arbre.ErreurModif):
+        arbre.appliquer(reg, {**m, "blocage": {"raison": "?", "detail": "x"}})

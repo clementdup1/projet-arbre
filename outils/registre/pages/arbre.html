@@ -46,11 +46,16 @@
 .cas b{font-weight:600}.cas[aria-pressed=true]{color:var(--texte)}
 .cas .pill{margin:0 6px 0 0}
 .gens{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}.gens td,.gens th{padding:3px 4px;text-align:right;border-bottom:1px solid var(--bord);font-weight:400}.gens th{color:var(--doux)}
+/* blocages */
+.filtre{display:flex;align-items:center;gap:9px;width:100%;margin:4px 0;padding:6px 10px;text-align:left}.filtre i,.bloc i{flex:none;width:11px;height:11px;border-radius:3px;display:inline-block}
+.filtre span{margin-left:auto;color:var(--doux);font-variant-numeric:tabular-nums}
+.bloc{font-size:13px;line-height:1.45;margin:3px 0 0}.bloc i{margin-right:6px;vertical-align:-1px}.cas .bloc{font-weight:400}
+.ev>.bloc{background:var(--fond);border-radius:8px;padding:7px 10px;margin:7px 0 2px}
 @media (max-width:1250px){#croix{grid-template-columns:minmax(0,1fr);grid-template-rows:45% 55%}#losange{border-left:0;border-top:1px solid var(--bord)}.croisements .legende{bottom:auto;top:14px;max-width:calc(100% - 28px)}}
 @media (max-width:900px){#zone{height:72vh}#zone.croisements{height:auto}#croix{height:auto;grid-template-rows:60vh auto}}
 </style></head><body>
 <header><h1>Arbre de Clément</h1>
-<nav class="onglets" aria-label="Vues"><a href="#v=eventail" data-v="eventail">Éventail</a><a href="#v=entier" data-v="entier">Arbre entier</a><a href="#v=croisements" data-v="croisements">Croisements</a><a href="carte.html">Carte</a></nav>
+<nav class="onglets" aria-label="Vues"><a href="#v=eventail" data-v="eventail">Éventail</a><a href="#v=entier" data-v="entier">Arbre entier</a><a href="#v=croisements" data-v="croisements">Croisements</a><a href="#v=blocages" data-v="blocages">Blocages</a><a href="carte.html">Carte</a></nav>
 <input type="search" id="q" list="noms" placeholder="Nom ou numéro sosa" aria-label="Chercher une personne"><datalist id="noms"></datalist>
 <span class="doux petit pousse" id="stat"></span></header>
 <main><div id="zone"><svg id="svg" role="img" aria-label="Arbre des ascendants"></svg>
@@ -59,7 +64,7 @@
 <aside id="fiche"></aside></main>
 <div class="infobulle" id="bulle" hidden></div>
 <script>
-const D=/*DONNEES*/null, X=/*CROISEMENTS*/null, VERSION='__VERSION__', PUBLIC=/*PUBLIC*/false;
+const D=/*DONNEES*/null, X=/*CROISEMENTS*/null, K=/*BLOCAGES*/null, VERSION='__VERSION__', PUBLIC=/*PUBLIC*/false;
 const $=i=>document.getElementById(i), NS='http://www.w3.org/2000/svg';
 const COUL={verifie:'var(--v)',releve:'var(--r)',famille:'var(--f)',arbre:'var(--c)',a_verifier:'var(--a)',manquant:'var(--m)'};
 const TXT={verifie:'acte vu',releve:'relevé d’index',famille:'source familiale (papier manquant)',arbre:'arbre tiers (non prouvé)',a_verifier:'à vérifier (MyHeritage)',manquant:'manquant'};
@@ -78,12 +83,12 @@ const jumeaux=s=>Object.keys(D).map(Number).filter(t=>t!==s&&idem(t)===idem(s));
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e}
 
 /* ---- état, gardé dans l'adresse */
-let vue='eventail',racine=1,choisi=1,ngen=7,couleur='branches',cas=0,lien=0,panneauFiche=true;
+let vue='eventail',racine=1,choisi=1,ngen=7,couleur='branches',cas=0,lien=0,panneauFiche=true,filtre='';
 function lire(){const h=new URLSearchParams(location.hash.slice(1)),n=k=>+h.get(k);
- vue=['eventail','entier','croisements'].includes(h.get('v'))?h.get('v'):'eventail';
+ vue=['eventail','entier','croisements',K?'blocages':''].includes(h.get('v'))?h.get('v'):'eventail';filtre=K&&FILTRES().some(f=>f[0]===h.get('b'))?h.get('b'):'';
  if(D[n('r')])racine=n('r');if(D[n('c')])choisi=n('c');if([5,7,9].includes(n('g')))ngen=n('g');
  if(h.get('k')==='actes'||h.get('k')==='branches')couleur=h.get('k');if(X.cas[n('x')])cas=n('x');lien=X.cas[cas]?.liens[n('l')]?n('l'):0}
-function memoriser(){history.replaceState(null,'',`#v=${vue}&r=${racine}&c=${choisi}&g=${ngen}&k=${couleur}&x=${cas}&l=${lien}`)}
+function memoriser(){history.replaceState(null,'',`#v=${vue}&r=${racine}&c=${choisi}&g=${ngen}&k=${couleur}&x=${cas}&l=${lien}${filtre?'&b='+filtre:''}`)}
 // la page se recharge seule quand le registre a changé (arbre/version.js), jamais autrement
 if(!PUBLIC)setInterval(()=>{if(document.hidden||document.activeElement?.tagName==='INPUT')return;const s=document.createElement('script');s.src='version.js?t='+Date.now();
  s.onload=()=>{s.remove();if(window.REGISTRE&&window.REGISTRE!==VERSION)location.reload()};s.onerror=()=>s.remove();document.head.appendChild(s)},20000);
@@ -146,7 +151,7 @@ function plan(svg,peindre){const v={k:0,x:0,y:0,min:1};let maj=0;
 // construit les secteurs une fois ; le zoom ne déplace que le groupe et refait les noms
 function secteurs(svg,teinte,clic,dbl){svg.innerHTML='';const g=el('g',{},svg),t=el('g',{},svg);
  for(const s in POS){const n=+s,p=POS[n];const e=n===1?el('circle',{cx:0,cy:0,r:RC,class:'sect',fill:teinte(n)},g):el('path',{d:arc(0,0,p.r0,p.r1,p.a0,p.a1),class:'sect',fill:teinte(n)},g);
-  if(n===choisi&&vue==='entier')e.classList.add('choisi');interactif(e,n,clic,dbl)}
+  if(n===choisi&&vue!=='croisements')e.classList.add('choisi');interactif(e,n,clic,dbl)}
  const ch=g.querySelector('.choisi');if(ch)g.appendChild(ch);return{g,t}}
 function noms(svg,t,v,encre){t.innerHTML='';const W=svg.clientWidth,H=svg.clientHeight,w=ANNEAU*v.k;
  for(const s in POS){const n=+s,p=POS[n],rm=(p.r0+p.r1)/2,a=(p.a0+p.a1)/2,x=n===1?v.x:v.x+rm*v.k*Math.cos(a),y=n===1?v.y:v.y+rm*v.k*Math.sin(a);
@@ -155,10 +160,10 @@ function noms(svg,t,v,encre){t.innerHTML='';const W=svg.clientWidth,H=svg.client
   const ligne=(place,h)=>{const fs=o=>Math.min(13,h*.72,place/(o.length*.58));for(const[o,m]of[[`${n} ${nom(n)}`,10],[`${n} ${court(n)}`,9],[court(n),8],[f.nom,7]])if(o&&fs(o)>=m)return[o,fs(o)];return[String(n),Math.min(8.5,fs(String(n)))]};
   const tour=l>w*1.15||n===1;let k=a*180/Math.PI+(tour?90:0);if(n===1)k=0;const q=((k%360)+360)%360;if(q>90&&q<270)k+=180;
   const[o,fs]=tour?ligne(n===1?w*1.3:Math.min(l*.86,Math.sqrt(4*rm*v.k*w*.55)),Math.min(w,18)):ligne(w*.94,l);if(fs>=6.5)texte(t,x,y,k,o,fs,n<4?600:400).style.fill=encre?encre(n):''}}
-const teinteEntier=s=>couleur==='actes'?VERTS[preuves(D[s])]:BR[branche(s)][1];
+const teinteEntier=s=>vue==='blocages'?teinteBloc(s):couleur==='actes'?VERTS[preuves(D[s])]:BR[branche(s)][1];
 let E=null,calque=null;
 function entier(recadrer){placer();const svg=$('svg');
- if(!E)E=plan(svg,v=>{if(vue!=='entier')return;calque.g.setAttribute('transform',`translate(${v.x} ${v.y}) scale(${v.k})`);noms(svg,calque.t,v,s=>couleur==='actes'&&preuves(D[s])===3?'#fff':'')});
+ if(!E)E=plan(svg,v=>{if(vue!=='entier'&&vue!=='blocages')return;calque.g.setAttribute('transform',`translate(${v.x} ${v.y}) scale(${v.k})`);noms(svg,calque.t,v,s=>vue==='blocages'?encreBloc(s):couleur==='actes'&&preuves(D[s])===3?'#fff':'')});
  calque=secteurs(svg,teinteEntier,choisir,s=>{racine=s;choisi=s;aller('eventail')});if(recadrer||!E.v.k)E.cadre();E.rendre()}
 
 /* ---- croisements */
@@ -198,11 +203,42 @@ function listeCroisements(){const f=$('fiche'),n=X.cas.filter(c=>c.statut==='pro
  <p class="petit doux">« À vérifier » : deux couples portent les mêmes noms, sans preuve que ce soit le même.</p>`;
  f.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{cas=+b.dataset.x;lien=0;memoriser();croisements(true);listeCroisements()})}
 
+/* ---- blocages : où la recherche est arrêtée, et pourquoi */
+const CB={site:'#e8700c',hors_ligne:'#4c78c9',lacune:'#7d5a3c',illisible:'#a0349b',reserve:'#15a39a',doute:'#e5b800',introuvable:'#b3202e'};
+const blocage=(s,ev)=>{const b=K?.actes[s]?.[ev];return b&&(b.zone?{...K.zones[b.zone],...b}:b)};
+const blocages=s=>EV3.map(ev=>[ev,blocage(s,ev)]).filter(x=>x[1]);
+// sans naissance ni mariage, et sans parents connus : la branche ne monte pas plus haut
+const arretee=s=>!D[2*s]&&!D[2*s+1]&&['naissance','mariage'].some(ev=>K.actes[s]?.[ev]);
+let TOUS=null;const tousBlocages=()=>TOUS??=Object.keys(K.actes).map(Number).flatMap(s=>blocages(s).map(([ev,b])=>({s,ev,b})));
+const passe=(s,b,f=filtre)=>!f||(f==='toi'?!!b.toi:f==='arret'?arretee(s):f.startsWith('z:')?b.zone===f.slice(2):b.raison===f);
+const FILTRES=()=>[...Object.entries(K.raisons),['toi','Toi seul peux débloquer'],['arret','Branche arrêtée ici'],...Object.keys(K.zones).map(z=>['z:'+z,''])];
+// une seule couleur par personne : la naissance d'abord, c'est elle qui fait remonter
+const premier=s=>blocages(s).find(([,b])=>passe(s,b))?.[1];
+const teinteBloc=s=>{const b=premier(s);return b?CB[b.raison]:filtre?'#eef1f5':K.manque[s]?'#cdd4dd':'#eef1f5'};
+const encreBloc=s=>{const b=premier(s);return b?b.raison==='doute'?'':'#fff':'#7a8594'};
+const detailBloc=b=>`<div class="bloc"><i style="background:${CB[b.raison]}"></i><b style="min-width:0">${K.raisons[b.raison]}</b>${b.probable?' <span class="doux">(lieu supposé)</span>':''}<br>${esc(b.detail)}${b.action?`<br><span class="doux">${b.toi?'À faire par toi':'Pour débloquer'} : ${esc(b.action)}</span>`:''}</div>`;
+const nb=n=>n.toLocaleString('fr-FR');
+function listeBlocages(){const f=$('fiche'),T=tousBlocages(),haut=f.scrollTop,man=Object.values(K.manque).reduce((n,m)=>n+m.length,0),compte=k=>T.filter(x=>passe(x.s,x.b,k)).length;
+ const bouton=([k,t])=>{const n=compte(k);return n?`<button class="filtre" data-b="${k}" aria-pressed="${filtre===k}">${CB[k]?`<i style="background:${CB[k]}"></i>`:''}${t}<span>${nb(n)}</span></button>`:''};
+ const zones=Object.entries(K.zones).map(([z,b])=>[z,b,T.filter(x=>x.b.zone===z&&passe(x.s,x.b)).length]).filter(x=>x[2]).sort((a,b)=>b[2]-a[2]);
+ const actes=T.filter(x=>!x.b.zone&&passe(x.s,x.b)),dansZone=filtre.startsWith('z:')?T.filter(x=>passe(x.s,x.b)):[];
+ const carte=x=>`<button class="cas" data-s="${x.s}"><b>${esc(court(x.s))}</b> <span class="doux petit">${x.s} · ${NOMEV[x.ev].toLowerCase()}${D[x.s].evs[x.ev]?.date?' '+esc(D[x.s].evs[x.ev].date):''}</span>${arretee(x.s)&&x.ev!=='deces'?' <span class="pill p-a_verifier">branche arrêtée ici</span>':''}${x.b.zone?'':detailBloc(x.b)}</button>`;
+ f.innerHTML=`<h2>Où la recherche est bloquée</h2><p class="doux" style="margin:4px 0 12px">${nb(T.length)} actes bloqués sur ${nb(man)} manquants. Les ${nb(man-T.length)} autres n’ont pas encore été cherchés, ou la recherche n’est pas finie.</p>`
+ +FILTRES().filter(x=>x[1]).map(bouton).join('')+(filtre?'<button id="tout" style="margin-top:6px">Tout afficher</button>':'')
+ +(zones.length?`<h3>Sites et pays entiers</h3>${zones.map(([z,b,n])=>`<button class="cas" data-b="z:${z}" aria-pressed="${filtre==='z:'+z}"><b>${esc(b.nom)}</b> <span class="doux petit">${nb(n)} actes</span>${detailBloc(b)}</button>`).join('')}`:'')
+ +(actes.length?`<h3>Actes un par un (${nb(actes.length)})</h3>${actes.map(carte).join('')}`:'')
+ +(dansZone.length?`<h3>Actes concernés (${nb(dansZone.length)})</h3>${dansZone.slice(0,150).map(carte).join('')}${dansZone.length>150?`<p class="doux petit">Et ${nb(dansZone.length-150)} autres, plus haut dans l’arbre.</p>`:''}`:'');
+ f.scrollTop=haut;
+ const mettre=k=>{filtre=filtre===k?'':k;panneauFiche=false;aller2()};
+ f.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{mettre(b.dataset.b);f.scrollTop=0});if($('tout'))$('tout').onclick=()=>mettre(filtre);
+ f.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{hautListe=f.scrollTop;choisir(+b.dataset.s,true)})}
+let hautListe=0;
+
 /* ---- fiche */
 function copier(btn,txt){navigator.clipboard.writeText(txt).then(()=>{const o=btn.textContent;btn.textContent='Copié';setTimeout(()=>btn.textContent=o,1200)})}
 function fiche(){const p=D[choisi],f=$('fiche');if(!p){f.innerHTML='';return}f.scrollTop=0;
  const L=(s)=>D[s]?`<a href="#" data-s="${s}">${s} ${esc(nom(s))}</a>`:`<span class="doux">${s} inconnu${s%2?'e':''}</span>`,j=jumeaux(choisi);
- let h=vue==='croisements'?'<button id="retour" style="margin-bottom:14px">Revenir aux croisements</button>':'';
+ let h=vue==='croisements'||vue==='blocages'?`<button id="retour" style="margin-bottom:14px">Revenir aux ${vue}</button>`:'';
  h+=`<h2>${esc(nom(choisi))}</h2><div class="doux" style="margin-bottom:10px">sosa ${p.sosa} · génération ${p.gen}${p.metiers.length?' · '+esc(p.metiers.join(', ')):''}</div>`;
  h+=`<div>Père : ${L(2*choisi)}<br>Mère : ${L(2*choisi+1)}${choisi>1?`<br>Enfant : ${L(choisi>>1)}`:''}</div>`;
  if(j.length)h+=`<div class="double">Même personne que ${j.map(L).join(', ')} : deux branches se croisent ici. <a href="#" id="voirx">Voir le croisement</a></div>`;
@@ -211,6 +247,7 @@ function fiche(){const p=D[choisi],f=$('fiche');if(!p){f.innerHTML='';return}f.s
  if(p.prive)h+='<p class="doux">Personne vivante : dates et lieux masqués.</p>';
  else for(const k of [...EV3,'militaire']){const e=p.evs[k];if(!e||k==='mariage'&&p.sosa===1)continue;
   h+=`<div class="ev"><b>${NOMEV[k]}</b>${esc(e.date||'date ?')}, ${esc(e.lieu||'lieu ?')}<span class="pill p-${e.statut}">${TXT[e.statut]}</span>`;
+  const bl=blocage(k==='mariage'&&choisi%2?choisi-1:choisi,k);if(bl)h+=detailBloc(bl);
   for(const s of e.sources)h+=`<div class="src">[${s.niveau||'?'}] ${esc(s.texte)}${s.mention?' (mention)':''}${s.url?` — <a href="${esc(s.url)}" target="_blank" rel="noopener">ouvrir l’acte</a>`:''}${s.transcription?`<br><i>${esc(s.transcription)}</i>`:''}</div>`;
   h+='</div>'}
  if(p.notes.length)h+=`<ul class="notes">${p.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`;
@@ -219,7 +256,7 @@ function fiche(){const p=D[choisi],f=$('fiche');if(!p){f.innerHTML='';return}f.s
  f.innerHTML=h;
  f.querySelectorAll('[data-s]').forEach(a=>a.onclick=e=>{e.preventDefault();choisir(+a.dataset.s,true)});
  f.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>copier(b,b.dataset.c));
- if($('retour'))$('retour').onclick=()=>{panneauFiche=false;listeCroisements()};
+ if($('retour'))$('retour').onclick=()=>{panneauFiche=false;if(vue==='blocages'){listeBlocages();$('fiche').scrollTop=hautListe}else listeCroisements()};
  if($('voirx'))$('voirx').onclick=e=>{e.preventDefault();const q=idem(choisi);for(const strict of[true,false])for(let i=0;i<X.cas.length;i++){const k=X.cas[i].liens.findIndex(l=>l.communs.includes(q)||!strict&&(l.pere.includes(q)||l.mere.includes(q)));if(k>=0){cas=i;lien=k;panneauFiche=false;return aller('croisements')}}panneauFiche=false;aller('croisements')}}
 function todo(base){const L=[];for(const s in D){let k=+s;while(k>base)k>>=1;if(k!==base)continue;const p=D[s];
   for(const ev of p.a_faire){const e=p.evs[ev]||{};L.push([+s,ev,(e.date?0:2)+(e.lieu?0:1),p.gen])}}
@@ -228,7 +265,7 @@ function dansVue(s){let k=s,g=0;while(k>racine){k>>=1;g++}return k===racine&&g<n
 
 /* ---- navigation */
 function choisir(s,deplacer){choisi=s;if(vue==='eventail'){if(!dansVue(s))racine=deplacer?s>>Math.min(3,gen(s)):s;eventail()}
- else if(vue==='entier'){entier();if(deplacer)E.vers(s)}else panneauFiche=true;memoriser();fiche()}
+ else if(vue==='entier'||vue==='blocages'){panneauFiche=true;entier();if(deplacer)E.vers(s)}else panneauFiche=true;memoriser();fiche()}
 function aller(v){vue=v;memoriser();afficher(true)}
 function afficher(recadrer){const x=vue==='croisements';$('svg').style.display=x?'none':'';$('croix').hidden=!x;$('zone').classList.toggle('croisements',x);bulle();
  document.querySelectorAll('.onglets a[data-v]').forEach(a=>a.dataset.v===vue?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
@@ -240,14 +277,17 @@ function afficher(recadrer){const x=vue==='croisements';$('svg').style.display=x
  if(vue==='entier'){entier(recadrer);b('Branches',()=>{couleur='branches';aller2()},'Une couleur par grand-parent',couleur==='branches');b('Actes trouvés',()=>{couleur='actes';aller2()},'Nombre d’actes trouvés par personne',couleur==='actes');
   b('+',()=>E.zoom(1.5),'Zoomer');b('−',()=>E.zoom(1/1.5),'Dézoomer');b('Tout voir',()=>{E.cadre();E.rendre()},'Revenir à l’arbre entier');
   leg(couleur==='branches'?[4,5,6,7].filter(s=>D[s]).map(s=>[BR[s][1],`${esc(court(s))} (${Object.keys(D).filter(t=>branche(+t)===s).length})`]):VERTS.map((c,i)=>[c,i?`${i} acte${i>1?'s':''} sur 3`:'aucun acte']))}
- if(x){leg([['#1d6fd8','côté père'],['#c94a08','côté mère'],['#4b3f8f','ancêtres communs'],['#cdc8e6','autres croisements']]);croisements(recadrer);panneauFiche&&recadrer!=='garder'?listeCroisements():panneauFiche?fiche():listeCroisements()}else fiche()}
+ if(vue==='blocages'){entier(recadrer);b('+',()=>E.zoom(1.5),'Zoomer');b('−',()=>E.zoom(1/1.5),'Dézoomer');b('Tout voir',()=>{E.cadre();E.rendre()},'Revenir à l’arbre entier');
+  leg([...Object.entries(K.raisons).map(([k,t])=>[CB[k],t]),...(filtre?[['#eef1f5','hors du filtre']]:[['#cdd4dd','pas encore cherché'],['#eef1f5','rien ne manque']])])}
+ if(x){leg([['#1d6fd8','côté père'],['#c94a08','côté mère'],['#4b3f8f','ancêtres communs'],['#cdc8e6','autres croisements']]);croisements(recadrer);panneauFiche&&recadrer!=='garder'?listeCroisements():panneauFiche?fiche():listeCroisements()}else if(vue==='blocages'&&!panneauFiche)listeBlocages();else fiche()}
 const aller2=()=>{memoriser();afficher()};
 document.querySelectorAll('.onglets a[data-v]').forEach(a=>a.onclick=e=>{e.preventDefault();panneauFiche=false;aller(a.dataset.v)});
 $('noms').innerHTML=Object.values(D).map(p=>`<option value="${p.sosa} ${esc(nom(p.sosa))}">`).join('');
 $('q').addEventListener('change',e=>{const q=e.target.value.trim();if(!q)return;const n=parseInt(q);let s=D[n]?n:null;
  if(!s){const m=norm(q).split(/\s+/),t=Object.values(D).find(p=>{const n=norm(nom(p.sosa));return m.every(x=>n.includes(x))});s=t?.sosa}if(s){choisir(s,true);e.target.blur()}});
-addEventListener('keydown',e=>{if(/INPUT|BUTTON/.test(document.activeElement?.tagName)||vue==='eventail')return;const P=vue==='entier'?E:E2;if(e.key==='+'||e.key==='=')P.zoom(1.5);if(e.key==='-')P.zoom(1/1.5);if(e.key==='0'){P.cadre();P.rendre()}});
+addEventListener('keydown',e=>{if(/INPUT|BUTTON/.test(document.activeElement?.tagName)||vue==='eventail')return;const P=vue==='croisements'?E2:E;if(e.key==='+'||e.key==='=')P.zoom(1.5);if(e.key==='-')P.zoom(1/1.5);if(e.key==='0'){P.cadre();P.rendre()}});
 addEventListener('resize',()=>{if(vue==='eventail')eventail();else afficher(true)});addEventListener('hashchange',()=>{lire();afficher(true)});
 {const P=Object.values(D);let ok=0;for(const p of P)ok+=preuves(p);$('stat').textContent=`${P.length} ancêtres · registre du __DATE__`}
+if(!K)document.querySelector('[data-v=blocages]').remove();
 lire();panneauFiche=false;afficher(true);
 </script></body></html>

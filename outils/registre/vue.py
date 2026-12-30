@@ -1,6 +1,6 @@
 """Pages de l'arbre, régénérées après chaque modification du registre. Modèles HTML : outils/registre/pages/.
 
-arbre/arbre.html   éventail, arbre entier et croisements de branches ; fiche de la personne choisie et commande
+arbre/arbre.html   éventail, arbre entier, croisements de branches et blocages de la recherche ; fiche de la personne choisie et commande
                    à lancer pour chaque acte manquant (/chercher <sosa> <événement>), à copier dans Claude Code
 arbre/carte.html   carte animée des déplacements (registre/mouvements.py)
 arbre/version.js   version du registre : les pages ouvertes se rechargent seulement quand elle change
@@ -15,6 +15,7 @@ import re
 from pathlib import Path
 
 from registre import base as B
+from registre import blocages as K
 from registre import croisements as C
 from registre import lieux as L
 from registre import mouvements as M
@@ -88,7 +89,7 @@ def _json(d) -> str:
 
 
 def _version(reg: B.Registre) -> str:
-    h = hashlib.sha1(json.dumps([reg.fiches(), reg.lieux, C.declares(reg)], sort_keys=True, ensure_ascii=False).encode())
+    h = hashlib.sha1(json.dumps([reg.fiches(), reg.lieux, C.declares(reg), K.donnees(reg)], sort_keys=True, ensure_ascii=False).encode())
     for f in sorted(PAGES.iterdir()):
         h.update(f.read_bytes())
     return h.hexdigest()[:12]
@@ -113,8 +114,9 @@ def _page(reg: B.Registre, nom: str, remplacements: dict[str, str], dossier: Pat
 
 
 def ecrire(reg: B.Registre, dossier: Path | None = None, public: bool = False) -> Path:
-    """Page de l'arbre : éventail, arbre entier, croisements."""
-    return _page(reg, "arbre.html", {"/*DONNEES*/null": _json(donnees(reg)), "/*CROISEMENTS*/null": _json(C.analyser(reg))}, dossier, public)
+    """Page de l'arbre : éventail, arbre entier, croisements, blocages (notes de travail : absents de la version publique)."""
+    return _page(reg, "arbre.html", {"/*DONNEES*/null": _json(donnees(reg)), "/*CROISEMENTS*/null": _json(C.analyser(reg)),
+                                     "/*BLOCAGES*/null": _json(None if public else K.donnees(reg))}, dossier, public)
 
 
 # ====================================================================== carte animée
