@@ -54,10 +54,10 @@
     "conjoint": 397
   },
   "deces": {
-    "date": "1779",
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "arbre",
+    "date": "16 MAY 1779",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "arbre",
@@ -67,6 +67,17 @@
         "note": "validation de Laurent : vert : vérification à effectuer",
         "type_acte": "deces",
         "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1758-1790",
+        "vue": "182",
+        "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0/6210a3ba-2899-4bbc-b41a-8cb413f15e03",
+        "transcription": "« Claude joseph Boichot agé d'environ quarante ans est mort dans la communion des fidels le seize mai et a esté inhumé dans le cimetiere danjou le dix sept dud mois mil sept cent soixante dix neuf en presence des soussignés. » Signé Tyrode curé, J J Cartier vicaire, Jeannin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -79,10 +90,12 @@
   "notes": [
     "Fiche créée d'après l'arbre Excel de Laurent Dupin, à vérifier par les actes. Case : « BOICHOT Claude Joseph » (2026-12-22)",
     "Même jour, même paroisse : François Thomas Richard épouse Jeanne Françoise Boichot de Bief (mariage double entre les deux familles). (2026-12-24)",
-    "Baptême (piste 20 JUL 1736) : aucun registre de baptêmes de Dampjoux en ligne entre novembre 1726 et 1737. Décès (piste 1779) : BMS 1758-1790 (pcnsg1q5wzk0) en panne sur le site (erreur 500, réessayé le 24 DEC 2026). (2026-12-24)"
+    "Baptême (piste 20 JUL 1736) : aucun registre de baptêmes de Dampjoux en ligne entre novembre 1726 et 1737. Décès (piste 1779) : BMS 1758-1790 (pcnsg1q5wzk0) en panne sur le site (erreur 500, réessayé le 24 DEC 2026). (2026-12-24)",
+    "deces : date « 1779 » remplacée par « 16 MAY 1779 » (2026-12-29)",
+    "décès : aucun proche nommé, « environ quarante ans » pour 42 ans attendus ; l'année concorde avec l'Excel (1779) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

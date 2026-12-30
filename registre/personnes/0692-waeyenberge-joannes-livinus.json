@@ -8,9 +8,9 @@
   "mere": 1385,
   "naissance": {
     "date": "21 DEC 1730",
-    "lieu": "oosterzele-be",
-    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "oosterzele-xx",
+    "lieu_texte": "Oosterzele",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,15 +21,26 @@
         "transcription": "doop-akte, 21/12/1730, Oosterzele, p *** ; b3-p457-i9, doopkind, Joannes Livinus Wajenbergh ; vader, Egidius Wajenbergh ; moeder, Livina Lauwaers, conjuges ; getuige, Joannes Wajenbergh ; getuige, Livina Wajenbergh, Oosterzele parochie-registers b3-p457 | image : https://genealogie.arch.be/514/514_1075_000_02169_000/0_0458",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Oosterzele, registre paroissial, 514_1075_000_02169_000",
+        "vue": "0_0458",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02169_000/0_0458",
+        "transcription": "« Die 21 Xbris 1730 baptizatus est Joannes Livinus filius Egidii Waijenberge et Livinae Lauwaers conjugum susceperunt Joannes Waijenberge et Livina Waijenberge »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
   "bapteme": null,
   "mariage": {
     "date": "12 JAN 1760",
-    "lieu": "oosterzele-be",
-    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "oosterzele-xx",
+    "lieu_texte": "Oosterzele",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,8 +51,20 @@
         "transcription": "trouw-akte, 12/01/1760, Oosterzele, p *** ; b6-p144-i7, bruidegom, Joannes Livinus Waeyenbergh ; bruid, Joanna Maria Gillis ; getuige, Joannes Lauwaerts ; getuige, Catharina Gillis ; registrator, G. Jacobi, ita testor pastor in Oosterzeele, Oosterzele parochie-registers b6-p144 | image : https://genealogie.arch.be/514/514_1075_000_02170_000/0_0145",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Oosterzele, registre paroissial, 514_1075_000_02170_000",
+        "vue": "0_0145",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02170_000/0_0145",
+        "transcription": "« Die 12 Januarij 1760 Juncti sunt matrimonio Joannes Livinus Waeyenberge et Joanna Maria Gillis coram me infrascripto et Joanne Lauwaerts et Catharina Gillis testibus. G. Jacobi pastor in Oosterzeele »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 693
   },
   "deces": {
     "date": "16 MAR 1808",
@@ -73,5 +96,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

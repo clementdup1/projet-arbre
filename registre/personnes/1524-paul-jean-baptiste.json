@@ -15,19 +15,43 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": "27 JAN 1781",
-    "lieu": "aubencheul-au-bac-59",
-    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "date": "29 JAN 1726",
+    "lieu": "goeulzin-59",
+    "lieu_texte": "Goeulzin (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 019 R 022",
+        "vue": "68",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/l0mj76d4q3k5/84599071-6d0f-40be-bb3b-80f3901f28bb",
+        "transcription": "« … le vint neufe de janvier mille sept cent vint six … entre jean bapstiste pol d'une parte et de celle de goeulzin pour marie philippe dequeant d'autre parte … » ; bans aussi à Wasnes-au-Bac ; témoin Honoré Allard. Aucun parent ni âge. MyHeritage donnait 27 JAN 1781, impossible.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
     "conjoint": 1525
   },
   "deces": {
     "date": "19 MAR 1773",
     "lieu": "aubencheul-au-bac-59",
-    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Aubencheul-au-Bac (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 002",
+        "vue": "7",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/wzf96qh7v3gk/f7eed3a5-b366-49ec-87e5-107374aea956",
+        "transcription": "« L'an mil sept cent soixante treize le dix neuf mars est décédé Jean Baptiste Pol âgé de soixante douze ans environ et fut inhumé dans le cimetière de cette paroisse ». Ni parents ni conjointe nommés : identité par le nom, la date et la paroisse.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -35,9 +59,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Le mariage daté du 27 JAN 1781 (MyHeritage) est impossible : il est mort en 1773. Aubencheul n'a aucun registre en ligne de 1716 à 1736 ; Goeulzin mariages : vues 66-69 (vers 1725-1728) et 72-75 (1732-1736) restent à lire (BMS 1710-1801, 5 Mi 019 R 022). (2026-12-30) (2026-12-29)",
+    "mariage : date « 27 JAN 1781 » remplacée par « 29 JAN 1726 » (2026-12-29)"
+  ],
   "origine": {
     "myheritage": "I500440"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-29"
 }

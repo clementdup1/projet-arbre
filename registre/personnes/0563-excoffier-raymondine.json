@@ -4,13 +4,13 @@
   "nom": "Excoffier",
   "prenoms": "Raymondine",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 1126,
+  "mere": 1127,
   "naissance": {
-    "date": "22 APR 1723",
+    "date": "22 JUL 1723",
     "lieu": "talloires-74",
-    "lieu_texte": "Talloires, Haute-Savoie, France",
-    "statut": "arbre",
+    "lieu_texte": "Talloires (Haute-Savoie)",
+    "statut": "verifie",
     "sources": [
       {
         "type": "arbre",
@@ -20,6 +20,17 @@
         "note": "validation de Laurent : vert : vérification à effectuer",
         "type_acte": "naissance",
         "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 275 GG 1",
+        "vue": "52",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1430683/daogrp/0/52",
+        "transcription": "« Le vint deux juillet mille sept cent vint trois, est née et le même jour baptisée la Raymundine fille de Me Albert Excoffier et de la Jeanne Antoine Dubettier ses père et mère mariés » ; parrain Jean François Cardinal, notaire d'Annecy. « juillet » en interligne. L'arbre Excel disait 22 avril ; l'âge au décès (environ 62 ans en 1786) concorde.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
       }
     ]
   },
@@ -66,10 +77,13 @@
     "Baptême cherché à Talloires (GG 1, 1430683) : rien au 22 AVR 1723 ; vues 43-45 (mars-mai 1722) et 49-51 (févr.-juil. 1723) lues ; restent 46-48 et 1724 et après. (2026-12-24) (2026-12-24)",
     "Sépulture de 1786 : table de 4 E 206 (sépultures, f981b1162b54812ee35083ec16844b65, vue 2), Talloires : 1785 f° 189 [?], 1786 f° 225 [?], 1787 f° 313 [?] ; la vue 340 = Balmont, fin 1786. (2026-12-24)",
     "Sépulture du 15 JAN 1786 : 4 E 206, Talloires 1786 = f° 225 d'après la table ; f° 214 = vue 331, f° 260 = vue 400 : essayer les vues 340-375. (2026-12-24)",
-    "Environ 62 ans à son décès (JAN 1786) : compatible avec le 22 APR 1723 de l'arbre Excel. (2026-12-24)"
+    "Environ 62 ans à son décès (JAN 1786) : compatible avec le 22 APR 1723 de l'arbre Excel. (2026-12-24)",
+    "Talloires, EDEPOT 275 GG 1 : vues 54-57 (nov. 1723 à mai 1724) sans ce baptême en avril 1724. La piste est avril 1723, pas encore lue (avant la vue 54). (2026-12-29) (2026-12-29)",
+    "Correction : le 22 APR 1723 a bien été lu (vues 49-51, le 2026-12-24) sans ce baptême ; la note qui le disait « pas encore lu » est fausse. Restent les vues 46-48, 52-53 et l'après-mai 1724. (2026-12-29) (2026-12-29)",
+    "naissance : date « 22 APR 1723 » remplacée par « 22 JUL 1723 » (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-30"
 }

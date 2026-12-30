@@ -4,22 +4,36 @@
   "nom": "Guibert",
   "prenoms": "Jeanne Louise",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 3158,
+  "mere": 3159,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "5 MAR 1713",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG62",
+        "vue": "257",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/hzwc6v7sbq3g/43e5057a-a9c6-4db7-bff9-493210dc148f",
+        "transcription": "En latin : « Joanna Ludovica », fille de Joannes Guibert, hortulanus, et de Rosa Béchet, née et baptisée le même jour. (28 ans au mariage, dite 26.)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 1578
+  },
   "deces": {
     "date": "12 NOV 1783",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,6 +43,17 @@
         "transcription": "Louise Guibert, 70 ans, conjoint Jean Étienne Bataillard, décédé, maître entrepreneur. Témoins : Claude François Guenot, clerc ; Claude Étienne Grosrichard, fossoyeur",
         "type_acte": "deces",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG121",
+        "vue": "172",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/87kw1nxcmf9v/a072f101-dd30-490f-a958-5e8c1f61dbc9",
+        "transcription": "Louise Guibert, 70 ans, veuve de Jean Étienne Bataillard, morte le 12, inhumée le 14 novembre 1783.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -44,5 +69,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

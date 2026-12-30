@@ -9,9 +9,21 @@
   "naissance": {
     "date": "23 JUL 1666",
     "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Haynecourt (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012",
+        "vue": "8",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/1042df77-3b2b-4fb4-833f-f5c0ebe29223",
+        "transcription": "Baptême : « [Le] 23 [?] de juillet 1666 [fut baptisée] Marie Magdelaine […], fille de Toussaint et de Marguerite del Vigne [?] ; parrain et marraine Dominique du Breux [?] et Catherine Bernard. » Ligne de date partiellement dans l'ombre ; la place au registre concorde.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -31,10 +43,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Décès du 18 JAN 1740 absent des sépultures 1734-1741 (vue 56, rien entre le 26 DEC 1739 et février 1740). (2026-12-24)"
+    "Décès du 18 JAN 1740 absent des sépultures 1734-1741 (vue 56, rien entre le 26 DEC 1739 et février 1740). (2026-12-24)",
+    "Baptême probable en haut de la page droite, Haynecourt 5 Mi 013 R 012 vue 8 (« Magdelaine, fille de Toussaint et de Marguerite »), date non lue : à zoomer. (2026-12-30) (2026-12-29)"
   ],
   "origine": {
     "myheritage": "I500485"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

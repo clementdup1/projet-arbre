@@ -1,0 +1,18 @@
+[
+ {
+  "sosa": 4790,
+  "evenement": "naissance",
+  "date": "17 MAR 1652",
+  "lieu": "Beuvardes, Aisne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Aisne",
+   "cote": "5Mi1235 (1607-1679)",
+   "vue": "185",
+   "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/185",
+   "transcription": "« Jacques fils de Gilles Chappron et de Françoise Doulion a esté baptizé le dixseptiesme jour du mois de Mars mil six cens cinquante deux, le parrain Jacq[ues] Bossard, la marraine Marie Prosta »"
+  },
+  "note": "Nom et date concordent avec l'arbre en ligne ; les parents de Jacques ne sont pas nommés à son mariage (1678), où Gilles Chapron est dit « beau-père » de la mariée (ce qui peut désigner le père du marié). Accepter créerait Gilles Chapron (9580) et Françoise Doulion (9581)."
+ }
+]

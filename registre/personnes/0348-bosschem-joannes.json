@@ -16,9 +16,9 @@
   "bapteme": null,
   "mariage": {
     "date": "29 JUN 1784",
-    "lieu": "merelbeke-be",
-    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "merelbeke-xx",
+    "lieu_texte": "Merelbeke",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,8 +29,20 @@
         "transcription": "",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Merelbeke, registre paroissial, 514_1075_000_02009_000",
+        "vue": "0_0025",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02009_000/0_0025",
+        "transcription": "« 29 junii Joannes Bosschem ex Schelderode et Joanna Maria Baerens ex Merlebeke uterque sui juris factis tribus proclamationibus contraxerunt matrimonium coram me infrascripto et testibus Petro vander Schueren et Judoca Baerens »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 349
   },
   "deces": {
     "date": "14 JAN 1799",
@@ -69,10 +81,11 @@
   "autres_sources": [],
   "notes": [
     "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
-    "Prosapia p=25801 : https://www.prosapia.be/codigav2.php?p=25801 (2026-12-20)"
+    "Prosapia p=25801 : https://www.prosapia.be/codigav2.php?p=25801 (2026-12-20)",
+    "mariage : les époux signent d'une croix (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

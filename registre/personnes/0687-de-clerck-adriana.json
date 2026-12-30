@@ -14,7 +14,9 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 686
+  },
   "deces": {
     "date": "12 JUL 1724",
     "lieu": "dikkelvenne-be",
@@ -56,5 +58,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

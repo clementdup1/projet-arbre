@@ -1,0 +1,18 @@
+[
+ {
+  "sosa": 1528,
+  "evenement": "mariage",
+  "date": "6 FEB 1701",
+  "lieu": "Haynecourt, Nord, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Nord",
+   "cote": "5 Mi 013 R 012",
+   "vue": "82",
+   "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/b192b72a-3f7e-497a-b443-ecf02763ab46",
+   "transcription": "« Le 6e de febvrier [1701] furent mariez pierre antoine noë et marie catherine Ricque [?] tous deux de la paroisse d'haynecourt en presence d'andré Fabelle comme pasteur et de Nicodeme Caron et Jean Laurent »"
+  },
+  "note": "La femme de la fiche 1529 est Marie Catherine Cuvilier. À trancher par un baptême d'enfant (sosa 764) qui nomme la mère."
+ }
+]

@@ -8,9 +8,9 @@
   "mere": 1387,
   "naissance": {
     "date": "17 FEB 1730",
-    "lieu": "oosterzele-be",
-    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "oosterzele-xx",
+    "lieu_texte": "Oosterzele",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,16 +21,29 @@
         "transcription": "",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Oosterzele, baptêmes 1661-1731, 514_1075_000_02169_000",
+        "vue": "0_0452",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02169_000/0_0452",
+        "transcription": "« Die 17 februarij 1730 Sub conditione baptizata est Joanna Maria filia Rochi Gillis et Petronillae De Smet coniugum susceperunt Joannes Aelterman et Joanna Berlefant [?] »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 692
+  },
   "deces": {
     "date": "29 APR 1780",
-    "lieu": "oosterzele-be",
-    "lieu_texte": "Oosterzele, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "oosterzele-xx",
+    "lieu_texte": "Oosterzele",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -41,6 +54,17 @@
         "transcription": "overlijdensakte, 29/04/1780, Oosterzele, p *** ; b9-p8-i6, overledene, Joanna Gillis, +29-04-1780 ; tekst, circa horam decimam antemeridianam defuncta uxor Livini Waeyenberghe ; registrator, G. Jacobi, pastor in Oosterzeele | image : https://genealogie.arch.be/514/514_1075_000_02175_000/0_0008",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Oosterzele, registre paroissial, 514_1075_000_02175_000",
+        "vue": "0_0008",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02175_000/0_0008",
+        "transcription": "« die 29 aprilis circa horam decimam antemeridianam defuncta est Joanna Gillis uxor Livini Waeyenberghe. G: Jacobi pastor »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -51,10 +75,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=120855 : https://www.prosapia.be/codigav2.php?p=120855 (2026-12-20)"
+    "Prosapia p=120855 : https://www.prosapia.be/codigav2.php?p=120855 (2026-12-20)",
+    "décès : année non visible sur la page, reprise du relevé ; aucun âge (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

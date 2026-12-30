@@ -16,11 +16,23 @@
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "17 DEC 1768",
+    "lieu": "les-villards-sur-thones-74",
+    "lieu_texte": "Les Villards-sur-Thônes",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "Les Villards-sur-Thônes, double 4 E 4736 (1741-1769)",
+        "vue": "207",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/1637419/daogrp/0/207",
+        "transcription": "« Le dix sept decembre mille sept cent soixante huit est mort et le dix neuf a été enseveli dans le cimetiere de cette paroisse Jean françois Maitre Bazin agé d'environ soixante huit ans. »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,10 +42,11 @@
   "autres_sources": [],
   "notes": [
     "Père cité au mariage de sa fille Marie (Les Villards-sur-Thônes, 12 JUL 1763, EDEPOT 302 GG 2 vue 70) : des Villards-sur-Thônes, non dit défunt. (2026-12-24)",
-    "Piste Geneanet (niveau C, non vérifiée) : mort aux Villards le 17 DEC 1768 (josettev, marcfallet). (2026-12-25)"
+    "Piste Geneanet (niveau C, non vérifiée) : mort aux Villards le 17 DEC 1768 (josettev, marcfallet). (2026-12-25)",
+    "décès : aucun conjoint ni parent nommé ; né vers 1700. Original EDEPOT 302 GG 2 vue 249, page déchirée (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

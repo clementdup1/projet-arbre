@@ -20,9 +20,21 @@
   "deces": {
     "date": "9 MAY 1712",
     "lieu": "goeulzin-59",
-    "lieu_texte": "Goeulzin, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Goeulzin (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 019 R 022",
+        "vue": "79-80",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/l0mj76d4q3k5/ca979ba0-815e-4ff6-bb25-ebcbb95ef4c5",
+        "transcription": "« Le 9e de may 1712 est decedé marie du bal [du Val] aagée de 70 ans ou environ […] accompagné de Jean et Jean louys marchand ses enfans le 10 dudit mois. » Mari non nommé.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -34,5 +46,5 @@
   "origine": {
     "myheritage": "I500473"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-29"
 }

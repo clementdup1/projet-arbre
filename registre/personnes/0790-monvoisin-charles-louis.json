@@ -18,7 +18,7 @@
     "date": "26 JAN 1768",
     "lieu": "besancon-25",
     "lieu_texte": "Besançon, Doubs, France",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,6 +29,17 @@
         "transcription": "MONVOISIN Charles Louis, 32 ans, d'Arras, soldat, demeurant sur cette paroisse, illettré, fils de † Hubert et de TALAR Marie Jeanne ; NICOLE Marie, 31 ans, de Besançon Ste-Madeleine, illettrée, fille de Claude François, maître tailleur, et de † LAUDE Jeanne Louise. Témoins : NICOLE Claude François, père ; LANDRY Pierre, son beau-frère ; JEANMEURRE François, fripier ; ROSET Jean Jacques, vigneron. Congé absolu donné par le commandant du régiment Conty.",
         "type_acte": "mariage",
         "consulte_le": "2026-12-25"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG106, f° 9",
+        "vue": "17/207",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/znht7kqwpl95/0bf5a919-13bf-421c-bb59-3f0f97c8804d",
+        "transcription": "« le sieur Charles Louis Monvoissin agé d'environ trente deux ans fils d'Hubert Monvoissin deffunt et de Marie Jeanne Talar originaire d'Arras demeurant sur cette parroisse » ; « delle Marie Nicole agée d'environ trente un ans fille de Claude François Nicole maitre tailleur et de feüe Jeanne Louise Laude aussi de cette parroisse ». Témoins : Claude François Nicole, Pierre Landry beau-frère de l'épouse, François Jeanneuvre [?], Jean Jacques Rosel.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
     ],
     "conjoint": 791
@@ -36,8 +47,8 @@
   "deces": {
     "date": "24 DEC 1810",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -47,6 +58,17 @@
         "transcription": "Table : « Monvoisin Charles Louis, 24 [décembre] 1810 » (date de l'acte). Ni âge ni proche nommé dans la table ; nom et prénoms rares, vivant à 75 ans le 10 octobre 1809. Acte à lire aux Archives municipales de Besançon",
         "type_acte": "deces",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "1E591, décès 1810, acte n° 1014",
+        "vue": "344/380",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/c19tdfm7h4zx/5cb37435-18aa-4e7b-b54d-da6d8fc82812",
+        "transcription": "« Charles Louis Monvoisin ancien frippier veuf de Marie Nicole », « agé de soixante dix sept ans, né à Arras département du Pas de Calais », « fils de feu Hubert Monvoisin et de Marie Jeanne Talar [?] ».",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -55,7 +77,8 @@
   "metiers": [
     "propriétaire",
     "soldat",
-    "marchand"
+    "marchand",
+    "fripier"
   ],
   "residences": [],
   "indices": [],
@@ -69,5 +92,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

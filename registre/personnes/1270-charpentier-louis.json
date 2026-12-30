@@ -7,11 +7,23 @@
   "pere": 2540,
   "mere": 2541,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "4 DEC 1692",
+    "lieu": "cierges-02",
+    "lieu_texte": "Cierges (Aisne)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1165 (1676-1752)",
+        "vue": "53",
+        "url": "https://archives.aisne.fr/ark:/63271/vta765d490f20498d04/daogrp/0/53",
+        "transcription": "« Ce quatriesme de decembre est né et baptisé le cinquieme Louis fils de Sebastien Charpentier charon et de Marie Cheval, le parrein Charles Cheval fils de Jean Cheval ».",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -67,5 +79,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

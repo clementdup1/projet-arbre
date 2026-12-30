@@ -4,14 +4,26 @@
   "nom": "Blanchet",
   "prenoms": "Marie Marguerite",
   "sexe": "F",
-  "pere": null,
+  "pere": 9582,
   "mere": 9583,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 APR 1660",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes (Aisne)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1235 (1607-1679)",
+        "vue": "213",
+        "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/213",
+        "transcription": "Baptême : « Le 24 Apvril a esté baptisé marguerite fille Anthoine Blanchet, lieutenant à la justice de Buverde, et de marie frehat [ou Fressart] sa mere ; le parin Laurent Benois, la marine marguerite Rousseau ».",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -37,5 +49,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

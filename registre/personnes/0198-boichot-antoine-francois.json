@@ -10,7 +10,7 @@
     "date": "5 JAN 1774",
     "lieu": "dampjoux-25",
     "lieu_texte": "Dampjoux, Doubs, France",
-    "statut": "arbre",
+    "statut": "verifie",
     "sources": [
       {
         "type": "arbre",
@@ -20,6 +20,17 @@
         "note": "validation de Laurent : vert : vérification à effectuer",
         "type_acte": "naissance",
         "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1758-1790",
+        "vue": "135",
+        "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0/57bf21c2-f5ae-4a36-bcd0-7b3ae3a0670f",
+        "transcription": "« Antoine francois fils de claude joseph boichot et de la jeanne françoise richard sa femme est née et a été baptisé le cinq du mois de janvier de l'an mil sept cent soixante et quatorse ; le parain est claude francois simonin de poset et la maraine la jeanne marie jannin de la Derrier illitere. » Signé C f Simonin, B Nicolas curé de Danjoux. Marge : Bapt bief.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -90,10 +101,11 @@
     "Présent et témoin au mariage de sa fille (Dampjoux, 27 DEC 1836, vues 64-65), cultivateur à Dampjoux, 62 ans (né vers 1774) ; écrit « François Antoine » dans le texte et « Antoine François » parmi les témoins. (2026-12-22)",
     "Dit décédé dans l'acte de décès de sa fille (Dampjoux, 20 MAR 1849) : mort entre le 27 DEC 1836 et le 19 MAR 1849, sans doute après le 6 JUN 1840 (déclarant probable de la naissance d'Honorine). (2026-12-22)",
     "mariage : date « 13 MAR 1802 » remplacée par « 12 JAN 1802 » (2026-12-24)",
-    "22 nivôse an X = 12 janvier 1802 (Excel : 13 MAR 1802). (2026-12-24)"
+    "22 nivôse an X = 12 janvier 1802 (Excel : 13 MAR 1802). (2026-12-24)",
+    "son parrain, Claude François Simonin de Pozet, est le père de sa future femme (sosa 398) (2026-12-29)"
   ],
   "origine": {
     "myheritage": "I500328"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

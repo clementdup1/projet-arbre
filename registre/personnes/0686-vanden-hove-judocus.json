@@ -8,9 +8,9 @@
   "mere": 1373,
   "naissance": {
     "date": "14 JAN 1668",
-    "lieu": "dikkelvenne-be",
-    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "dikkelvenne-xx",
+    "lieu_texte": "Dikkelvenne",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,15 +21,26 @@
         "transcription": "doop-akte, 14/01/1668, Dikkelvenne, p *** ; b1-p208-i8, doopkind, Judocus Uytenhoven ; vader, Judocus Uytenhoven ; moeder, Judoca Paye, coniu. ; getuige, Judocus Serbruynts ; getuige, Margareta Uytenhoven | image : https://genealogie.arch.be/514/514_1075_000_01584_000/0_0209",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01584_000",
+        "vue": "0_0209",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01584_000/0_0209",
+        "transcription": "« [14 ?] januarii baptizatus est Judocus filius Judoci Uytenhove et Judocae Payes conjugum susceperunt Judocus S[…] et Margareta Uytenhoven »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
   "bapteme": null,
   "mariage": {
     "date": "24 AUG 1688",
-    "lieu": "dikkelvenne-be",
-    "lieu_texte": "Dikkelvenne, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "dikkelvenne-xx",
+    "lieu_texte": "Dikkelvenne",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,14 +51,26 @@
         "transcription": "trouw-akte, 24/08/1688, Dikkelvenne, p *** ; b1-p346-i1, bruidegom, Judocus Uytdenhove ; bruid, Adriana De Clerck ; tekst, Juncti s[un]t matr[imon]io ; getuige, Adrianus De Clerck ; getuige, Livinus Van Wettere, etc. | image : https://genealogie.arch.be/514/514_1075_000_01584_000/0_0346",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Dikkelvenne, registre paroissial, 514_1075_000_01584_000",
+        "vue": "0_0346",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01584_000/0_0346",
+        "transcription": "« Die 24 augusti Juncti sunt matrimonio Judocus Uytden hove et Adriana de Clerck testibus Adriano de Clerck et Livino van Wettere etc »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 687
   },
   "deces": {
     "date": "10 NOV 1740",
-    "lieu": "gavere-be",
-    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "gavere-xx",
+    "lieu_texte": "Gavere",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -58,6 +81,17 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Gavere, registre paroissial, 514_1075_000_01684_000",
+        "vue": "0_0078_r",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01684_000/0_0078_r",
+        "transcription": "« 10a 9bris 1740 obiit Judocus Vanden Hove vir aetatis suae 70 circiter annorum sepultus exequiis minimis in coemeterio »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -68,10 +102,13 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=186802 : https://www.prosapia.be/codigav2.php?p=186802 (2026-12-20)"
+    "Prosapia p=186802 : https://www.prosapia.be/codigav2.php?p=186802 (2026-12-20)",
+    "décès : épouse non nommée ; identité par le nom et l'âge (2026-12-29)",
+    "baptême : quantième en marge peu lisible (2026-12-29)",
+    "mariage : ni parents ni âge (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

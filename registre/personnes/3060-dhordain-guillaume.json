@@ -15,11 +15,23 @@
   },
   "bapteme": null,
   "mariage": {
-    "date": "4 JUN 1728",
+    "date": "4 JUN 1685",
     "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Haynecourt (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012",
+        "vue": "37",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/ad40e685-a88a-4f2d-a209-f3f87ee54500",
+        "transcription": "« Le 4 juin 1685 furent mariés Guillaume d'Hordain et Claire Galand d'Abbancourt […] Nicolas Laurent et Nicodème [?] Caron comme témoins. » MyHeritage donnait 4 JUN 1728 : année fausse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
     "conjoint": 3061
   },
   "deces": {
@@ -36,10 +48,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Mort avant le 15 OCT 1728 (sa femme Claire Galan y est dite veuve) : le décès du 5 OCT 1728 donné par MyHeritage n'est pas au registre (vue 47). Le mariage du 4 JUN 1728 n'y est pas non plus (vue 42) et ne convient pas à l'âge du couple. (2026-12-24)"
+    "Mort avant le 15 OCT 1728 (sa femme Claire Galan y est dite veuve) : le décès du 5 OCT 1728 donné par MyHeritage n'est pas au registre (vue 47). Le mariage du 4 JUN 1728 n'y est pas non plus (vue 42) et ne convient pas à l'âge du couple. (2026-12-24)",
+    "mariage : date « 4 JUN 1728 » remplacée par « 4 JUN 1685 » (2026-12-29)"
   ],
   "origine": {
     "myheritage": "I500508"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

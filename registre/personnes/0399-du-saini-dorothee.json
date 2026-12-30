@@ -4,8 +4,8 @@
   "nom": "Du Saini",
   "prenoms": "Dorothée",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 798,
+  "mere": 799,
   "naissance": {
     "date": null,
     "lieu": null,
@@ -14,7 +14,9 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 398
+  },
   "deces": {
     "date": null,
     "lieu": null,
@@ -29,10 +31,12 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Mère citée au mariage de sa fille Généreuse Simonin (sosa 199), Dampjoux, 12 JAN 1802 ; nom de lecture douteuse : « du Saini » ou « Sauni » [?]. (2026-12-24)"
+    "Mère citée au mariage de sa fille Généreuse Simonin (sosa 199), Dampjoux, 12 JAN 1802 ; nom de lecture douteuse : « du Saini » ou « Sauni » [?]. (2026-12-24)",
+    "Nom lu « du Sauci » dans six actes de Dampjoux (1762-1774), et non « Du Saini ». Une sœur, Anne, épouse Julien Joseph Racine le 21 JUN 1763 (vue 56) : mêmes parents. (2026-12-29) (2026-12-29)",
+    "Baptême sans doute perdu : pas de baptêmes de Dampjoux en ligne entre novembre 1726 et 1737, et sa mère avait environ 45 ans en 1737. (2026-12-29) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

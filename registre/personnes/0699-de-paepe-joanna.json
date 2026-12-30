@@ -14,7 +14,9 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 698
+  },
   "deces": {
     "date": "14 AUG 1801",
     "lieu": "merelbeke-be",
@@ -46,5 +48,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

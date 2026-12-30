@@ -9,9 +9,21 @@
   "naissance": {
     "date": "16 APR 1703",
     "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Haynecourt (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012",
+        "vue": "88",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/dbbc9e2f-b7ca-4986-bf49-dcc0688d7187",
+        "transcription": "Baptême en latin, « decima sexta aprilis » 1703 : Maria Aldegondis, fille légitime de Jacobus Delaporte et Maria Magdalena Wagon. Date de naissance non donnée.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -46,5 +58,5 @@
   "origine": {
     "myheritage": "I500443"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

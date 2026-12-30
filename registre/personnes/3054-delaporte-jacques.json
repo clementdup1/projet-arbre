@@ -17,9 +17,21 @@
   "mariage": {
     "date": "19 FEB 1702",
     "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": [],
+    "lieu_texte": "Haynecourt (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012",
+        "vue": "84",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/d67b95c8-2185-4d89-a214-733e4d91b496",
+        "transcription": "En latin, « decima nona februarii » 1702 : mariage de Jacobus Delaporte et Maria Magdalena Wagon. Aucun parent nommé ; témoins sans parenté ; curé Petrus Dollé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
     "conjoint": 3055
   },
   "deces": {
@@ -39,5 +51,5 @@
   "origine": {
     "myheritage": "I500484"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-29"
 }

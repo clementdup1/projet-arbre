@@ -9,8 +9,8 @@
   "naissance": {
     "date": "31 MAY 1766",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -20,6 +20,17 @@
         "transcription": "Jean Antoine Simonin, fils de François Xavier, perruquier, et de Jeanne Claude Bataillard. Parrain : Claude Antoine Simonin, grand-père ; marraine : Jeanne Louise Bataillard, grand-mère",
         "type_acte": "naissance",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG104",
+        "vue": "94/229",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/st19w4fhd8cx/c92acfb6-68fd-4463-9ae5-92c5f207aa3b",
+        "transcription": "« Jean Antoine fils de François Xavier Simonin perruquier & de Jeanne Claude Bataillard », né et baptisé le 31 mai. Parrain Claude Antoine Simonin grand-père, marraine Jeanne Louise Bataillard grand-mère. La mère est dite « Jeanne Claude » (« Anne Claude » en 1765 et 1790).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -28,7 +39,7 @@
     "date": "18 MAY 1790",
     "lieu": "besancon-25",
     "lieu_texte": "Besançon, Doubs, France",
-    "statut": "releve",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -39,6 +50,17 @@
         "transcription": "SIMONIN Jean Antoine, 24 ans, de Besançon Ste-Madeleine, fils de † François Xavier, cabaretier, et de BATAILLARD Anne Claude ; MONVOISIN Marie, 20 ans, de Besançon Ste-Madeleine, fille de Charles Louis, marchand, et de NICOLE Marie. Témoins : BERLY Jean Marie, DUCAT Adrien, BATAILLARD Claude.",
         "type_acte": "mariage",
         "consulte_le": "2026-12-25"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG128",
+        "vue": "77/191",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/1rw9mtczvkh7/7351a65a-a9bd-48d9-9d70-ed1696daf672",
+        "transcription": "« Jean Antoine Simonin agé de vingt quatre ans de cette paroisse fils de feu François Xavier Simonin cabartier et d'Anne Claude Bataillard » ; « Marie Monvoisin agée de vingt ans de cette paroisse fille de Charles Louis Monvoisin marchand et de Marie Nicole ».",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
     ],
     "conjoint": 395
@@ -69,5 +91,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

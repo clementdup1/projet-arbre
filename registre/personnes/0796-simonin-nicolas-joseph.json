@@ -1,0 +1,73 @@
+{
+  "sosa": 796,
+  "generation": 9,
+  "nom": "Simonin",
+  "prenoms": "Nicolas Joseph",
+  "sexe": "M",
+  "pere": 1592,
+  "mere": 1593,
+  "naissance": {
+    "date": "23 JUN 1702",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BS 1680-1726",
+        "vue": "36",
+        "url": "https://archives.doubs.fr/ark:/25993/hfrpc52qm7bg/ce3e2ca5-dfe7-4e98-b4c0-b00191dc5dcc",
+        "transcription": "« Nicolaus Josephus filius Nicolai Simonin de Noirefontaine, & Mariae helena Voisard eius uxoris natus & Baptizatus fuit die vigesima tertia mensis Junij anno Dni millesimo septingentesimo secundo ; eius susceptores fuerunt Nicolaus Vauterin de Dambelin et Anna du Bail uxor Joannis Petri Cuvier de Villers. »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JUN 1728",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, M 1680-1730",
+        "vue": "37",
+        "url": "https://archives.doubs.fr/ark:/25993/nj4lh18xtmwq/bbfb9442-dc28-4503-b328-1f3c3e7ec46e",
+        "transcription": "« Praemissis denuntiationibus necessariis servatâ sacri concilii Tridentini formâ, in Ecclesiâ Sti Georgii de Danjour, die octavâ mensis junii celebratum est matrimonium inter nicolaum Josephum Simonin de poset et claudiam mariam franciscam Richard de bye, praesentibus testibus nicolao Simonin, claudio francisco Richard de bye, joanne Caesareo petitot, Claudio francisco noirot petro Josepho Richard. J. C. Taillard parocho de Danjour. »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
+    "conjoint": 797
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père cité « feu Nicolas Joseph Simonin … de Poset » au mariage de son fils (Dampjoux, 23 NOV 1762) ; mort avant cette date (2026-12-29)",
+    "année non écrite dans l'acte : 1728 déduit du visa du 10 avril 1728 qui précède et de l'acte suivant (27 SEP 1728) (2026-12-29)",
+    "naissance : seul Nicolas Joseph Simonin baptisé à Dampjoux de 1697 à 1706 (vues 23-46) ; dit « de Pozet » en 1728, comme son frère probable Pierre François (baptisé le 30 OCT 1699, marié « de Poset » le 7 JAN 1722) (2026-12-29)",
+    "Autres enfants à Dampjoux : Claude Ignace, 1743 (BMS 1737-1757, vue 62), Jeanne Marie, 24 MAR 1747 (vue 107). Mort entre 1746 et le 23 NOV 1762 ; pas dans les vues 3-107. (2026-12-29) (2026-12-29)",
+    "Décès très probable, à trancher : « Joseph Simonin de Poset », laboureur, environ 60 ans, mort le 25 APR 1760 (Dampjoux BMS 1758-1790, vue 27). Seul candidat d'avril 1751 au 23 NOV 1762 (registres lus en entier). JSON : registre/propositions/sosa_796_deces.json. (2026-12-29) (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

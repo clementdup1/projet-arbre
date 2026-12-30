@@ -9,9 +9,21 @@
   "naissance": {
     "date": "2 JAN 1672",
     "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Haynecourt (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012",
+        "vue": "11",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/13fc7f3c-61f5-4d4c-ac35-f6004208c54f",
+        "transcription": "Baptême : « Le 2 de l'an 1672 fut baptisé Pierre Antoine Noé, fils de [Jean, prénom pâle] et de Laurence d'Hordain ; parrain et marraine Guillaume Caron et Marguerite d'Hordain. »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -47,9 +59,11 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Mariage à voir : « Pierre Antoine Noë et Marie Catherine Ricque [?] », Haynecourt, 6 FEB 1701 (vue 82), alors que la femme est dite Cuvilier sur la fiche 1529 : homonyme, premier mariage ou erreur ? Voir registre/propositions/sosa_1528_mariage.json. (2026-12-30) (2026-12-29)"
+  ],
   "origine": {
     "myheritage": "I500494"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

@@ -18,11 +18,23 @@
     "voir": 2510
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "31 MAR 1728",
+    "lieu": "quarre-les-tombes-89",
+    "lieu_texte": "Quarré-les-Tombes",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Yonne",
+        "cote": "Quarré-les-Tombes, 5 Mi 693/6 (1720-1737)",
+        "vue": "90",
+        "url": "https://archives.yonne.fr/ark:/56431/vta5346599dd48fd/daogrp/0/90",
+        "transcription": "« Le premier avril a été inhumé le corps d'anne Bachelin des granges décédée d'hier agée de soixante et quinze ans et ce en présence de Damas Bourdillat [?] de la [Tronlais ?], et d'ignace Boulard [?] des granges qui ne signent enquis. De pampelune curé »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -33,10 +45,11 @@
   "notes": [
     "Mère citée au baptême de sa fille Marguerite (Marigny-l'Église, 24 DEC 1679, 4 E 157/1 vue 140). (2026-12-25)",
     "Piste Geneanet (niveau C, non vérifiée) : morte à Quarré-les-Tombes le 1 APR 1728 (5 Mi 693/6, 90/232) (dlhermitte1). (2026-12-25)",
-    "25 ans en juillet 1678, donc née vers 1653. (2026-12-25)"
+    "25 ans en juillet 1678, donc née vers 1653. (2026-12-25)",
+    "décès : inhumée le 1er avril ; année 1728 d'après le registre (vue 89 : janvier à mars 1728) ; mari et parents non nommés (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

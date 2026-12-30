@@ -1,0 +1,18 @@
+[
+ {
+  "sosa": 2526,
+  "evenement": "naissance",
+  "date": "5 FEB 1646",
+  "lieu": "Saint-André-en-Morvan, Nièvre, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Nièvre",
+   "cote": "Saint-André-en-Morvan, 4 E 229/1",
+   "vue": "18/345",
+   "url": "https://archives.nievre.fr/ark:/60877/6mrldv3fj0gk/91ddc4a8-2bca-418d-9d72-1cc1458e79b9",
+   "transcription": "« Andre fils de Pierre Rapideau [?] Pindon et de Reyne [… lecture incertaine] sa femme […] a esté baptizé ce cinquiesme jour de feburier 1646 » ; parrain [Edme ?] fils de Jean [même nom] Pindon, marraine Jeanne [même nom]."
+  },
+  "note": "Date = piste Geneanet. Baptême au 5 FEB 1646 (la piste disait « né le ») ; patronyme à confirmer (Rappeneau ?) et aucun lien avec le mort de Domecy (1721)."
+ }
+]

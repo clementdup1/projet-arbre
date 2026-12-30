@@ -16,9 +16,9 @@
   "bapteme": null,
   "mariage": {
     "date": "26 JUL 1744",
-    "lieu": "mater-be",
-    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "mater-xx",
+    "lieu_texte": "Mater",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,8 +29,20 @@
         "transcription": "",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, registre paroissial, 517_0900_000_00266_000",
+        "vue": "0_0612_r",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00266_000/0_0612_r",
+        "transcription": "« 26 julii 1744 praevia dispensatione in tribus proclamationibus ac praestito consueto juramento contraxerunt matrimonium coram me infrascripto pastore Joannes de Bock et Anna Catharina Vander Donckt, testibus Petro Blommaert et Petro Francisco Vanden Hasselvelde. J.B. Schrijvers pastor in Maetere »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 651
   },
   "deces": {
     "date": null,
@@ -46,10 +58,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=482196 : https://www.prosapia.be/codigav2.php?p=482196 (2026-12-20)"
+    "Prosapia p=482196 : https://www.prosapia.be/codigav2.php?p=482196 (2026-12-20)",
+    "mariage : épouse dite « Anna Catharina » ; aucun parent (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

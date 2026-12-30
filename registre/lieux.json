@@ -53,7 +53,8 @@
     "code_dep": "59",
     "pays": "France",
     "variantes": [
-      "Aubencheul-au-Bac, Nord, France"
+      "Aubencheul-au-Bac, Nord, France",
+      "Aubencheul-au-Bac (Nord)"
     ],
     "details": [],
     "geo": [
@@ -116,7 +117,9 @@
     "variantes": [
       "Beuvardes, Aisne, France",
       "Beuvardes, Aisne, Hauts-De-France, France",
-      "Beuvardes, Aisne, Hauts-de-France, France"
+      "Beuvardes, Aisne, Hauts-de-France, France",
+      "Beuvardes",
+      "Beuvardes (Aisne)"
     ],
     "details": [],
     "geo": [
@@ -292,7 +295,8 @@
     "pays": "France",
     "variantes": [
       "Cierges, Aisne, Hauts-de-France, France",
-      "Cierges, Aisne, France"
+      "Cierges, Aisne, France",
+      "Cierges (Aisne)"
     ],
     "details": [],
     "geo": [
@@ -524,7 +528,8 @@
     "variantes": [
       "Fresnes-en-Tardenois, Aisne, France",
       "Fresnes-en-Tardenois, Aisne, Hauts-de-France, France",
-      "Fresnes en Tardenois, Aisne, France"
+      "Fresnes en Tardenois, Aisne, France",
+      "Fresnes-en-Tardenois (Aisne)"
     ],
     "details": [],
     "geo": [
@@ -565,7 +570,8 @@
     "code_dep": "59",
     "pays": "France",
     "variantes": [
-      "Goeulzin, Nord, France"
+      "Goeulzin, Nord, France",
+      "Goeulzin (Nord)"
     ],
     "details": [],
     "geo": [
@@ -669,7 +675,8 @@
     "pays": "France",
     "variantes": [
       "Haynecourt, Nord, France",
-      "Haynecourt"
+      "Haynecourt",
+      "Haynecourt (Nord)"
     ],
     "details": [],
     "geo": [
@@ -2117,7 +2124,7 @@
       "Faux-Lucquy, Ardennes, France"
     ],
     "details": [],
-    "geo_echec": "2026-12-29"
+    "geo_echec": "2026-12-30"
   },
   "auboncourt-vauzelles-08": {
     "id": "auboncourt-vauzelles-08",
@@ -2188,7 +2195,8 @@
     "pays": "France",
     "variantes": [
       "Les Granges, Talloires, Haute-Savoie, France",
-      "Talloires, Haute-Savoie, France"
+      "Talloires, Haute-Savoie, France",
+      "Talloires (Haute-Savoie)"
     ],
     "details": [],
     "geo": [
@@ -2540,7 +2548,7 @@
       "Gros Fahys, Belgique"
     ],
     "details": [],
-    "geo_echec": "2026-12-29"
+    "geo_echec": "2026-12-30"
   },
   "tournans-25": {
     "id": "tournans-25",
@@ -2789,7 +2797,8 @@
     "code_dep": "89",
     "pays": "France",
     "variantes": [
-      "Quarré-les-Tombes, Yonne, France"
+      "Quarré-les-Tombes, Yonne, France",
+      "Quarré-les-Tombes"
     ],
     "details": [],
     "geo": [
@@ -2849,7 +2858,8 @@
     "code_dep": "74",
     "pays": "France",
     "variantes": [
-      "Les Villards-sur-Thônes, Haute-Savoie, France"
+      "Les Villards-sur-Thônes, Haute-Savoie, France",
+      "Les Villards-sur-Thônes"
     ],
     "details": [],
     "geo": [
@@ -3173,6 +3183,126 @@
     "geo": [
       50.2893,
       2.7679
+    ]
+  },
+  "gavere-xx": {
+    "id": "gavere-xx",
+    "commune": "Gavere",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Gavere"
+    ],
+    "details": [],
+    "geo": [
+      50.9293,
+      3.68635
+    ]
+  },
+  "dikkelvenne-xx": {
+    "id": "dikkelvenne-xx",
+    "commune": "Dikkelvenne",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Dikkelvenne"
+    ],
+    "details": [],
+    "geo": [
+      50.91767,
+      3.68945
+    ]
+  },
+  "merelbeke-xx": {
+    "id": "merelbeke-xx",
+    "commune": "Merelbeke",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Merelbeke"
+    ],
+    "details": [],
+    "geo": [
+      50.99429,
+      3.74591
+    ]
+  },
+  "oosterzele-xx": {
+    "id": "oosterzele-xx",
+    "commune": "Oosterzele",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Oosterzele"
+    ],
+    "details": [],
+    "geo": [
+      50.93615,
+      3.7941
+    ]
+  },
+  "mater-xx": {
+    "id": "mater-xx",
+    "commune": "Mater",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Mater"
+    ],
+    "details": [],
+    "geo": [
+      50.8429,
+      3.66365
+    ]
+  },
+  "zingem-xx": {
+    "id": "zingem-xx",
+    "commune": "Zingem",
+    "departement": null,
+    "code_dep": null,
+    "pays": null,
+    "variantes": [
+      "Zingem"
+    ],
+    "details": [],
+    "geo": [
+      50.90393,
+      3.65379
+    ]
+  },
+  "orchamps-vennes-25": {
+    "id": "orchamps-vennes-25",
+    "commune": "Orchamps-Vennes",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Orchamps-Vennes, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.109,
+      6.5122
+    ]
+  },
+  "vyt-les-belvoir-25": {
+    "id": "vyt-les-belvoir-25",
+    "commune": "Vyt-lès-Belvoir",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "pays": "France",
+    "variantes": [
+      "Vyt-lès-Belvoir, Doubs, France"
+    ],
+    "details": [],
+    "geo": [
+      47.3483,
+      6.6281
     ]
   }
 }

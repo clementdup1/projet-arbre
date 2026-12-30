@@ -1,0 +1,57 @@
+{
+  "sosa": 3166,
+  "generation": 11,
+  "nom": "Laude",
+  "prenoms": "Claude François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "26 JUN 1695",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG57",
+        "vue": "107",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/wv96q2t5srmn/d4dc7a3f-dc61-4f40-ad33-6314c5e7bed1",
+        "transcription": "En latin : Claudius Franciscus Laude et Catharina Fusier, de la paroisse, consentement des parents (non nommés). Témoins : Jean Baptiste Laude frère de l'époux, Estienne Sergent cousin de l'épouse.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
+    "conjoint": 3167
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père de sosa 1583 : son baptême (Besançon, Ste-Madeleine, 13 NOV 1701, GG59) ; il signe (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

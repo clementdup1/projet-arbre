@@ -1,0 +1,63 @@
+{
+  "sosa": 799,
+  "generation": 9,
+  "nom": "Gauthier",
+  "prenoms": "Marie Antoine",
+  "sexe": "F",
+  "pere": 1598,
+  "mere": 1599,
+  "naissance": {
+    "date": "2 JAN 1693",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BS 1680-1726",
+        "vue": "15",
+        "url": "https://archives.doubs.fr/ark:/25993/hfrpc52qm7bg/179aff8e-bfe0-4337-817c-d776d812ff62",
+        "transcription": "« Maria Antonia filia Laurentij Gauthier de Daniour & Blasiae Degoy eius uxoris Commorantiu[m] a Noirefontaine nata fuit die secunda Januarij anno Dni millesimo sexcentesimo nonagesimo tertio & die tertia eorumdem mensis & anni Baptizata fuit, cuius susceptores fuerunt Claudius Cuvie de villers & Maria Antonia Simonin de Noirefontaine. »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "2 MAY 1768",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1758-1790",
+        "vue": "93",
+        "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0/a26309cb-b915-4aa7-a174-0f683115a5ed",
+        "transcription": "« La marie antoine gauthier veuve de fut jeanbaptiste du sauci de liebvillers agée de soixante et seize ans est morte dans la co[mmun]ion des fideles le second du mois de mai et a été enterré le trois, de l'an mil sept cent soixante huit en presence de jean george cuvier et d'aubin francois choffot de danjoux. »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère citée au mariage de sa fille (Dampjoux, 23 NOV 1762) ; de Liebvillers (2026-12-29)",
+    "naissance : 75 ans à son décès en 1768 (dite 76) (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

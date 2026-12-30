@@ -1,0 +1,38 @@
+{
+  "sosa": 4831,
+  "generation": 12,
+  "nom": "Martel",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Marie Dehu à son baptême (Fresnes, 8 DEC 1658). Un Nicolas Blin est dit « beau-père » de la mariée en 1677 : remariage à vérifier. Une Marie Martel est aussi la femme de Simon Blin (sosa 5073) : ne pas confondre sans acte. (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

@@ -7,11 +7,23 @@
   "pere": 1198,
   "mere": 1199,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "28 FEB 1732",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "Beuvardes, 5Mi1159 (1722-1753)",
+        "vue": "74",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/74",
+        "transcription": "« Le 28 fevrier 1732 a esté Baptizée par moy curé Soussigné Marie Françoise née du meme jour fille de Pierre Le Vaseur et de Françoise Louvet ses pere et mere de legitime mariage le parain pierre lenclume et la Mareine antoinette Charpentier qui a declaré ne sçavoir signer. »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -53,5 +65,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

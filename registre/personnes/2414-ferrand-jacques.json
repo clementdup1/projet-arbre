@@ -4,7 +4,7 @@
   "nom": "Ferrand",
   "prenoms": "Jacques",
   "sexe": "M",
-  "pere": null,
+  "pere": 4828,
   "mere": null,
   "naissance": {
     "date": null,
@@ -14,7 +14,26 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "date": "19 OCT 1677",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois (Aisne)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "66",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/66",
+        "transcription": "« Ce dixneufviesme Octobre […] mariage […] entre Jaques Ferrand agé de vingt quatre ans ou environ manouvrier demt à Villers & Marie Dehuz agée de dixneuf ans veufve en premieres nopces de feu guillaume Duflos tailleur d'habits demt à fresnes, pns Estienne ferrand […] Pere dud contractant, Adrien ferrand frere […] Nicolas Blin […] beau pere [mot taché] delad contractante, & Simon Dehuz oncle ». Année non écrite dans l'acte : 1677 d'après la place au registre et une annotation au baptême de la mariée.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
+    "conjoint": 2415
+  },
   "deces": {
     "date": null,
     "lieu": null,
@@ -30,10 +49,11 @@
   "autres_sources": [],
   "notes": [
     "Père cité au baptême d'Anne Ferrand (Fresnes, 27 JAN 1685, 5Mi1175 vue 89) : manouvrier. Piste Geneanet (levistrejp) : 1654-1723. (2026-12-25)",
-    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : mariage 19 OCT 1677 à Fresnes, fils d'Étienne Ferrand et de Marguerite Sottin. (2026-12-25)"
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : mariage 19 OCT 1677 à Fresnes, fils d'Étienne Ferrand et de Marguerite Sottin. (2026-12-25)",
+    "Environ 24 ans en 1677 : né vers 1653. Frère Adrien Ferrand, cousin germain François Ferrand. (2026-12-30) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

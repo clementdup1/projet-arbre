@@ -1,0 +1,39 @@
+{
+  "sosa": 3152,
+  "generation": 11,
+  "nom": "Symonin",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père de sosa 1576 à son baptême (Orchamps-Vennes, 8 JUN 1715) (2026-12-29)",
+    "Autre enfant : Nicole Thérèse, baptisée à Orchamps-Vennes le 1 NOV 1709 (B 1688-1736, vue 30). Mariage avant 1709 non repéré par les marges de M 1688-1736 (zk07gl96wbtx, vues 17-28). (2026-12-29) (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

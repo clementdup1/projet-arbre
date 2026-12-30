@@ -1,0 +1,41 @@
+{
+  "sosa": 3157,
+  "generation": 11,
+  "nom": "Vyotte",
+  "prenoms": "Claudine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 3156
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "père ou mère nommé au mariage de son enfant (Besançon, Ste-Madeleine, 23 JAN 1742, GG80) (2026-12-29)",
+    "De Rosières (Rosières-sur-Barbèche) à son mariage en 1702 ; les registres en ligne n'y commencent qu'en 1769. (2026-12-29) (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

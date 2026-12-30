@@ -9,9 +9,21 @@
   "naissance": {
     "date": "28 FEB 1667",
     "lieu": "haynecourt-59",
-    "lieu_texte": "Haynecourt, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Haynecourt (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012",
+        "vue": "8",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/1042df77-3b2b-4fb4-833f-f5c0ebe29223",
+        "transcription": "« Le dernier de febvrier 1667 fut baptisée Marie Catherine Herbert fille de Nicolas et de Barbe Wagon », parrain Guillaume Caron.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -34,5 +46,5 @@
   "origine": {
     "myheritage": "I500467"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-29"
 }

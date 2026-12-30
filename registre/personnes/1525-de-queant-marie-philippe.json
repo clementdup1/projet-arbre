@@ -20,9 +20,21 @@
   "deces": {
     "date": "3 MAR 1781",
     "lieu": "aubencheul-au-bac-59",
-    "lieu_texte": "Aubencheul-au-Bac, Nord, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Aubencheul-au-Bac (Nord)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 002",
+        "vue": "41",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/wzf96qh7v3gk/900c05da-d8ca-414c-941a-f585b3a903c3",
+        "transcription": "« L'an mil sept cent quatre vingt un le trois mars est décédée Marie Philippe Quéant âgée de quatre vingt ans environ et fut inhumée ». Ni conjoint ni parents nommés : identité par le nom, la date et la paroisse.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,9 +42,12 @@
   "residences": [],
   "indices": [],
   "autres_sources": [],
-  "notes": [],
+  "notes": [
+    "Baptême de 1704 à Goeulzin : impossible en ligne, le registre commence en 1710. (2026-12-30) (2026-12-29)",
+    "Frère probable Pierre Hugue, baptisé à Goeulzin le 21 JUL 1720 (Jean Charles de Queant x Marie Élisabeth Marchand), vue 22, lu sans zoom. (2026-12-30) (2026-12-29)"
+  ],
   "origine": {
     "myheritage": "I500441"
   },
-  "maj_le": "2026-12-19"
+  "maj_le": "2026-12-29"
 }

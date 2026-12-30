@@ -4,22 +4,53 @@
   "nom": "Bataillard",
   "prenoms": "Jean Étienne",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 3156,
+  "mere": 3157,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 DEC 1715",
+    "lieu": "vyt-les-belvoir-25",
+    "lieu_texte": "Vyt-lès-Belvoir, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Vyt-lès-Belvoir, B 1670-1738",
+        "vue": "76",
+        "url": "https://archives.doubs.fr/ark:/25993/2bhqxkvz6pn8/6c978c11-8ff6-4f3e-a509-057a4e5874e3",
+        "transcription": "« Joannes Stephanus filius Petri Francisci Bataillard Claudy [et Claudiae Vuiot coniugum de Vit, ajouté par renvoi] natus die vigesima quarta et baptisatus fuit die vigesima quinta Decembris anno Domini millesimo septingentesimo decimo quinto » ; parrain Claudius Stephanus Becoulet de Vernois, marraine Joanna Francisca Bataillard de Vit.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "date": "23 JAN 1742",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG80, lot 1",
+        "vue": "15/215",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/0r7cb2gn65md/484fe424-4f44-4665-a89d-af3fc2b24430",
+        "transcription": "Jean Estienne Bataillard, tailleur de pierre, 25 ans, de la paroisse « de Vy [?] les Belvois », fils de Pierre François Bataillard, tailleur de pierre, et de Claudine Vyotte ; Louise Guibert, 26 ans, fille de Jean Guibert, jardinier, et de Rose Beschet. Il signe.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
+    "conjoint": 1579
+  },
   "deces": {
     "date": "15 DEC 1780",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,6 +60,17 @@
         "transcription": "Jean Étienne Bataillard, 64 ans, maître entrepreneur, conjoint Louise Guibert",
         "type_acte": "deces",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG118",
+        "vue": "181/188",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/s8p6n15lfkjq/a25c6845-4b66-426d-9b13-86f2f486ee83",
+        "transcription": "« Jean Etienne Bataillard maître entrepreneur », 64 ans, époux de Louise Guibert, mort le 15, inhumé le 16 décembre 1780.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -43,10 +85,11 @@
   "autres_sources": [],
   "notes": [
     "père d'Anne Claude Bataillard, tailleur de pierre : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine), témoin (2026-12-28)",
-    "autres enfants, d'après des relevés CEGFC de Ste-Madeleine : Gabrielle, 33 ans, mariée le 22 JAN 1782 à Antoine Maigrot, tailleur de pierre (cm/22945 ; le père y est dit « Jean Antoine », écart) ; Joseph, 20 ans, marié le 19 OCT 1773 à Claudinette Rigaud (cm/21963) ; Gaspard, témoin en 1765 ; Claude, témoin en 1782 et 1790 (2026-12-28)"
+    "autres enfants, d'après des relevés CEGFC de Ste-Madeleine : Gabrielle, 33 ans, mariée le 22 JAN 1782 à Antoine Maigrot, tailleur de pierre (cm/22945 ; le père y est dit « Jean Antoine », écart) ; Joseph, 20 ans, marié le 19 OCT 1773 à Claudinette Rigaud (cm/21963) ; Gaspard, témoin en 1765 ; Claude, témoin en 1782 et 1790 (2026-12-28)",
+    "Origine « Vy [?] les Belvois » (Vyt-lès-Belvoir, Doubs), né vers 1716. (2026-12-29) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

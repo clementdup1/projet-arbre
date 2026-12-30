@@ -8,9 +8,9 @@
   "mere": 399,
   "naissance": {
     "date": "6 FEB 1774",
-    "lieu": "noirefontaine-25",
-    "lieu_texte": "Noirefontaine, Doubs, France",
-    "statut": "arbre",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "arbre",
@@ -20,6 +20,17 @@
         "note": "validation de Laurent : vert : vérification à effectuer",
         "type_acte": "naissance",
         "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1758-1790",
+        "vue": "135",
+        "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0/57bf21c2-f5ae-4a36-bcd0-7b3ae3a0670f",
+        "transcription": "« genereuse fille de claude françois simonin de poset laboureur et de la dorothée du sauci sa femme, est née et a été baptisé le sixe du mois de fevrier de l'an mil sept cent soixante et quatorse le parain est antoine joseph carry de feule la maraine la jeanne claude du sauci de liebvillers illitere. » Marge : Bapt poset.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -51,10 +62,11 @@
   "notes": [
     "Vivante au mariage de sa fille (Dampjoux, 27 DEC 1836, vue 65), cultivatrice à Dampjoux, âge lu 62 ans [?] (née vers 1774). (2026-12-22)",
     "Dite décédée dans l'acte de décès de sa fille (Dampjoux, 20 MAR 1849) : morte entre le 27 DEC 1836 et le 19 MAR 1849. Écrite « Simonin ». (2026-12-22)",
-    "Son mariage (Dampjoux, 1802) la dit « de Pozet » (Peseux ? [?]) et née en février 1774 : l'Excel la dit née à Noirefontaine, sans acte. Décès entre 1802 et 1847, absent des tables de Dampjoux 1833-1842 et 1843-1852. (2026-12-24)"
+    "Son mariage (Dampjoux, 1802) la dit « de Pozet » (Peseux ? [?]) et née en février 1774 : l'Excel la dit née à Noirefontaine, sans acte. Décès entre 1802 et 1847, absent des tables de Dampjoux 1833-1842 et 1843-1852. (2026-12-24)",
+    "Pozet, hameau de la paroisse de Dampjoux ; l'Excel disait Noirefontaine (2026-12-29)"
   ],
   "origine": {
     "myheritage": "I500329"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }

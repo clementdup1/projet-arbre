@@ -8,9 +8,9 @@
   "mere": 1297,
   "naissance": {
     "date": "23 DEC 1729",
-    "lieu": "mater-be",
-    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "mater-xx",
+    "lieu_texte": "Mater",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -21,15 +21,26 @@
         "transcription": "",
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, baptêmes 1675-1742, 517_0900_000_00265_000",
+        "vue": "0_0428_r",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00265_000/0_0428_r",
+        "transcription": "« 23 : Baptizatus est Josephus filius illegitimus Annae Van Hoolandt, et Josephi Morijns ; quod ipsa coram obstetrice gravata, sub juramento affirmavit. est legitimatus per matrimonium subsequens. susceptores : Petrus Paratte [?], et Judoca Van Hootandt. »",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
   "bapteme": null,
   "mariage": {
     "date": "16 DEC 1753",
-    "lieu": "mater-be",
-    "lieu_texte": "Mater, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "mater-xx",
+    "lieu_texte": "Mater",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -40,8 +51,20 @@
         "transcription": "trouw-akte, 16/12/1753, Mater, p *** ; b1-p622a-i4, bruidegom, Joseph Marens, oriundus ex Maetere ; bruid, Maria Francisca De Merlier, oriunda ex Melden ; tekst, praevia dispensatione in bannis matrimonium contraxerunt ; getuige, Joannes De Merlier ; getuige, Anna Ludovica Marens ; registrator, P. F. Herben, quod attestor pastor in Maetere | image : https://agatha.arch.be/data/images/517/517_0900_000_00266_000/0_0623_r",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Mater, registre paroissial, 517_0900_000_00266_000",
+        "vue": "0_0623_r",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_0900_000_00266_000/0_0623_r",
+        "transcription": "« 16 decembris praevia dispensatione in bannis matrimonium contraxerunt Josephus Marens oriundus ex Maetere et Maria Francisca de Merlier oriunda ex Melden coram me infra scripto : testibus Joanne de Merlier et Anna Ludovica Marens. C: F: Herben pastor in Maetere »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 649
   },
   "deces": {
     "date": null,
@@ -58,10 +81,11 @@
   "autres_sources": [],
   "notes": [
     "Prosapia p=483359 : https://www.prosapia.be/codigav2.php?p=483359 (2026-12-20)",
-    "« petrus josephus Marens » au baptême de son fils Philippus (Mater, 5 FEB 1756, image vue) (2026-12-28)"
+    "« petrus josephus Marens » au baptême de son fils Philippus (Mater, 5 FEB 1756, image vue) (2026-12-28)",
+    "né hors mariage puis légitimé ; père écrit « Josephus » et non « Judocus » (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

@@ -1,0 +1,52 @@
+{
+  "sosa": 1599,
+  "generation": 10,
+  "nom": "Degoy",
+  "prenoms": "Blaise",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1598
+  },
+  "deces": {
+    "date": "12 JAN 1737",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1737-1757",
+        "vue": "3",
+        "url": "https://archives.doubs.fr/ark:/25993/07nr2fhpd8k5/10f84658-3b7b-407b-aadd-9f62096be3a9",
+        "transcription": "« Blaise Degoy de Noirefontaine veuve de Laurent Gautier laboureur est morte dans la communion de notre ste mere Eglise agé d'environ soixante et quinze ans le Douze janvier de l'an mil sept cent trente sept et le quatorze du meme mois son corps a esté enterré dans le cimetiere de l'Eglise paroissiale de danjoux en presence de Marie Antoine Gautier sa fille laquelle a declaré ne scavoir ecrire et de jean Baptiste Dusaucy de Liebevillers Mari de lad. Marie Antoine Gautier. » Signé J. C. Taillard curé, Jean baptiste dusaussy.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère de Marie Antoine Gauthier (sosa 799) : acte de décès du 12 JAN 1737, Dampjoux (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

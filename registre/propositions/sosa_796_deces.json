@@ -1,0 +1,18 @@
+[
+ {
+  "sosa": 796,
+  "evenement": "deces",
+  "date": "25 APR 1760",
+  "lieu": "Dampjoux, Doubs, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Doubs",
+   "cote": "Dampjoux, BMS 1758-1790",
+   "vue": "27",
+   "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0",
+   "transcription": "« Joseph Simonin de Poset laboureur agé d'environ soisante ans est mort dans la communion des fidels le vingt cinq d'avril de l'an mil sept cent soisante et à été inhumée le lendemain dans le cimetiere de Danjoux en presence de Jean Baptiste Regneaud demeurant à Danjoux et de François Louis Nageotte recteur d'école »"
+  },
+  "note": "Prénom « Joseph » seul, ni femme ni enfants nommés. Pour : domicile Pozet, âge (57 ans d'après le baptême de 1702), et aucun autre Simonin adulte de Pozet mort entre avril 1751 et le 23 NOV 1762 (07nr2fhpd8k5 vues 141-196, pcnsg1q5wzk0 vues 2-51, toutes lues). Contre : un Joseph Simonin de Pozet signe en NOV 1752 au décès de sa fille Cécile, environ 20 ans : même homme si une Cécile est baptisée vers 1732 de Nicolas Joseph Simonin et de la Richard."
+ }
+]

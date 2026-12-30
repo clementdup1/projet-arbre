@@ -36,7 +36,9 @@
     ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 348
+  },
   "deces": {
     "date": "14 MAR 1829",
     "lieu": "merelbeke-be",
@@ -67,5 +69,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

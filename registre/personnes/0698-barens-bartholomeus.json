@@ -16,9 +16,9 @@
   "bapteme": null,
   "mariage": {
     "date": "16 APR 1755",
-    "lieu": "merelbeke-be",
-    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "merelbeke-xx",
+    "lieu_texte": "Merelbeke",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,14 +29,26 @@
         "transcription": "trouw-akte, 16/04/1755, Merelbeke, p *** ; b3-p371-i6, bruidegom, Bartholomeus Baerens ; bruid, Joanna De Paepe ; getuige, Joannes Frets ; getuige, Maria Anna De Ruyver ; tekst, factis tribus bannis ; Opmerking, klapperlink: kt1750-p01 lijn 2 kt1750-p03 lijn 2 | image : https://genealogie.arch.be/514/514_1075_000_02007_000/0_0371",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Merelbeke, registre paroissial, 514_1075_000_02007_000",
+        "vue": "0_0371",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02007_000/0_0371",
+        "transcription": "« 16 aprilis factis tribus bannis contraxerunt matrimonium Bartholomeus Baerens et Joanna De Paepe, coram me ac testibus Joanne Frets et Maria Anna de Ruyver. J:J: Peeters pastore in Merlebeke »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 699
   },
   "deces": {
     "date": "19 APR 1759",
-    "lieu": "merelbeke-be",
-    "lieu_texte": "Merelbeke, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "merelbeke-xx",
+    "lieu_texte": "Merelbeke",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -47,6 +59,17 @@
         "transcription": "",
         "type_acte": "deces",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Merelbeke, registre paroissial, 514_1075_000_02007_000",
+        "vue": "0_0469",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_02007_000/0_0469",
+        "transcription": "« anno 1759, 19 [« martii » corrigé en] aprilis obiit Bartholomeus Barens maritus Joannae De Paepe aetatis 48 annorum sepultus in coemeterio officio medio »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -58,10 +81,11 @@
   "autres_sources": [],
   "notes": [
     "date Prosapia « -//AAAA- » = approximative (2026-12-20)",
-    "Prosapia p=22194 : https://www.prosapia.be/codigav2.php?p=22194 (2026-12-20)"
+    "Prosapia p=22194 : https://www.prosapia.be/codigav2.php?p=22194 (2026-12-20)",
+    "décès : 48 ans (45 pas totalement exclu), né vers 1711 (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

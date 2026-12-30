@@ -16,9 +16,9 @@
   "bapteme": null,
   "mariage": {
     "date": "6 OCT 1743",
-    "lieu": "gavere-be",
-    "lieu_texte": "Gavere, Flandre-Orientale, Belgique",
-    "statut": "releve",
+    "lieu": "gavere-xx",
+    "lieu_texte": "Gavere",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,8 +29,20 @@
         "transcription": "trouw-akte, 06/10/1743, Gavere, p *** ; b6-p27-i1, bruidegom, Petrus Weymaere ; bruid, Laurentia Van den Hove ; tekst, praeviis sponsalibus et tribus bannis ; getuige, Constantinus Kellens ; getuige, Maria Van Hecke ; registrator, P. Van Peteghem, pastor | image : https://genealogie.arch.be/514/514_1075_000_01684_000/0_0027_r",
         "type_acte": "mariage",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Gavere, registre paroissial, 514_1075_000_01684_000",
+        "vue": "0_0027_r",
+        "url": "https://agatha.arch.be/fr/data/images/514/514_1075_000_01684_000/0_0027_r",
+        "transcription": "« 6ta 8bris 1743 praeviis sponsalibus et tribus bannis coram infrascripto contraxerunt matrimonium Petrus Weymaere et Laurentia Vanden Hove testibus Constantino Hellebuyck [?] et maria van Eecke [?]. P.V. Peteghem pastor »",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
       }
-    ]
+    ],
+    "conjoint": 343
   },
   "deces": {
     "date": null,
@@ -46,10 +58,11 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "Prosapia p=187393 : https://www.prosapia.be/codigav2.php?p=187393 (2026-12-20)"
+    "Prosapia p=187393 : https://www.prosapia.be/codigav2.php?p=187393 (2026-12-20)",
+    "mariage : aucun parent, veuvage ni origine ; épouse sosa 343 (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-29"
 }

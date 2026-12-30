@@ -182,3 +182,21 @@ Une fois tranché : corriger avec `python3 outils/arbre.py maj` (ou dans MyHerit
 - Sosa 1581 : « Talar » au mariage de son fils (relevé CEGFC 1768), « Talon » ou « Salon » dans deux arbres d'Arras : à trancher avec les actes d'Arras (2026-12-28).
 - Sosa 347 : « florentina filia Joannis theodori ludwigh » au baptême, « Lowichius » au mariage (deux images vues) : « Ludwig » convient, nom étranger déformé ensuite. Conseil : garder (2026-12-28).
 - Sosa 689 : « Anna Livina Polsman » au baptême de son fils (Merelbeke 1761, vu), « Marie Livine Pulsman » en 1829 (vu), fiche « Maria Livina Pelsmaecker » (2026-12-28).
+- Sosa 399 : « Du Saini » sur la fiche, « Du Sauci » ou « Du Saucy » dans tous les actes de Dampjoux vus (1737-1774), père compris. Conseil : corriger en « Du Sauci » (2026-12-29).
+- Sosa 398 : « François » sur la fiche (mariage de sa fille, 1802), « Claude François » dans les actes de 1762 à 1774. Conseil : « Claude François » (2026-12-29).
+- Sosa 797 : « Anne Marie » au mariage de son fils (1762), « Claude Marie Françoise » à son propre mariage (1728) et au baptême de 1739. Conseil : « Claude Marie Françoise » (2026-12-29).
+- Sosa 129, 258, 259 : `registre/propositions/sosa_129.json` prêt. La mère de sosa 64 serait Marie Catherine Dupin, née à Liart le 22 SEP 1783, fille de Rigobert Dupin et Marie Catherine Goujon (et non l'homonyme de 1746 ni ses parents). Trois actes concordants vus. Conseil : accepter (2026-12-29).
+- Sosa 648 : son baptême (Mater, 23 DEC 1729, image vue) le dit né hors mariage d'Anne Van Hoylandt et de « Josephus Morijns », légitimé ensuite ; la fiche 1296 dit « Judocus ». Conseil : garder Judocus et vérifier au mariage Marijns x Van Hoylandt du 7 JAN 1730 (2026-12-29).
+- Sosa 789 (2026-12-29) : « Anne Claude » aux mariages de 1765 et 1790, « Jeanne Claude » à son baptême (1747), au baptême de son fils (1766) et en 1798. Conseil : « Jeanne Claude ».
+- Sosa 1576 (2026-12-29) : « Claude Antoine » (1766, 1798 ; « Antoine Claude » en 1745), « Antoine » sur la fiche. Conseil : « Claude Antoine ».
+- Sosa 392 (2026-12-29) : faut-il rattacher le Charles Ponsot de Grattery (baptême 20 FEB 1748, mariage à Fresnes-sur-Apance 1775, deux images lues) ? `registre/propositions/sosa_392.json`. Conseil : probable (même village, âge à deux ans près au décès), mais attendre la comparaison des signatures.
+- Sosa 2526 (2026-12-29) : le baptême du 5 FEB 1646 (« Rapideau ? Pindon ») est-il André Rappeneau ? `registre/propositions/sosa_2526_naissance.json`. Conseil : attendre, chercher la graphie du nom sur d'autres actes (mariage de Jeanne, 1700).
+- Sosa 4791 (2026-12-30) : la fiche dit « Marie Marguerite Blanchet », le baptême de 1660 « marguerite » seul. Conseil : garder Marguerite.
+- Sosa 4790 (2026-12-30) : baptême du 17 MAR 1652 (fils de Gilles Chappron et Françoise Doulion) ; `registre/propositions/sosa_4790_naissance.json`. Conseil : accepter (nom, date, et Gilles présent au mariage de 1678).
+- Sosas 1524 et 1525 (2026-12-30) : les sépultures écrivent « Pol » (fiche : Paul) et « Quéant » (fiche : De Quéant). Conseil : Pol, comme l'ancêtre 3048.
+- Sosa 1524 x 1525 (2026-12-30) : le mariage du 27 JAN 1781 (MyHeritage) est impossible (il meurt en 1773) ; sans doute vers 1731. Conseil : effacer cette date.
+- Sosa 3060 (2026-12-30) : mariage lu le 4 JUN 1685 (inscrit) ; MyHeritage disait 4 JUN 1728.
+- Sosa 1531 (2026-12-30) : naissance MyHeritage « JUL 1668 », le registre montre un baptême probable de l'été 1688 (vue 19). Conseil : 1688.
+- Sosa 1528 (2026-12-30) : le baptême écrit « Noé » (fiche : Noël).
+- Sosa 563 (2026-12-30) : baptême lu le 22 JUL 1723 (inscrit) ; l'arbre Excel disait 22 avril.
+- Sosa 567 (2026-12-30) : baptême probable de novembre 1698, `registre/propositions/sosa_567_naissance.json`. Conseil : attendre une relecture du prénom.

@@ -9,8 +9,8 @@
   "naissance": {
     "date": "12 FEB 1770",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -20,6 +20,17 @@
         "transcription": "Marie Élisabeth Monvoisin, fille de Charles Louis et de Marie Nicole. Parrain : Pierre Landry ; marraine : Marie Élisabeth Sallot, épouse de Jean Bonaventure Bunouf",
         "type_acte": "naissance",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG108",
+        "vue": "23/164",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/hzfx7sgdmwrv/f7759086-37b2-4b7e-87dd-2682acbf3ade",
+        "transcription": "« Marie Elizabeth fille de Charles Louis Monvoisin et de Marie Nicole », née et baptisée le 12. Parrain Pierre Landry. En marge « rue Poitune ».",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -59,5 +70,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

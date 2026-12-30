@@ -1,0 +1,52 @@
+{
+  "sosa": 1593,
+  "generation": 10,
+  "nom": "Voisard",
+  "prenoms": "Marie Hélène",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1592
+  },
+  "deces": {
+    "date": "27 NOV 1745",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1737-1757",
+        "vue": "84",
+        "url": "https://archives.doubs.fr/ark:/25993/07nr2fhpd8k5/9c3af4c4-863f-489f-97ac-7ddc1f0032bd",
+        "transcription": "« Marie Helene voisard vefve de Nicolas Simonin de Poset Laboureur est morte dans La communion de L'Eglise agé denviron Soixante & quinze ans Le vingt Sept novembre et a été enterré le vingt huit Suivant Lan Mil Sept cens quarante cinq dans le Cimetiere de L'Eglise de Danjoux, en presence de Servais Simonin dud. poset Son fils et de Claude François Cuvier de Villers Sous Danjoux Son beau fils qui ont signées. »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "mère citée au baptême de Nicolas Joseph (Dampjoux, 23 JUN 1702) (2026-12-29)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-29"
+}

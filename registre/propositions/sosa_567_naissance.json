@@ -1,0 +1,18 @@
+[
+ {
+  "sosa": 567,
+  "evenement": "naissance",
+  "date": "24 NOV 1698",
+  "lieu": "Les Villards-sur-Thônes, Haute-Savoie, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Haute-Savoie",
+   "cote": "EDEPOT 302 GG 1",
+   "vue": "14",
+   "url": "https://archives.hautesavoie.fr/ark:/67033/a011483973557b2fTbMgyh/daogrp/0/14",
+   "transcription": "« Die 24 [ou 29] 9bris 1698 nata et baptisata est [interligne : petrea ?] filia Nicolai Mermilliod et Nicolae Tourier [ou Tournier] conjugum »"
+  },
+  "note": "Prénom en interligne à relire, jour incertain, et un autre Nicolas Mermilliod (marié à Jeanne Genand) a des enfants. Vue 5 (1695-1696) et vues après 20 non lues."
+ }
+]

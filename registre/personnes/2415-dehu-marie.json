@@ -4,23 +4,49 @@
   "nom": "Dehu",
   "prenoms": "Marie",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 4830,
+  "mere": 4831,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "8 DEC 1658",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois (Aisne)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1190 (1645-1670)",
+        "vue": "34",
+        "url": "https://archives.aisne.fr/ark:/63271/vta1d1d725c86ad8b2e/daogrp/0/34",
+        "transcription": "Baptême : « Le 8 decembre 1658 fut baptizée marie fille de daniel de hu & de marie martel, le parain Simon de hu, la maraine Jeanne de linne. » Annotation d'une autre main : mariée le 19 octobre 1677 avec Jacque Ferant.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 2414
+  },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 OCT 1736",
+    "lieu": "fresnes-en-tardenois-02",
+    "lieu_texte": "Fresnes-en-Tardenois (Aisne)",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1175 (1668-1746)",
+        "vue": "225",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab9143db8c66d2db2/daogrp/0/225",
+        "transcription": "« Le sixieme octobre est morte et le lendemain a été enterrée […] Marie Dehut veuve de Jacque Ferend marchand […] agé de soixante et seize ans ou environ ». Année déduite de la place au registre.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,10 +56,11 @@
   "autres_sources": [],
   "notes": [
     "Mère citée au baptême d'Anne Ferrand (Fresnes, 27 JAN 1685, 5Mi1175 vue 89). Piste Geneanet (levistrejp) : 1658-1736. (2026-12-25)",
-    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : née à Fresnes le 8 DEC 1658, morte à Fresnes le 16 (ou 6) OCT 1736, fille de Daniel Dehu (v. 1619-1669) et de Marie Martel. (2026-12-25)"
+    "Piste Geneanet (levistrejp, niveau C, non vérifiée ; vues de Beuvardes, /314 = 1669-1721, /303 = 1722-1753, naissances d'avant 1669 dans un registre antérieur) : née à Fresnes le 8 DEC 1658, morte à Fresnes le 16 (ou 6) OCT 1736, fille de Daniel Dehu (v. 1619-1669) et de Marie Martel. (2026-12-25)",
+    "Veuve en premières noces de Guillaume Duflos, tailleur d'habits à Fresnes, à son mariage de 1677. (2026-12-30) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-29"
 }

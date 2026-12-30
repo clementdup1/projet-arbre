@@ -9,8 +9,8 @@
   "naissance": {
     "date": "23 FEB 1791",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -20,6 +20,17 @@
         "transcription": "Marie Antoine Simonin, fille de Jean Antoine, négociant, et de Marie Monvoisin. Parrain : Antoine Simonin, aïeul paternel ; marraine : Marie Nicole, épouse de Charles Louis Monvoisin, aïeule maternelle, illettrée",
         "type_acte": "naissance",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG129",
+        "vue": "39/168",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/wztsbr56dlqx/7dfedacb-29fc-431d-9d42-708693ebe25e",
+        "transcription": "« Marie Antoine fille de Jean Antoine Simonin negotiant et de Marie Monvoisin […] est née et a été baptisée le vingt trois fevrier ». Parrain Antoine Simonin « son ayeul paternel », marraine Marie Nicole « son ayeule maternelle ». En marge « rue Poitune ».",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -71,5 +82,5 @@
   "origine": {
     "myheritage": "I500316"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

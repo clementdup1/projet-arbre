@@ -1,0 +1,67 @@
+[
+ {
+  "sosa": 392,
+  "evenement": "naissance",
+  "date": "20 FEB 1748",
+  "lieu": "Grattery, Haute-Saône, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Haute-Saône",
+   "cote": "EC_3E483_3 (Grattery 1744/1752)",
+   "vue": "39/90",
+   "url": "https://archives.haute-saone.fr/ark:/77977/vtac9fc7bd838e57f95/daogrp/0/39",
+   "transcription": "« Charles fils d'antoine ponsot de gratery y residant, et de catherine alexandre, mariés, est né le vingt fevrier mille sept cents quarante huit, et a été baptisé le lendemain »."
+  },
+  "note": "À confirmer par un mariage de Charles Ponsot nommant ses parents."
+ },
+ {
+  "sosa": 784,
+  "personne": {
+   "nom": "Ponsot",
+   "prenoms": "Antoine",
+   "sexe": "M"
+  },
+  "note": "si le baptême de 1748 est bien celui de 392"
+ },
+ {
+  "sosa": 785,
+  "personne": {
+   "nom": "Alexandre",
+   "prenoms": "Catherine",
+   "sexe": "F"
+  },
+  "note": "idem"
+ },
+ {
+  "sosa": 784,
+  "evenement": "mariage",
+  "date": "16 JAN 1736",
+  "lieu": "Grattery, Haute-Saône, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Haute-Saône",
+   "cote": "EC_483EDEPOT5 (1698/1743)",
+   "vue": "114/143",
+   "url": "https://archives.haute-saone.fr/ark:/77977/vtaed38c0a6c73ee834/daogrp/0/114",
+   "transcription": "En latin : « Antonius ponsot de grattery duxit in uxorem Catharinam Alexandre », 16 janvier 1736. Aucun parent lu."
+  }
+ },
+ {
+  "sosa": 392,
+  "evenement": "mariage",
+  "date": "24 JAN 1775",
+  "lieu": "Fresnes-sur-Apance, Haute-Marne, France",
+  "source": {
+   "type": "acte",
+   "niveau": "A",
+   "depot": "AD Haute-Marne",
+   "cote": "Fresnes-sur-Apance, 1 E 208/3",
+   "vue": "317/368",
+   "url": "https://recherche.archives.haute-marne.fr/viewer/series/E/1E/AD52_1E0208_003_01/",
+   "transcription": "« Charles Ponseau de la paroisse de Grattery demeurant à Frêne depuis environ quatre ans […] âgé d'environ vingt sept ans avec Anne Françoise Doré […] en présence d'Antoine Ponceau père de l'époux, Jean Ponceau son frère, Louis Doré frère de l'épouse, Nicolas Godin » ; signe « C. ponsot »."
+  },
+  "note": "Premier mariage (avant Jeanne Robert) : ce serait une seconde union à ajouter, la fiche 392 n'ayant qu'un couple (393). Preuve manquante : comparer la signature avec celle de 392 à Godoncourt, ou trouver la mort d'Anne Françoise Dorée avant 1780."
+ }
+]

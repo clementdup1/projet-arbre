@@ -18,8 +18,8 @@
   "deces": {
     "date": "17 DEC 1787",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,6 +29,17 @@
         "transcription": "Anne Marechal, 70 ans, conjoint Antoine Simonin",
         "type_acte": "deces",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG125",
+        "vue": "185/190",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/1x4kv96h5j7w/1f8ea7e2-0f71-4b1a-bcff-26062d6f6ef1",
+        "transcription": "Anne Maréchal, 70 ans, « épouse d'Antoine Simonin », morte le 17, inhumée le 18 décembre 1787.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -39,10 +50,12 @@
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "mère de François Xavier Simonin : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine) (2026-12-28)"
+    "mère de François Xavier Simonin : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine) (2026-12-28)",
+    "Née vers 1717 à Saint-Gand (Haute-Saône), d'après le décès de son mari (1798). Baptême, et mariage peut-être, à chercher aux AD70. (2026-12-29) (2026-12-29)",
+    "Baptême non repéré à Saint-Gand (EC_463EDEPOT1, vues 38-47, 1712-1721, survol sans zoom). Mariage non trouvé : 3E463_1 vues 28 et 36 seules lues. (2026-12-29) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

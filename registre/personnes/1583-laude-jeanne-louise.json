@@ -4,22 +4,36 @@
   "nom": "Laude",
   "prenoms": "Jeanne Louise",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 3166,
+  "mere": 3167,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "13 NOV 1701",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG59, f° 193",
+        "vue": "388/567",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/f8n4kcpq329s/ad3e2e34-0165-49ba-a937-2f72d5534a48",
+        "transcription": "Acte en latin, « Joanna Ludovica filia Cl. Francisci Laude et Catharinae Fusier [?] conjugum ». Parrain Stephanus Titon [?], marraine Joanna Ludovica Janinier [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 1582
+  },
   "deces": {
     "date": "16 NOV 1763",
     "lieu": "besancon-25",
-    "lieu_texte": "Besançon, Doubs",
-    "statut": "releve",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "releve",
@@ -29,6 +43,17 @@
         "transcription": "Jeanne Louise Laude, 62 ans, conjoint Claude François Nicole, maître tailleur",
         "type_acte": "deces",
         "consulte_le": "2026-12-28"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG101",
+        "vue": "183/210",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/78mh6t0fxqzp/2892e0fc-aaa1-4e7a-bc73-9d9085d5ce0c",
+        "transcription": "« Jeanne Louise Laude agée d'environ soixante deux ans epouse du sieur Claude François Nicole maitre tailleur », morte le 16, enterrée le 17 NOV 1763.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
       }
     ]
   },
@@ -46,5 +71,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

@@ -4,36 +4,66 @@
   "nom": "Simonin",
   "prenoms": "Antoine",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 3152,
+  "mere": 3153,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "8 JUN 1715",
+    "lieu": "orchamps-vennes-25",
+    "lieu_texte": "Orchamps-Vennes, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Orchamps-Vennes, B 1688-1736",
+        "vue": "47",
+        "url": "https://archives.doubs.fr/ark:/25993/q6lv0npkz452/2b597bd9-582a-4fa0-8960-4df0bac56e51",
+        "transcription": "« Claudius Antonius filius Antonii Symonnin d'Orchamps et Joannae Baptistae Janneret eius uxoris Baptisatus est die octava Junii anno millesimo septingentesimo quinto decimo » ; parrain Claudius Antonius Janneret d'Orchamps, marraine Claudia Caré[?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "7 MAY 1798",
+    "lieu": "besancon-25",
+    "lieu_texte": "Besançon, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "1E127, décès an VI (Saint-Ferjeux), 18 floréal",
+        "vue": "9/15",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/0dnsk2t1w34x/859f66a5-8b64-4ff2-a6e3-d8d3588944b0",
+        "transcription": "« Claude Antoine Simonin », 86 ans, natif d'Orchamps-Vennes (« ouchamps en venne »), aubergiste, veuf d'Anne Maréchal native de Saint-Gand. Déclarants : Jean Antoine [nom mal lu] et Jeanne Claude Battailliard veuve de François Xavier Simonin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "aubergiste",
+    "menuisier"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
     "père de François Xavier Simonin : relevé CEGFC du mariage du 4 JUN 1765 (Besançon, Ste-Madeleine), témoin, illettré. Vivant le 23 FEB 1791, parrain de son arrière-petite-fille Marie Antoine (sosa 197) (2026-12-28)",
-    "dit « Claude Antoine » au baptême de son petit-fils en 1766 (relevé CEGFC cn/79087). Décès et mariage non trouvés dans les relevés de Ste-Madeleine (mariages relevés vers 1761-1791 seulement) (2026-12-28)"
+    "dit « Claude Antoine » au baptême de son petit-fils en 1766 (relevé CEGFC cn/79087). Décès et mariage non trouvés dans les relevés de Ste-Madeleine (mariages relevés vers 1761-1791 seulement) (2026-12-28)",
+    "Né vers 1712 à Orchamps-Vennes (Doubs), d'après son décès (1798). Baptême à chercher aux AD25. (2026-12-29) (2026-12-29)",
+    "identité : nom, village natal donné par son décès (1798), et un Jeanneroz parrain de son fils à Besançon en 1745. Écart : 86 ans dits en 1798, 83 d'après ce baptême. (2026-12-29)",
+    "Mariage avec Anne Maréchal non repéré à Saint-Gand : 463EDEPOT2 vues 23-42 survolées en partie (la vue 36 est un autre couple) ; non lues : 1-22, 24, 25, 28, 29 ; à zoomer en cas de doute : vues 27 et 37. (2026-12-29) (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

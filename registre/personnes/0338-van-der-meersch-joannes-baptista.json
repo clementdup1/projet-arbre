@@ -4,8 +4,8 @@
   "nom": "Van der Meersch",
   "prenoms": "Joannes Baptista",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 676,
+  "mere": 677,
   "naissance": {
     "date": null,
     "lieu": "zwijnaarde-be",
@@ -16,11 +16,23 @@
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "12 DEC 1825",
+    "lieu": "zingem-xx",
+    "lieu_texte": "Zingem",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives de l'État en Belgique (Agatha)",
+        "cote": "Zingem, décès 1813-1832, 1825 n° 52, 517_9999_999_761588_000",
+        "vue": "0_0268",
+        "url": "https://agatha.arch.be/fr/data/images/517/517_9999_999_761588_000/0_0268",
+        "transcription": "« Joannes Baptiste Van der Meirsch, oud drie en 'tnegentig jaeren, particulier zonder beroep, geboren te Zwynaarde […] zoon van wylent Karel Van der Meirsch ende van wylent Marie Van den Bossche […] weduwaer eerst van Joanne Catharina Van Rysselberghe en daer naer van Marie Christina Van den Berghe ». Acte du 13 décembre 1825 ; déclarants Adriaan Van der Meirsch, 56 ans, fils du défunt, et Joannes Baptiste Schaubroeck.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -34,10 +46,11 @@
     "date Prosapia non convertie : //1 (2026-12-20)",
     "Prosapia p=163556 : https://www.prosapia.be/codigav2.php?p=163556 (2026-12-20)",
     "vivant en février 1810, 78 ans, cultivateur à Zingem (déclarant au décès de son gendre Brixius Leyman, Dikkelvenne 1810 n° 4, image vue) : né vers 1732 ; décès à chercher à Zingem après 1810 (2026-12-28)",
-    "encore vivant le 10 octobre 1822 : cultivateur à Zingem, il consent au mariage de son petit-fils Judocus Leyman (Gavere 1822 n° 10, image vue) ; il aurait environ 90 ans. Décès à chercher à Zingem après cette date (2026-12-28)"
+    "encore vivant le 10 octobre 1822 : cultivateur à Zingem, il consent au mariage de son petit-fils Judocus Leyman (Gavere 1822 n° 10, image vue) ; il aurait environ 90 ans. Décès à chercher à Zingem après cette date (2026-12-28)",
+    "décès : 93 ans, né vers 1732 à Zwijnaarde ; Joanna Van Rysselberghe (sosa 339) première épouse, remarié à Marie Christina Van den Berghe (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-28"
+  "maj_le": "2026-12-29"
 }

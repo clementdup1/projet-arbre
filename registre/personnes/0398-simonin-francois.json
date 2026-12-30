@@ -4,17 +4,48 @@
   "nom": "Simonin",
   "prenoms": "François",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 796,
+  "mere": 797,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 SEP 1739",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1737-1757",
+        "vue": "24",
+        "url": "https://archives.doubs.fr/ark:/25993/07nr2fhpd8k5/7f7b8b77-6e0f-4119-8c06-895e65a09f49",
+        "transcription": "« Claude François fils de Nicolas Joseph Simonin demeurant a Bye et de Claude Marie Françoise Richard Sa femme est né Le Sixieme jour du mois de Septembre et a été baptizé Le Sept du même mois Lan Mil Sept cens trente neuf Le parrain est François Bailly de dessus Le Mont de Vougney et La Marraine Claude Ursulle Rebillot de Bye Laquelle a declaré ne scavoir escrire. » Signé J. C. Taillard curé de Danjoux, F Bailliy.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-29"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "date": "23 NOV 1762",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1758-1790",
+        "vue": "51",
+        "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0/7d3171a8-df7e-4ca4-99ac-4804c52807f1",
+        "transcription": "« Claude françois fils de fut Nicolas joseph Simonin, et de l'anne marie richard de poset, et la dorothée fille de fut jean baptiste du sauci et de la marie antoine gauthier de liebvillers, ont par ensemble contractés mariage selon les loix de l'eglise et du royaume le vingt trois du mois de novembre de l'an mil sept cent soixante deux, en presence du Sr Blaise Nicolas ptre et curé de danjoux … et de francois bailly de sur lemont, de pierre ambroise Simonin de poset, du Sr mathieu bertin huissier royale residant a [chamesol ?] et de nicolas joseph jacquot du friolet. » Signé F Bailly, Bertin, N J Jacquot, C F Simonin, P A Simonin.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-29"
+      }
+    ],
+    "conjoint": 399
+  },
   "deces": {
     "date": null,
     "lieu": null,
@@ -24,15 +55,20 @@
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "laboureur"
+  ],
   "residences": [],
   "indices": [],
   "autres_sources": [],
   "notes": [
-    "« Feu François Simonin dudit Pozet » : père cité au mariage de sa fille Généreuse (sosa 199), Dampjoux, 12 JAN 1802, vue 13-14. (2026-12-24)"
+    "« Feu François Simonin dudit Pozet » : père cité au mariage de sa fille Généreuse (sosa 199), Dampjoux, 12 JAN 1802, vue 13-14. (2026-12-24)",
+    "enfants baptisés à Dampjoux : Marie Anne Ludivine 11 JUL 1764 [?] (vue 64), François Joseph 29 JAN 1766 (vue 77), Marie Joseph 14 JAN 1769 (vue 97), George Prosper 4 SEP 1771 (vue 114), Généreuse 6 FEB 1774 (vue 135). Prénom complet : Claude François (2026-12-29)",
+    "Prénommé « Claude François » dans tous les actes de Dampjoux (1762-1774), « François » au mariage de sa fille en 1802. (2026-12-29) (2026-12-29)",
+    "le parrain François Bailly est témoin de son mariage en 1762 (2026-12-29)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-29"
 }
