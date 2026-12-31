@@ -44,6 +44,17 @@
         ],
         "type_acte": "naissance",
         "consulte_le": "2026-12-20"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/LIART/E 14",
+        "vue": "32",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil?arko_default_6776ac3012e9d--filtreGroupes%5Bmode%5D=simple&arko_default_6776ac3012e9d--filtreGroupes%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bq%5D%5B%5D=Liart&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bextras%5D%5Bmode%5D=popup&arko_default_6776ac3012e9d--searchMode=strict&arko_default_6776ac3012e9d--from=0&arko_default_6776ac3012e9d--resultSize=100&arko_default_6776ac3012e9d--contenuIds%5B%5D=968219&arko_default_6776ac3012e9d--modeRestit=arko_default_6ae36bfb5a35f#/_recherche-api/visionneuse-infos/arko_default_6776ac3012e9d/arko_fiche_6769676b0c729/arko_default_6776ad5722613/image/22912",
+        "transcription": "Joseph Alcindor, né le 11 mai à cinq heures du soir, fils de Marie Catherine Dupin, fille majeure, manouvrière, sur la déclaration de Rigobert Dupin, grand-père de l'enfant. Père non nommé.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
       }
     ]
   },
@@ -220,5 +231,5 @@
   "origine": {
     "myheritage": "I500133"
   },
-  "maj_le": "2026-12-21"
+  "maj_le": "2026-12-30"
 }

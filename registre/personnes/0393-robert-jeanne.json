@@ -14,7 +14,9 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 392
+  },
   "deces": {
     "date": "19 APR 1831",
     "lieu": "godoncourt-88",
@@ -49,5 +51,5 @@
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

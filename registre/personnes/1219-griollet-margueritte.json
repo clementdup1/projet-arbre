@@ -7,10 +7,10 @@
   "pere": 2438,
   "mere": 2439,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "arbre",
+    "date": "11 DEC 1691",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
     "sources": [
       {
         "type": "arbre",
@@ -20,6 +20,17 @@
         "note": "validation de Laurent : vert : vérification à effectuer",
         "type_acte": "naissance",
         "consulte_le": "2026-12-22"
+      },
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1675-1753)",
+        "vue": "49",
+        "url": "https://archives.aisne.fr/ark:/63271/vtabcba95c9d484951d/daogrp/0/49",
+        "transcription": "onziesme jour de decembre mil six cent quatre vingt onze a esté née et baptizée marguerite fille de charle priollet mareschal et de Jeanne Jobert sa femme. Parain Jacque Cotteretz, marainne Nicolle Hubié.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
       }
     ]
   },
@@ -28,11 +39,23 @@
     "voir": 1218
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "15 JAN 1764",
+    "lieu": "sergy-02",
+    "lieu_texte": "Sergy, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1182 (1754-1775)",
+        "vue": "74",
+        "url": "https://archives.aisne.fr/ark:/63271/vtab0d7ee2fb96cbb5e/daogrp/0/74",
+        "transcription": "le quinzième jour du mois de Janvier est décédée Margueritte Priollet veuve de Jean Crapart, agée d'environ soixante sept ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -46,10 +69,12 @@
     "Prénommée « Marie » à son mariage (11 JAN 1718) et au baptême d'une fille en 1718, « Marguerite » dans deux actes plus tardifs (1726, 1745). Nom : Priolet. (2026-12-24)",
     "Piste Geneanet (niveau C, non vérifiée) : « Priolet », née à Sergy le 11 DEC 1691 (49/243), morte à Sergy le 15 JAN 1764 (1754-1775, 74/182) (lourdeaux1). (2026-12-25)",
     "À trancher : baptême de Marguerite, fille de Charles Priollet, maréchal, et de Jeanne Jobert, Sergy, 11 DEC 1691 (1675-1753, vue 49) ; sépulture de Margueritte Priollet, « veuve de Jean Crapart », environ 67 ans, Sergy, 15 JAN 1764 (1754-1775, vue 74). JSON : registre/propositions/sosa_1219.json. (2026-12-25)",
-    "Aucun arbre consulté ne donne de sœur Marie ni de Jean Crapart marié à une Priolet : Marie et Marguerite y sont une seule personne. (2026-12-25)"
+    "Aucun arbre consulté ne donne de sœur Marie ni de Jean Crapart marié à une Priolet : Marie et Marguerite y sont une seule personne. (2026-12-25)",
+    "Retenu : père (Charles Priolet, maréchal) et mère (Jeanne Jobert) sont ceux de la fiche. Prénommée Marie à son mariage de 1718, Marguerite ailleurs. (2026-12-30)",
+    "Retenu avec réserve : l'acte dit « veuve de Jean Crapart » (François sur la fiche, mort en 1746) et 67 ans au lieu de 72. Même paroisse, aucun autre couple Crapart x Priolet connu. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

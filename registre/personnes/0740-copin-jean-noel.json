@@ -4,14 +4,26 @@
   "nom": "Copin",
   "prenoms": "Jean Noël",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 1480,
+  "mere": 1481,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "BET SEP 1713 AND DEC 1713",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "29",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/f1d01ef0-256e-4372-802d-e805063677c2",
+        "transcription": "Joannes natalis [?] Copin, fils légitime de Jean et d'Anne Catherine Warnier (prénom et quantième surchargés, septembre ou décembre 1713).",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -35,11 +47,23 @@
     "conjoint": 741
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "30 JUL 1791",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 013 (Haynecourt, BMS 1781-1792)",
+        "vue": "56",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/41w2rgsk8lnx/9368a2d8-043c-470e-a869-3190af76163a",
+        "transcription": "L'an mil sept cent quatre vingt onze le Samedy trente juillet à trois heures du matin est décédé jean louis Copin Époux De Marie Madelaine Boubaix âgé de soixante dix neuf ans dont le corps fut inhumé au cimetière de cette Église en présence du peuple et des témoins soussignés.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -49,10 +73,12 @@
   "autres_sources": [],
   "notes": [
     "Père cité au mariage de son fils Cornil (Haynecourt, 14 FEB 1774, BMS 1658-1780 (5 Mi 013 R 012) vue 250) : présent, signe. Sans doute le même homme que sosa 736, père de Juvénal : les frères Mathias, Juvénal et Barthélemy signent. À confirmer (implexe). (2026-12-24)",
-    "Même homme que sosa 736 (implexe), établi par le mariage de Juvénal Copin le 24 OCT 1780 (Haynecourt, vue 281). (2026-12-24) (2026-12-24)"
+    "Même homme que sosa 736 (implexe), établi par le mariage de Juvénal Copin le 24 OCT 1780 (Haynecourt, vue 281). (2026-12-24) (2026-12-24)",
+    "Retenu : l'épouse est la bonne (veuf en fait depuis 1757) et l'âge, 79 ans, correspond à son baptême de 1713 ; le prénom « Jean Louis » est une erreur, aucun autre Copin marié à une Boubaix n'étant connu à Haynecourt. (2026-12-30)",
+    "Âge confirmé par la sépulture du 30 JUL 1791 (79 ans). (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

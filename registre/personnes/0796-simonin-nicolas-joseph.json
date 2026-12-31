@@ -47,11 +47,23 @@
     "conjoint": 797
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "25 APR 1760",
+    "lieu": "dampjoux-25",
+    "lieu_texte": "Dampjoux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Dampjoux, BMS 1758-1790",
+        "vue": "27",
+        "url": "https://archives.doubs.fr/ark:/25993/pcnsg1q5wzk0",
+        "transcription": "« Joseph Simonin de Poset laboureur agé d'environ soisante ans est mort dans la communion des fidels le vingt cinq d'avril de l'an mil sept cent soisante et à été inhumée le lendemain dans le cimetiere de Danjoux en presence de Jean Baptiste Regneaud demeurant à Danjoux et de François Louis Nageotte recteur d'école »",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -64,10 +76,11 @@
     "année non écrite dans l'acte : 1728 déduit du visa du 10 avril 1728 qui précède et de l'acte suivant (27 SEP 1728) (2026-12-29)",
     "naissance : seul Nicolas Joseph Simonin baptisé à Dampjoux de 1697 à 1706 (vues 23-46) ; dit « de Pozet » en 1728, comme son frère probable Pierre François (baptisé le 30 OCT 1699, marié « de Poset » le 7 JAN 1722) (2026-12-29)",
     "Autres enfants à Dampjoux : Claude Ignace, 1743 (BMS 1737-1757, vue 62), Jeanne Marie, 24 MAR 1747 (vue 107). Mort entre 1746 et le 23 NOV 1762 ; pas dans les vues 3-107. (2026-12-29) (2026-12-29)",
-    "Décès très probable, à trancher : « Joseph Simonin de Poset », laboureur, environ 60 ans, mort le 25 APR 1760 (Dampjoux BMS 1758-1790, vue 27). Seul candidat d'avril 1751 au 23 NOV 1762 (registres lus en entier). JSON : registre/propositions/sosa_796_deces.json. (2026-12-29) (2026-12-29)"
+    "Décès très probable, à trancher : « Joseph Simonin de Poset », laboureur, environ 60 ans, mort le 25 APR 1760 (Dampjoux BMS 1758-1790, vue 27). Seul candidat d'avril 1751 au 23 NOV 1762 (registres lus en entier). JSON : registre/propositions/sosa_796_deces.json. (2026-12-29) (2026-12-29)",
+    "Retenu par élimination (seul candidat à Pozet entre avril 1751 et novembre 1762, registres lus en entier). Prénom « Joseph » seul, ni femme ni enfants nommés. Pour : domicile Pozet, âge (57 ans d'après le baptême de 1702), et aucun autre Simonin adulte de Pozet mort entre avril 1751 et le 23 NOV 1762 (07nr2fhpd8k5 vues 141-196, pcnsg1q5wzk0 vues 2-51, toutes lues). Contre : un Joseph Simonin de Pozet signe en NOV 1752 au décès de sa fille Cécile, environ 20 ans : même homme si une Cécile est baptisée vers 1732 de Nicolas Joseph Simonin et de la Richard. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-29"
+  "maj_le": "2026-12-30"
 }

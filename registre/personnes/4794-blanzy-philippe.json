@@ -4,14 +4,26 @@
   "nom": "Blanzy",
   "prenoms": "Philippe",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 9588,
+  "mere": 9589,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "8 APR 1633",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1235 (1607-1679)",
+        "vue": "99",
+        "url": "https://archives.aisne.fr/ark:/63271/vta3c3266b5150aa4cd/daogrp/0/99",
+        "transcription": "Le 8 jour d'avril 1633 a esté baptizé Philippe fils de Jacq. Blansy et de Jehanne Ruelle.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": null,
@@ -44,10 +56,11 @@
     "Père cité au baptême de sa fille Antoinette (Beuvardes, 24 FEB 1664, 5Mi1235 vue 225). Piste Geneanet (levistrejp) : 1633-1693. (2026-12-25)",
     "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : né le 8 APR 1633, mort le 11 MAR 1693, fils de Jacques Blanzy (levistrejp). (2026-12-25)",
     "Identité à confirmer : un Philippe Blansy épouse Jeanne d'Honneur à Beuvardes le 30 MAY 1660 (5Mi1235 vue 251), et un Philippe Blansy est parrain au baptême d'Antoinette en 1664. Il y a peut-être deux hommes de ce nom ; le décès du 11 MAR 1693 ne nomme pas de femme. (2026-12-25)",
-    "Baptême possible, à trancher : Philippe, fils de Jacques Blansy et de Jehanne Ruelle, Beuvardes, 8 APR 1633 (5Mi1235 vue 99). JSON : registre/propositions/beuvardes_1632-1659.json. (2026-12-25)"
+    "Baptême possible, à trancher : Philippe, fils de Jacques Blansy et de Jehanne Ruelle, Beuvardes, 8 APR 1633 (5Mi1235 vue 99). JSON : registre/propositions/beuvardes_1632-1659.json. (2026-12-25)",
+    "Retenu : 60 ans environ à son décès de mars 1693, soit 1633. Réserve : un homonyme épouse Jeanne d'Honneur en 1660. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

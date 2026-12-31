@@ -4,17 +4,36 @@
   "nom": "Ponsot",
   "prenoms": "Charles",
   "sexe": "M",
-  "pere": null,
-  "mere": null,
+  "pere": 784,
+  "mere": 785,
   "naissance": {
-    "date": "ABT 1747",
+    "date": "20 FEB 1748",
     "lieu": "grattery-70",
     "lieu_texte": "Grattery, Haute-Saône, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_3E483_3 (Grattery 1744/1752)",
+        "vue": "39/90",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vtac9fc7bd838e57f95/daogrp/0/39",
+        "transcription": "« Charles fils d'antoine ponsot de gratery y residant, et de catherine alexandre, mariés, est né le vingt fevrier mille sept cents quarante huit, et a été baptisé le lendemain ».",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": [],
+    "conjoint": 393
+  },
   "deces": {
     "date": "22 APR 1835",
     "lieu": "godoncourt-88",
@@ -46,10 +65,16 @@
     "Vivant et demeurant à Godoncourt (Vosges) le 10 OCT 1809 : acte de mariage de François Ponsot et Marie Antoine Simonin (Besançon, 10 OCT 1809, 1E587). Charles Ponsot, entrepreneur à Vesoul, né vers 1768, cousin germain de François, est donc sans doute son neveu. (2026-12-25)",
     "Naissance : lieu lu dans l'acte de décès (« Gratri », Haute-Saône) ; 89 ans en 1835, 84 ans en 1831. Piste Geneanet (niveau C, non vérifiée) : né à Grattery le 20 FEB 1748, fils d'Antoine Ponsot (1716-1791) et de Catherine Alexandre (1715-1757), mariés à Grattery le 16 JAN 1736 ; 1er mariage à Fresnes-sur-Apance le 24 JAN 1775 avec Anne Françoise Dorée ; mariage avec Jeanne Robert à Godoncourt le 13 MAY 1780 ou le 13 MAR 1780 (arbre de sylvainf88). (2026-12-25)",
     "Baptême trouvé à Grattery : Charles, fils d'Antoine Ponsot et de Catherine Alexandre, né le 20 FEB 1748 (AD70, EC_3E483_3, vue 39). Non rattaché : seul un arbre dit que c'est le nôtre (89 ans en 1835 = né vers 1746). Voir registre/propositions/sosa_392.json. (2026-12-29) (2026-12-29)",
-    "Mariage lu à Fresnes-sur-Apance, 24 JAN 1775 : Charles Ponsot, de Grattery, environ 27 ans, fils d'Antoine, épouse Anne Françoise Dorée (AD52, 1 E 208/3, vue 317). Concorde avec le baptême de 1748 ; lien avec le mort de Godoncourt non prouvé. Voir registre/propositions/sosa_392.json. Godoncourt : pas de mariage le 13 MAR 1780 (GG_10-35542, vues 12-14). (2026-12-29) (2026-12-29)"
+    "Mariage lu à Fresnes-sur-Apance, 24 JAN 1775 : Charles Ponsot, de Grattery, environ 27 ans, fils d'Antoine, épouse Anne Françoise Dorée (AD52, 1 E 208/3, vue 317). Concorde avec le baptême de 1748 ; lien avec le mort de Godoncourt non prouvé. Voir registre/propositions/sosa_392.json. Godoncourt : pas de mariage le 13 MAR 1780 (GG_10-35542, vues 12-14). (2026-12-29) (2026-12-29)",
+    "Mariage avec Jeanne Robert : le registre de Godoncourt en ligne s'arrête au 23 AVR 1780 (GG_10-35542, vue 15) et le suivant commence début 1781. Un mariage le 13 MAY 1780 (arbre sylvainf88) n'est donc pas vérifiable en ligne. (2026-12-30)",
+    "Grattery, naissances 1746 (EC_3E483_3, vues 18, 20-23, 25-26) : aucun autre Charles Ponsot ; un second couple Ponsot existe (Joseph x Anne Barbirot [?]). Restent à lire : vues 1-17 (1744-1745), 19 et 24. (2026-12-30)",
+    "naissance : date « ABT 1747 » remplacée par « 20 FEB 1748 » (2026-12-30)",
+    "Retenu : seul Charles Ponsot dans les baptêmes de Grattery lus (1744 à 1746, et février 1748). Réserve : 89 ans dits en 1835 (87 en fait), et l'année 1747 n'est pas lue. (2026-12-30)",
+    "Premier mariage très probable : Fresnes-sur-Apance (Haute-Marne), 24 JAN 1775, avec Anne Françoise Doré ; l'époux est de Grattery, a environ 27 ans et son père Antoine est présent (AD52, 1 E 208/3, vue 317). Seconde union à ajouter le jour où sa mort ou la signature le confirme. (2026-12-30)",
+    "Homonyme à surveiller : un Charles Ponsot, fils de Jean et d'Anne Comte [?], vit à Grattery en 1791 (sépulture de sa mère, EC_278EDEPOT2, vue 51). Le Charles marié à Fresnes en 1775 est bien fils d'Antoine. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-29"
+  "maj_le": "2026-12-30"
 }

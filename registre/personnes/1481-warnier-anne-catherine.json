@@ -1,0 +1,40 @@
+{
+  "sosa": 1481,
+  "generation": 10,
+  "nom": "Warnier",
+  "prenoms": "Anne Catherine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1480
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère au baptême de Jean Noël (Haynecourt, 1713) ; « Marie Anne Catherine Wargnier » dans l'arbre mimie83 (niveau C). (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

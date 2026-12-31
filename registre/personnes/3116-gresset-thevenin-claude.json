@@ -1,0 +1,57 @@
+{
+  "sosa": 3116,
+  "generation": 11,
+  "nom": "Gresset Thévenin",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": 6232,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 JUN 1667",
+    "lieu": "jougne-25",
+    "lieu_texte": "Jougne, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Jougne, M 1664-1688",
+        "vue": "4",
+        "url": "https://archives.doubs.fr/ark:/25993/xr1gb0wz5728/770e7ab5-8e4a-4ffc-82cf-778f146a1dc1",
+        "transcription": "Claudius filius Claudii Gresset Thevenin d'Entrelesfourgs matrimonium contraxit cum Henrietta filia hon. Claudii de la Ferriere Picquet loci de la Ferriere, trium bannorum denunciationibus debite praemissis […] die mensis junii 1a 1667, testibus P. Stephano Bouveaud [?], Dionisio Paillard, Francisco Gresset Thevenin et aliis.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 3117
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "D'Entre-les-Fourgs (paroisse de Jougne), dit « junior » en 1668. Fille Françoise baptisée à Jougne le 23 JUL 1668 (B 1664-1688, vue 12), parrain Mathieu Gresset. « Thévenin » est le surnom de cette branche des Gresset. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

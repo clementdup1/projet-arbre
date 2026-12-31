@@ -1,0 +1,57 @@
+{
+  "sosa": 1568,
+  "generation": 10,
+  "nom": "Ponsot",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "25 NOV 1705",
+    "lieu": "bougnon-70",
+    "lieu_texte": "Bougnon, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_3E79_1 (1691/1716)",
+        "vue": "33/78",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vta4dcc431f890f1c72/daogrp/0/33",
+        "transcription": "Jean Ponssot, de Gratery, et Beatrix Real, de Bougnon, ont contracté mariage le vingt-cinquième novembre 1705, en présence de Luc Poussot et autres. Aucun parent nommé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 1569
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père au baptême d'Antoine (Grattery, 17 APR 1716), écrit « Poncot ». (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

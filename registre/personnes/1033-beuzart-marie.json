@@ -1,0 +1,41 @@
+{
+  "sosa": 1033,
+  "generation": 10,
+  "nom": "Beuzart",
+  "prenoms": "Marie",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1032
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Jean (mariage de 1750). Piste Geneanet (niveau C, daynohan) : 1682-1765, veuve de Thomas Cantrelle. (2026-12-30)",
+    "Veuve de Thomas Quantrelle (Cantrelle), mort à Liart en OCT 1711 à 32 ans (EDEPOT/LIART/E 3, vue 37), quand elle épouse Jean Dupin. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

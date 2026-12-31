@@ -1,0 +1,39 @@
+{
+  "sosa": 2068,
+  "generation": 11,
+  "nom": "Goujon",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Laboureur à Liart ; père de Pierre (baptême de 1692), mort avant le 10 JAN 1713. (2026-12-30)",
+    "Mort avant le 6 JAN 1703 : « feu Goujon laboureur » au mariage de son fils Jean avec Marie Mareschal (Liart E 2, vue 61, https://archives.cd08.fr/_recherche-images/show/31394/image/31221/48/full/1400,/0/default.jpg). Sépulture non trouvée ; restent les vues 37 et 40-60 de E 2. (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

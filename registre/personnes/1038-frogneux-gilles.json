@@ -1,0 +1,73 @@
+{
+  "sosa": 1038,
+  "generation": 10,
+  "nom": "Frogneux",
+  "prenoms": "Gilles",
+  "sexe": "M",
+  "pere": 2076,
+  "mere": 2077,
+  "naissance": {
+    "date": "19 SEP 1679",
+    "lieu": "antheny-08",
+    "lieu_texte": "Antheny, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ANTHENY/E 1 (1668-1718)",
+        "vue": "37",
+        "url": "https://archives.cd08.fr/_recherche-images/show/24566/image/22671/36/full/1400,/0/default.jpg",
+        "transcription": "Le 19 septembre 1679 a été baptisé Gille Frougneux, fils de Jean Frougneux et de Françoise Mang[in].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-31"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 JAN 1703",
+    "lieu": "estrebay-08",
+    "lieu_texte": "Estrebay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ESTREBAY/E 2 (1669-an V)",
+        "vue": "93",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil?arko_default_6776ac3012e9d--filtreGroupes%5Bmode%5D=simple&arko_default_6776ac3012e9d--filtreGroupes%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bq%5D%5B%5D=Estrebay&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bextras%5D%5Bmode%5D=popup&arko_default_6776ac3012e9d--searchMode=strict&arko_default_6776ac3012e9d--from=0&arko_default_6776ac3012e9d--resultSize=100&arko_default_6776ac3012e9d--contenuIds%5B%5D=968219&arko_default_6776ac3012e9d--modeRestit=arko_default_6ae36bfb5a35f#/_recherche-api/visionneuse-infos/arko_default_6776ac3012e9d/arko_fiche_676967659191e/arko_default_6776ad5722613/image/22790",
+        "transcription": "L'an 1703 le 8e [?] janvier : Gilles Frougneux, fils de défunt Jean Frougneux et de Françoise Mangin, de la paroisse d'Antheny, et Catherine Demacon, fille de défunt [Jean] Demacon et de Hélène [Jonart ?], de cette paroisse. Signé : Gille Frougneux, Demacon, François Frougneux.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 1039
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père de Jeanne (mariage de 1739). Piste Geneanet (niveau C, daynohan) : 1679-vers 1749. (2026-12-30)",
+    "Quantième un peu douteux (encre très pâle). (2026-12-30)",
+    "Pistes Geneanet (niveau C, daynohan) : baptisé à Antheny le 19 SEP 1679 (E 1, vue 37) ; remarié à Champlin le 18 APR 1719 avec Anne Vallée (EDEPOT/CHAMPLIN/E 1, vue 6) ; mort vers 1749. (2026-12-30)",
+    "Date : baptême. (2026-12-31)",
+    "Remariage lu : Champlin, 18 APR 1719, veuf de Catherine de Maçon, avec Anne Vallez [Vallée], veuve de Jacques Pierart [?] ; ses parents ne sont pas nommés (EDEPOT/CHAMPLIN/E 1, vue 6, https://archives.cd08.fr/_recherche-images/show/24629/image/22766/5/full/1400,/0/default.jpg). (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

@@ -1,0 +1,51 @@
+{
+  "sosa": 4158,
+  "generation": 12,
+  "nom": "Jonart",
+  "prenoms": "Amand",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "10 DEC 1708",
+    "lieu": "estrebay-08",
+    "lieu_texte": "Estrebay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ESTREBAY/E 2 (1669-an V)",
+        "vue": "120",
+        "url": "https://archives.cd08.fr/_recherche-images/show/24644/image/22790/119/pct:49,6,43,16/full/0/default.jpg",
+        "transcription": "L'an 1708 le 10e [?] décembre est décédé Amand Jonart, veuf de Jeanne Clouteau, âgé de 78 [?] ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-31"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père d'Hélène, cité au mariage de Jean Demaçon et d'Hélène Jonart (Estrebay, 10 AUG 1683). Prénom écrit « Amand » [ou Aman ?]. Demeure à Estrebay. (2026-12-31)",
+    "Encre pâle, âge peu sûr. Né vers 1630. (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

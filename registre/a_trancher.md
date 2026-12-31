@@ -200,3 +200,15 @@ Une fois tranché : corriger avec `python3 outils/arbre.py maj` (ou dans MyHerit
 - Sosa 1528 (2026-12-30) : le baptême écrit « Noé » (fiche : Noël).
 - Sosa 563 (2026-12-30) : baptême lu le 22 JUL 1723 (inscrit) ; l'arbre Excel disait 22 avril.
 - Sosa 567 (2026-12-30) : baptême probable de novembre 1698, `registre/propositions/sosa_567_naissance.json`. Conseil : attendre une relecture du prénom.
+- Sosa 779 (2026-12-30) : RÉGLÉ. Anne Gresset est bien « Anne Huguette », baptisée le 23 AUG 1703 (« Anne Agathe » à son mariage) : père tué en 1713, mêmes parents Cannelle et Gresset autour d'elle en 1727. Deux générations remontées de chaque côté (1558, 1559, 3116-3119, 6232, 6234).
+- Sosa 407 (2026-12-30) : RÉGLÉ, baptême du 3 MAY 1748 inscrit (parrain Jean Claude Cuvier, aussi témoin du mariage de 1774) ; « Magnin » = erreur du curé, mère gardée « Mercier ».
+- Sosa 778 (2026-12-30) : parents probables Claude Robbe-Griller (mort en 1721) et Catherine Poix ; un homonyme reste à écarter. Conseil : attendre.
+- Sosas 796, 808, 809 (2026-12-30) : décès de 1760 et 1761 inscrits, avec leur réserve (aucun parent nommé dans les actes).
+- 2026-12-30, propositions RÉGLÉES et inscrites (réserves sur chaque fiche) : 736 = 740 (décès 1791 et baptême 1713, parents Jean Copin x Anne Catherine Warnier), 2396 = 2420 (décès 1716), 1210 (décès 1733), 283 (baptême 1735), 567 (décès 1757), 4790 (baptême 1652, parents Gilles Chapron x Françoise Doulion), 4788 (baptême 1633, parents Léonard Boucher x Antoinette Beaufort). Fichiers dans `archives/propositions-reglees/`.
+- Sosa 129, RÉGLÉ le 2026-12-30 (actes de Liart) : Marie Catherine Dupin, 1783-1817, fille de Rigobert Dupin et de Marie Catherine Goujon ; l'homonyme de 1746 est écartée. RESTE À FAIRE : retirer le mariage du 24 JAN 1786 (celui de l'homonyme) de l'union 128 x 129, ce que `arbre.py maj` refuse (« detacher : hors mariage »).
+- 2026-12-30, RÉGLÉS : 1219 (baptême 1691 et décès 1764 inscrits, réserve sur « veuve de Jean Crapart ») ; 4819 d, 2526 b et 1528 m REFUSÉS (homonymes ou nom différent, raisons sur les fiches). Fichiers dans `archives/propositions-reglees/`.
+- 2026-12-30, RÉGLÉS : 791 (baptême 1736), 141 (baptême 1776), 4794, 4795, 4822 (baptêmes de Beuvardes, avec leurs parents). Encore ouverts à Beuvardes : 4797, 4759, 4821, 4848 b, 4822 m (`beuvardes_1632-1659.json`).
+- 2026-12-30 : 1184-1185 RÉGLÉ (remariage de 1737) ; 1185 = 2405 probable. 567 : décès de 1757 inscrit puis RETIRÉ le même jour (deux Perrine Mermilliod possibles). 4822 m : l'acte dit « Isaac », non inscrit.
+- 2026-12-30 : 392 RÉGLÉ (baptême 1748 inscrit avec réserve ; nouveaux 784 et 785, mariés en 1736). 4797, 4759, 4821, 4848 : laissés ouverts (âges qui ne collent pas ou aucun âge), détails sur les fiches.
+- Sosa 784 (2026-12-30) : baptême de 1716 à Grattery probable (parents Jean Ponsot x Béatrice Real), en attente de l'âge à son décès : `registre/propositions/sosa_784_naissance.json`.
+- 2026-12-30 : 784 RÉGLÉ (75 ans en 1791 : baptême de 1716 inscrit).

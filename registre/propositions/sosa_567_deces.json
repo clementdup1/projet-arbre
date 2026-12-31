@@ -1,0 +1,18 @@
+[
+  {
+    "sosa": 567,
+    "evenement": "deces",
+    "date": "17 MAR 1757",
+    "lieu": "Les Villards-sur-Thônes, Haute-Savoie, France",
+    "source": {
+      "type": "acte",
+      "niveau": "A",
+      "depot": "AD Haute-Savoie",
+      "cote": "EDEPOT 302 GG 2",
+      "vue": "218",
+      "url": "https://archives.hautesavoie.fr/ark:/67033/a011483973557gqsuI8jui/daogrp/0/218",
+      "transcription": "Le dix sept mars mille sept cent cinquante sept est morte et le dix neuf a été ensevelie Perrine Mermilliod agée d'environ de soixante ans."
+    },
+    "note": "Retiré de la fiche le 2026-12-30 : deux Perrine (Petrea) Mermilliod ont le bon âge, celle du 18 FEB 1696 (fille de Jean François et de Jeanne Claude Genand, GG 1 vue 5) et celle du 24 NOV 1698 (fille de Nicolas et de Nicole Tournier [?], vue 14) ; l'acte de 1757 ne nomme ni mari ni parents."
+  }
+]

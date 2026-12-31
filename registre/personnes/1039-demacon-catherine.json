@@ -1,0 +1,55 @@
+{
+  "sosa": 1039,
+  "generation": 10,
+  "nom": "Demaçon",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": 2078,
+  "mere": 2079,
+  "naissance": {
+    "date": "14 DEC 1684",
+    "lieu": "estrebay-08",
+    "lieu_texte": "Estrebay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ESTREBAY/E 2 (1669-an V)",
+        "vue": "43",
+        "url": "https://archives.cd08.fr/_recherche-images/show/24644/image/22790/42/full/1400,/0/default.jpg",
+        "transcription": "Le quatorze décembre 1684 : baptême de Catherine, fille de Jean de Maçon, laboureur, et d'Hélène Jonart ; parrain Antoine de Maçon, marraine Catherine de Maçon, demeurant à Chanlin.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-31"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1038
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Jeanne, morte avant le 9 FEB 1739 ; nom de lecture douteuse : Domaron [?]. (2026-12-30)",
+    "nom corrigé : « Domaron » → « Demaçon » (2026-12-30)",
+    "Nom relu dans deux actes (mariage de 1703, baptême de Jeanne en 1713) : Demaçon, écrit « Demacon ». Piste Geneanet (niveau C, daynohan) : née le 14 DEC 1684 (Estrebay E 2, vue 43), morte avant le 18 APR 1719. (2026-12-30)",
+    "Date : baptême. Morte avant le 18 APR 1719, remariage de son mari ; sépulture pas vue à Estrebay E 2, vues 155 et 157-159. (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

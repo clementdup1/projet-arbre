@@ -16,11 +16,23 @@
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "11 JUN 1716",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1669-1721)",
+        "vue": "281",
+        "url": "https://archives.aisne.fr/ark:/63271/vta9d7f44238e8a189f/daogrp/0/281",
+        "transcription": "Toussaint Levasseur, maître d'école pendant 47 ans, environ 70 ans.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -37,10 +49,11 @@
     "Dit feu au mariage de son fils Jacques (Beuvardes, 28 APR 1722, vue 6) : mort peut-être entre octobre 1719 et avril 1722. (2026-12-25)",
     "Un fils Toussaint, né en 1700 et mort en 1771 selon les arbres, peut être le Toussaint Levasseur qui signe en 1719 : le maître d'école mort le 11 JUN 1716 est donc très probablement le bon. (2026-12-25)",
     "Décès du maître d'école relu : 11 JUN 1716, environ 70 ans, Grégoire Blanzy présent ; femme et enfants non nommés. Un autre Toussaint Levasseur est témoin en février 1721 (vue 310). (2026-12-25)",
-    "Trois Levasseur, Pierre, Jacques et Toussaint, assistent à la sépulture d'Antoinette Blanzy (12 NOV 1732) : probablement ses fils. Le Toussaint témoin en 1719 et 1721 serait donc le fils. (2026-12-25)"
+    "Trois Levasseur, Pierre, Jacques et Toussaint, assistent à la sépulture d'Antoinette Blanzy (12 NOV 1732) : probablement ses fils. Le Toussaint témoin en 1719 et 1721 serait donc le fils. (2026-12-25)",
+    "Aucun parent nommé dans l'acte ; rattachement retenu par recoupement : Grégoire Blanzy est présent à la sépulture (son épouse est Antoinette Blanzy), et il est dit feu au mariage de son fils Jacques en 1722. Le Toussaint Levasseur qui signe en 1719 serait un fils. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

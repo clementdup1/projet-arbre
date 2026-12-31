@@ -32,10 +32,11 @@
     "Mère citée au baptême de sa fille Marie (Beuvardes, 22 MAR 1663, 5Mi1235 vue 221). Déjà mariée le 17 NOV 1658 (baptême de sa fille Pétronille, vue 209). (2026-12-25)",
     "Piste Geneanet (niveau C, non vérifiée ; Beuvardes, /303 = 5Mi1235 1607-1679, /314 = 5Mi1159 1669-1721) : morte le 12 OCT 1694, fille de Gilles Chapron et Françoise Dulion (levistrejp). Sa naissance vers 1644 et un remariage en 1673 donnés par cet arbre sont incompatibles avec les actes (mère dès 1658, mari vivant jusqu'en 1693). (2026-12-25)",
     "À trancher : décès de Marie Chapron, environ 50 ans, le 12 OCT 1694 à Beuvardes (1669-1721, vue 129), en présence de Claude, Nicolas et Jacques Chapron, ses frères ; mari non cité. L'âge (née vers 1644) ne va pas avec une mère de 1658 : une homonyme, remariée Durain en 1673, est possible. JSON : registre/propositions/sosa_4819_deces.json. (2026-12-25)",
-    "La Marie Chapron morte en 1694 a pour frères Claude, Nicolas et Jacques : ce sont probablement ceux qui assistent Jacques (4790) à son mariage de 1678. (2026-12-25)"
+    "La Marie Chapron morte en 1694 a pour frères Claude, Nicolas et Jacques : ce sont probablement ceux qui assistent Jacques (4790) à son mariage de 1678. (2026-12-25)",
+    "Tranché : le décès du 12 OCT 1694 (Beuvardes, vue 129) n'est PAS retenu. Une femme d'environ 50 ans en 1694 serait née vers 1644 et n'aurait pu être mère en NOV 1658. C'est une homonyme, sœur de Claude, Nicolas et Jacques Chapron. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

@@ -7,11 +7,23 @@
   "pere": 1582,
   "mere": 1583,
   "naissance": {
-    "date": "ABT 1737",
+    "date": "28 JUL 1736",
     "lieu": "besancon-25",
     "lieu_texte": "Besançon, Doubs, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "Archives municipales de Besançon (Mémoire Vive)",
+        "cote": "Ste-Madeleine, GG74, f° 7 v°",
+        "vue": "14/101",
+        "url": "https://memoirevive.besancon.fr/ark:/48565/7b4r9d6pj3gx/3dd9ad33-9144-4c5b-88ed-a88d8b06db20",
+        "transcription": "« Jeanne Marie fille de François Nicole maistre tailleur et de Jeanne Laude », née le 28 juillet 1736, baptisée le lendemain.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -36,10 +48,12 @@
     "vivante le 23 FEB 1791 : marraine de sa petite-fille Marie Antoine Simonin (relevé CEGFC cn/91494) (2026-12-28)",
     "sœur probable : Thérèse Nicole, femme de Pierre Landry, morte le 13 DEC 1791 à 55 ans (relevé CEGFC cd/59731) ; Pierre Landry est dit beau-frère au mariage de 1768 et parrain de Marie Élisabeth en 1770 (2026-12-28)",
     "Piste forte, à confirmer : « Jeanne Marie fille de François Nicole maistre tailleur et de Jeanne Laude », née le 28 JUL 1736 (GG74, média 14/101). Voir registre/propositions/sosa_791_naissance.json. Morte avant le 24 DEC 1810 (décès de son mari). (2026-12-29) (2026-12-29)",
-    "À ouvrir : notice de baptême « NICOLE » sans prénom, juin ou juillet 1737 (recherche nominative). Aucune Marie ni Thérèse indexée 1737-1745. (2026-12-29) (2026-12-29)"
+    "À ouvrir : notice de baptême « NICOLE » sans prénom, juin ou juillet 1737 (recherche nominative). Aucune Marie ni Thérèse indexée 1737-1745. (2026-12-29) (2026-12-29)",
+    "naissance : date « ABT 1737 » remplacée par « 28 JUL 1736 » (2026-12-30)",
+    "Retenu : père François Nicole, maître tailleur, et mère Jeanne Laude concordent ; 31 ans en janvier 1768. Aucune autre Marie Nicole indexée à Besançon de 1735 à 1738 ; la notice sans prénom de juillet 1737 concerne le fils d'un Jacques Nicole. Prénommée « Jeanne Marie » au baptême, « Marie » au mariage. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-29"
+  "maj_le": "2026-12-30"
 }

@@ -961,7 +961,8 @@
     "code_dep": "25",
     "pays": "France",
     "variantes": [
-      "Pont-de-Roide, Doubs, Franche-Comté, France"
+      "Pont-de-Roide, Doubs, Franche-Comté, France",
+      "Pont-de-Roide, Doubs, France"
     ],
     "details": [],
     "geo": [
@@ -2124,7 +2125,7 @@
       "Faux-Lucquy, Ardennes, France"
     ],
     "details": [],
-    "geo_echec": "2026-12-30"
+    "geo_echec": "2026-12-31"
   },
   "auboncourt-vauzelles-08": {
     "id": "auboncourt-vauzelles-08",
@@ -2548,7 +2549,7 @@
       "Gros Fahys, Belgique"
     ],
     "details": [],
-    "geo_echec": "2026-12-30"
+    "geo_echec": "2026-12-31"
   },
   "tournans-25": {
     "id": "tournans-25",
@@ -3303,6 +3304,111 @@
     "geo": [
       47.3483,
       6.6281
+    ]
+  },
+  "mareuil-sur-ourcq-60": {
+    "id": "mareuil-sur-ourcq-60",
+    "commune": "Mareuil-sur-Ourcq",
+    "departement": "Oise",
+    "code_dep": "60",
+    "pays": "France",
+    "variantes": [
+      "Mareuil-sur-Ourcq, Oise, France"
+    ],
+    "details": [],
+    "geo": [
+      49.1393,
+      3.0719
+    ]
+  },
+  "maubert-fontaine-08": {
+    "id": "maubert-fontaine-08",
+    "commune": "Maubert-Fontaine",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Maubert-Fontaine, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.8833,
+      4.4347
+    ]
+  },
+  "havys-08": {
+    "id": "havys-08",
+    "commune": "Havys",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Havys, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.825,
+      4.3993
+    ]
+  },
+  "estrebay-08": {
+    "id": "estrebay-08",
+    "commune": "Estrebay",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Estrebay, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.8264,
+      4.3459
+    ]
+  },
+  "antheny-08": {
+    "id": "antheny-08",
+    "commune": "Antheny",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "pays": "France",
+    "variantes": [
+      "Antheny, Ardennes, France"
+    ],
+    "details": [],
+    "geo": [
+      49.8423,
+      4.3084
+    ]
+  },
+  "combeaufontaine-70": {
+    "id": "combeaufontaine-70",
+    "commune": "Combeaufontaine",
+    "departement": "Haute-Saône",
+    "code_dep": "70",
+    "pays": "France",
+    "variantes": [
+      "Combeaufontaine, Haute-Saône, France"
+    ],
+    "details": [],
+    "geo": [
+      47.71,
+      5.8993
+    ]
+  },
+  "bougnon-70": {
+    "id": "bougnon-70",
+    "commune": "Bougnon",
+    "departement": "Haute-Saône",
+    "code_dep": "70",
+    "pays": "France",
+    "variantes": [
+      "Bougnon, Haute-Saône, France"
+    ],
+    "details": [],
+    "geo": [
+      47.6945,
+      6.1049
     ]
   }
 }

@@ -1,0 +1,72 @@
+{
+  "sosa": 1034,
+  "generation": 10,
+  "nom": "Goujon",
+  "prenoms": "Pierre",
+  "sexe": "M",
+  "pere": 2068,
+  "mere": 2069,
+  "naissance": {
+    "date": "24 JAN 1692",
+    "lieu": "liart-08",
+    "lieu_texte": "Liart, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/LIART/E 2 (1691-1702)",
+        "vue": "7",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil?arko_default_6776ac3012e9d--filtreGroupes%5Bmode%5D=simple&arko_default_6776ac3012e9d--filtreGroupes%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bq%5D%5B%5D=Liart&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bextras%5D%5Bmode%5D=popup&arko_default_6776ac3012e9d--searchMode=strict&arko_default_6776ac3012e9d--from=0&arko_default_6776ac3012e9d--resultSize=100&arko_default_6776ac3012e9d--contenuIds%5B%5D=968219&arko_default_6776ac3012e9d--modeRestit=arko_default_6ae36bfb5a35f#/_recherche-api/visionneuse-infos/arko_default_6776ac3012e9d/arko_fiche_6769692da65df/arko_default_6776ad5722613/image/31217",
+        "transcription": "Baptême de Pierre, fils de Jean Goujon, laboureur, et de Nicolle Morceaux [?, Moreaux] ; parrain Pierre Rober [?], marraine Nicolle Volet [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "10 JAN 1713",
+    "lieu": "antheny-08",
+    "lieu_texte": "Antheny, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ANTHENY/E 1 (1668-1718)",
+        "vue": "212",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil?arko_default_6776ac3012e9d--filtreGroupes%5Bmode%5D=simple&arko_default_6776ac3012e9d--filtreGroupes%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bq%5D%5B%5D=Antheny&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bextras%5D%5Bmode%5D=popup&arko_default_6776ac3012e9d--searchMode=strict&arko_default_6776ac3012e9d--from=0&arko_default_6776ac3012e9d--resultSize=100&arko_default_6776ac3012e9d--contenuIds%5B%5D=968219&arko_default_6776ac3012e9d--modeRestit=arko_default_6ae36bfb5a35f#/_recherche-api/visionneuse-infos/arko_default_6776ac3012e9d/arko_fiche_676967638ee28/arko_default_6776ad5722613/image/22671",
+        "transcription": "Pierre Goujon, fils de feu Jean Goujon, laboureur, et de Jeanne Moreau, de Liart, et Anne Pichart, fille de feu Mathurin Pichart, berger, et de Jeanne Courtois, d'Antheny.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 1035
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père de Catherine (baptême de 1726). Piste Geneanet (niveau C, daynohan) : 1692-1773, fils de Jean Goujon et de Jeanne (Nicolle) Moreau. (2026-12-30)",
+    "Piste à vérifier : sépulture à Liart, 29 JUL 1711 (E 3, vue 36), de Marie Mareschal, femme de Jean Goujon [?], environ 40 ans ; la marraine de Nicolas en 1715 est Catherine Mareschal. L'arbre daynohan donne une autre mère à Pierre (Moreau). (2026-12-30)",
+    "Mariage Goujon x Pichat toujours introuvable à Liart : E 3, vues 1-14 et 17-55 survolées. Frère possible : Nicolas Goujon, fils de Jean [ou Pierre ?] Goujon, laboureur, et de Nicolle Moreau [?], marié à Catherine Mareschal en NOV 1706 (vue 17) ; ce couple est parrain et marraine de Nicolas (518) en 1715. Cela appuie la piste Jean Goujon x Moreau, sans la prouver. (2026-12-30)",
+    "Date : baptême. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

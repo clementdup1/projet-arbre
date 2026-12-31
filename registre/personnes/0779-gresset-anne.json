@@ -4,14 +4,26 @@
   "nom": "Gresset",
   "prenoms": "Anne",
   "sexe": "F",
-  "pere": null,
-  "mere": null,
+  "pere": 1558,
+  "mere": 1559,
   "naissance": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "23 AUG 1703",
+    "lieu": "les-hopitaux-vieux-25",
+    "lieu_texte": "Les Hôpitaux-Vieux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux-Vieux, BMS 1694-1727",
+        "vue": "31",
+        "url": "https://archives.doubs.fr/ark:/25993/1nt82fjzcgs5/f2ef97bd-c141-4402-831a-2d624d7f7694",
+        "transcription": "Anne Huguette, fille de Denis Vincent Gresset, d'Entre-les-Fourgs, demeurant aux Hôpitaux-Neufs, cloutier, et de Simonne Cannelle, sa femme, est née et a été baptisée le vingt-trois d'août de l'an 1703 ; parrain Hugues Maire, des Hôpitaux, marraine Anne Cannelle.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -32,10 +44,11 @@
   "autres_sources": [],
   "notes": [
     "Mère et tutrice de Françoise Robbe-Griller, consent à son mariage (Les Hôpitaux, 29 MAY 1758, BMS 1737-1777, vue 108) : vivante à cette date. Aussi mère de Claude Antoine (mariage du 26 NOV 1758, vue 111). (2026-12-24)",
-    "« Anne Agathe » au mariage de 1727 (23 ans) et au baptême de sa fille (1735), « Anne » dans sa signature. Baptême probable : « Anne Huguette, fille de Denis Vincent Gresset, d'Entre-les-Fourgs, cloutier aux Hôpitaux-Neufs, et de Simonne Cannelle », 23 AUG 1703 (Les Hôpitaux, BMS 1694-1727, vue 31) : âge exact, et un Cannelle parent est témoin en 1727 ; prénom différent, voir registre/propositions/sosa_779_naissance.json. (2026-12-24)"
+    "« Anne Agathe » au mariage de 1727 (23 ans) et au baptême de sa fille (1735), « Anne » dans sa signature. Baptême probable : « Anne Huguette, fille de Denis Vincent Gresset, d'Entre-les-Fourgs, cloutier aux Hôpitaux-Neufs, et de Simonne Cannelle », 23 AUG 1703 (Les Hôpitaux, BMS 1694-1727, vue 31) : âge exact, et un Cannelle parent est témoin en 1727 ; prénom différent, voir registre/propositions/sosa_779_naissance.json. (2026-12-24)",
+    "Rattachement établi par recoupement, l'acte de mariage de 1727 ne nommant pas les parents d'« Anne Agathe Graisset », 23 ans : âge exact ; aucune autre Gresset née aux Hôpitaux d'août 1703 à mars 1704 (vues 31-36 lues) ; elle se marie avec le consentement de sa mère seule, et Denis Vincent est mort en 1713 ; les parents témoins du mariage, Philippe Cannelle et Jacques Gresset, portent les noms des parrains de deux filles de Denis Vincent (1705 et 1706), et Philippe Cannelle est témoin de sa sépulture. Seul écart : le second prénom, Huguette au baptême, Agathe au mariage. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-30"
 }

@@ -1,0 +1,85 @@
+{
+  "sosa": 784,
+  "generation": 9,
+  "nom": "Ponsot",
+  "prenoms": "Antoine",
+  "sexe": "M",
+  "pere": 1568,
+  "mere": 1569,
+  "naissance": {
+    "date": "17 APR 1716",
+    "lieu": "grattery-70",
+    "lieu_texte": "Grattery, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_483EDEPOT5 (1698/1743)",
+        "vue": "54/143",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vtaed38c0a6c73ee834/daogrp/0/54",
+        "transcription": "« Antonius filius Joannis Poncot et Beatricis Real conjugum de grattery baptizatus est die decima septima aprilis anni 1716 » ; parrain Antonius Poncot, marraine Leodegaria Jaillet.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "16 JAN 1736",
+    "lieu": "grattery-70",
+    "lieu_texte": "Grattery, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_483EDEPOT5 (1698/1743)",
+        "vue": "114/143",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vtaed38c0a6c73ee834/daogrp/0/114",
+        "transcription": "En latin : « Antonius ponsot de grattery duxit in uxorem Catharinam Alexandre », 16 janvier 1736. Aucun parent lu.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 785
+  },
+  "deces": {
+    "date": "4 APR 1791",
+    "lieu": "grattery-70",
+    "lieu_texte": "Grattery, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_278EDEPOT2 (1782/1792)",
+        "vue": "50/61",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vta4224bd9f77750ded/daogrp/0/50",
+        "transcription": "Antoine Ponsot, manouvrier à Grattery, âgé d'environ soixante-quinze ans, inhumé le lendemain en présence de Jean Baptiste Racine et d'Antoine Ormancey. Ni conjoint ni parents nommés.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "manouvrier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père au baptême de Charles (Grattery, FEB 1748) ; présent au mariage d'un Charles Ponsot de Grattery, 27 ans, à Fresnes-sur-Apance le 24 JAN 1775. Autres enfants : Nicolas (mort le 11 MAR 1745), Jean François (né le 1 SEP 1745). Piste Geneanet (niveau C, sylvainf88) : 1716-1791. (2026-12-30)",
+    "Baptême probable, non inscrit : Antoine, fils de Jean Poncot et de Béatrice Real, Grattery, 17 APR 1716 (EC_483EDEPOT5, vue 54). Il n'aurait que 19 ans au mariage de 1736, et d'autres familles Ponsot existent. À confirmer par l'âge à son décès (1791 selon un arbre). Voir registre/propositions/sosa_784_naissance.json. (2026-12-30)",
+    "Retenu : 75 ans environ à son décès du 4 APR 1791, soit 1716. Réserves : 19 ans au mariage, et aucun acte ne relie les trois. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

@@ -1,0 +1,38 @@
+{
+  "sosa": 6232,
+  "generation": 12,
+  "nom": "Gresset Thévenin",
+  "prenoms": "Claude",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "D'Entre-les-Fourgs ; père cité au mariage de son fils Claude (Jougne, 1 JUN 1667) et à celui d'un autre fils, Mathieu (Jougne, 15 JAN 1669, M 1664-1688, vue 5 ; année lue 1669). (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

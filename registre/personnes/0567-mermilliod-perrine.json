@@ -14,7 +14,9 @@
     "sources": []
   },
   "bapteme": null,
-  "mariage": null,
+  "mariage": {
+    "voir": 566
+  },
   "deces": {
     "date": null,
     "lieu": null,
@@ -27,13 +29,29 @@
   "metiers": [],
   "residences": [],
   "indices": [],
-  "autres_sources": [],
+  "autres_sources": [
+    {
+      "type": "acte",
+      "niveau": "A",
+      "depot": "AD Haute-Savoie",
+      "cote": "EDEPOT 302 GG 2",
+      "vue": "218",
+      "url": "https://archives.hautesavoie.fr/ark:/67033/a011483973557gqsuI8jui/daogrp/0/218",
+      "transcription": "Le dix sept mars mille sept cent cinquante sept est morte et le dix neuf a été ensevelie Perrine Mermilliod agée d'environ de soixante ans.",
+      "type_acte": "deces",
+      "consulte_le": "2026-12-30",
+      "note": "détachée (deces) : Décès du 17 MAR 1757 retiré : deux Perrine Mermilliod ont l'âge voulu (baptêmes du 18 FEB 1696 et du 24 NOV 1698, EDEPOT 302 GG 1, vues 5 et 14), et l'acte ne nomme ni mari ni parents. Seule certitude : morte avant le 12 JUL 1763. Voir registre/propositions/sosa_567_deces.json."
+    }
+  ],
   "notes": [
     "Mère citée au mariage de sa fille Marie Maître Bazin (Les Villards-sur-Thônes, 12 JUL 1763, EDEPOT 302 GG 2 vue 70) : morte avant cette date. (2026-12-24)",
     "Piste Geneanet (niveau C, non vérifiée) : 1698-1757, Les Villards-sur-Thônes (josettev). (2026-12-25)",
     "Sépulture probable, non inscrite : Perrine Mermilliod, morte le 17 MAR 1757, environ 60 ans, Les Villards-sur-Thônes (EDEPOT 302 GG 2, vue 218) ; ni mari ni parents nommés. Voir registre/propositions/sosa_283-567.json. (2026-12-25)",
     "Les Villards, EDEPOT 302 GG 1 : vues 10 et 12-15 (1697-mars 1699) survolées sans Perrine Mermilliod ; reste avant la vue 10 et après la 16. (2026-12-29) (2026-12-29)",
-    "Baptême probable à Les Villards, 24 [ou 29] NOV 1698 : fille de Nicolas Mermilliod et Nicole Tournier [?], prénom en interligne ; un homonyme du père existe. Voir registre/propositions/sosa_567_naissance.json. (2026-12-30) (2026-12-30)"
+    "Baptême probable à Les Villards, 24 [ou 29] NOV 1698 : fille de Nicolas Mermilliod et Nicole Tournier [?], prénom en interligne ; un homonyme du père existe. Voir registre/propositions/sosa_567_naissance.json. (2026-12-30) (2026-12-30)",
+    "Aucun parent nommé dans l'acte ; rattachement retenu par recoupement : morte avant le mariage de sa fille (1763). Réserve : ni mari ni parents cités. (2026-12-30)",
+    "deces : « 17 MAR 1757, Les Villards-sur-Thônes, Haute-Savoie, France » retiré (2026-12-30)",
+    "Décès du 17 MAR 1757 retiré : deux Perrine Mermilliod ont l'âge voulu (baptêmes du 18 FEB 1696 et du 24 NOV 1698, EDEPOT 302 GG 1, vues 5 et 14), et l'acte ne nomme ni mari ni parents. Seule certitude : morte avant le 12 JUL 1763. Voir registre/propositions/sosa_567_deces.json. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"

@@ -35,11 +35,23 @@
     "conjoint": 809
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "24 AUG 1761",
+    "lieu": "chamesol-25",
+    "lieu_texte": "Chamesol, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Chamesol, BMS 1737-1790",
+        "vue": "139",
+        "url": "https://archives.doubs.fr/ark:/25993/7k9xhfrnbl1w/f4d6513e-1838-4aff-9ca5-9219ea3e0b9b",
+        "transcription": "Claudius Josephus Dusauley, annum agens quinquagesimum quintum, munitus sacramentis ecclesiae, obiit die vigesima quarta mensis augusti anno quo supra ; témoins J. Jobin, P. J. Dusaulcy, F. X. Girardin.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -50,10 +62,11 @@
   "notes": [
     "Père cité au baptême (1745) et au décès (1828) de son fils Claude Joseph (sosa 404). Un Claude Joseph Dusaulcy d'environ 55 ans meurt à Chamesol le 24 AUG 1761 (BMS, vue 139) : possible, non prouvé. (2026-12-24)",
     "Mariage « Petrum Josephum du Sauley et Mariam Annam Saulnier » à Chamesol, 8 JUL 1731 (M 1646-1736, vue 24, dispense du 4e degré) : même épouse mais prénom Pierre Joseph au lieu de Claude Joseph. Non appliqué. Aucun mariage Claude Joseph Dusaulcy x Saulnier dans ce registre. (2026-12-24)",
-    "L'acte de mariage dit « Pierre Joseph » : seul mariage du Sauley x Marie Anne Saulnier du registre, et les baptêmes suivants donnent Claude Joseph et Marie Anne Saulnier (Marie Josèphe, 24 JAN 1733, B 1713-1736, vue 28 ; Marie Catherine, JAN 1736, vue 31). (2026-12-24)"
+    "L'acte de mariage dit « Pierre Joseph » : seul mariage du Sauley x Marie Anne Saulnier du registre, et les baptêmes suivants donnent Claude Joseph et Marie Anne Saulnier (Marie Josèphe, 24 JAN 1733, B 1713-1736, vue 28 ; Marie Catherine, JAN 1736, vue 31). (2026-12-24)",
+    "Rattachement retenu par recoupement, l'acte ne nommant ni conjoint ni parents : mari et femme portent les deux noms du couple marié en 1731, meurent à un mois d'intervalle dans la même paroisse, à 55 et 54 ans. Parenté non dite dans l'acte. Indices : même mois que l'autre conjoint et que Marguerite Ursule Dusaulcy (20 ans, 19 SEP 1761), même témoin P. J. Dusaulcy ; le fils Claude Joseph se marie en 1771 sans que ses parents soient cités. Double du registre (7dfmv2r5bhg0, vue 78) : même texte, sans parenté. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-30"
 }

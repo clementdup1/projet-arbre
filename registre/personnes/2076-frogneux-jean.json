@@ -1,0 +1,73 @@
+{
+  "sosa": 2076,
+  "generation": 11,
+  "nom": "Frogneux",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "1 JUL 1670",
+    "lieu": "antheny-08",
+    "lieu_texte": "Antheny, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ANTHENY/E 1 (1668-1718)",
+        "vue": "13",
+        "url": "https://archives.cd08.fr/_recherche-images/show/24566/image/22671/12/full/1400,/0/default.jpg",
+        "transcription": "Le 1 juillet 1670 ont esté mariez Jean Frogneux et Françoise Mangin. Signé Jean Frogneux, marque de Françoise Mangin, Jean Cloteau. Aucun parent nommé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-31"
+      }
+    ],
+    "conjoint": 2077
+  },
+  "deces": {
+    "date": "20 FEB 1692",
+    "lieu": "antheny-08",
+    "lieu_texte": "Antheny, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ANTHENY/E 1 (1668-1718)",
+        "vue": "77",
+        "url": "https://archives.cd08.fr/_recherche-images/show/24566/image/22671/76/full/1400,/0/default.jpg",
+        "transcription": "Le vingtième février 1692 est décédé Jean Frougneux, laboureur, mari de […] du Magin [Mangin ?], âgé de cinquante-cinq ans, inhumé au cimetière.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-31"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "laboureur"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père de Gilles, cité au mariage de Gilles et de Catherine Demaçon (Estrebay, 8 [?] JAN 1703) : déjà mort, d'Antheny. Écrit « Frougneux ». Piste Geneanet (niveau C, daynohan) : vers 1637-1692, marié en 1670. (2026-12-30)",
+    "Né vers 1637. Prénom de la femme non lu. (2026-12-31)",
+    "Piste Geneanet (niveau C, daynohan) : né vers 1637 à Rumigny, marié à Antheny le 1 JUL 1670 (E 1, vers les vues 13-15, non lues). (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

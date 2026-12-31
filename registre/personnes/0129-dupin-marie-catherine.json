@@ -2,37 +2,71 @@
   "sosa": 129,
   "generation": 7,
   "nom": "Dupin",
-  "prenoms": "Marie-Catherine",
+  "prenoms": "Marie Catherine",
   "sexe": "F",
   "pere": 258,
   "mere": 259,
   "naissance": {
-    "date": "1 AUG 1746",
+    "date": "22 SEP 1783",
     "lieu": "liart-08",
     "lieu_texte": "Liart, Ardennes, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/LIART/E 10",
+        "vue": "5",
+        "transcription": "Vingt deux septembre 1783, baptême de la fille de Rigobert Dupin charbonneur [?] et de Marie Catherine Goujon, mariés, habitants de cette paroisse, née aujourd'huy vers cinq heures du matin, nommée Marie Catherine. Parrain Pierre Louis Dupin frère de cet enfant, marraine Marie Magdelaine Dupin sa sœur.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": {
-    "date": "1 AUG 1746",
+    "date": "22 SEP 1783",
     "lieu": "liart-08",
-    "lieu_texte": "Liart, Ardennes, Champagne-Ardenne, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Liart, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/LIART/E 10",
+        "vue": "5",
+        "type_acte": "bapteme",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "mariage": {
     "voir": 128
   },
   "deces": {
-    "date": "17 FEB 1809",
-    "lieu": "foulzy-08",
-    "lieu_texte": "Foulzy, Ardennes, France",
-    "statut": "a_verifier",
-    "sources": []
+    "date": "7 JUN 1817",
+    "lieu": "maubert-fontaine-08",
+    "lieu_texte": "Maubert-Fontaine, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "2E282 2 (1813-1822)",
+        "vue": "327",
+        "transcription": "Acte du 8 juin 1817 : le sept juin, cinq heures du matin, Catherine Dupin, âgée de trente-trois ans, domiciliée à Maubert-Fontaine, fille de Gobert [?] Dupin, manouvrier demeurant à Liart, et de défunte Catherine Goujon, épouse de Pierre Christophe, cultivateur, est décédée en sa maison, Grande Rue.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
-  "metiers": [],
+  "metiers": [
+    "manouvrière"
+  ],
   "residences": [],
   "indices": [
     {
@@ -59,10 +93,20 @@
   ],
   "autres_sources": [],
   "notes": [
-    "Citée comme mère dans l'acte de naissance de son fils sosa 64 (Liart, 11 mai 1809) : « Marie Catherine Dupin, fille majeure, manouvrière ». Dates de cette fiche (née 1746, mariée 1786, décédée 17 FEB 1809) INCOMPATIBLES avec l'acte : possible homonyme, lien à vérifier. Grand-père déclarant dans l'acte : [Rigobert ?] Dupin (prénom incertain). (2026-12-20)"
+    "Citée comme mère dans l'acte de naissance de son fils sosa 64 (Liart, 11 mai 1809) : « Marie Catherine Dupin, fille majeure, manouvrière ». Dates de cette fiche (née 1746, mariée 1786, décédée 17 FEB 1809) INCOMPATIBLES avec l'acte : possible homonyme, lien à vérifier. Grand-père déclarant dans l'acte : [Rigobert ?] Dupin (prénom incertain). (2026-12-20)",
+    "ATTENTION : le mariage du 24 JAN 1786 affiché sur cette fiche est celui d'une homonyme née en 1746, fille de Jean Dupin et de Nicolle Bonnomet, mariée en 1786 à Jean Guenard, morte à Foulzy le 17 FEB 1809 : impossible, la mère de sosa 64 accouche le 11 MAY 1809. L'outil ne sait pas détacher un mariage : à retirer. Le père de sosa 64 (sosa 128) est inconnu. (2026-12-30)",
+    "naissance : « 1 AUG 1746, Liart, Ardennes, France » retiré (2026-12-30)",
+    "Naissance de 1746 détachée : homonyme née en 1746, fille de Jean Dupin et de Nicolle Bonnomet, mariée en 1786 à Jean Guenard, morte à Foulzy le 17 FEB 1809 : impossible, la mère de sosa 64 accouche le 11 MAY 1809. (2026-12-30)",
+    "bapteme : « 1 AUG 1746, Liart, Ardennes, Champagne-Ardenne, France » retiré (2026-12-30)",
+    "Baptême de 1746 détaché : homonyme née en 1746, fille de Jean Dupin et de Nicolle Bonnomet, mariée en 1786 à Jean Guenard, morte à Foulzy le 17 FEB 1809 : impossible, la mère de sosa 64 accouche le 11 MAY 1809. (2026-12-30)",
+    "deces : « 17 FEB 1809, Foulzy, Ardennes, France » retiré (2026-12-30)",
+    "Décès de 1809 détaché : homonyme née en 1746, fille de Jean Dupin et de Nicolle Bonnomet, mariée en 1786 à Jean Guenard, morte à Foulzy le 17 FEB 1809 : impossible, la mère de sosa 64 accouche le 11 MAY 1809. (2026-12-30)",
+    "prenoms corrigé : « Marie-Catherine » → « Marie Catherine » (2026-12-30)",
+    "Identité corrigée : l'ancienne fiche (née 1746, mariée 1786 à Jean Guenard, morte à Foulzy en 1809) était une homonyme. Le grand-père qui déclare la naissance de sosa 64 en 1809 est Rigobert Dupin, père aussi de la mariée du 17 décembre 1812 à Liart (avec Pierre Christophe ; EDEPOT/LIART/E 15 vue 50, début de l'acte non vu). (2026-12-30)",
+    "Mariée à Liart le 17 DEC 1812 avec Pierre Christophe (EDEPOT/LIART/E 15, vue 50 ; début de l'acte absent de la numérisation) : ce n'est pas le père connu de sosa 64, l'acte (partie vue) ne reconnaît aucun enfant. Elle y est dite fille majeure de Rigobert Dupin et de feue Marie Catherine Goujon. (2026-12-30)"
   ],
   "origine": {
     "myheritage": "I500135"
   },
-  "maj_le": "2026-12-20"
+  "maj_le": "2026-12-30"
 }

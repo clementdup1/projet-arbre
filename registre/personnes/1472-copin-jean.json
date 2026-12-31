@@ -1,0 +1,83 @@
+{
+  "sosa": 1472,
+  "generation": 10,
+  "nom": "Copin",
+  "prenoms": "Jean",
+  "sexe": "M",
+  "pere": 2944,
+  "mere": 2945,
+  "naissance": {
+    "date": "24 NOV 1683",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "16",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/f755880f-2d15-4159-97b1-9d4c99baf191",
+        "transcription": "Le 24 novembre [1683] fut baptisé Jean Copin, fils de Pierre et de Marie Catherine Wagon ; parrain Jean François [?], marraine Marie d'Hordain.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "8 FEB 1705",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "92",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/44090ed2-dca5-44c4-be10-e703c29a0ed6",
+        "transcription": "En latin : le 8 février 1705, mariage de Joannes [?] Copin et d'Anna Catharina Warnier ; témoins Guillaume Wagon, Joachim Capaz [?], Pierre Michel Copin. Aucun parent nommé.",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 1473
+  },
+  "deces": {
+    "date": "14 MAR 1753",
+    "lieu": "haynecourt-59",
+    "lieu_texte": "Haynecourt, Nord, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Nord",
+        "cote": "5 Mi 013 R 012 (Haynecourt, BMS 1658-1780)",
+        "vue": "132",
+        "url": "https://archivesdepartementales.lenord.fr/ark:/33518/nvtsbkrc3m54/71d913e7-a12c-473c-b0fe-8b93cdf71450",
+        "transcription": "Inhumé le quatorze [?] mars 1753 : Jean Copin, époux d'Anne Catharine Wuarnié [?], mort à dix heures du soir, âgé de soixante-neuf ans quatre mois, accompagné de sa femme et de ses enfants.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père au baptême de Jean Noël (Haynecourt, 1713). Piste Geneanet (mimie83, niveau C) : 1683-1753. (2026-12-30)",
+    "Date telle que rédigée dans l'acte, quantième un peu douteux. Né vers NOV 1683 d'après l'âge. (2026-12-30)",
+    "Date : baptême. Concorde avec l'âge à la sépulture (69 ans 4 mois en mars 1753). (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

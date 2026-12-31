@@ -9,9 +9,21 @@
   "naissance": {
     "date": "3 MAY 1748",
     "lieu": "pont-de-roide-25",
-    "lieu_texte": "Pont-de-Roide, Doubs, Franche-Comté, France",
-    "statut": "a_verifier",
-    "sources": []
+    "lieu_texte": "Pont-de-Roide, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Pont-de-Roide, BMS 1737-1759",
+        "vue": "140",
+        "url": "https://archives.doubs.fr/ark:/25993/w5pt3sr4kxnj/d59daf38-e399-440b-8363-fbf1effaccf8",
+        "transcription": "Claudia Francisca filia Petri Leodegarii Miget degentis in ponte rigido et Joannae Agnetis Magnin ejus uxoris nata et baptisata fuit die tertia maii 1748 ; parrain Jean Claude Cuvier de Villars-sous-Dampjoux, marraine Claude Françoise Boh… [?], femme de Jean Modeste Monnot de Pont-de-Roide. (vues 140-141)",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -44,10 +56,11 @@
   "autres_sources": [],
   "notes": [
     "Baptême probable du 3 MAY 1748 à Pont-de-Roide (BMS 1737-1759, vue 140) : père « Petri Leodegarii Miget », mais mère écrite « Joannae Agnetis Magnin », alors que le mariage (1774) et le décès (1807) disent Jeanne Ignace Mercier, de Fleurey. Non appliqué, voir registre/propositions/sosa_407_naissance.json. (2026-12-24)",
-    "Le mariage de son frère Jean Claude Miget (Chamesol, 17 JUL 1781, BMS vue 264) redit les parents : feus Pierre Ligier Miget et Jeanne Ignace Mercier, originaires de Fleurey. Le baptême de Pont-de-Roide (mère Magnin) est donc douteux. (2026-12-24)"
+    "Le mariage de son frère Jean Claude Miget (Chamesol, 17 JUL 1781, BMS vue 264) redit les parents : feus Pierre Ligier Miget et Jeanne Ignace Mercier, originaires de Fleurey. Le baptême de Pont-de-Roide (mère Magnin) est donc douteux. (2026-12-24)",
+    "Identité retenue malgré la mère écrite « Jeanne Agnès Magnin » : le père porte le même nom rare (Pierre Ligier Miget), le parrain Jean Claude Cuvier est aussi témoin du mariage de 1774, et l'âge au décès (60 ans en 1807) concorde. La mère reste « Jeanne Ignace Mercier », nommée ainsi au mariage de 1774, au décès de 1807 et au mariage du frère Jean Claude (1781). (2026-12-30)"
   ],
   "origine": {
     "myheritage": "I500579"
   },
-  "maj_le": "2026-12-24"
+  "maj_le": "2026-12-30"
 }

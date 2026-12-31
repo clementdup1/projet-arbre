@@ -47,11 +47,23 @@
     "conjoint": 1211
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "21 SEP 1733",
+    "lieu": "beuvardes-02",
+    "lieu_texte": "Beuvardes, Aisne, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Aisne",
+        "cote": "5Mi1159 (1722-1753)",
+        "vue": "84",
+        "url": "https://archives.aisne.fr/ark:/63271/vtaebd62f9d9cfb0015/daogrp/0/84",
+        "transcription": "Jaque Levasseur âgé d'environ trente ans, inhumé le lendemain. Présents : Nicolas Chaperon [?], Hubert Turlure, Jean Mouflet. (Femme et métier non cités.)",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -62,10 +74,11 @@
   "notes": [
     "Père cité au mariage de sa fille Marie Joseph (Beuvardes, 26 NOV 1749, 5Mi1159 (1722-1753) vue 258) : garde de la terre de Beuvardes, mort avant cette date. (2026-12-24)",
     "Piste Geneanet (niveau C, non vérifiée) : mariage à Beuvardes le 28 APR 1722, né le 29 AUG 1701, mort le 21 SEP 1733, fils de Toussaint Levasseur et Antoinette Blanzy, donc frère de Pierre (1198) (thomas4824). (2026-12-25)",
-    "À trancher : décès d'un Jacques Levasseur, environ 30 ans, le 21 SEP 1733 à Beuvardes (1722-1753, vue 84), sans femme ni métier cités. JSON : registre/propositions/sosa_1210_deces.json. (2026-12-25)"
+    "À trancher : décès d'un Jacques Levasseur, environ 30 ans, le 21 SEP 1733 à Beuvardes (1722-1753, vue 84), sans femme ni métier cités. JSON : registre/propositions/sosa_1210_deces.json. (2026-12-25)",
+    "Aucun parent nommé dans l'acte ; rattachement retenu par recoupement : âge à deux ans près, mort avant le 26 NOV 1749. Réserve : ni femme ni métier cités. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

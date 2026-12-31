@@ -1,0 +1,53 @@
+{
+  "sosa": 1559,
+  "generation": 10,
+  "nom": "Cannelle",
+  "prenoms": "Simonne",
+  "sexe": "F",
+  "pere": 3118,
+  "mere": 3119,
+  "naissance": {
+    "date": "19 APR 1670",
+    "lieu": "les-hopitaux-vieux-25",
+    "lieu_texte": "Les Hôpitaux-Vieux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux, B 1664-1704",
+        "vue": "13",
+        "url": "https://archives.doubs.fr/ark:/25993/9f3cqb4rk7wg/c57516a8-7fd0-41e4-b4ef-f1bf603ff8ba",
+        "transcription": "Symona Francisca filia Francisci Cannel et Claudinae Boucaud ejus uxoris des Hospitaux Vieux baptisata est die decima nona aprilis anno Domini millesimo sexcentesimo septuagesimo, susceptores ejus fuerunt Bernardus Cannel et Symona Gresset dicti loci.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1558
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Des Hôpitaux. Vivante le 4 MAR 1727 : elle consent, sans être nommée, au mariage de sa fille (sosa 779). (2026-12-30)",
+    "Seule Simonne Cannelle trouvée de 1670 à 1685 (vues 13-66 parcourues ; 1664-1669 non lu). Rattachement par recoupement, son mariage de 1701 ne nommant pas ses parents : Philippe Cannelle, fils de Claudine Boucaud (acte de décès de celle-ci, 1719), est parrain d'une fille de Simonne en 1705, témoin de la sépulture de son mari en 1713 et de son fils en 1717, et « parent » au mariage de sa fille en 1727. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

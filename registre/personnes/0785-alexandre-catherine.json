@@ -1,0 +1,68 @@
+{
+  "sosa": 785,
+  "generation": 9,
+  "nom": "Alexandre",
+  "prenoms": "Catherine",
+  "sexe": "F",
+  "pere": 1570,
+  "mere": 1571,
+  "naissance": {
+    "date": "29 DEC 1715",
+    "lieu": "combeaufontaine-70",
+    "lieu_texte": "Combeaufontaine, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_165EDEPOT6 (1700/1762)",
+        "vue": "44/167",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vta44c3fc783d4e9eb9/daogrp/0/44",
+        "transcription": "En latin : Catherine, fille de Joachim Alexandre et de Claude Grandmaistre, baptisée le 29 [?] décembre 1715 ; parrain Jean [Oger ?], marraine Catherine Matthey [?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 784
+  },
+  "deces": {
+    "date": "15 OCT 1757",
+    "lieu": "grattery-70",
+    "lieu_texte": "Grattery, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_3E483_4 (1753/1761)",
+        "vue": "45/81",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vta7a341dca96f195df/daogrp/0/45",
+        "transcription": "Catherine Alexandre, femme d'Antoine Poussot, de Grattery, morte âgée d'environ trente-six [?] ans le quinze octobre 1757, inhumée le lendemain.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère au baptême de Charles (Grattery, FEB 1748). Piste Geneanet (niveau C, sylvainf88) : 1715-1757. (2026-12-30)",
+    "Dite « de Combeaufontaine » à son mariage (Grattery, 16 JAN 1736) : y chercher son baptême, vers 1715. (2026-12-30)",
+    "Date : baptême. Rattachement par le nom et la paroisse d'origine donnée au mariage de 1736. (2026-12-30)",
+    "Piste Geneanet (niveau C, sylvainf88) : morte à Grattery le 15 OCT 1757. (2026-12-30)",
+    "Âge inexact ou mal lu : 41 ans d'après le baptême de 1715 (elle s'est mariée en 1736). Sa fille Anne, née le 18 SEP 1757, a pour marraine Anne Alexandre, de Combeaufontaine : cela confirme son origine. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

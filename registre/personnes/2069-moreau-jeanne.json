@@ -1,0 +1,39 @@
+{
+  "sosa": 2069,
+  "generation": 11,
+  "nom": "Moreau",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Pierre : « Nicolle Morceaux [?] » au baptême de 1692, « Jeanne Moreau » au mariage de 1713. (2026-12-30)",
+    "Dite « Nicolle Moreau » en JAN 1703 au mariage de son fils Jean, sans être dite morte. Sépulture à chercher après cette date. (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

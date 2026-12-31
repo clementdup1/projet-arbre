@@ -1,0 +1,38 @@
+{
+  "sosa": 3118,
+  "generation": 11,
+  "nom": "Cannelle",
+  "prenoms": "François",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Des Hôpitaux-Vieux (« Cannel » en 1670). Mort avant le 4 OCT 1719 (sa femme est dite veuve). Décès probable : François Cannelle, des Hôpitaux-Vieux, environ 65 ans, mort le 27 JUL 1703, témoin Bernard Cannelle (Les Hôpitaux, BMS 1694-1727, vues 30-31) ; un autre François Cannelle, sexagénaire, est trouvé mort au Touillon le 8 FEB 1714 (vue 84), sans doute l'époux d'Edme Robbe. Non départagés. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

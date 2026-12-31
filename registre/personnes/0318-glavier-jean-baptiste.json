@@ -35,11 +35,37 @@
     "conjoint": 319
   },
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "6 MAY 1816",
+    "lieu": "mareuil-sur-ourcq-60",
+    "lieu_texte": "Mareuil-sur-Ourcq, Oise, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Oise",
+        "cote": "5MI2120 (1812-1825)",
+        "vue": "30",
+        "url": "https://ressources.archives.oise.fr/v2/ad60/visualiseur/registre.html?id=600035444",
+        "transcription": "[En marge : Décès de Glavier Jean Baptiste, agé de 64 ans, marié. + Beau fils du défunt. + Voisin et amy du défunt.] L'an mil huit cent seize, le six may, heure de midy, pardevant nous Jean Louis Ancelle [?], maire de la commune de Fulaine, canton de Betz, departement de l'Oise […] ont comparu Louis Rigobert Maurice, mannouvrier, agé de vingt huit ans, + et Louis Theodore Jullier [?], mannouvrier, agé de trente six ans, + tous deux domiciliés en cette commune, lequel nous a declaré que cejourd'huy six may, six heure du matin, est décédé Jean Baptiste Glavier, agé de soixante quatre ans, mary de Marie Charlotte Valdin, domicilié en cette commune. Les temoins ont signé avec nous.",
+        "personnes_citees": [
+          {
+            "nom": "Marie Charlotte Valdin",
+            "role": "épouse"
+          },
+          {
+            "nom": "Louis Rigobert Maurice",
+            "role": "beau-fils du défunt, déclarant"
+          },
+          {
+            "nom": "Louis Theodore Jullier [?]",
+            "role": "voisin et ami, déclarant"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -57,10 +83,12 @@
     "Baptême cherché à Sergy 1754-1775 (vtab0d7ee2fb96cbb5e) : 1754 = vues 3-5, rien repéré (vue 4 de gauche à relire) ; 1755 (vue 6 et suivantes) à lire. Baptêmes de fin 1753 non localisés (les vues 240-242 de 1675-1753 sont en partie des sépultures). (2026-12-24) (2026-12-24)",
     "Sergy 1754-1775 : vue 4 de gauche relue au zoom (mars-juin 1754), pas de Glavier ; la vue 6 est le titre des sépultures 1754, les baptêmes de 1755 sont plus loin. (2026-12-24)",
     "Piste Geneanet (niveau C, non vérifiée) : remarié à Villers-sur-Fère le 23 SEP 1782 avec M. Ch. Vaudron (5Mi1189 1770-an VII, vues 98-99), mort à Mareuil-sur-Ourcq (Oise), hameau de Fulaines, le 6 MAY 1816 (AD Oise, NMD 1812-1825, vue 30/120) (dlhermitte1). (2026-12-25)",
-    "Décès dans l'Oise non lu : le site des AD de l'Oise demande d'accepter ses conditions de réutilisation (gratuit) ; à faire par Clément. Mareuil-sur-Ourcq, NMD 1812-1825, vue 30/120, 6 MAY 1816. (2026-12-25)"
+    "Décès dans l'Oise non lu : le site des AD de l'Oise demande d'accepter ses conditions de réutilisation (gratuit) ; à faire par Clément. Mareuil-sur-Ourcq, NMD 1812-1825, vue 30/120, 6 MAY 1816. (2026-12-25)",
+    "Décès à Fulaines (alors commune à part, aujourd'hui Mareuil-sur-Ourcq), acte sans parents ni première femme. Identité prouvée par son remariage : Villers-sur-Fère, 23 SEP 1782, 5Mi1189 (1770-an VII), vues 98-99, https://archives.aisne.fr/ark:/63271/vtaf09f12e0641c033f/daogrp/0/98 : meunier au moulin de Neuville, paroisse de Sainte-Gemme, 29 ans, veuf de Marie Anne Augustine Blin, épouse Marie Charlotte Vaudron (« Valdin » en 1816), environ 36 ans, fille de feu Thomas Vaudron, laboureur, et d'Anne Germain ; consentement de Jean François Glavier, père [lu « fere » ou « pere »], laboureur à Sergy ; Nicolas Glavier, tisserand à Cierges, oncle paternel. (2026-12-30)",
+    "Naissance : 29 ans le 23 SEP 1782 et frère baptisé le 8 AUG 1752, donc né probablement à l'été 1753 (64 ans au décès : âge un peu fort). Baptêmes de Cierges 1753-1759 absents de 5Mi1165 (lacune signalée par le site) ; ils sont dans le registre du greffe 1 E 211/2, absent du moteur en ligne le 2026-12-30. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

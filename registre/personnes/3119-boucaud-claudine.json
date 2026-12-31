@@ -1,0 +1,50 @@
+{
+  "sosa": 3119,
+  "generation": 11,
+  "nom": "Boucaud",
+  "prenoms": "Claudine",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": "4 OCT 1719",
+    "lieu": "les-hopitaux-vieux-25",
+    "lieu_texte": "Les Hôpitaux-Vieux, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux-Vieux, BMS 1694-1727",
+        "vue": "107",
+        "url": "https://archives.doubs.fr/ark:/25993/1nt82fjzcgs5/53b6c851-13d6-4876-b6cb-d86bf4f2510c",
+        "transcription": "Claudine Boucaud, veuve de François Cannelle, des Hôpitaux-Vieux, âgée d'environ quatre-vingts ans, étant munie des sacrements et assistée de son pasteur, est morte le quatre octobre de l'an dix-sept cent et dix-neuf et a été enterrée le lendemain au cimetière des Hôpitaux ; témoins le sieur Claude Joseph Pareau, prêtre vicaire, et Philippe Cannelle, fils de ladite défunte.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Autres enfants baptisés aux Hôpitaux (B 1664-1704) : Étienne (OCT 1671), Pétronille (1673), Marguerite (1676), Claude Marie (1677), Anne (1680), Philippe (AUG 1683). (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

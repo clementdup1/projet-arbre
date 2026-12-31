@@ -10,3 +10,4 @@ Sans compte, sans contrôle anti-robot (2026-12-29). Conditions de réutilisatio
 - Pièges : notices parfois sans prénom ; « Claude François Nicole » indexé « NICOLE François » en 1735 ; femmes parfois sous « (NÉE X) » ou « (EPSE Y) ».
 - Recherche : `&page=2` marche. Le « Lien vers l'image » peut tomber loin de l'acte (654 au lieu de 95) : contrôler l'année.
 - GG57 = mariages Ste-Madeleine 1688-1699 ; GG62 = baptêmes 1706-1719 ; GG80 = 1742 ; GG85 = 1747 ; GG21 = Saint-Jean-Baptiste 1744-1748 ; GG179 = St-Pierre 1691-1700 ; 1E127 = décès an VI (Saint-Ferjeux).
+- 2026-12-30 (salve) : St-Jean-Baptiste GG19 (1735-1739, 695 médias) : 311 = 5 juil. 1737, 319 = fin juil. 1737, 350 = oct. 1737, 446 = avril 1738, 630 = juin 1739. Le « Lien vers l'image » d'une notice peut tomber très loin de l'acte.

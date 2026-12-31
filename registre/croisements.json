@@ -54,10 +54,22 @@
     "raison": "Mariage de Juvénal Copin, Haynecourt, 24 OCT 1780"
   },
   {
+    "a": 1034,
+    "b": 1036,
+    "statut": "prouve",
+    "raison": "Pierre Goujon x Anne Pichat, parents de Catherine (baptême, Liart, NOV 1726) et de Nicolas (mariage, Estrebay, 9 FEB 1739) ; dispense de consanguinité au 2e degré au mariage de 1769"
+  },
+  {
+    "a": 1035,
+    "b": 1037,
+    "statut": "prouve",
+    "raison": "Pierre Goujon x Anne Pichat, parents de Catherine (baptême, Liart, NOV 1726) et de Nicolas (mariage, Estrebay, 9 FEB 1739) ; dispense de consanguinité au 2e degré au mariage de 1769"
+  },
+  {
     "a": 1185,
     "b": 2405,
     "statut": "probable",
-    "raison": "Sans doute la même Marie Levasseur, baptisée le 26 JAN 1675 : à trancher (propositions/sosa_1184-1185.json)"
+    "raison": "Marie Levasseur, veuve en troisièmes noces en 1750 : maris Pierre Braale (mort 1694), Jacques Cellier (mort 1733), Jean Ourtique (mariage du 9 JUL 1737)"
   },
   {
     "a": 1238,

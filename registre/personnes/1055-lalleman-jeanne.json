@@ -7,20 +7,50 @@
   "pere": null,
   "mere": null,
   "naissance": {
-    "date": null,
+    "date": "ABT 1682",
     "lieu": null,
     "lieu_texte": null,
-    "statut": "manquant",
+    "statut": "a_verifier",
     "sources": []
   },
   "bapteme": null,
   "mariage": null,
   "deces": {
-    "date": null,
-    "lieu": null,
-    "lieu_texte": null,
-    "statut": "manquant",
-    "sources": []
+    "date": "26 MAY 1752",
+    "lieu": "montcornet-08",
+    "lieu_texte": "Montcornet, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/MONTCORNET/E 3",
+        "vue": "46",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil",
+        "transcription": "L'an de grace mil sept cens cinquente deux, le vingt sixieme jour du mois de may, est decedée dans cette paroisse de Montcornet Jeanne L'alleman [?], vivente veuve de Jean Baptiste Petit son mary en premiere nôces, habitans de cette paroisse, étant agée de soixente dix ans ou environ, laquelle a esté inhumé au cimetiere de cette paroisse […] le vingt sept du present mois […] en presence des parens temoins. Signé : Nicolas Petit, François Petit, Thomas [?] Petit, Chevalier.",
+        "personnes_citees": [
+          {
+            "nom": "Jean Baptiste Petit",
+            "role": "mari, défunt"
+          },
+          {
+            "nom": "Nicolas Petit",
+            "role": "parent, témoin"
+          },
+          {
+            "nom": "François Petit",
+            "role": "parent, témoin"
+          },
+          {
+            "nom": "Thomas [?] Petit",
+            "role": "parent, témoin"
+          }
+        ],
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "inhumation": null,
   "militaire": null,
@@ -30,10 +60,12 @@
   "autres_sources": [],
   "notes": [
     "Mère citée au mariage de sa fille Élisabeth (Montcornet, 7 JAN 1749, EDEPOT/MONTCORNET/E 3 vue 26), non dite défunte. Piste Geneanet (grabuge) : vers 1681-1751. (2026-12-25)",
-    "Piste Geneanet (niveau C, non vérifiée) : morte le 26 MAY 1751, sans doute à Montcornet (registre 1751, p. 67) (grabuge). (2026-12-25)"
+    "Piste Geneanet (niveau C, non vérifiée) : morte le 26 MAY 1751, sans doute à Montcornet (registre 1751, p. 67) (grabuge). (2026-12-25)",
+    "La piste Geneanet disait 26 MAY 1751 : 1751 lu (E 3, vues 39-43), rien à cette date ; l'acte est en 1752. Marraine de sa petite-fille Jeanne Élisabeth Wiart le 5 APR 1751 (vues 39-40), où elle signe. (2026-12-30)",
+    "Naissance estimée : environ 70 ans à son décès (1752). (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-25"
+  "maj_le": "2026-12-30"
 }

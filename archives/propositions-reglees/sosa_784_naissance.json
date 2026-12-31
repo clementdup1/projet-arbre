@@ -1,0 +1,18 @@
+[
+  {
+    "sosa": 784,
+    "evenement": "naissance",
+    "date": "17 APR 1716",
+    "lieu": "Grattery, Haute-Saône, France",
+    "source": {
+      "type": "acte",
+      "niveau": "A",
+      "depot": "AD Haute-Saône",
+      "cote": "EC_483EDEPOT5 (1698/1743)",
+      "vue": "54/143",
+      "url": "https://archives.haute-saone.fr/ark:/77977/vtaed38c0a6c73ee834/daogrp/0/54",
+      "transcription": "« Antonius filius Joannis Poncot et Beatricis Real conjugum de grattery baptizatus est die decima septima aprilis anni 1716 » ; parrain Antonius Poncot, marraine Leodegaria Jaillet."
+    },
+    "note": "À confirmer par l'âge au décès (1791 ?). Accepter créerait Jean Ponsot (1568) et Béatrice Real (1569)."
+  }
+]

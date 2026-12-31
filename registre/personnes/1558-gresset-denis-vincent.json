@@ -1,0 +1,85 @@
+{
+  "sosa": 1558,
+  "generation": 10,
+  "nom": "Gresset",
+  "prenoms": "Denis Vincent",
+  "sexe": "M",
+  "pere": 3116,
+  "mere": 3117,
+  "naissance": {
+    "date": "17 NOV 1673",
+    "lieu": "jougne-25",
+    "lieu_texte": "Jougne, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Jougne, B 1664-1688",
+        "vue": "19",
+        "url": "https://archives.doubs.fr/ark:/25993/5vkwchx8qgjz/f91691c2-3a33-4eda-98ed-b0614fab54f3",
+        "transcription": "Dionisius Vincentius, filius Claudii Gresset [T]hevenin et Henriette de la Ferriere Piquet conjugum, baptisatus est die mensis novembris 17 anno Domini 1673, susceptoribus Dionisio Vincentio de la Ferriere Piquet […].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "date": "29 JAN 1701",
+    "lieu": "jougne-25",
+    "lieu_texte": "Jougne, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Jougne, BM 1688-1718",
+        "vue": "85",
+        "url": "https://archives.doubs.fr/ark:/25993/4wmxz18btn9q/3a85acf9-fdc4-4019-8045-8193626df32c",
+        "transcription": "Denis Vincent Gresset d'Entre-les-Fourgs, et Simonne Cannelle des Hôpitaux, après publication des bans dans les deux paroisses, ont contracté mariage […] le vingt-neuf de janvier 1701 [en marge], ayant obtenu dispense d'un troisième et quatrième degré de consanguinité, en présence de Claude François Maire et de plusieurs autres. (Parents non nommés.)",
+        "type_acte": "mariage",
+        "consulte_le": "2026-12-30"
+      }
+    ],
+    "conjoint": 1559
+  },
+  "deces": {
+    "date": "25 MAR 1713",
+    "lieu": "jougne-25",
+    "lieu_texte": "Jougne, Doubs, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Doubs",
+        "cote": "Les Hôpitaux-Vieux, BMS 1694-1727",
+        "vue": "79",
+        "url": "https://archives.doubs.fr/ark:/25993/1nt82fjzcgs5/a91d18f1-2502-4b62-a339-862116c15350",
+        "transcription": "Denis Vincent Gresset d'Entre-les-Fourgs, demeurant aux Hôpitaux-Vieux, cloutier, ayant été tué à la foire de Jougne le 25 mars 1713, est mort et a été enterré au cimetière des Hôpitaux le 26 ; témoins Philippe Cannelle et Jacques Cannelle desdits Hôpitaux.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [
+    "cloutier"
+  ],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "D'Entre-les-Fourgs (Jougne), cloutier, demeurant aux Hôpitaux ; père d'Anne Huguette (sosa 779). Autres enfants baptisés aux Hôpitaux : Jeanne Françoise (18 MAR 1705, morte le 16 OCT 1705), Jeanne Françoise (11 SEP 1706, morte en NOV 1706), Jacques Antoine (19 FEB 1708), François (FEB 1710), Jeanne Marguerite (1711, vue 74), Jacques Ignace (DEC 1712, noyé dans le puits des Hôpitaux-Vieux le 4 NOV 1717). (2026-12-30)",
+    "Tué à la foire de Jougne ; acte de sépulture dans le registre des Hôpitaux. (2026-12-30)",
+    "Seul Denis Vincent Gresset baptisé à Jougne de 1664 à 1683 (vues 2-32 parcourues, hors page illisible éventuelle) ; 27 ans à son mariage de 1701. L'acte de mariage ne nomme pas ses parents : rattachement par recoupement. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

@@ -1,0 +1,65 @@
+{
+  "sosa": 519,
+  "generation": 9,
+  "nom": "Frogneux",
+  "prenoms": "Jeanne",
+  "sexe": "F",
+  "pere": 1038,
+  "mere": 1039,
+  "naissance": {
+    "date": "6 OCT 1713",
+    "lieu": "estrebay-08",
+    "lieu_texte": "Estrebay, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ESTREBAY/E 2 (1669-an V)",
+        "vue": "149",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil?arko_default_6776ac3012e9d--filtreGroupes%5Bmode%5D=simple&arko_default_6776ac3012e9d--filtreGroupes%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bq%5D%5B%5D=Estrebay&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bextras%5D%5Bmode%5D=popup&arko_default_6776ac3012e9d--searchMode=strict&arko_default_6776ac3012e9d--from=0&arko_default_6776ac3012e9d--resultSize=100&arko_default_6776ac3012e9d--contenuIds%5B%5D=968219&arko_default_6776ac3012e9d--modeRestit=arko_default_6ae36bfb5a35f#/_recherche-api/visionneuse-infos/arko_default_6776ac3012e9d/arko_fiche_676967659191e/arko_default_6776ad5722613/image/22790",
+        "transcription": "1713, le 6e octobre : baptême de Jeanne, fille de Gilles Frougneux et de Catherine Demacon, mariés ensemble, de cette paroisse ; parrain Antoine Frougneux, marraine Jeanne Lequeu[x ?].",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 518
+  },
+  "deces": {
+    "date": "14 NOV 1790",
+    "lieu": "havys-08",
+    "lieu_texte": "Havys, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/HAVYS/E 29-57 (1763-1792)",
+        "vue": "77",
+        "url": "https://archives.cd08.fr/_recherche-images/show/24693/image/22897/76/full/1400,/0/default.jpg",
+        "transcription": "Le quatorze novembre 1790 est décédée Jeanne Frougnieux, veuve de Nicolas Goujon, habitante d'Havy, inhumée le lendemain en présence de sa famille. Âge non donné.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-31"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Marie Catherine ; lue « Trounieux » au mariage de 1769, Frogneux à son mariage. Piste Geneanet (niveau C, daynohan) : 1713-1790. (2026-12-30)",
+    "Date : baptême. Piste Geneanet (niveau C, daynohan) : morte à Havys le 14 NOV 1790 (EDEPOT/HAVYS/E 29-57, vue 77). (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

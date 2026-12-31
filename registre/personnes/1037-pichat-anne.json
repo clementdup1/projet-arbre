@@ -1,0 +1,53 @@
+{
+  "sosa": 1037,
+  "generation": 10,
+  "nom": "Pichat",
+  "prenoms": "Anne",
+  "sexe": "F",
+  "pere": 2074,
+  "mere": 2075,
+  "naissance": {
+    "date": "26 JUL 1688",
+    "lieu": "antheny-08",
+    "lieu_texte": "Antheny, Ardennes, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Ardennes",
+        "cote": "EDEPOT/ANTHENY/E 1 (1668-1718)",
+        "vue": "64",
+        "url": "https://archives.cd08.fr/archives-numerisees/sources-genealogiques/registres-paroissiaux-et-detat-civil?arko_default_6776ac3012e9d--filtreGroupes%5Bmode%5D=simple&arko_default_6776ac3012e9d--filtreGroupes%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bop%5D=AND&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bq%5D%5B%5D=Antheny&arko_default_6776ac3012e9d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_6776acf636161%5D%5Bextras%5D%5Bmode%5D=popup&arko_default_6776ac3012e9d--searchMode=strict&arko_default_6776ac3012e9d--from=0&arko_default_6776ac3012e9d--resultSize=100&arko_default_6776ac3012e9d--contenuIds%5B%5D=968219&arko_default_6776ac3012e9d--modeRestit=arko_default_6ae36bfb5a35f#/_recherche-api/visionneuse-infos/arko_default_6776ac3012e9d/arko_fiche_676967638ee28/arko_default_6776ad5722613/image/22671",
+        "transcription": "Baptême d'Anne, fille de Jean Maturin, berger, et de Marguerite Courtois ; parrain Jean Midoux, marraine Toinette Midoux.",
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1036
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Nicolas (mariage de 1739, « Pichart »). Même femme que sosa 1035. (2026-12-30)",
+    "Date : baptême. Réserve : le nom Pichat n'est pas écrit et la mère est dite Marguerite ; prénom du père, métier de berger, nom de la mère et paroisse concordent avec le mariage de 1713. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

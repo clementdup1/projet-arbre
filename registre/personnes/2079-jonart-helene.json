@@ -1,0 +1,41 @@
+{
+  "sosa": 2079,
+  "generation": 11,
+  "nom": "Jonart",
+  "prenoms": "Hélène",
+  "sexe": "F",
+  "pere": 4158,
+  "mere": 4159,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 2078
+  },
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère de Catherine, citée au mariage de Gilles et de Catherine Demaçon (Estrebay, 8 [?] JAN 1703). Le prénom est lu ; le nom Jonart [?] vient surtout de l'arbre Geneanet daynohan (niveau C : 1658-1724, fille d'Armand Jonart et de Jeanne Cloteau). (2026-12-30)",
+    "Nom confirmé par deux actes (mariage de 1683, baptême de Catherine en 1684) : Jonart. Sépulture de 1724 (niveau C, daynohan) impossible à lire à Estrebay : le registre E 2 porte « 1719-1724 manquent » (vue 169). (2026-12-31)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-31"
+}

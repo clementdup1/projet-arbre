@@ -215,6 +215,12 @@
       "action": "Chercher sous le nom de son mari",
       "le": "2026-12-30"
     },
+    "259 naissance": {
+      "raison": "lacune",
+      "detail": "Née vers 1745 ; les années 1745-1746 manquent au registre de Havys (EDEPOT/HAVYS/E 9-28) ; 1744 lu sans succès, sauf la fin.",
+      "action": "Aucune",
+      "le": "2026-12-30"
+    },
     "265 naissance": {
       "raison": "introuvable",
       "detail": "Le baptême du 27 MAY 1741 (arbre en ligne) n'est pas à Prez, années 1736 à 1742 lues.",
@@ -283,18 +289,11 @@
       "le": "2026-12-30"
     },
     "318 naissance": {
-      "raison": "introuvable",
-      "detail": "Sergy 1753 et 1754 lus sans succès ; la date de l'arbre en ligne est celle d'un frère.",
-      "action": "Sergy 1755 (vue 6 et suivantes), ou Cierges",
-      "le": "2026-12-30"
-    },
-    "318 deces": {
-      "raison": "site",
-      "detail": "Acte repéré à Mareuil-sur-Ourcq (NMD 1812-1825, vue 30/120). Le 29 décembre, le site de l'Oise refusait l'accès (403) après l'acceptation des conditions ; le 30, l'accueil s'ouvre de nouveau, la suite n'a pas été essayée.",
-      "action": "Cliquer sur « J'accepte ces conditions » sur cette page, puis relancer /chercher 318 deces",
+      "raison": "hors_ligne",
+      "detail": "Né sans doute à l'été 1753, à Sergy ou à Cierges (son père y était meunier en 1751-1752). Sergy : juin-octobre 1753 lu sans succès. Cierges : baptêmes 1753-1759 absents du microfilm 5Mi1165 ; ils sont dans le registre du greffe 1 E 211/2, absent du moteur en ligne.",
+      "action": "Demander aux archives de l'Aisne le baptême de Jean Baptiste Glavier, Cierges, 1753, cote 1 E 211/2",
       "toi": true,
-      "le": "2026-12-30",
-      "url": "https://ressources.archives.oise.fr/v2/ad60/licence_clic"
+      "le": "2026-12-30"
     },
     "352 naissance": {
       "raison": "site",
@@ -377,6 +376,12 @@
       "detail": "Né vers 1722 à Jougne : aucun registre de baptêmes entre 1718 et octobre 1726.",
       "le": "2026-12-30"
     },
+    "392 mariage": {
+      "raison": "lacune",
+      "detail": "Godoncourt : aucun registre en ligne entre le 23 avril et la fin de 1780.",
+      "action": "Demander aux AD Vosges la collection du greffe pour 1780",
+      "le": "2026-12-30"
+    },
     "396 naissance": {
       "raison": "lacune",
       "detail": "Piste du 20 JUL 1736 : aucun registre de baptêmes de Dampjoux entre novembre 1726 et 1737.",
@@ -424,6 +429,12 @@
       "toi": true,
       "le": "2026-12-30"
     },
+    "412 naissance": {
+      "raison": "lacune",
+      "detail": "Aucun registre de Morteau en ligne entre 1724 et 1737 (naissance estimée entre 1728 et 1736) ; 1737-1739 lu sans succès.",
+      "action": "Chercher un autre lieu de naissance : l'image manquante de son mariage de 1774 (Grand'Combe-des-Bois, feuillets 2 verso-3) est à demander aux AD Doubs",
+      "le": "2026-12-30"
+    },
     "412 mariage": {
       "raison": "lacune",
       "detail": "Mariage du 9 MAY 1774 : la double page qui le porte (avril-juin 1774) n'a pas été photographiée, entre les vues 261 et 262 de la Grand'Combe-des-Bois.",
@@ -468,6 +479,18 @@
       "raison": "introuvable",
       "detail": "Saint-Jorioz 1727 lu en partie, sans succès.",
       "action": "Autres années autour de 1720",
+      "le": "2026-12-30"
+    },
+    "566 mariage": {
+      "raison": "introuvable",
+      "detail": "Les Villards-sur-Thônes, EDEPOT 302 GG 2, vues 16-26 (1717-1736) survolées sans succès ; rien entre le 8 juin 1728 et le 9 février 1730. Avant 1727, les actes ne nomment pas les parents.",
+      "action": "Contrat de mariage (tabellion) ou paroisse voisine",
+      "le": "2026-12-30"
+    },
+    "567 naissance": {
+      "raison": "introuvable",
+      "detail": "Deux baptêmes possibles (18 FEB 1696 et 24 NOV 1698, Les Villards) ; rien ne départage.",
+      "action": "Trouver son mariage avec Jean François Maître Bazin (vers 1720-1735)",
       "le": "2026-12-30"
     },
     "580 naissance": {
@@ -575,6 +598,18 @@
     "802 mariage": {
       "raison": "lacune",
       "detail": "Absent de Blamont de 1712 à 1723 ; lacune des registres catholiques ensuite, jusqu'en 1740.",
+      "le": "2026-12-30"
+    },
+    "808 naissance": {
+      "raison": "lacune",
+      "detail": "Né vers 1706 (55 ans en 1761) ; baptêmes de Chamesol 1693-1712 manquants.",
+      "action": "Aucune, sauf acte de notaire",
+      "le": "2026-12-30"
+    },
+    "809 naissance": {
+      "raison": "lacune",
+      "detail": "Née vers 1707 (54 ans en 1761) ; baptêmes de Chamesol 1693-1712 manquants.",
+      "action": "Aucune, sauf acte de notaire",
       "le": "2026-12-30"
     },
     "810 naissance": {
@@ -752,10 +787,28 @@
       "detail": "Mort vers 1712 : aucun registre de Montandon en ligne entre 1692 et 1736.",
       "le": "2026-12-30"
     },
+    "1592 naissance": {
+      "raison": "introuvable",
+      "detail": "Absent des baptêmes de Dampjoux 1659-1684 (survol) ; mariage de 1695 sans parents.",
+      "action": "Relire de près zxsdg6217v9f 11-14, ou actes de notaires",
+      "le": "2026-12-30"
+    },
+    "1593 naissance": {
+      "raison": "hors_ligne",
+      "detail": "Vaufrey : aucun registre en ligne avant 1722.",
+      "action": "Demander aux AD Doubs si un registre plus ancien existe",
+      "le": "2026-12-30"
+    },
     "1658 naissance": {
       "raison": "introuvable",
       "detail": "La date de l'arbre (26 JUN 1662) ne correspond à rien à Maîche.",
       "le": "2026-12-30"
+    },
+    "2079 deces": {
+      "raison": "lacune",
+      "detail": "Estrebay E 2 : carton « 1719-1724 manquent », vue 169",
+      "action": "Chercher un double du greffe ou une commune voisine",
+      "le": "2026-12-31"
     },
     "2395 naissance": {
       "raison": "lacune",

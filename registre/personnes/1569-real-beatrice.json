@@ -1,0 +1,54 @@
+{
+  "sosa": 1569,
+  "generation": 10,
+  "nom": "Real",
+  "prenoms": "Béatrice",
+  "sexe": "F",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": {
+    "voir": 1568
+  },
+  "deces": {
+    "date": "9 APR 1751",
+    "lieu": "grattery-70",
+    "lieu_texte": "Grattery, Haute-Saône, France",
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Saône",
+        "cote": "EC_3E483_3 (Grattery 1744/1752)",
+        "vue": "73/90",
+        "url": "https://archives.haute-saone.fr/ark:/77977/vtac9fc7bd838e57f95/daogrp/0/73",
+        "transcription": "Béatrix Real, veuve de Jean Ponsot, de Grattery, morte âgée de soixante et dix ans le neuf avril 1751, inhumée le lendemain. Née vers 1681.",
+        "type_acte": "deces",
+        "consulte_le": "2026-12-30"
+      }
+    ]
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Mère au baptême d'Antoine (Grattery, 17 APR 1716). (2026-12-30)",
+    "Piste Geneanet (niveau C, sylvainf88) : née vers 1681, morte à Grattery le 9 APR 1751, fille de François Real (1656-1731) et de Jeanne Michel (1659-1706). Baptêmes de Bougnon de 1680 à 1682 en partie non inscrits (note du registre EC_79EDEPOT3, vue 39). (2026-12-30)",
+    "Une Jeanne Michel meurt à Bougnon le 18 OCT 1706 à environ 48 ans (EC_3E79_1, vue 36), sans mari nommé. Aucun acte lu ne la dit mère de Béatrice. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}

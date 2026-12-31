@@ -7,11 +7,41 @@
   "pere": 282,
   "mere": 283,
   "naissance": {
-    "date": "ABT 1781",
+    "date": "4 APR 1776",
     "lieu": "bluffy-74",
     "lieu_texte": "Bluffy, Haute-Savoie, France",
-    "statut": "a_verifier",
-    "sources": []
+    "statut": "verifie",
+    "sources": [
+      {
+        "type": "acte",
+        "niveau": "A",
+        "depot": "AD Haute-Savoie",
+        "cote": "EDEPOT 36 GG 5 (1762-1788)",
+        "vue": "62",
+        "url": "https://archives.hautesavoie.fr/ark:/67033/a011483970641qPMWPtFRAN",
+        "transcription": "L'an mil sept cent soixante et seize et ce quatrième avril est née environ les six heures du matin, et le même jour a été baptisée Guillelmine fille légitime de Joseph Bergé et de la Marion Bazin. Le parrain a été Joseph Araguin [?] et la marraine Guillelmine Barucand.",
+        "personnes_citees": [
+          {
+            "nom": "Joseph Bergé",
+            "role": "père"
+          },
+          {
+            "nom": "Marion Bazin",
+            "role": "mère"
+          },
+          {
+            "nom": "Joseph Araguin [?]",
+            "role": "parrain"
+          },
+          {
+            "nom": "Guillelmine Barucand",
+            "role": "marraine"
+          }
+        ],
+        "type_acte": "naissance",
+        "consulte_le": "2026-12-30"
+      }
+    ]
   },
   "bapteme": null,
   "mariage": {
@@ -82,10 +112,12 @@
     "Piste Excel (feuille MACQUART Laure, case GW78), naissance : ABT 1780, Bluffy, Haute-Savoie, France (2026-12-22)",
     "Le mari est écrit « Nicolas Favre » : erreur probable (Nicolas est le père de François) ; parents, Bluffy et Saint-Jorioz concordent avec le mariage de 1803. (2026-12-22)",
     "Native de Bluffy, 70 ans, d'après son acte de décès (6 mai 1851, 4 E 1534 vue 14). (2026-12-22)",
-    "Baptême probable, non retenu d'office : Guillelmine Bergé, née à Bluffy le 4 avril 1776, fille de Joseph Bergé et de Marion Bazin (AD74 EDEPOT 36 GG 5, vue 62, vu). Écart : 75 ans en 1851, l'acte de décès dit 70. Seconde Guillelmine cherchée : aucune dans les baptêmes de 1777 à sept. 1781 et de févr. 1783 à juin 1786 (vues 30-41) ; 1782 absent du registre (voir 4 E 205, 1780-1783) ; sépultures vues 64, 66, 69, 70 non lues. (2026-12-22)"
+    "Baptême probable, non retenu d'office : Guillelmine Bergé, née à Bluffy le 4 avril 1776, fille de Joseph Bergé et de Marion Bazin (AD74 EDEPOT 36 GG 5, vue 62, vu). Écart : 75 ans en 1851, l'acte de décès dit 70. Seconde Guillelmine cherchée : aucune dans les baptêmes de 1777 à sept. 1781 et de févr. 1783 à juin 1786 (vues 30-41) ; 1782 absent du registre (voir 4 E 205, 1780-1783) ; sépultures vues 64, 66, 69, 70 non lues. (2026-12-22)",
+    "naissance : date « ABT 1781 » remplacée par « 4 APR 1776 » (2026-12-30)",
+    "Retenu : seule Guillelmine du couple dans les baptêmes conservés, aucune sépulture d'enfant de ce nom dans les vues lues (64, 66, 69). Réserve : 70 ans dits en 1851 (75 en fait), et les baptêmes de 1782 manquent dans ce registre. (2026-12-30)"
   ],
   "origine": {
     "cree_par": "maj"
   },
-  "maj_le": "2026-12-22"
+  "maj_le": "2026-12-30"
 }

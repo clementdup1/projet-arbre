@@ -1,0 +1,39 @@
+{
+  "sosa": 1570,
+  "generation": 10,
+  "nom": "Alexandre",
+  "prenoms": "Joachim",
+  "sexe": "M",
+  "pere": null,
+  "mere": null,
+  "naissance": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "bapteme": null,
+  "mariage": null,
+  "deces": {
+    "date": null,
+    "lieu": null,
+    "lieu_texte": null,
+    "statut": "manquant",
+    "sources": []
+  },
+  "inhumation": null,
+  "militaire": null,
+  "metiers": [],
+  "residences": [],
+  "indices": [],
+  "autres_sources": [],
+  "notes": [
+    "Père au baptême de Catherine (Combeaufontaine, 29 DEC 1715). (2026-12-30)",
+    "Manouvrier à Combeaufontaine. Autres enfants avec Claude ou Claudine Grandmaistre : Anne (23 [?] FEB 1710), Nicolas (10 JUN - 17 JUL 1712), Jeanne Baptiste (6 [?] MAY 1713) : EC_165EDEPOT6, vues 31, 35, 38. Mariage pas trouvé dans les vues 29, 31-36, 38-42 ; vue 30 non lue. (2026-12-30)"
+  ],
+  "origine": {
+    "cree_par": "maj"
+  },
+  "maj_le": "2026-12-30"
+}
